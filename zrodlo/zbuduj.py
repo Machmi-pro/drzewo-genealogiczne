@@ -247,6 +247,7 @@ def couple_page(p):
     chap_after = []
     chap_end = []
     for c in tresc:
+        if c.get("ukryte"): continue  # rozdział ukryty: dane zostają w źródle, ale nie trafiają na stronę
         parts = []
         for h in c["historie"]:
             sz = h.get("szablon")
