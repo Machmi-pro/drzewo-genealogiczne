@@ -2610,6 +2610,8 @@
       "tresc": [
         {
           "tytul": "Wzmianka w gazecie",
+          "ukryte": true,
+          "uwaga_ukrycia": "Ukryte 28.11.2026 na prośbę Magdaleny: możliwa pomyłka, Ignacy urodził się w 1844, a notatka jest z 1933. Aby przywrócić, usuń \"ukryte\".",
           "historie": [
             {
               "tytul": "Ignacy Drewnicki",
