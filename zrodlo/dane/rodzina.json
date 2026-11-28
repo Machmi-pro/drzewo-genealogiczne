@@ -1968,7 +1968,28 @@
         },
         {
           "imie": "Franciszek",
-          "opis": "ur. 3 lutego 1913, zm. 18 maja 1966. Uczył się przez kilka lat w gimnazjum. Następnie służył w wojsku, gdzie osiągnął stopień plutonowego. Po zakończeniu służby pracował w policji. W 1939 roku był zastępcą komendanta w Bóbrce."
+          "opis": "ur. 3 lutego 1913, zm. 18 maja 1966. Uczył się przez kilka lat w gimnazjum. Następnie służył w wojsku, gdzie osiągnął stopień plutonowego. Po zakończeniu służby pracował w policji. W 1939 roku był zastępcą komendanta w Bóbrce.",
+          "elementy": [
+            {
+              "akapit": "W Monitorze Polskim z 1 sierpnia 1939 r., nr 174, s. 3 Franciszek Murzyński figuruje wśród 14 założycieli Policyjnego Klubu Sportowego w Bóbrce. Klub wpisano do rejestru 16 maja 1939 r.; działał na terenie powiatu bobreckiego, a jednym z jego celów było organizowanie ćwiczeń i życia towarzyskiego funkcjonariuszy Policji Państwowej."
+            },
+            {
+              "przypis": {
+                "etykieta": "Źródło:",
+                "tekst": "Monitor Polski 1939, nr 174",
+                "url": "https://monitorpolski.gov.pl/M1939174000000.pdf"
+              }
+            },
+            {
+              "zdjecie": {
+                "plik": "skany/monitor-polski-1939-nr174-s3-klub-bobrka.jpg",
+                "podpis": "Ogłoszenie o wpisaniu Policyjnego Klubu Sportowego w Bóbrce do rejestru stowarzyszeń, z listą założycieli.",
+                "zrodlo": "„Monitor Polski”, nr 174 z 1 sierpnia 1939 r., s. 3",
+                "url": "https://monitorpolski.gov.pl/M1939174000000.pdf",
+                "szeroko": false
+              }
+            }
+          ]
         }
       ]
     },

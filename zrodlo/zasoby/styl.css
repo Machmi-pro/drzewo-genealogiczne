@@ -148,7 +148,9 @@ a.kid:hover{border-color:var(--sepia)}
 .kidlist .grp{display:block;padding:1rem 0 .4rem;font-family:var(--mono);font-size:.74rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--rule)}
 .kidlist strong a{color:var(--link)}
 .kidlist strong{font-family:var(--display);font-weight:500;font-size:1.4rem}
-.kidlist span{font-family:var(--mono);font-size:.8rem;color:var(--muted)}
+.kidlist li>span{font-family:var(--mono);font-size:.8rem;color:var(--muted)}
+.kidlist .kidmore{flex-basis:100%;min-width:0}
+.kidlist .kidmore p{margin:.5rem 0}
 
 /* Kolejne strony */
 .next{display:grid;grid-template-columns:1fr 1fr;gap:1rem}

@@ -224,7 +224,8 @@ def couple_page(p):
             else:
                 nm = e(k["imie"])
                 if k.get("strona"): nm = f'<a href="{url(k["strona"])}">{nm}</a>'
-                parts.append(f'<li><strong>{nm}</strong>' + (f' <span>{e(k["opis"])}</span>' if k.get("opis") else '') + '</li>')
+                parts.append(f'<li><strong>{nm}</strong>' + (f' <span>{e(k["opis"])}</span>' if k.get("opis") else '')
+                             + (f'<div class="kidmore">{"".join(element(x) for x in k["elementy"])}</div>' if k.get("elementy") else '') + '</li>')
         kids_html = f'<section class="chapter" id="dzieci"><h2>Dzieci</h2><ul class="kidlist">{"".join(parts)}</ul></section>'
     elif p.get("dzieci_lista"):
         items = "".join(f'<li><strong>{e(k["imie"])}</strong> <span>{e(k["opis"])}</span></li>' for k in p["dzieci"])
