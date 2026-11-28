@@ -150,6 +150,7 @@ a.kid:hover{border-color:var(--sepia)}
 .kidlist strong{font-family:var(--display);font-weight:500;font-size:1.4rem}
 .kidlist li>span{font-family:var(--mono);font-size:.8rem;color:var(--muted)}
 .kidlist .kidmore{flex-basis:100%;min-width:0}
+.kidlist .kidmore p,.kidlist .kidmore .srcnote,.kidlist .kidmore .cap{font-family:var(--mono);font-size:.8rem;color:var(--muted);line-height:1.5}
 .kidlist .kidmore p{margin:.5rem 0}
 
 /* Kolejne strony */
