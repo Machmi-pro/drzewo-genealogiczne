@@ -1614,45 +1614,6 @@
       "dzieci": [],
       "tresc": [
         {
-          "tytul": "Biogram",
-          "historie": [
-            {
-              "tytul": "Hasło w słowniku biograficznym działaczy ruchu robotniczego",
-              "elementy": [
-                {
-                  "zdjecie": {
-                    "plik": "skany/slownik-dzialaczy-t1-adamczyk-waclaw.jpg",
-                    "podpis": "Hasło „Adamczyk Wacław (1878–?), ps. Głowacki” w „Słowniku biograficznym działaczy polskiego ruchu robotniczego”, t. 1.",
-                    "zrodlo": "„Słownik biograficzny działaczy polskiego ruchu robotniczego”, t. 1: A–D, Muzeum Historii Polskiego Ruchu Rewolucyjnego, Książka i Wiedza, Warszawa. Hasło „Adamczyk Wacław (1878–?)”, autor hasła Mieczysław Kołodziejczak",
-                    "szeroko": false
-                  }
-                },
-                {
-                  "transkrypcja": {
-                    "naglowek": "Treść hasła",
-                    "linie": [
-                      "Adamczyk Wacław (1878–?), pseudonim Głowacki.",
-                      "Urodził się 20 września 1878 roku we wsi Marianka, powiat Mińsk Mazowiecki, gubernia warszawska, w rodzinie chłopskiej, syn Stanisława. Do 1894 roku pozostawał na wsi z rodzicami, a następnie w poszukiwaniu pracy wyjechał do Łodzi. Pracował jako tkacz w Widzewskiej Manufakturze (obecnie Widzewskie Zakłady Przemysłu Bawełnianego im. 1 Maja), a później w kilku innych fabrykach.",
-                      "Od 1904 roku był członkiem PPS i Organizacji Bojowej PPS w Łodzi. W latach 1905–1906 był członkiem Komitetu Dzielnicowego PPS Łódź-Górna; zajmował się między innymi kolportażem druków partyjnych, agitacją oraz organizowaniem kół, zebrań i strajków. Po rozłamie w PPS (listopad 1906) członek PPS Frakcji Rewolucyjnej.",
-                      "17 maja 1907 roku uczestniczył w akcji zbrojnej na pocztę przy ul. Łąkowej w Łodzi, za co został aresztowany i 3 października 1908 roku skazany na śmierć przez powieszenie. Wyrok ten zamieniono mu następnie na 20 lat katorgi. Do rewolucji lutowej 1917 roku przebywał na katordze w Irkucku.",
-                      "Po uwolnieniu działał w Odessie. Od 1917 roku był członkiem odeskiej organizacji SDKPiL, uczestniczył w rewolucji październikowej. Po zajęciu Odessy przez interwentów działał nielegalnie. W 1919 roku wstąpił do KPRP.",
-                      "W końcu 1921 roku wrócił do Łodzi. Przez dwa lata pozostawał bez pracy, w październiku 1923 roku został woźnym w szkole powszechnej. W styczniu 1927 roku zwolnił się z pracy i wyjechał do Korytowa w powiecie błońskim. Za działalność bojową został w 1933 roku odznaczony Krzyżem Niepodległości z Mieczami.",
-                      "Źródła podane w haśle: Księga Polaków uczestników rewolucji październikowej; Archiwum Państwowe w Łodzi, Akta miasta Łodzi, Wydział Personalny, vol. 3152; Centralne Archiwum Wojskowe, Akta Krzyża Niepodległości z Mieczami, t. 42; S. Martynowski, „Łódź w ogniu”, Łódź 1931, s. 14, 16, 168, 170.",
-                      "Mieczysław Kołodziejczak"
-                    ]
-                  }
-                },
-                {
-                  "przypis": {
-                    "etykieta": "Źródło:",
-                    "tekst": "„Słownik biograficzny działaczy polskiego ruchu robotniczego”, t. 1: A–D, Muzeum Historii Polskiego Ruchu Rewolucyjnego, Książka i Wiedza, Warszawa. Hasło „Adamczyk Wacław (1878–?)”, autor hasła Mieczysław Kołodziejczak"
-                  }
-                }
-              ]
-            }
-          ]
-        },
-        {
           "tytul": "Przed I wojną światową",
           "historie": [
             {
@@ -1787,6 +1748,33 @@
             {
               "tytul": "Wacław Adamczyk",
               "elementy": [
+                {
+                  "akapit": "Wacław Adamczyk, pseudonim Głowacki, urodził się 20 września 1878 roku we wsi Marianka, powiat Mińsk Mazowiecki, gubernia warszawska, w rodzinie chłopskiej, syn Stanisława. Do 1894 roku pozostawał na wsi z rodzicami, a następnie w poszukiwaniu pracy wyjechał do Łodzi. Pracował jako tkacz w Widzewskiej Manufakturze (obecnie Widzewskie Zakłady Przemysłu Bawełnianego im. 1 Maja), a później w kilku innych fabrykach."
+                },
+                {
+                  "akapit": "Od 1904 roku był członkiem PPS i Organizacji Bojowej PPS w Łodzi. W latach 1905–1906 był członkiem Komitetu Dzielnicowego PPS Łódź-Górna; zajmował się między innymi kolportażem druków partyjnych, agitacją oraz organizowaniem kół, zebrań i strajków. Po rozłamie w PPS (listopad 1906) członek PPS Frakcji Rewolucyjnej."
+                },
+                {
+                  "akapit": "17 maja 1907 roku uczestniczył w akcji zbrojnej na pocztę przy ul. Łąkowej w Łodzi, za co został aresztowany i 3 października 1908 roku skazany na śmierć przez powieszenie. Wyrok ten zamieniono mu następnie na 20 lat katorgi. Do rewolucji lutowej 1917 roku przebywał na katordze w Irkucku."
+                },
+                {
+                  "akapit": "Po uwolnieniu działał w Odessie. Od 1917 roku był członkiem odeskiej organizacji SDKPiL, uczestniczył w rewolucji październikowej. Po zajęciu Odessy przez interwentów działał nielegalnie. W 1919 roku wstąpił do KPRP."
+                },
+                {
+                  "akapit": "W końcu 1921 roku wrócił do Łodzi. Przez dwa lata pozostawał bez pracy, w październiku 1923 roku został woźnym w szkole powszechnej. W styczniu 1927 roku zwolnił się z pracy i wyjechał do Korytowa w powiecie błońskim. Za działalność bojową został w 1933 roku odznaczony Krzyżem Niepodległości z Mieczami."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "„Słownik biograficzny działaczy polskiego ruchu robotniczego”, t. 1: A–D, Muzeum Historii Polskiego Ruchu Rewolucyjnego, Książka i Wiedza, Warszawa. Hasło „Adamczyk Wacław (1878–?)”, autor hasła Mieczysław Kołodziejczak"
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródła podane w haśle:",
+                    "tekst": "Księga Polaków uczestników rewolucji październikowej; Archiwum Państwowe w Łodzi, Akta miasta Łodzi, Wydział Personalny, vol. 3152; Centralne Archiwum Wojskowe, Akta Krzyża Niepodległości z Mieczami, t. 42; S. Martynowski, „Łódź w ogniu”, Łódź 1931, s. 14, 16, 168, 170."
+                  }
+                },
                 {
                   "akapit": "Wacław zmarł 1 stycznia 1952 roku i został pochowany na cmentarzu parafialnym w Żyrardowie."
                 }
