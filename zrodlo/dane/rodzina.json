@@ -578,6 +578,9 @@
                   }
                 },
                 {
+                  "akapit": "W 1923 roku Wawrzyniec Nowalski zgłosił się na ochotnika do służby w Policji Państwowej i wraz z żoną Stanisławą oraz rodziną przeniósł się na Wołyń. Tam, w Maszowie, 4 maja 1924 roku urodziła się ich druga córka, Irena. Po około czterech latach rodzina wróciła do Łodzi i zamieszkała ponownie przy ulicy Abramowskiego 34. Powrót około 1927 roku potwierdza późniejsze zaświadczenie o pracy Wawrzyńca: od 1 sierpnia 1927 roku był zatrudniony jako tkacz w zakładach włókienniczych."
+                },
+                {
                   "akapit": "W 1929 roku mieszkał przy ulicy Abramowskiego 24 w Łodzi. Figuruje jako zastępca ławnika Sądu Pracy w Łodzi „z grupy pracowników”."
                 },
                 {
@@ -2489,6 +2492,7 @@
         "ur": "1924",
         "zm": "2017",
         "ur_data": "4 maja 1924",
+        "ur_miejsce": "Maszów",
         "zm_data": "18 grudnia 2017",
         "rodzice": "wawrzyniec-i-stanislawa",
         "ojciec": "Wawrzyniec Nowalski",
