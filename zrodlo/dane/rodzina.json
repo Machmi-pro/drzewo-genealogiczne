@@ -1588,7 +1588,9 @@
             "Ślub",
             "7.07.1918, Radziejowice, z Janem Adamczykiem"
           ]
-        ]
+        ],
+        "ojciec": "Antoni Śliżewski",
+        "matka": "Antonina z d. Kowalska"
       },
       "on": {
         "imie": "Jan",
@@ -1661,6 +1663,30 @@
         {
           "tytul": "Władysława i Jan",
           "historie": [
+            {
+              "tytul": "Ślub w Radziejowicach",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/akt-slubu-adamczyk-slizewska-1918.jpg",
+                    "podpis": "Akt małżeństwa nr 16, Radziejowice, 1918: Jan Adamczyk i Władysława Śliżewska (lewa strona rozkładu, zaznaczona ramką).",
+                    "zrodlo": "Archiwum Państwowe w Grodzisku Mazowieckim",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu",
+                    "linie": [
+                      "Nr 16, Radziejowice. Działo się we wsi Radziejowice w lipcu 1918 roku, o godzinie dziesiątej rano.",
+                      "W obecności świadków: Wawrzyńca Nowalskiego, wyrobnika, lat 36, i Aleksandra Śliżewskiego, gospodarza, lat 33, z Radziejowic, zawarte zostało religijne małżeństwo między Janem Adamczykiem, kawalerem, wyrobnikiem, lat 41, urodzonym i zamieszkałym poprzednio w Mariance, parafia Lutkówka, a obecnie w Radziejowicach, synem żyjącego ojca Stanisława i zmarłej matki Marianny z Żukowskich, małżonków Adamczyków, a Władysławą Śliżewską, panną, lat 37, na gospodarstwie, córką zmarłych rodziców Antoniego i Antoniny z Kowalskich, małżonków Śliżewskich, gospodarzy.",
+                      "Małżeństwo poprzedziły trzy zapowiedzi: 23 i 30 czerwca oraz 7 lipca roku bieżącego, w parafii tutejszej i w parafii Lutkówka. Nowożeńcy oświadczyli, że nie zawierali umowy przedślubnej. Obrzędu dopełnił ksiądz Stanisław, proboszcz parafii tutejszej.",
+                      "Akt podpisali: ksiądz, Jan Adamczyk, Władysława Śliżewska, Wawrzyniec Nowalski i drugi świadek."
+                    ]
+                  }
+                }
+              ]
+            },
             {
               "tytul": "W Łodzi",
               "elementy": [
