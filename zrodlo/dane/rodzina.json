@@ -2025,6 +2025,52 @@
         {
           "imie": "Janina",
           "opis": "ur. 30/31 października 1900 w Łodzi, zm. 1902, w wieku około 2 lat"
+        },
+        {
+          "imie": "Władysław",
+          "opis": "ur. około 1900 w Łodzi (parafia św. Krzyża); kolejarz; zm. 24 lutego 1926 w Piotrkowie, w szpitalu św. Trójcy (akt 76); żona Józefa z Bogurów",
+          "elementy": [
+            {
+              "zdjecie": {
+                "plik": "skany/akt-zgonu-wladyslaw-nowalski-1926-76.jpg",
+                "podpis": "Akt zgonu nr 76 (Piotrków, parafia św. Jakuba, 1926): Władysław Nowalski, syn Piotra Pawła i Marianny. Wpis na lewej stronie, u góry.",
+                "zrodlo": "Fot. Eliza Parcheniak",
+                "szeroko": true
+              }
+            },
+            {
+              "transkrypcja": {
+                "naglowek": "Odczyt aktu",
+                "linie": [
+                  "Nr 76, Szpital św. Trójcy. Piotrków, parafia św. Jakuba, dnia 3 marca 1926 roku.",
+                  "Stawili się Wacław Chęciński i Jakub Gadula, pełnoletni pracownicy szpitala św. Trójcy w Piotrkowie, i oświadczyli, że dnia 24 lutego roku bieżącego o godzinie szóstej wieczorem zmarł w tymże szpitalu Władysław Nowalski, kolejarz, żonaty, lat 25 mający, urodzony w Łodzi w parafii św. Krzyża, zamieszkały w Piotrkowie w parafii św. Jacka, stały mieszkaniec miasta Łodzi, syn zmarłego Piotra Pawła i żyjącej Marianny z Pietraków, małżonków Nowalskich. Pozostawił owdowiałą żonę Józefę z Bogurów.",
+                  "Po przekonaniu się o zgonie Władysława Nowalskiego akt ten odczytano, przyjęto i podpisano."
+                ]
+              }
+            },
+            {
+              "akapit": "Gazeta z marca 1926 roku podała, że Władysław 12 lutego targnął się na życie na cmentarzu, zostawiając list do rodziny, z którego wynikało, że powodem były nieporozumienia rodzinne. Zmarł wskutek odniesionej rany. Jego 19-letnia żona Józefa zamieszkała po jego śmierci u swoich rodziców w Rakowie Dużym i niedługo potem również odebrała sobie życie. Byli małżeństwem zaledwie dwa miesiące."
+            },
+            {
+              "zdjecie": {
+                "plik": "skany/wycinek-1926-jozefa-nowalska.jpg",
+                "podpis": "Wycinek prasowy, 1926.",
+                "zrodlo": "„Łódzkie Echo Wieczorne”, 19 marca 1926",
+                "szeroko": true
+              }
+            },
+            {
+              "transkrypcja": {
+                "naglowek": "Treść wycinka",
+                "linie": [
+                  "Żyli po ślubie zaledwie dwa miesiące… Z rozpaczy po mężu żona strzela sobie prosto w serce. Tragedja 19-letniej kobiety.",
+                  "Z Piotrkowa telefonują: W dniu wczorajszym o godzinie 3 po południu wystrzałem z rewolweru pozbawiła się życia Józefa Nowalska, zamieszkała we wsi Raków Duży, gm. Uszczyn. Samobójstwo tej młodej, bo zaledwie 19 lat liczącej kobiety, posiada bardzo smutne tło i łączy się z niedawną śmiercią męża.",
+                  "W dniu 12 lutego, na cmentarzu targnął się na własne życie niejaki Władysław Nowalski, z zawodu kolejarz. Nowalski zostawił list adresowany do rodziny, z którego wynika, że powodem zamachu samobójczego były niesnaski rodzinne. Nowalski wskutek otrzymanej rany zmarł, a jego młoda żona przeniosła się do swych rodziców, mieszkających we wsi Raków Duży.",
+                  "W dniu wczorajszym Nowalska zabrała ojcu rewolwer i przyłożywszy lufę do serca wystrzałem odebrała sobie życie. Przyczyną tego strasznego kroku była szalona rozpacz po stracie męża. Tragedja tej pary małżeńskiej uwydatnia się bardziej jeszcze gdy się zważy, iż od czasu ślubu Nowalskich upłynęły zaledwie 2 miesiące."
+                ]
+              }
+            }
+          ]
         }
       ]
     },
