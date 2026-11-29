@@ -1583,6 +1583,9 @@
       "ona": {
         "imie": "Władysława",
         "nazwisko": "Śliżewska",
+        "ur": "1880",
+        "ur_data": "1880 (akt 94)",
+        "ur_miejsce": "Radziejowice",
         "fakty": [
           [
             "Ślub",
@@ -1696,6 +1699,12 @@
               ]
             }
           ]
+        }
+      ],
+      "lista_dzieci": [
+        {
+          "imie": "Eugeniusz Adamczyk",
+          "opis": "ur. 1919, Radziejowice (akt 103)"
         }
       ]
     },
