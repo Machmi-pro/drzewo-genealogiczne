@@ -2049,14 +2049,15 @@
               }
             },
             {
-              "akapit": "Gazeta z marca 1926 roku podała, że Władysław 12 lutego targnął się na życie na cmentarzu, zostawiając list do rodziny, z którego wynikało, że powodem były nieporozumienia rodzinne. Zmarł wskutek odniesionej rany. Jego 19-letnia żona Józefa zamieszkała po jego śmierci u swoich rodziców w Rakowie Dużym i niedługo potem również odebrała sobie życie. Byli małżeństwem zaledwie dwa miesiące."
+              "akapit": "„Łódzkie Echo Wieczorne” z 19 marca 1926 roku podało, że Władysław 12 lutego targnął się na życie na cmentarzu, zostawiając list do rodziny, z którego wynikało, że powodem były nieporozumienia rodzinne. Zmarł wskutek odniesionej rany. Jego 19-letnia żona Józefa zamieszkała po jego śmierci u swoich rodziców w Rakowie Dużym i niedługo potem również odebrała sobie życie. Byli małżeństwem zaledwie dwa miesiące."
             },
             {
               "zdjecie": {
                 "plik": "skany/wycinek-1926-jozefa-nowalska.jpg",
-                "podpis": "Wycinek prasowy, 1926.",
-                "zrodlo": "„Łódzkie Echo Wieczorne”, 19 marca 1926",
-                "szeroko": true
+                "podpis": "Wycinek z „Łódzkiego Echa Wieczornego”, 19 marca 1926.",
+                "zrodlo": "„Łódzkie Echo Wieczorne” 1926, nr 65 (19 marca). Biblioteka Cyfrowa Regionalia Ziemi Łódzkiej",
+                "szeroko": true,
+                "url": "https://bc.wbp.lodz.pl/Content/36306/LodzkieEchoWieczorne1926nr065bc.pdf"
               }
             },
             {
@@ -2068,6 +2069,13 @@
                   "W dniu 12 lutego, na cmentarzu targnął się na własne życie niejaki Władysław Nowalski, z zawodu kolejarz. Nowalski zostawił list adresowany do rodziny, z którego wynika, że powodem zamachu samobójczego były niesnaski rodzinne. Nowalski wskutek otrzymanej rany zmarł, a jego młoda żona przeniosła się do swych rodziców, mieszkających we wsi Raków Duży.",
                   "W dniu wczorajszym Nowalska zabrała ojcu rewolwer i przyłożywszy lufę do serca wystrzałem odebrała sobie życie. Przyczyną tego strasznego kroku była szalona rozpacz po stracie męża. Tragedja tej pary małżeńskiej uwydatnia się bardziej jeszcze gdy się zważy, iż od czasu ślubu Nowalskich upłynęły zaledwie 2 miesiące."
                 ]
+              }
+            },
+            {
+              "przypis": {
+                "etykieta": "Źródło:",
+                "tekst": "„Łódzkie Echo Wieczorne” 1926, nr 65, 19 marca 1926",
+                "url": "https://bc.wbp.lodz.pl/Content/36306/LodzkieEchoWieczorne1926nr065bc.pdf"
               }
             }
           ]
