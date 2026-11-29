@@ -1435,6 +1435,17 @@
                     "url": "https://skanoteka.genealodzy.pl",
                     "szeroko": true
                   }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu (z języka rosyjskiego)",
+                    "linie": [
+                      "Poz. 76, Marianka. Akt spisano w parafii Lutkówka we wrześniu 1878 roku, o godzinie czwartej po południu.",
+                      "Stawił się osobiście Stanisław Adamczyk, gospodarz zamieszkały w Mariance, w obecności dwóch świadków, gospodarzy z Marianki, i okazał dziecię płci męskiej, oświadczając, że urodziło się ono w Mariance z jego prawowitej małżonki Marianny z Żukowskich.",
+                      "Na chrzcie świętym, którego udzielił ksiądz Antoni Jarosiński, dziecku nadano imię Wacław. Rodzicami chrzestnymi byli Antoni Żukowski i Józefa Adamczyk.",
+                      "Akt podpisał ksiądz Antoni Jarosiński, administrator parafii Lutkówka."
+                    ]
+                  }
                 }
               ]
             },
@@ -1462,7 +1473,7 @@
               "tytul": "Powrót do Łodzi",
               "elementy": [
                 {
-                  "akapit": "Po latach zesłania wrócił do Polski i 14 lipca 1919 roku zamieszkał w Łodzi u siostry Stanisławy, przy ul. Gubernatorskiej. W Łodzi żył jeszcze przez wiele lat."
+                  "akapit": "Po latach zesłania Wacław wrócił i przez wiele lat żył w Łodzi."
                 }
               ]
             },
@@ -1471,15 +1482,6 @@
               "elementy": [
                 {
                   "akapit": "W 1930 roku Wacław ożenił się z wdową Stanisławą Leśniak z domu Nowalską, siostrą Wawrzyńca Nowalskiego, właścicielką piwiarni przy ul. Pabianickiej. Prowadził piwiarnię w Rudzie Pabianickiej. W 1936 roku kupili niewielki dom z ogrodem w Korytowie koło Żyrardowa."
-                },
-                {
-                  "zdjecie": {
-                    "plik": "zdjecia/waclaw-adamczyk-ze-stanislawa-1936.jpg",
-                    "podpis": "Wacław Adamczyk z siostrą Stanisławą Nowalską, 1936 r.",
-                    "zrodlo": "Archiwum Państwowe w Łodzi. Za: „Rok Rewolucji w Łodzi”, Kronika Miasta Łodzi nr 2/2025",
-                    "url": "https://uml.lodz.pl/files/public/user_upload2/2025/06/Rok_Rewolucji_w_Lodzi_-_Kronika_Miasta_Lodzi_nr_2_2025__104_.pdf",
-                    "szeroko": false
-                  }
                 }
               ]
             },
@@ -1525,6 +1527,25 @@
               "elementy": [
                 {
                   "akapit": "Wacław zmarł 1 stycznia 1952 roku i został pochowany na cmentarzu parafialnym w Żyrardowie."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Zdjęcia rodzinne",
+          "historie": [
+            {
+              "tytul": "Wacław Adamczyk z siostrą Stanisławą Nowalską",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "zdjecia/waclaw-adamczyk-ze-stanislawa-1936.jpg",
+                    "podpis": "Wacław Adamczyk z siostrą Stanisławą Nowalską, 1936 r.",
+                    "zrodlo": "Archiwum Państwowe w Łodzi. Za: „Rok Rewolucji w Łodzi”, Kronika Miasta Łodzi nr 2/2025",
+                    "url": "https://uml.lodz.pl/files/public/user_upload2/2025/06/Rok_Rewolucji_w_Lodzi_-_Kronika_Miasta_Lodzi_nr_2_2025__104_.pdf",
+                    "szeroko": false
+                  }
                 }
               ]
             }
