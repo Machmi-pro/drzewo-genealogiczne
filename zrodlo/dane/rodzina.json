@@ -1414,7 +1414,7 @@
         ],
         "portret": {
           "plik": "zdjecia/waclaw-adamczyk-portret-koloryzacja.jpg",
-          "podpis": "Wacław Adamczyk. Koloryzacja zdjęcia",
+          "podpis": "Wacław Adamczyk, dzielnicowy „Górnej” w 1906 r. Koloryzacja zdjęcia",
           "zrodlo": "Archiwum Państwowe w Łodzi. Za: „Rok Rewolucji w Łodzi”, Kronika Miasta Łodzi nr 2/2025. Koloryzacja cyfrowa, oryginał czarno-biały",
           "url": "https://uml.lodz.pl/files/public/user_upload2/2025/06/Rok_Rewolucji_w_Lodzi_-_Kronika_Miasta_Lodzi_nr_2_2025__104_.pdf"
         }
@@ -1465,6 +1465,15 @@
                 },
                 {
                   "akapit": "Do końca 1908 roku większość uczestników trafiła do aresztu, a wiosną 1909 roku stanęli przed sądem wojennym w Łodzi. Wśród pięciu oskarżonych był 30-letni Wacław Adamczyk. Zarzucano im przynależność do PPS oraz zbrojny napad na transport poczty. Wacław Adamczyk i Antoni Wojczyński zostali skazani na śmierć przez powieszenie. Karę Wacława zamieniono następnie na 20 lat ciężkich robót. Trafił do syberyjskiej kopalni."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "zdjecia/oskarzeni-napad-lakowa-waclaw-adamczyk.jpg",
+                    "podpis": "Oskarżeni i skazani na ciężkie roboty za konfiskatę poczty przy ul. Łąkowej. Drugi od lewej Wacław Adamczyk; dwaj ostatni po prawej uniewinnieni.",
+                    "zrodlo": "Archiwum Państwowe w Łodzi. Za: „Rok Rewolucji w Łodzi”, Kronika Miasta Łodzi nr 2/2025",
+                    "url": "https://uml.lodz.pl/files/public/user_upload2/2025/06/Rok_Rewolucji_w_Lodzi_-_Kronika_Miasta_Lodzi_nr_2_2025__104_.pdf",
+                    "szeroko": false
+                  }
                 },
                 {
                   "akapit": "W lipcu 1909 roku przed sądem okręgowym stanęła jeszcze Józefa Tokarska, żona jednego z uczestników napadu, oskarżona o mieszkanie na fałszywym paszporcie, oraz Wacław Adamczyk, oskarżony o dostarczenie jej tego paszportu. Oboje zostali skazani na dwa tygodnie aresztu."
