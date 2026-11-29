@@ -1681,6 +1681,14 @@
               ]
             },
             {
+              "tytul": "Stanisława i Michał Leśniak",
+              "elementy": [
+                {
+                  "akapit": "W 1906 roku w Łodzi, w parafii św. Krzyża (akt 130), Stanisława Nowalska, córka Piotra i Marianny z Pietrasików, wyszła za Michała Leśniaka, syna Józefa i Józefy z Olszowiczów. Mieli synów Stefana, Henryka i Zygmunta."
+                }
+              ]
+            },
+            {
               "tytul": "PPS Frakcja Rewolucyjna",
               "elementy": [
                 {
@@ -1804,6 +1812,23 @@
               ]
             }
           ]
+        }
+      ],
+      "lista_dzieci": [
+        {
+          "grupa": "Dzieci Stanisławy i Michała Leśniaka"
+        },
+        {
+          "imie": "Stefan Leśniak",
+          "opis": "ur. 31 lipca 1907 w Łodzi (parafia św. Krzyża, akt 4184); ojciec Michał, matka Stanisława. Ślub 1931 w Łodzi (parafia Matki Boskiej Zwycięskiej, akt 43) z Zofią Baran, córką Antoniego i Emilii z Dzierzkowskich. W czasie II wojny światowej żołnierz ZWZ-AK. W SD od 22.02.1945. W 1961 delegat na VII Kongres SD."
+        },
+        {
+          "imie": "Henryk Leśniak",
+          "opis": "ur. 1921, Łódź (parafia św. Stanisława Kostki, akt 442)"
+        },
+        {
+          "imie": "Zygmunt Leśniak",
+          "opis": "ur. 1921, Moników (parafia św. Stanisława Kostki w Łodzi, akt 443)"
         }
       ]
     },
