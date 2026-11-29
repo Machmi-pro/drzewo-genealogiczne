@@ -1684,7 +1684,7 @@
               "tytul": "Stanisława i Michał Leśniak",
               "elementy": [
                 {
-                  "akapit": "W 1906 roku w Łodzi, w parafii św. Krzyża (akt 130), Stanisława Nowalska, córka Piotra i Marianny z Pietrasików, wyszła za Michała Leśniaka, syna Józefa i Józefy z Olszowiczów. Mieli synów Stefana, Henryka i Zygmunta."
+                  "akapit": "W 1906 roku w Łodzi, w parafii św. Krzyża (akt 130), Stanisława Nowalska, córka Piotra i Marianny z Pietrasików, wyszła za Michała Leśniaka, syna Józefa i Józefy z Olszowiczów. W 1921 roku Michał był majstrem tkackim. Mieli synów Stefana, Zygmunta i Henryka."
                 }
               ]
             },
@@ -1823,12 +1823,38 @@
           "opis": "ur. 31 lipca 1907 w Łodzi (parafia św. Krzyża, akt 4184); ojciec Michał, matka Stanisława. Ślub 1931 w Łodzi (parafia Matki Boskiej Zwycięskiej, akt 43) z Zofią Baran, córką Antoniego i Emilii z Dzierzkowskich. W czasie II wojny światowej żołnierz ZWZ-AK. W SD od 22.02.1945. W 1961 delegat na VII Kongres SD."
         },
         {
-          "imie": "Henryk Leśniak",
-          "opis": "ur. 1921, Łódź (parafia św. Stanisława Kostki, akt 442)"
+          "imie": "Zygmunt Leśniak",
+          "opis": "ur. 8 października 1917 we wsi Moników; ochrzczony 28 października w parafii Bogdanów; akt urodzenia spisany 25 czerwca 1921 w parafii św. Stanisława Kostki w Łodzi (akt 443). Rodzice chrzestni: Wawrzyniec Nowalski i Anna Kundasińska",
+          "elementy": [
+            {
+              "transkrypcja": {
+                "naglowek": "Odczyt aktu",
+                "linie": [
+                  "Nr 443. Działo się w mieście Łodzi w parafii św. Stanisława Kostki, dnia dwudziestego piątego czerwca tysiąc dziewięćset dwudziestego pierwszego roku, o godzinie czwartej po południu.",
+                  "Stawił się Michał Leśniak, majster tkacki, lat trzydzieści siedem mający, zamieszkały w Łodzi, w obecności świadków Andrzeja Nowalskiego i Chryzostoma Witkowskiego, obydwóch pełnoletnich robotników zamieszkałych w Łodzi, i okazał nam dziecię płci męskiej, oświadczając, że ono urodzone we wsi Monikowie dnia ósmego października tysiąc dziewięćset siedemnastego roku, z jego małżonki Stanisławy z Nowalskich, lat trzydzieści pięć mającej.",
+                  "Dziecięciu temu na chrzcie św. odbytym w parafii Bogdanów dnia dwudziestym ósmym października roku bieżącego nadane zostało imię Zygmunt, a rodzicami chrzestnymi jego byli: Wawrzyniec Nowalski i Anna Kundasińska.",
+                  "Akt ten stawającemu i świadkom przeczytany przez nas podpisany został. Ks. St. Nowicki"
+                ]
+              }
+            }
+          ]
         },
         {
-          "imie": "Zygmunt Leśniak",
-          "opis": "ur. 1921, Moników (parafia św. Stanisława Kostki w Łodzi, akt 443)"
+          "imie": "Henryk Leśniak",
+          "opis": "ur. 31 maja 1921 o piątej rano w Łodzi, przy ulicy Łaskiej 154; ochrzczony 25 czerwca 1921 w parafii św. Stanisława Kostki w Łodzi (akt 442). Rodzice chrzestni: Andrzej Nowalski i Jadwiga Łebowska",
+          "elementy": [
+            {
+              "transkrypcja": {
+                "naglowek": "Odczyt aktu",
+                "linie": [
+                  "Nr 442. Działo się w mieście Łodzi w parafii św. Stanisława Kostki, dnia dwudziestego piątego czerwca tysiąc dziewięćset dwudziestego pierwszego roku, o godzinie czwartej po południu.",
+                  "Stawił się Michał Leśniak, majster tkacki, lat trzydzieści siedem mający, zamieszkały w Łodzi, w obecności świadków Andrzeja Nowalskiego i Chryzostoma Witkowskiego, obydwóch pełnoletnich robotników zamieszkałych w Łodzi, i okazał nam dziecię płci męskiej, oświadczając, że ono urodzone przy ulicy Łaskiej pod numerem sto pięćdziesiątym czwartym, dnia trzydziestego pierwszego maja bieżącego roku, o godzinie piątej rano, z jego małżonki Stanisławy z Nowalskich, lat trzydzieści pięć mającej.",
+                  "Dziecięciu temu na chrzcie św. dziś odbytym nadane zostało imię Henryk, a rodzicami chrzestnymi jego byli: Andrzej Nowalski i Jadwiga Łebowska.",
+                  "Akt ten stawającemu i świadkom przeczytany przez nas podpisany został. Ks. St. Nowicki"
+                ]
+              }
+            }
+          ]
         }
       ]
     },
