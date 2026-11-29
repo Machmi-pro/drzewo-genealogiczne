@@ -1411,21 +1411,52 @@
             "Pochówek",
             "cmentarz parafialny w Żyrardowie"
           ]
-        ]
+        ],
+        "portret": {
+          "plik": "zdjecia/waclaw-adamczyk-portret-koloryzacja.jpg",
+          "podpis": "Wacław Adamczyk. Koloryzacja zdjęcia",
+          "zrodlo": "Koloryzacja cyfrowa, oryginał czarno-biały"
+        }
       },
       "dzieci": [],
       "tresc": [
         {
-          "tytul": "Wacław Adamczyk",
+          "tytul": "Przed I wojną światową",
           "historie": [
             {
-              "tytul": "Katorga",
+              "tytul": "Akt urodzenia Wacława Adamczyka",
               "elementy": [
                 {
-                  "akapit": "Za zorganizowanie napadu na dyliżans pocztowy przy ulicy Łąkowej i Karolewskiej Wacław Adamczyk został skazany na karę śmierci, a następnie na dożywotnią katorgę i trafił do syberyjskiej kopalni."
+                  "zdjecie": {
+                    "plik": "skany/akt-urodzenia-waclaw-adamczyk-76.jpg",
+                    "podpis": "Akt urodzenia nr 76 (Marianka): Wacław, syn Stanisława Adamczyka i Marianny z Żukowskich. Wpis zaznaczony ramką.",
+                    "zrodlo": "Archiwum Państwowe w Warszawie Oddział w Grodzisku Mazowieckim. Dostęp: Polskie Towarzystwo Genealogiczne, skanoteka.genealodzy.pl",
+                    "url": "https://skanoteka.genealodzy.pl",
+                    "szeroko": true
+                  }
                 }
               ]
             },
+            {
+              "tytul": "Napad na dyliżans pocztowy",
+              "elementy": [
+                {
+                  "akapit": "Za zorganizowanie napadu na dyliżans pocztowy przy ulicy Łąkowej i Karolewskiej Wacław Adamczyk został skazany na karę śmierci, a następnie na dożywotnią katorgę i trafił do syberyjskiej kopalni."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "Rok Rewolucji w Łodzi, Kronika Miasta Łodzi nr 2/2025",
+                    "url": "https://uml.lodz.pl/files/public/user_upload2/2025/06/Rok_Rewolucji_w_Lodzi_-_Kronika_Miasta_Lodzi_nr_2_2025__104_.pdf"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Dwudziestolecie międzywojenne",
+          "historie": [
             {
               "tytul": "Powrót do Łodzi",
               "elementy": [
@@ -1433,17 +1464,12 @@
                   "akapit": "Po latach zesłania wrócił do Polski i 14 lipca 1919 roku zamieszkał w Łodzi u siostry Stanisławy, przy ul. Gubernatorskiej. W Łodzi żył jeszcze przez wiele lat."
                 }
               ]
-            }
-          ]
-        },
-        {
-          "tytul": "Stanisława i Wacław",
-          "historie": [
+            },
             {
               "tytul": "Stanisława i Wacław",
               "elementy": [
                 {
-                  "akapit": "W 1930 roku Wacław ożenił się z wdową Stanisławą Leśniak z domu Nowalską, siostrą Wawrzyńca Nowalskiego, właścicielką piwiarni przy ul. Pabianickiej. Prowadził piwiarnię w Rudzie Pabianickiej. W 1936 roku kupili niewielki dom z ogrodem w Korytowie koło Żyrardowa. Wacław zmarł 1 stycznia 1952 roku i został pochowany na cmentarzu parafialnym w Żyrardowie."
+                  "akapit": "W 1930 roku Wacław ożenił się z wdową Stanisławą Leśniak z domu Nowalską, siostrą Wawrzyńca Nowalskiego, właścicielką piwiarni przy ul. Pabianickiej. Prowadził piwiarnię w Rudzie Pabianickiej. W 1936 roku kupili niewielki dom z ogrodem w Korytowie koło Żyrardowa."
                 },
                 {
                   "zdjecie": {
@@ -1453,6 +1479,19 @@
                     "url": "https://uml.lodz.pl/files/public/user_upload2/2025/06/Rok_Rewolucji_w_Lodzi_-_Kronika_Miasta_Lodzi_nr_2_2025__104_.pdf",
                     "szeroko": false
                   }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Po wojnie",
+          "historie": [
+            {
+              "tytul": "Wacław Adamczyk",
+              "elementy": [
+                {
+                  "akapit": "Wacław zmarł 1 stycznia 1952 roku i został pochowany na cmentarzu parafialnym w Żyrardowie."
                 }
               ]
             }
