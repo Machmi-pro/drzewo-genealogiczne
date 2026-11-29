@@ -558,6 +558,33 @@
           "tytul": "Dwudziestolecie międzywojenne",
           "historie": [
             {
+              "tytul": "Śmierć Stanisława",
+              "elementy": [
+                {
+                  "akapit": "Stanisław Nowalski, syn Wawrzyńca, zmarł 4 lipca 1919 roku o godzinie dziewiątej wieczorem w szpitalu przy ulicy Karola 28 w Łodzi. Miał dwanaście lat i dwa miesiące. Zgon zgłosili następnego dnia w parafii św. Stanisława Kostki Wawrzyniec Nowalski i Wacław Adamczyk."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/akt-zgonu-stanislaw-nowalski-1919-357.jpg",
+                    "podpis": "Akt zgonu nr 357, parafia św. Stanisława Kostki w Łodzi, 5 VII 1919 r.: Stanisław Nowalski, syn Wawrzyńca.",
+                    "zrodlo": "Archiwum Państwowe w Łodzi. Dostęp: Polskie Towarzystwo Genealogiczne, skanoteka.genealodzy.pl",
+                    "url": "https://skanoteka.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu",
+                    "linie": [
+                      "Nr 357. Działo się w mieście Łodzi, w parafii św. Stanisława Kostki, dnia 5 lipca 1919 roku o godzinie piątej po południu.",
+                      "Stawili się Wawrzyniec Nowalski, policjant, i Wacław Adamczyk, fryzjer, obydwaj pełnoletni, zamieszkali w Łodzi, i oświadczyli, że w szpitalu przy ulicy Karola pod numerem 28 wczoraj o godzinie dziewiątej wieczorem umarł Stanisław Nowalski, dwanaście lat i dwa miesiące mający, syn Wawrzyńca i Maji z Zielińskich, urodzony w Łodzi.",
+                      "Po przekonaniu się o jego zgonie akt ten stawającym przeczytano i przez nas podpisano. Podpis: ks. St. Nowicki."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
               "tytul": "Wawrzyniec Nowalski",
               "elementy": [
                 {
@@ -906,7 +933,7 @@
         },
         {
           "imie": "Stanisław Nowalski",
-          "opis": "ur. około maja 1907 w Łodzi; zm. 5 lipca 1919, w wieku 12 lat"
+          "opis": "ur. około maja 1907 w Łodzi; zm. 4 lipca 1919 w Łodzi, w wieku 12 lat"
         },
         {
           "imie": "Zygmunt Nowalski",
