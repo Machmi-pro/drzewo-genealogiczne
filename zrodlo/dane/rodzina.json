@@ -1450,15 +1450,29 @@
               ]
             },
             {
-              "tytul": "Napad na dyliżans pocztowy",
+              "tytul": "PPS Frakcja Rewolucyjna",
               "elementy": [
                 {
-                  "akapit": "Za zorganizowanie napadu na dyliżans pocztowy przy ulicy Łąkowej i Karolewskiej Wacław Adamczyk został skazany na karę śmierci, a następnie na dożywotnią katorgę i trafił do syberyjskiej kopalni."
+                  "akapit": "Najlepiej zorganizowaną dzielnicą PPS Frakcji Rewolucyjnej w Łodzi była „Górna”, rozciągająca się od ul. Głównej do południowych granic miasta. Od 1906 roku jej dzielnicowym i kierownikiem Wydziału Bojowego był tkacz Wacław Adamczyk. Do działalności wciągnął także siostrę Stanisławę i brata Jana."
+                }
+              ]
+            },
+            {
+              "tytul": "Napad na furgon pocztowy",
+              "elementy": [
+                {
+                  "akapit": "Pierwszą akcją bojową miało być zdobycie pieniędzy na działalność wydawniczą i zakup broni. Wybrano napad na furgon pocztowy przewożący pieniądze i papiery wartościowe z urzędu pocztowego na stację kolejową Łódź Kaliska. Napadu dokonano 17 maja 1907 roku na rogu ulic Łąkowej i Podleśnej. Zginął jeden z eskortujących kozaków, a urzędnik pocztowy został ranny. Po napadzie wojsko dokonało krwawego odwetu."
+                },
+                {
+                  "akapit": "Do końca 1908 roku większość uczestników trafiła do aresztu, a wiosną 1909 roku stanęli przed sądem wojennym w Łodzi. Wśród pięciu oskarżonych był 30-letni Wacław Adamczyk. Zarzucano im przynależność do PPS oraz zbrojny napad na transport poczty. Wacław Adamczyk i Antoni Wojczyński zostali skazani na śmierć przez powieszenie. Karę Wacława zamieniono następnie na 20 lat ciężkich robót. Trafił do syberyjskiej kopalni."
+                },
+                {
+                  "akapit": "W lipcu 1909 roku przed sądem okręgowym stanęła jeszcze Józefa Tokarska, żona jednego z uczestników napadu, oskarżona o mieszkanie na fałszywym paszporcie, oraz Wacław Adamczyk, oskarżony o dostarczenie jej tego paszportu. Oboje zostali skazani na dwa tygodnie aresztu."
                 },
                 {
                   "przypis": {
                     "etykieta": "Źródło:",
-                    "tekst": "Rok Rewolucji w Łodzi, Kronika Miasta Łodzi nr 2/2025",
+                    "tekst": "Ryszard Bonisławski, „Napad”, Kronika Miasta Łodzi nr 2/2025, s. 121–127",
                     "url": "https://uml.lodz.pl/files/public/user_upload2/2025/06/Rok_Rewolucji_w_Lodzi_-_Kronika_Miasta_Lodzi_nr_2_2025__104_.pdf"
                   }
                 }
