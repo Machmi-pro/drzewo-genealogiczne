@@ -1360,6 +1360,168 @@
       "linia": "his"
     },
     {
+      "id": "stanislawa-i-waclaw",
+      "pokolenie": 2.5,
+      "linia": "her",
+      "ona": {
+        "imie": "Stanisława",
+        "nazwisko": "Leśniak",
+        "ojciec": "Piotr Nowalski",
+        "matka": "Marianna z d. Pietrasik",
+        "rodzice": "piotr-i-marianna",
+        "fakty": [
+          [
+            "Nazwisko rodowe",
+            "Nowalska"
+          ],
+          [
+            "Zawód",
+            "właścicielka piwiarni przy ul. Pabianickiej"
+          ],
+          [
+            "Ślub",
+            "1906, Łódź (parafia św. Krzyża, akt 130), z Michałem Leśniakiem"
+          ],
+          [
+            "Ślub (2)",
+            "15.08.1930, Ruda Pabianicka, z Wacławem Adamczykiem"
+          ]
+        ]
+      },
+      "on": {
+        "imie": "Wacław",
+        "nazwisko": "Adamczyk",
+        "ur": "1878",
+        "ur_miejsce": "Piekary",
+        "zm": "1952",
+        "zm_data": "1.01.1952",
+        "ojciec": "Stanisław Józef Adamczyk",
+        "matka": "Marianna z d. Żukowska",
+        "rodzice": "stanislaw-i-marianna",
+        "fakty": [
+          [
+            "Zawód",
+            "tkacz"
+          ],
+          [
+            "Ślub",
+            "15.08.1930, Ruda Pabianicka, ze Stanisławą Leśniak z d. Nowalską"
+          ],
+          [
+            "Pochówek",
+            "cmentarz parafialny w Żyrardowie"
+          ]
+        ]
+      },
+      "dzieci": [],
+      "tresc": [
+        {
+          "tytul": "Wacław Adamczyk",
+          "historie": [
+            {
+              "tytul": "Katorga",
+              "elementy": [
+                {
+                  "akapit": "Za zorganizowanie napadu na dyliżans pocztowy przy ulicy Łąkowej i Karolewskiej Wacław Adamczyk został skazany na karę śmierci, a następnie na dożywotnią katorgę i trafił do syberyjskiej kopalni."
+                }
+              ]
+            },
+            {
+              "tytul": "Powrót do Łodzi",
+              "elementy": [
+                {
+                  "akapit": "Po latach zesłania wrócił do Polski i 14 lipca 1919 roku zamieszkał w Łodzi u siostry Stanisławy, przy ul. Gubernatorskiej. W Łodzi żył jeszcze przez wiele lat."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Stanisława i Wacław",
+          "historie": [
+            {
+              "tytul": "Stanisława i Wacław",
+              "elementy": [
+                {
+                  "akapit": "W 1930 roku Wacław ożenił się z wdową Stanisławą Leśniak z domu Nowalską, siostrą Wawrzyńca Nowalskiego, właścicielką piwiarni przy ul. Pabianickiej. Prowadził piwiarnię w Rudzie Pabianickiej. W 1936 roku kupili niewielki dom z ogrodem w Korytowie koło Żyrardowa. Wacław zmarł 1 stycznia 1952 roku i został pochowany na cmentarzu parafialnym w Żyrardowie."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "zdjecia/waclaw-adamczyk-ze-stanislawa-1936.jpg",
+                    "podpis": "Wacław Adamczyk z siostrą Stanisławą Nowalską, 1936 r.",
+                    "zrodlo": "Archiwum Państwowe w Łodzi. Za: „Rok Rewolucji w Łodzi”, Kronika Miasta Łodzi nr 2/2025",
+                    "url": "https://uml.lodz.pl/files/public/user_upload2/2025/06/Rok_Rewolucji_w_Lodzi_-_Kronika_Miasta_Lodzi_nr_2_2025__104_.pdf",
+                    "szeroko": false
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jan-adamczyk",
+      "pokolenie": 2.5,
+      "linia": "her",
+      "ona": {
+        "imie": "",
+        "nazwisko": ""
+      },
+      "on": {
+        "imie": "Jan",
+        "nazwisko": "Adamczyk",
+        "ur": "1875",
+        "ur_miejsce": "Marianka",
+        "ojciec": "Stanisław Józef Adamczyk",
+        "matka": "Marianna z d. Żukowska",
+        "rodzice": "stanislaw-i-marianna",
+        "fakty": [
+          [
+            "Zawód",
+            "zegarmistrz"
+          ],
+          [
+            "Ślub",
+            "7.07.1918, Radziejowice, z Władysławą Śliżewską"
+          ]
+        ]
+      },
+      "dzieci": [],
+      "tresc": [
+        {
+          "tytul": "Jan Adamczyk",
+          "historie": [
+            {
+              "tytul": "Zesłanie",
+              "elementy": [
+                {
+                  "akapit": "Jan Adamczyk spędził siedem lat na zesłaniu w guberni orenburskiej."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "zdjecia/jan-adamczyk-na-zeslaniu.jpg",
+                    "podpis": "Jan Adamczyk (po prawej stronie) na zesłaniu.",
+                    "zrodlo": "Archiwum Państwowe w Łodzi. Za: „Rok Rewolucji w Łodzi”, Kronika Miasta Łodzi nr 2/2025",
+                    "url": "https://uml.lodz.pl/files/public/user_upload2/2025/06/Rok_Rewolucji_w_Lodzi_-_Kronika_Miasta_Lodzi_nr_2_2025__104_.pdf",
+                    "szeroko": false
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "W Łodzi",
+              "elementy": [
+                {
+                  "akapit": "7 lipca 1918 roku w Radziejowicach ożenił się z Władysławą Śliżewską. Od 1921 do 1924 roku mieszkał w Łodzi u siostry Stanisławy, przy ul. Gubernatorskiej."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "piotr-i-marianna",
       "pokolenie": 3,
       "ona": {
@@ -1523,7 +1685,8 @@
         },
         {
           "imie": "Stanisława",
-          "opis": "ur. około 1887–1888; ślub 1906 w Łodzi (parafia św. Krzyża, akt 130) z Michałem Leśniakiem; owdowiała w 1930; ślub 15 sierpnia 1930 w Rudzie Pabianickiej z Wacławem Adamczykiem"
+          "opis": "ur. około 1887–1888; ślub 1906 w Łodzi (parafia św. Krzyża, akt 130) z Michałem Leśniakiem; owdowiała w 1930; ślub 15 sierpnia 1930 w Rudzie Pabianickiej z Wacławem Adamczykiem",
+          "strona": "stanislawa-i-waclaw"
         },
         {
           "imie": "Weronika",
@@ -1610,33 +1773,13 @@
       "lista_dzieci": [
         {
           "imie": "Jan Adamczyk",
-          "opis": "ur. 1875, Marianka; zegarmistrz. Spędził siedem lat na zesłaniu w guberni orenburskiej. Ślub 7 lipca 1918 w Radziejowicach z Władysławą Śliżewską. Od 1921 do 1924 roku mieszkał w Łodzi u siostry Stanisławy, przy ul. Gubernatorskiej",
-          "elementy": [
-            {
-              "zdjecie": {
-                "plik": "zdjecia/jan-adamczyk-na-zeslaniu.jpg",
-                "podpis": "Jan Adamczyk (po prawej stronie) na zesłaniu.",
-                "zrodlo": "Archiwum Państwowe w Łodzi. Za: „Rok Rewolucji w Łodzi”, Kronika Miasta Łodzi nr 2/2025",
-                "url": "https://uml.lodz.pl/files/public/user_upload2/2025/06/Rok_Rewolucji_w_Lodzi_-_Kronika_Miasta_Lodzi_nr_2_2025__104_.pdf",
-                "szeroko": false
-              }
-            }
-          ]
+          "opis": "ur. 1875, Marianka",
+          "strona": "jan-adamczyk"
         },
         {
           "imie": "Wacław Adamczyk",
-          "opis": "ur. 1878, Piekary; tkacz. Za zorganizowanie napadu na dyliżans pocztowy przy ulicy Łąkowej i Karolewskiej został skazany na karę śmierci, a następnie na dożywotnią katorgę i trafił do syberyjskiej kopalni. Po latach zesłania wrócił do Polski i 14 lipca 1919 roku zamieszkał w Łodzi u siostry Stanisławy, przy ul. Gubernatorskiej. W Łodzi żył jeszcze przez wiele lat. W 1930 roku ożenił się z wdową Stanisławą Leśniak z domu Nowalską, siostrą Wawrzyńca Nowalskiego, właścicielką piwiarni przy ul. Pabianickiej. Prowadził piwiarnię w Rudzie Pabianickiej. W 1936 roku kupili niewielki dom z ogrodem w Korytowie koło Żyrardowa. Wacław zmarł 1 stycznia 1952 roku i został pochowany na cmentarzu parafialnym w Żyrardowie",
-          "elementy": [
-            {
-              "zdjecie": {
-                "plik": "zdjecia/waclaw-adamczyk-ze-stanislawa-1936.jpg",
-                "podpis": "Wacław Adamczyk z siostrą Stanisławą Nowalską, 1936 r.",
-                "zrodlo": "Archiwum Państwowe w Łodzi. Za: „Rok Rewolucji w Łodzi”, Kronika Miasta Łodzi nr 2/2025",
-                "url": "https://uml.lodz.pl/files/public/user_upload2/2025/06/Rok_Rewolucji_w_Lodzi_-_Kronika_Miasta_Lodzi_nr_2_2025__104_.pdf",
-                "szeroko": false
-              }
-            }
-          ]
+          "opis": "ur. 1878, Piekary; zm. 1 stycznia 1952",
+          "strona": "stanislawa-i-waclaw"
         },
         {
           "imie": "Feliks Marianna Adamczyk",

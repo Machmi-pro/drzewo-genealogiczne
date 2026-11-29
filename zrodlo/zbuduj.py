@@ -62,7 +62,9 @@ for p in data["pary"]:
 def full(o): return f'{o["imie"]} {o["nazwisko"]}'
 def couple_name(p):
     a, b = p["ona"]["imie"], p["on"]["imie"]
-    return f"{a} i {b}" if a and b else (a or b)
+    if not a: return full(p["on"]).strip()  # strona jednej osoby
+    if not b: return full(p["ona"]).strip()
+    return f"{a} i {b}"
 def years(o):
     if not o.get("ur") and not o.get("zm"): return ""
     return f'{o.get("ur") or "?"}–{o.get("zm") or "?"}'
@@ -70,6 +72,9 @@ def years(o):
 # --- menu (hamburger + wysuwana szuflada z kaflami, od najmłodszego pokolenia) ---
 def home(): return "index.html"
 def url(pid): return home() if pid == HOME else f"{pid}.html"
+def tile_name(p):
+    names = [e(full(p[w]).strip()) for w in ("ona", "on") if p[w].get("imie")]
+    return "<br>i ".join(names)
 def nav(current):
     tiers = []
     for g in sorted(GEN, key=float):
@@ -82,7 +87,7 @@ def nav(current):
             cls = "tile " + (side.get(pid) or "main") + (" cur" if pid == current else "")
             ac = ' aria-current="page"' if pid == current else ""
             href = home() if pid == HOME else f"{pid}.html"
-            tiles.append(f'<a class="{cls}" href="{href}"{ac}><span class="nm">{e(full(p["ona"]))}<br>i {e(full(p["on"]))}</span>'
+            tiles.append(f'<a class="{cls}" href="{href}"{ac}><span class="nm">{tile_name(p)}</span>'
                          f'<span class="yr">{" · ".join(y for y in (years(p["ona"]), years(p["on"])) if y)}</span>'
                          f'{f"<span class=side>{s}</span>" if s else ""}</a>')
         tiers.append(f'<section><h2 class="gen">{e(GEN[str(g)])}</h2><div class="tiles">{"".join(tiles)}</div></section>')
