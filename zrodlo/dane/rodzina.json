@@ -1603,11 +1603,33 @@
       "lista_dzieci": [
         {
           "imie": "Jan Adamczyk",
-          "opis": "ur. 1875, Marianka; zegarmistrz. Spędził siedem lat na zesłaniu w guberni orenburskiej. Ślub 7 lipca 1918 w Radziejowicach z Władysławą Śliżewską. Od 1921 do 1924 roku mieszkał w Łodzi u siostry Stanisławy, przy ul. Gubernatorskiej"
+          "opis": "ur. 1875, Marianka; zegarmistrz. Spędził siedem lat na zesłaniu w guberni orenburskiej. Ślub 7 lipca 1918 w Radziejowicach z Władysławą Śliżewską. Od 1921 do 1924 roku mieszkał w Łodzi u siostry Stanisławy, przy ul. Gubernatorskiej",
+          "elementy": [
+            {
+              "zdjecie": {
+                "plik": "zdjecia/jan-adamczyk-na-zeslaniu.jpg",
+                "podpis": "Jan Adamczyk (po prawej stronie) na zesłaniu.",
+                "zrodlo": "Archiwum Państwowe w Łodzi. Za: „Rok Rewolucji w Łodzi”, Kronika Miasta Łodzi nr 2/2025",
+                "url": "https://uml.lodz.pl/files/public/user_upload2/2025/06/Rok_Rewolucji_w_Lodzi_-_Kronika_Miasta_Lodzi_nr_2_2025__104_.pdf",
+                "szeroko": false
+              }
+            }
+          ]
         },
         {
           "imie": "Wacław Adamczyk",
-          "opis": "ur. 1878, Piekary; tkacz. Za zorganizowanie napadu na dyliżans pocztowy przy ulicy Łąkowej i Karolewskiej został skazany na karę śmierci, a następnie na dożywotnią katorgę i trafił do syberyjskiej kopalni. Po latach zesłania wrócił do Polski i 14 lipca 1919 roku zamieszkał w Łodzi u siostry Stanisławy, przy ul. Gubernatorskiej. W Łodzi żył jeszcze przez wiele lat. W 1930 roku ożenił się z wdową Stanisławą Leśniak z domu Nowalską, siostrą Wawrzyńca Nowalskiego, właścicielką piwiarni przy ul. Pabianickiej. Prowadził piwiarnię w Rudzie Pabianickiej. W 1936 roku kupili niewielki dom z ogrodem w Korytowie koło Żyrardowa. Wacław zmarł 1 stycznia 1952 roku i został pochowany na cmentarzu parafialnym w Żyrardowie"
+          "opis": "ur. 1878, Piekary; tkacz. Za zorganizowanie napadu na dyliżans pocztowy przy ulicy Łąkowej i Karolewskiej został skazany na karę śmierci, a następnie na dożywotnią katorgę i trafił do syberyjskiej kopalni. Po latach zesłania wrócił do Polski i 14 lipca 1919 roku zamieszkał w Łodzi u siostry Stanisławy, przy ul. Gubernatorskiej. W Łodzi żył jeszcze przez wiele lat. W 1930 roku ożenił się z wdową Stanisławą Leśniak z domu Nowalską, siostrą Wawrzyńca Nowalskiego, właścicielką piwiarni przy ul. Pabianickiej. Prowadził piwiarnię w Rudzie Pabianickiej. W 1936 roku kupili niewielki dom z ogrodem w Korytowie koło Żyrardowa. Wacław zmarł 1 stycznia 1952 roku i został pochowany na cmentarzu parafialnym w Żyrardowie",
+          "elementy": [
+            {
+              "zdjecie": {
+                "plik": "zdjecia/waclaw-adamczyk-ze-stanislawa-1936.jpg",
+                "podpis": "Wacław Adamczyk z siostrą Stanisławą Nowalską, 1936 r.",
+                "zrodlo": "Archiwum Państwowe w Łodzi. Za: „Rok Rewolucji w Łodzi”, Kronika Miasta Łodzi nr 2/2025",
+                "url": "https://uml.lodz.pl/files/public/user_upload2/2025/06/Rok_Rewolucji_w_Lodzi_-_Kronika_Miasta_Lodzi_nr_2_2025__104_.pdf",
+                "szeroko": false
+              }
+            }
+          ]
         },
         {
           "imie": "Feliks Marianna Adamczyk",
