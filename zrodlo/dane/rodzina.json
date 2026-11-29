@@ -1595,7 +1595,7 @@
       "on": {
         "imie": "Jan",
         "nazwisko": "Adamczyk",
-        "ur": "1875",
+        "ur": "1876",
         "ur_miejsce": "Marianka",
         "ojciec": "Stanisław Józef Adamczyk",
         "matka": "Marianna z d. Żukowska",
@@ -1622,7 +1622,7 @@
                 {
                   "zdjecie": {
                     "plik": "skany/akt-urodzenia-jan-adamczyk-90.jpg",
-                    "podpis": "Akt urodzenia nr 90 (Marianka): Jan, syn Józefa Adamczyka i Marianny z Żukowskich. Wpis zaznaczony ramką.",
+                    "podpis": "Akt urodzenia nr 90/1876 (Marianka, parafia Lutkówka): Jan, syn Józefa Adamczyka i Marcjanny z Żukoskich (pisownia według indeksu Geneteki). Wpis zaznaczony ramką.",
                     "zrodlo": "Archiwum Państwowe w Warszawie Oddział w Grodzisku Mazowieckim. Dostęp: Polskie Towarzystwo Genealogiczne, skanoteka.genealodzy.pl",
                     "url": "https://skanoteka.genealodzy.pl",
                     "szeroko": true
@@ -1632,8 +1632,8 @@
                   "transkrypcja": {
                     "naglowek": "Odczyt aktu (z języka rosyjskiego)",
                     "linie": [
-                      "Poz. 90, Marianka. Akt spisano w parafii Lutkówka w grudniu.",
-                      "Stawił się osobiście Józef Adamczyk (w akcie także po polsku: Józef Adamczyk), zamieszkały w Mariance, w obecności dwóch świadków z Marianki, i okazał dziecię płci męskiej, oświadczając, że urodziło się ono w Mariance w grudniu bieżącego roku z jego prawowitej małżonki Marianny z Żukowskich.",
+                      "Poz. 90, Marianka. Akt spisano w parafii Lutkówka w grudniu 1876 roku.",
+                      "Stawił się osobiście Józef Adamczyk (w akcie także po polsku: Józef Adamczyk), zamieszkały w Mariance, w obecności dwóch świadków z Marianki, i okazał dziecię płci męskiej, oświadczając, że urodziło się ono w Mariance w grudniu bieżącego roku z jego prawowitej małżonki Marcjanny z Żukoskich.",
                       "Na chrzcie świętym, którego udzielił ksiądz Antoni Jarosiński, dziecku nadano imię Jan. Rodzicami chrzestnymi byli Wojciech Adamczyk i Emilia Adamczyk.",
                       "Akt podpisał ksiądz Antoni Jarosiński, administrator parafii Lutkówka."
                     ]
@@ -1951,7 +1951,7 @@
       "lista_dzieci": [
         {
           "imie": "Jan Adamczyk",
-          "opis": "ur. 1875, Marianka",
+          "opis": "ur. 1876, Marianka",
           "strona": "wladyslawa-i-jan"
         },
         {
