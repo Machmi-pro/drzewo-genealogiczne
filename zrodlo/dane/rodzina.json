@@ -1577,12 +1577,18 @@
       ]
     },
     {
-      "id": "jan-adamczyk",
+      "id": "wladyslawa-i-jan",
       "pokolenie": 2.5,
       "linia": "her",
       "ona": {
-        "imie": "",
-        "nazwisko": ""
+        "imie": "Władysława",
+        "nazwisko": "Śliżewska",
+        "fakty": [
+          [
+            "Ślub",
+            "7.07.1918, Radziejowice, z Janem Adamczykiem"
+          ]
+        ]
       },
       "on": {
         "imie": "Jan",
@@ -1606,8 +1612,33 @@
       "dzieci": [],
       "tresc": [
         {
-          "tytul": "Jan Adamczyk",
+          "tytul": "Przed I wojną światową",
           "historie": [
+            {
+              "tytul": "Akt urodzenia Jana Adamczyka",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/akt-urodzenia-jan-adamczyk-90.jpg",
+                    "podpis": "Akt urodzenia nr 90 (Marianka): Jan, syn Józefa Adamczyka i Marianny z Żukowskich. Wpis zaznaczony ramką.",
+                    "zrodlo": "Archiwum Państwowe w Warszawie Oddział w Grodzisku Mazowieckim. Dostęp: Polskie Towarzystwo Genealogiczne, skanoteka.genealodzy.pl",
+                    "url": "https://skanoteka.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu (z języka rosyjskiego)",
+                    "linie": [
+                      "Poz. 90, Marianka. Akt spisano w parafii Lutkówka w grudniu.",
+                      "Stawił się osobiście Józef Adamczyk (w akcie także po polsku: Józef Adamczyk), zamieszkały w Mariance, w obecności dwóch świadków z Marianki, i okazał dziecię płci męskiej, oświadczając, że urodziło się ono w Mariance w grudniu bieżącego roku z jego prawowitej małżonki Marianny z Żukowskich.",
+                      "Na chrzcie świętym, którego udzielił ksiądz Antoni Jarosiński, dziecku nadano imię Jan. Rodzicami chrzestnymi byli Wojciech Adamczyk i Emilia Adamczyk.",
+                      "Akt podpisał ksiądz Antoni Jarosiński, administrator parafii Lutkówka."
+                    ]
+                  }
+                }
+              ]
+            },
             {
               "tytul": "Zesłanie",
               "elementy": [
@@ -1624,7 +1655,12 @@
                   }
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "tytul": "Władysława i Jan",
+          "historie": [
             {
               "tytul": "W Łodzi",
               "elementy": [
@@ -1890,7 +1926,7 @@
         {
           "imie": "Jan Adamczyk",
           "opis": "ur. 1875, Marianka",
-          "strona": "jan-adamczyk"
+          "strona": "wladyslawa-i-jan"
         },
         {
           "imie": "Wacław Adamczyk",
