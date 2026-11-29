@@ -640,6 +640,34 @@
                   }
                 },
                 {
+                  "zdjecie": {
+                    "plik": "skany/wawrzyniec-lawnicy-sadu-zdjecie.jpg",
+                    "podpis": "Ławnicy sądu. Wawrzyniec Nowalski w ostatnim rzędzie, drugi od lewej.",
+                    "zrodlo": "Zbiory rodzinne",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "akapit": "Wawrzyniec Nowalski został odznaczony brązowym Krzyżem Zasługi. Według wycinka prasowego „Odznaczeni łodzianie udekorowani przez p. Starostę Grodzkiego” odznaczenia wręczył starosta grodzki „w dniu 11 b.m.”, a nazwisko Wawrzyńca znajduje się na liście udekorowanych."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/wawrzyniec-wycinek-krzyz-zaslugi.jpg",
+                    "podpis": "Wycinek prasowy: „Odznaczeni łodzianie udekorowani przez p. Starostę Grodzkiego”. Na liście: Nowalski Wawrzyniec.",
+                    "zrodlo": "Zbiory rodzinne",
+                    "szeroko": false
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wycinka (fragment)",
+                    "linie": [
+                      "Odznaczeni łodzianie udekorowani przez p. Starostę Grodzkiego",
+                      "W dniu 11 b.m. zostały udekorowane przez p. Starostę Grodzkiego brązowym Krzyżem Zasługi następujące osoby: Antoszkiewicz Andrzej, Chamczyk Franciszek, Juszczak Stanisław, Kubiak Jan, Nowalski Wawrzyniec, Piekarski Walenty, (…)"
+                    ]
+                  }
+                },
+                {
                   "akapit": "Według wspomnień wnuka, Ryszarda Bonisławskiego, Wawrzyniec był wysokim, postawnym mężczyzną i działaczem Narodowego Związku Robotniczego, a później Stronnictwa Pracy. Na co dzień pracował przy krosnach u Ejtingonów, a Stanisława zarabiała w tkalni u Richterów."
                 },
                 {
