@@ -1392,7 +1392,7 @@
         "imie": "Wacław",
         "nazwisko": "Adamczyk",
         "ur": "1878",
-        "ur_miejsce": "Piekary",
+        "ur_miejsce": "Marianka",
         "zm": "1952",
         "zm_data": "1.01.1952",
         "ojciec": "Stanisław Józef Adamczyk",
@@ -1415,7 +1415,8 @@
         "portret": {
           "plik": "zdjecia/waclaw-adamczyk-portret-koloryzacja.jpg",
           "podpis": "Wacław Adamczyk. Koloryzacja zdjęcia",
-          "zrodlo": "Koloryzacja cyfrowa, oryginał czarno-biały"
+          "zrodlo": "Archiwum Państwowe w Łodzi. Za: „Rok Rewolucji w Łodzi”, Kronika Miasta Łodzi nr 2/2025. Koloryzacja cyfrowa, oryginał czarno-biały",
+          "url": "https://uml.lodz.pl/files/public/user_upload2/2025/06/Rok_Rewolucji_w_Lodzi_-_Kronika_Miasta_Lodzi_nr_2_2025__104_.pdf"
         }
       },
       "dzieci": [],
@@ -1478,6 +1479,38 @@
                     "zrodlo": "Archiwum Państwowe w Łodzi. Za: „Rok Rewolucji w Łodzi”, Kronika Miasta Łodzi nr 2/2025",
                     "url": "https://uml.lodz.pl/files/public/user_upload2/2025/06/Rok_Rewolucji_w_Lodzi_-_Kronika_Miasta_Lodzi_nr_2_2025__104_.pdf",
                     "szeroko": false
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Wypadek w 1934 roku",
+              "elementy": [
+                {
+                  "akapit": "W 1934 roku „Lodzer Volkszeitung” opisała wypadek Wacława Adamczyka w Rudzie Pabianickiej."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/lodzer-volkszeitung-1934-nr64-waclaw-adamczyk.jpg",
+                    "podpis": "„Lodzer Volkszeitung” 1934, nr 64. Notatka z Rudy Pabianickiej zaznaczona ramką.",
+                    "zrodlo": "Biblioteka Cyfrowa Wojewódzkiej Biblioteki Publicznej w Łodzi, „Lodzer Volkszeitung” 1934, nr 64",
+                    "url": "https://bc.wbp.lodz.pl/Content/97131/LodzerVolkszeitung1934nr064a.pdf",
+                    "szeroko": false
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie z niemieckiego",
+                    "linie": [
+                      "Ruda Pabianicka. Po pijanemu przejechany, w stanie zagrażającym życiu. Mieszkający tutaj przy ul. Staszica 131, 55-letni Wacław Adamczyk wracał wczoraj w nocy do domu w stanie nietrzeźwym. Na szosie pabianickiej nie usłyszał nadjeżdżającego wozu i został przejechany. Doznał złamania lewej nogi i sklepienia czaszki oraz obrażeń całego ciała. Lekarz pogotowia ratunkowego przewiózł poszkodowanego do szpitala w Łodzi. Wątpi się, czy przeżyje. Policja stara się odnaleźć woźnicę i doprowadzić do jego ukarania."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "Lodzer Volkszeitung 1934, nr 64",
+                    "url": "https://bc.wbp.lodz.pl/Content/97131/LodzerVolkszeitung1934nr064a.pdf"
                   }
                 }
               ]
@@ -1817,7 +1850,7 @@
         },
         {
           "imie": "Wacław Adamczyk",
-          "opis": "ur. 1878, Piekary; zm. 1 stycznia 1952",
+          "opis": "ur. 1878, Marianka; zm. 1 stycznia 1952",
           "strona": "stanislawa-i-waclaw"
         },
         {
