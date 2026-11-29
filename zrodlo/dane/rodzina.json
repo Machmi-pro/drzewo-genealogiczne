@@ -430,7 +430,7 @@
         "rodzice": "piotr-i-marianna",
         "ur_data": "8.08.1880",
         "ur_miejsce": "Góra Świętej Małgorzaty (pow. łęczycki)",
-        "zm_data": "1970",
+        "zm_data": "15.11.1970",
         "zm_miejsce": "",
         "uwaga": "Data urodzenia według karty pracy przymusowej i legitymacji rencisty.",
         "fakty": [
@@ -626,6 +626,95 @@
                   }
                 }
               ]
+            },
+            {
+              "tytul": "Dowody osobiste z 1927 roku",
+              "elementy": [
+                {
+                  "akapit": "W 1927 roku Stanisława i Wawrzyniec otrzymali w Łodzi dowody osobiste, wystawione przez Komisarza Rządu na m. Łódź."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/dowod-1927-stanislawa-s2-3.jpg",
+                    "podpis": "Dowód osobisty Stanisławy Nowalskiej, 1927: zdjęcie i rysopis.",
+                    "zrodlo": "Zbiory rodzinne",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/dowod-1927-stanislawa-s4-5.jpg",
+                    "podpis": "Dowód osobisty Stanisławy Nowalskiej, 1927: dane osobowe.",
+                    "zrodlo": "Zbiory rodzinne",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt: Stanisława Nowalska",
+                    "linie": [
+                      "Data urodzenia: 29 kwietnia 1885. Miejsce urodzenia: Marjanka. Imiona rodziców: Wawrzyniec i Marjanna. Religia: katolicka. Stan rodzinny: zamężna.",
+                      "Miejsce osiedlenia: gm. Sójki, pow. kutnowski. Miejsce zamieszkania: m. Łódź. Przynależność państwowa: polska.",
+                      "Rysopis: wzrost średni, oczy piwne, usta proporcjonalne, twarz pociągła. Posiada znajomość czytania i pisania: tak. Włada językiem polskim."
+                    ]
+                  }
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/dowod-1927-wawrzyniec-s2-3.jpg",
+                    "podpis": "Dowód osobisty Wawrzyńca Nowalskiego, 1927: zdjęcie i rysopis.",
+                    "zrodlo": "Zbiory rodzinne",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/dowod-1927-wawrzyniec-s4-5.jpg",
+                    "podpis": "Dowód osobisty Wawrzyńca Nowalskiego, 1927: dane osobowe.",
+                    "zrodlo": "Zbiory rodzinne",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt: Wawrzyniec Nowalski",
+                    "linie": [
+                      "Data urodzenia: 1880 r. Miejsce urodzenia: Góra św. Małgorzaty. Imiona rodziców: Piotr i Marjanna. Religia: katolicka. Zawód: robotnik. Stan rodzinny: żonaty.",
+                      "Miejsce osiedlenia: gm. Sójki, pow. kutnowski. Miejsce zamieszkania: m. Łódź. Przynależność państwowa: polska.",
+                      "Rysopis: wzrost średni, oczy niebieskie, usta proporcjonalne, włosy ciemne, twarz owalna. Posiada znajomość czytania i pisania: tak. Włada językiem polskim."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Legitymacja ubezpieczeniowa z 1935 roku",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/legitymacja-1935-wawrzyniec-s2-3.jpg",
+                    "podpis": "Legitymacja ubezpieczeniowa Wawrzyńca Nowalskiego, Ubezpieczalnia Społeczna w Łodzi, 1935.",
+                    "zrodlo": "Zbiory rodzinne",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt",
+                    "linie": [
+                      "Nowalski Wawrzyniec (ojciec Piotr), urodzony we wsi Sójki dnia 8 sierpnia 1880 r. Wydano dnia 2 grudnia 1935 r. Pieczęć: Ubezpieczalnia Społeczna w Łodzi."
+                    ]
+                  }
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/legitymacja-1935-wawrzyniec-zdjecia.jpg",
+                    "podpis": "Legitymacja ubezpieczeniowa z 1935 r.: strona ze zdjęciami ubezpieczonego i członków rodziny. Zdjęcia nie są podpisane.",
+                    "zrodlo": "Zbiory rodzinne",
+                    "szeroko": true
+                  }
+                }
+              ]
             }
           ]
         },
@@ -657,6 +746,31 @@
                       }
                     }
                   ]
+                }
+              ]
+            },
+            {
+              "tytul": "Kennkarte Stanisławy, 1944",
+              "elementy": [
+                {
+                  "akapit": "28 lipca 1944 roku Stanisława otrzymała w Łodzi, przemianowanej przez okupantów na Litzmannstadt, niemiecką kartę rozpoznawczą (Kennkarte)."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/kennkarte-1944-stanislawa.jpg",
+                    "podpis": "Kennkarte Stanisławy Nowalskiej z d. Adamczyk, Litzmannstadt (Łódź), 28 lipca 1944 r.",
+                    "zrodlo": "Zbiory rodzinne",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie z niemieckiego",
+                    "linie": [
+                      "Nazwisko: Nowalski, z domu Adamczyk. Imię: Stanisława. Data urodzenia: 29 kwietnia 1885. Miejsce urodzenia: Marjanka, powiat Sochaczew, Generalne Gubernatorstwo. Zawód: tkaczka.",
+                      "Wystawiono w Litzmannstadt 28 lipca 1944 r. przez prezydenta policji. Ważna do 27 lipca 1949 r. Pieczątka w uwagach: „Schutzangehöriger (eingegliederte Ostgebiete)”, czyli „podopieczny Rzeszy (wcielone ziemie wschodnie)”."
+                    ]
+                  }
                 }
               ]
             }
@@ -694,6 +808,27 @@
                       "Zakłady Przemysłu Bawełnianego im. St. Dubois (pieczątka zakładu pracy). Łódź, dn. 7.10.1957 r.",
                       "Zaświadcza się, że Ob. Nowalski Wawrzyniec, zamieszkały w Łodzi przy ul. Abramowskiego 34, był zatrudniony w Z.P.B. im. St. Dubois na stanowisku tkacza od 1.8.1927 r. do 16.12.1939 r.",
                       "Rubryka wynagrodzenia jest przekreślona. Zaświadczenie wydaje się w celu przedłożenia (dalszy tekst, prawdopodobnie nazwa instytucji, nieczytelny)."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Nekrolog Wawrzyńca",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/nekrolog-wawrzyniec-1970.jpg",
+                    "podpis": "Nekrolog Wawrzyńca Nowalskiego, 1970.",
+                    "zrodlo": "Zbiory rodzinne",
+                    "szeroko": false
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Treść nekrologu",
+                    "linie": [
+                      "Dnia 15 listopada 1970 r. zmarł, przeżywszy lat 90, ś.†p. Wawrzyniec Nowalski. Pogrzeb odbędzie się 17 listopada br. o godz. 13.30 z kaplicy cmentarza na Zarzewie, o czym powiadamiają pogrążeni w głębokim żalu córki, zięciowie, wnuki."
                     ]
                   }
                 }
