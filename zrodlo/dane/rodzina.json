@@ -3095,7 +3095,8 @@
             "Ślub",
             "1829, Michał Sarnicki"
           ]
-        ]
+        ],
+        "rodzice": "mateusz-pichur-i-agnieszka"
       },
       "on": {
         "imie": "Michał",
@@ -3120,7 +3121,8 @@
             "Wiek",
             "73 lata"
           ]
-        ]
+        ],
+        "rodzice": "maciej-sarnicki-i-regina"
       },
       "dzieci": [
         {
@@ -3697,7 +3699,10 @@
             "Ślub",
             "Maria Didyk"
           ]
-        ]
+        ],
+        "ojciec": "Bazyli Drewnicki",
+        "matka": "Eufrozyna z d. Gresiow",
+        "rodzice": "bazyli-drewnicki-i-eufrozyna"
       },
       "dzieci": [
         {
@@ -3758,7 +3763,8 @@
             "Dom",
             "94, później 125"
           ]
-        ]
+        ],
+        "rodzice": "szymon-malaczynski-i-maria"
       },
       "on": {
         "imie": "Franciszek",
@@ -4608,7 +4614,8 @@
             "Zmarła",
             "przed 1839 rokiem"
           ]
-        ]
+        ],
+        "rodzice": "antoni-badelek-i-marianna"
       },
       "on": {
         "imie": "Franciszek",
@@ -4630,7 +4637,8 @@
             "Ślub",
             "Ewa Badełek"
           ]
-        ]
+        ],
+        "rodzice": "antoni-adamczyk-i-urszula"
       },
       "dzieci": [
         {
@@ -4729,7 +4737,8 @@
         "zm": "",
         "ojciec": "Dominik Cieńkowski",
         "matka": "Petronela z d. Kowalczyk",
-        "fakty": []
+        "fakty": [],
+        "rodzice": "dominik-cienkowski-i-petronela"
       },
       "on": {
         "imie": "Maciej",
@@ -4738,7 +4747,8 @@
         "zm": "",
         "ojciec": "Jan Żukowski",
         "matka": "Marianna",
-        "fakty": []
+        "fakty": [],
+        "rodzice": "jan-zukowski-i-marianna"
       },
       "dzieci": [
         {
@@ -4861,7 +4871,8 @@
         "zm": "",
         "ojciec": "Stanisław",
         "matka": "Elżbieta Dolot",
-        "fakty": []
+        "fakty": [],
+        "rodzice": "stanislaw-i-elzbieta"
       },
       "on": {
         "imie": "Szczepan",
@@ -4869,7 +4880,8 @@
         "ur": "",
         "zm": "",
         "ojciec": "Stanisław",
-        "fakty": []
+        "fakty": [],
+        "rodzice": "stanislaw-kowalczyk"
       },
       "dzieci": [
         {
@@ -4905,7 +4917,8 @@
             "Zmarła",
             "przed 1879"
           ]
-        ]
+        ],
+        "rodzice": "lukasz-rewny-i-maria"
       },
       "on": {
         "imie": "Stanisław",
@@ -5118,6 +5131,495 @@
           ]
         }
       ]
+    },
+    {
+      "id": "lukasz-rewny-i-maria",
+      "pokolenie": 5,
+      "ona": {
+        "imie": "Maria",
+        "nazwisko": "Rzeźnik",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      },
+      "on": {
+        "imie": "Łukasz",
+        "nazwisko": "Rewny",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      },
+      "dzieci": [
+        {
+          "imie": "Marta Rewna",
+          "strona": "stanislaw-i-marta"
+        }
+      ],
+      "lista_dzieci": [
+        {
+          "imie": "Marta",
+          "opis": "",
+          "strona": "stanislaw-i-marta"
+        }
+      ],
+      "tresc": []
+    },
+    {
+      "id": "maciej-sarnicki-i-regina",
+      "pokolenie": 5,
+      "ona": {
+        "imie": "Regina",
+        "nazwisko": "Gula",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      },
+      "on": {
+        "imie": "Maciej",
+        "nazwisko": "Sarnicki",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      },
+      "dzieci": [
+        {
+          "imie": "Michał Sarnicki",
+          "strona": "michal-i-franciszka"
+        }
+      ],
+      "lista_dzieci": [
+        {
+          "imie": "Michał",
+          "opis": "",
+          "strona": "michal-i-franciszka"
+        }
+      ],
+      "tresc": []
+    },
+    {
+      "id": "mateusz-pichur-i-agnieszka",
+      "pokolenie": 5,
+      "ona": {
+        "imie": "Agnieszka",
+        "nazwisko": "Konarska",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      },
+      "on": {
+        "imie": "Mateusz",
+        "nazwisko": "Pichur",
+        "ur": "1782",
+        "zm": "",
+        "fakty": [],
+        "ojciec": "Tomasz Pichur",
+        "matka": "Zofia z d. Łuczkow",
+        "rodzice": "tomasz-pichur-i-zofia"
+      },
+      "dzieci": [
+        {
+          "imie": "Franciszka Pichur",
+          "strona": "michal-i-franciszka"
+        }
+      ],
+      "lista_dzieci": [
+        {
+          "imie": "Franciszka",
+          "opis": "",
+          "strona": "michal-i-franciszka"
+        }
+      ],
+      "tresc": []
+    },
+    {
+      "id": "szymon-malaczynski-i-maria",
+      "pokolenie": 5,
+      "ona": {
+        "imie": "Maria",
+        "nazwisko": "Mudrakowska",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      },
+      "on": {
+        "imie": "Szymon",
+        "nazwisko": "Małaczyński",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      },
+      "dzieci": [
+        {
+          "imie": "Fewronia Małaczyńska",
+          "strona": "franciszek-i-fewronia"
+        }
+      ],
+      "lista_dzieci": [
+        {
+          "imie": "Fewronia",
+          "opis": "",
+          "strona": "franciszek-i-fewronia"
+        }
+      ],
+      "tresc": []
+    },
+    {
+      "id": "bazyli-drewnicki-i-eufrozyna",
+      "pokolenie": 5,
+      "ona": {
+        "imie": "Eufrozyna",
+        "nazwisko": "Gresiow",
+        "ur": "",
+        "zm": "",
+        "fakty": [],
+        "ojciec": "Piotr Gresiow",
+        "rodzice": "piotr-gresiow"
+      },
+      "on": {
+        "imie": "Bazyli",
+        "nazwisko": "Drewnicki",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      },
+      "dzieci": [
+        {
+          "imie": "Ignacy Drewnicki",
+          "strona": "ignacy-i-maria"
+        }
+      ],
+      "lista_dzieci": [
+        {
+          "imie": "Ignacy",
+          "opis": "",
+          "strona": "ignacy-i-maria"
+        }
+      ],
+      "tresc": []
+    },
+    {
+      "id": "tomasz-pichur-i-zofia",
+      "pokolenie": 6,
+      "ona": {
+        "imie": "Zofia",
+        "nazwisko": "Łuczkow",
+        "ur": "",
+        "zm": "",
+        "fakty": [],
+        "ojciec": "Paweł Łuczkow",
+        "rodzice": "pawel-luczkow"
+      },
+      "on": {
+        "imie": "Tomasz",
+        "nazwisko": "Pichur",
+        "ur": "",
+        "zm": "",
+        "fakty": [],
+        "ojciec": "Szymon Pichur",
+        "rodzice": "szymon-pichur"
+      },
+      "dzieci": [
+        {
+          "imie": "Mateusz Pichur",
+          "strona": "mateusz-pichur-i-agnieszka"
+        }
+      ],
+      "lista_dzieci": [
+        {
+          "imie": "Mateusz",
+          "opis": "",
+          "strona": "mateusz-pichur-i-agnieszka"
+        }
+      ],
+      "tresc": []
+    },
+    {
+      "id": "piotr-gresiow",
+      "pokolenie": 6,
+      "ona": {
+        "imie": "",
+        "nazwisko": "",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      },
+      "on": {
+        "imie": "Piotr",
+        "nazwisko": "Gresiow",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      },
+      "dzieci": [
+        {
+          "imie": "Eufrozyna Gresiow",
+          "strona": "bazyli-drewnicki-i-eufrozyna"
+        }
+      ],
+      "lista_dzieci": [
+        {
+          "imie": "Eufrozyna",
+          "opis": "",
+          "strona": "bazyli-drewnicki-i-eufrozyna"
+        }
+      ],
+      "tresc": []
+    },
+    {
+      "id": "szymon-pichur",
+      "pokolenie": 7,
+      "ona": {
+        "imie": "",
+        "nazwisko": "",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      },
+      "on": {
+        "imie": "Szymon",
+        "nazwisko": "Pichur",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      },
+      "dzieci": [
+        {
+          "imie": "Tomasz Pichur",
+          "strona": "tomasz-pichur-i-zofia"
+        }
+      ],
+      "lista_dzieci": [
+        {
+          "imie": "Tomasz",
+          "opis": "",
+          "strona": "tomasz-pichur-i-zofia"
+        }
+      ],
+      "tresc": []
+    },
+    {
+      "id": "pawel-luczkow",
+      "pokolenie": 7,
+      "ona": {
+        "imie": "",
+        "nazwisko": "",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      },
+      "on": {
+        "imie": "Paweł",
+        "nazwisko": "Łuczkow",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      },
+      "dzieci": [
+        {
+          "imie": "Zofia Łuczkow",
+          "strona": "tomasz-pichur-i-zofia"
+        }
+      ],
+      "lista_dzieci": [
+        {
+          "imie": "Zofia",
+          "opis": "",
+          "strona": "tomasz-pichur-i-zofia"
+        }
+      ],
+      "tresc": []
+    },
+    {
+      "id": "stanislaw-kowalczyk",
+      "pokolenie": 6,
+      "ona": {
+        "imie": "",
+        "nazwisko": "",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      },
+      "on": {
+        "imie": "Stanisław",
+        "nazwisko": "",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      },
+      "dzieci": [
+        {
+          "imie": "Szczepan Kowalczyk",
+          "strona": "szczepan-kowalczyk-i-franciszka"
+        }
+      ],
+      "lista_dzieci": [
+        {
+          "imie": "Szczepan",
+          "opis": "",
+          "strona": "szczepan-kowalczyk-i-franciszka"
+        }
+      ],
+      "tresc": []
+    },
+    {
+      "id": "stanislaw-i-elzbieta",
+      "pokolenie": 6,
+      "ona": {
+        "imie": "Elżbieta",
+        "nazwisko": "Dolot",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      },
+      "on": {
+        "imie": "Stanisław",
+        "nazwisko": "",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      },
+      "dzieci": [
+        {
+          "imie": "Franciszka Zarębska",
+          "strona": "szczepan-kowalczyk-i-franciszka"
+        }
+      ],
+      "lista_dzieci": [
+        {
+          "imie": "Franciszka",
+          "opis": "",
+          "strona": "szczepan-kowalczyk-i-franciszka"
+        }
+      ],
+      "tresc": []
+    },
+    {
+      "id": "antoni-adamczyk-i-urszula",
+      "pokolenie": 6,
+      "ona": {
+        "imie": "Urszula",
+        "nazwisko": "",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      },
+      "on": {
+        "imie": "Antoni",
+        "nazwisko": "Adamczyk",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      },
+      "dzieci": [
+        {
+          "imie": "Franciszek Adamczyk",
+          "strona": "franciszek-adamczyk-i-ewa"
+        }
+      ],
+      "lista_dzieci": [
+        {
+          "imie": "Franciszek",
+          "opis": "",
+          "strona": "franciszek-adamczyk-i-ewa"
+        }
+      ],
+      "tresc": []
+    },
+    {
+      "id": "antoni-badelek-i-marianna",
+      "pokolenie": 6,
+      "ona": {
+        "imie": "Marianna",
+        "nazwisko": "",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      },
+      "on": {
+        "imie": "Antoni",
+        "nazwisko": "Badełek",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      },
+      "dzieci": [
+        {
+          "imie": "Ewa Badełek",
+          "strona": "franciszek-adamczyk-i-ewa"
+        }
+      ],
+      "lista_dzieci": [
+        {
+          "imie": "Ewa",
+          "opis": "",
+          "strona": "franciszek-adamczyk-i-ewa"
+        }
+      ],
+      "tresc": []
+    },
+    {
+      "id": "jan-zukowski-i-marianna",
+      "pokolenie": 6,
+      "ona": {
+        "imie": "Marianna",
+        "nazwisko": "",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      },
+      "on": {
+        "imie": "Jan",
+        "nazwisko": "Żukowski",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      },
+      "dzieci": [
+        {
+          "imie": "Maciej Żukowski",
+          "strona": "maciej-zukowski-i-agata"
+        }
+      ],
+      "lista_dzieci": [
+        {
+          "imie": "Maciej",
+          "opis": "",
+          "strona": "maciej-zukowski-i-agata"
+        }
+      ],
+      "tresc": []
+    },
+    {
+      "id": "dominik-cienkowski-i-petronela",
+      "pokolenie": 6,
+      "ona": {
+        "imie": "Petronela",
+        "nazwisko": "Kowalczyk",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      },
+      "on": {
+        "imie": "Dominik",
+        "nazwisko": "Cieńkowski",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      },
+      "dzieci": [
+        {
+          "imie": "Agata Cienkowska",
+          "strona": "maciej-zukowski-i-agata"
+        }
+      ],
+      "lista_dzieci": [
+        {
+          "imie": "Agata",
+          "opis": "",
+          "strona": "maciej-zukowski-i-agata"
+        }
+      ],
+      "tresc": []
     }
   ],
   "podtytul": "Bonisławscy • Murzyńscy • Nowalscy • Adamczyk"

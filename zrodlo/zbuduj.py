@@ -222,7 +222,7 @@ def couple_page(p):
         elif o.get("ojciec") and o.get("matka"):
             nxt.append(f'<span class="none"><span class="label">Rodzice: {e(full(o))}</span>{e(o["ojciec"])} i {e(o["matka"])}</span>')
     for k in [k for k in p.get("dzieci", []) if k.get("strona")]:
-        nxt.append(f'<a class="down" href="{url(k["strona"])}"><span class="label">Ich dziecko: {e(k["imie"])}</span>'
+        nxt.append(f'<a class="down" href="{url(k["strona"])}"><span class="label">{"Ich dziecko" if p["ona"]["imie"] and p["on"]["imie"] else "Dziecko"}: {e(k["imie"])}</span>'
                    f'<strong>{e(couple_name(PARY[k["strona"]]))}</strong></a>')
     kids_html = ""
     if p.get("lista_dzieci"):
