@@ -1986,7 +1986,7 @@
         "imie": "Feliksa Marianna",
         "nazwisko": "Adamczyk",
         "ur": "1881",
-        "ur_miejsce": "Lutkówka",
+        "ur_miejsce": "Marianka (parafia Lutkówka)",
         "ojciec": "Stanisław Józef Adamczyk",
         "matka": "Marianna z d. Żukowska",
         "rodzice": "stanislaw-i-marianna",
@@ -1999,7 +1999,8 @@
             "Ślub",
             "7.01.1905, Łódź (parafia św. Krzyża, akt 12), z Wojciechem Stareckim"
           ]
-        ]
+        ],
+        "ur_data": "13.08.1881"
       },
       "on": {
         "imie": "Wojciech",
@@ -2029,6 +2030,31 @@
         {
           "tytul": "Feliksa i Wojciech",
           "historie": [
+            {
+              "tytul": "Akt urodzenia Feliksy",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/akt-urodzenia-feliksa-adamczyk-1881-64.jpg",
+                    "podpis": "Akt urodzenia nr 64/1881 (Marianka, parafia Lutkówka): Feliksa Marianna, córka Stanisława Adamczyka i Marianny z Żukowskich.",
+                    "zrodlo": "Archiwum Państwowe w Warszawie Oddział w Grodzisku Mazowieckim. Dostęp: Polskie Towarzystwo Genealogiczne, skanoteka.genealodzy.pl",
+                    "url": "https://skanoteka.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu (z języka rosyjskiego)",
+                    "linie": [
+                      "Nr 64, Marianka. Działo się we wsi Lutkówka dnia 2/14 sierpnia 1881 roku o godzinie pierwszej po południu.",
+                      "Stawił się osobiście Stanisław Adamczyk, lat 30, rolnik zamieszkały we wsi Marianka, w obecności Franciszka Steczkowskiego, lat 40, i Wojciecha Marczaka, obydwóch rolników zamieszkałych we wsi Marianka, i okazał Nam dziecię płci żeńskiej, oświadczając, że urodziło się ono we wsi Marianka dnia 1/13 sierpnia bieżącego roku o godzinie czwartej po południu z jego prawowitej małżonki Marianny z Żukowskich, lat 33.",
+                      "Dziecięciu temu na chrzcie świętym, odbytym w dniu dzisiejszym, nadano imiona Feliksa Marianna, a rodzicami chrzestnymi byli Andrzej Żukowski i Julia Staniszewska.",
+                      "Akt ten oświadczającemu i świadkom, niepiśmiennym, przeczytano i przez Nas tylko podpisano. Ksiądz Julian Budziszewski, administrator parafii Lutkówka, prowadzący akta stanu cywilnego."
+                    ]
+                  }
+                }
+              ]
+            },
             {
               "tytul": "Pierwsze małżeństwo Wojciecha",
               "elementy": [
@@ -2565,7 +2591,7 @@
         },
         {
           "imie": "Feliksa Marianna Adamczyk",
-          "opis": "ur. 1881, Lutkówka",
+          "opis": "ur. 1881, Marianka",
           "strona": "feliksa-i-wojciech"
         },
         {
