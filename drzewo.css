@@ -1,0 +1,96 @@
+/* Podstrona „Drzewo rodziny”: wykres przodków (poziomy, przewijany) + widok listy */
+.treepage{gap:.9rem;padding-block:1.25rem 1rem}
+.treepage header.title{gap:.2rem}
+.treepage header.title h1{font-size:clamp(2rem,6vw,3rem)}
+.tsum{margin:0;font-family:var(--mono);font-size:.74rem;letter-spacing:.06em;color:var(--muted)}
+.tbar{display:flex;flex-wrap:wrap;align-items:stretch;justify-content:center;gap:.5rem}
+.tabs{display:inline-flex;border:1px solid var(--rule);background:var(--sheet)}
+.tabs button{font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;background:none;border:0;color:var(--muted);padding:.5rem .8rem;cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--ink);color:var(--sheet)}
+.kidtog{font-family:var(--mono);font-size:.72rem;letter-spacing:.06em;background:var(--sheet);border:1px solid var(--rule);color:var(--ink);padding:.5rem .7rem;cursor:pointer;white-space:nowrap}
+.kidtog[aria-pressed="true"]{background:var(--ph)}
+#tfind{font:inherit;font-size:.95rem;color:var(--ink);background:var(--sheet);border:1px solid var(--rule);padding:.4rem .6rem;width:13rem;min-width:0;flex:0 1 13rem}
+#tfind:focus{outline:2px solid var(--link);outline-offset:1px}
+.tcount{font-family:var(--mono);font-size:.7rem;color:var(--muted);align-self:center}
+.tcount:empty{display:none}
+.tinfo{display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;gap:.3rem 1.25rem}
+.legend{display:inline-flex;gap:1rem;font-family:var(--mono);font-size:.68rem;color:var(--muted);letter-spacing:.04em}
+.legend span::before{content:"";display:inline-block;width:1.1rem;height:3px;vertical-align:middle;margin-right:.4rem;background:var(--sepia)}
+.legend .lg-her::before{background:var(--her)}.legend .lg-his::before{background:var(--his)}
+.thelp{font-family:var(--mono);font-size:.68rem;color:var(--muted);letter-spacing:.04em}
+.thelp summary{cursor:pointer;color:var(--link);text-decoration:underline;text-underline-offset:3px;list-style:none;text-align:center}
+.thelp summary::-webkit-details-marker{display:none}
+.thelp p{position:absolute;left:50%;top:calc(100% + .5rem);transform:translateX(-50%);z-index:6;width:min(26rem,calc(100vw - 32px));box-sizing:border-box;margin:0;padding:.8rem 1rem;background:var(--sheet);border:1px solid var(--sepia);box-shadow:0 6px 20px rgb(0 0 0 / .18);font-family:var(--body);font-size:.92rem;font-style:normal;letter-spacing:0;line-height:1.5;color:var(--ink);text-align:left}
+.tinfo{position:relative}
+@media (max-width:640px){
+  #tfind{flex:1 1 100%;width:auto}
+}
+
+/* Drzewo pionowe: przewijany obszar na całą szerokość okna */
+.treebox{--bw:12.5rem;border-block:1px solid var(--rule);background:var(--sheet);margin-bottom:2.5rem;position:relative}
+.tscroll{position:relative;overflow:auto;max-height:calc(100vh - 5rem);max-height:calc(100dvh - 5rem);overscroll-behavior:contain;cursor:grab}
+.tscroll.drag{cursor:grabbing;user-select:none}
+.vsizer{position:relative;margin:0 auto}
+.vcanvas{position:absolute;left:0;top:0;transform-origin:0 0}
+.vband{position:absolute;left:0;right:0;border-top:1px solid var(--rule)}
+.vband span{position:absolute;top:.35rem;font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.vlines{position:absolute;left:0;top:0;overflow:visible;pointer-events:none}
+.vlines path{fill:none;stroke-width:1.4}
+.vlines .her{stroke:var(--her)}.vlines .his{stroke:var(--his)}.vlines .main{stroke:var(--sepia)}
+.vblock{position:absolute;width:var(--bw);background:var(--paper);border:1px solid var(--rule);border-top:3px solid var(--line,var(--sepia));padding:.45rem .65rem .5rem}
+.vblock.her{--line:var(--her)}.vblock.his{--line:var(--his)}
+.vblock.hit{outline:2px solid var(--link);outline-offset:2px;background:var(--ph)}
+.tnode{display:flex;flex-direction:column;gap:.15rem}
+.tnode .tp{display:block;text-decoration:none;color:var(--ink)}
+.tnode .tp+.tp{border-top:1px dotted var(--rule);padding-top:.2rem;margin-top:.1rem}
+.tnode .tp:hover .tn{color:var(--link);text-decoration:underline;text-underline-offset:3px}
+.tnode .tn{display:block;font-family:var(--display);font-size:1.05rem;line-height:1.2}
+.tnode .ty{display:block;font-family:var(--mono);font-size:.68rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.vzoom{position:absolute;right:max(16px,env(safe-area-inset-right,0px));top:.5rem;z-index:3;display:flex;align-items:center;background:var(--sheet);border:1px solid var(--rule)}
+.vzoom button{width:2.2rem;height:2.2rem;border:0;background:none;color:var(--ink);font-family:var(--mono);font-size:1rem;cursor:pointer}
+.vzoom button:hover{background:var(--ph)}
+.vzoom span{font-family:var(--mono);font-size:.7rem;color:var(--muted);min-width:3rem;text-align:center;font-variant-numeric:tabular-nums}
+
+/* Widok listy: zwijane gałęzie */
+.tlist{margin-bottom:2.5rem}
+.litem{border-left:3px solid var(--line,var(--sepia));background:var(--sheet);margin:.5rem 0}
+.litem.her{--line:var(--her)}.litem.his{--line:var(--his)}
+.litem>summary,.litem .lsum{cursor:pointer;padding:.55rem .75rem;display:flex;flex-direction:column;gap:.05rem;list-style:none}
+.litem .lsum{cursor:default}
+.litem>summary::-webkit-details-marker{display:none}
+.litem>summary::after{content:"▸ rozwiń";font-family:var(--mono);font-size:.66rem;color:var(--muted);margin-top:.15rem}
+.litem[open]>summary::after{content:"▾ zwiń"}
+.litem .lg{font-family:var(--mono);font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.litem .ln{font-family:var(--display);font-size:1.15rem;line-height:1.25}
+.litem .ln small{font-family:var(--mono);font-size:.7rem;color:var(--muted);margin-left:.3rem}
+.lkids{padding:0 0 .4rem .75rem;margin-left:.35rem}
+.lkids>.lgo{display:inline-block;font-size:.92rem;margin:0 0 .3rem .4rem}
+.lsib{margin:.1rem 0 .35rem .4rem;font-size:.92rem}
+.lsib .lsl{display:block;font-family:var(--mono);font-size:.7rem;color:var(--muted);letter-spacing:.04em}
+.litem.hit>summary,.litem.hit>.lsum{background:var(--ph)}
+
+
+/* Dzieci pary: zwinięta lista pod kaflem, dzieci rodzeństwa jako mini drzewo */
+.kidtog{font-family:var(--mono);font-size:.72rem;letter-spacing:.06em;background:var(--sheet);border:1px solid var(--rule);color:var(--ink);padding:.55rem .8rem;cursor:pointer}
+.kidtog[aria-pressed="true"]{background:var(--ph)}
+.tkids{border-top:1px dotted var(--rule);margin-top:.3rem;padding-top:.25rem}
+.tkids>summary{font-family:var(--mono);font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;color:var(--link);cursor:pointer;list-style:none;padding:.1rem 0}
+.tkids summary::-webkit-details-marker{display:none}
+.tkids>summary::before,.kd>summary::before{content:"▸";display:inline-block;width:1em;color:var(--sepia);transition:transform .15s}
+.tkids[open]>summary::before,.kd[open]>summary::before{transform:rotate(90deg)}
+.tkids ul{list-style:none;margin:.15rem 0 .1rem;padding:0;font-size:.86rem;line-height:1.35}
+.tkids li{padding:.05rem 0 .05rem .7rem;position:relative}
+.tkids li::before{content:"";position:absolute;left:0;top:.68em;width:.4rem;border-top:1px solid var(--rule)}
+.kd>summary{cursor:pointer;list-style:none;margin-left:-.15rem}
+.kd>summary .kc{font-family:var(--mono);font-size:.62rem;color:var(--muted);letter-spacing:.04em}
+.tkids ul.kn{margin:.05rem 0 .15rem .45rem;border-left:1px solid var(--rule);padding-left:.1rem;font-size:.8rem;color:var(--muted)}
+.tkids li.kg{padding-left:0;margin-top:.25rem;font-family:var(--mono);font-size:.62rem;color:var(--muted);letter-spacing:.04em}
+.tkids li.kg::before{display:none}
+.tkids li.kl{font-weight:600}
+.tkids li.kl a{color:var(--ink)}
+.tkids li.kl::after{content:" ↓";color:var(--sepia);font-weight:400}
+.lkids>.tkids{margin:0 0 .4rem .4rem;max-width:32rem}
+
+@media (max-width:640px){
+  .tnode .tn{font-size:1rem}
+}
