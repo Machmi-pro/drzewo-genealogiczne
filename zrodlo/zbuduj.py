@@ -332,7 +332,7 @@ def siblings_of(o):
 def t_person(p, o):
     if not o.get("imie"): return ""
     y = years(o)
-    sib = siblings_of(o)
+    sib = []  # rodzeństwo widać teraz na liście dzieci rodziców
     sib_html = ""
     if sib:
         links = "".join(f'<a href="{url(qid)}">{e(s_["imie"])}</a>' for qid, s_ in sib)
@@ -340,15 +340,37 @@ def t_person(p, o):
     yy = f'<span class="ty">{y}</span>' if y else ""
     return f'<a class="tp" href="{url(p["id"])}"><span class="tn">{e(full(o).strip())}</span>{yy}</a>{sib_html}'
 def _q(p): return e(" ".join(full(p[w]) for w in ("ona", "on")))
+def t_kids(p, nested=True):
+    """Wszystkie dzieci pary (z listy dzieci na jej stronie), z odnośnikami do stron, które istnieją."""
+    src = p.get("lista_dzieci") or p.get("dzieci") or []
+    items, n = [], 0
+    for k in src:
+        if k.get("grupa"):
+            items.append(f'<li class="kg">{e(k["grupa"])}</li>'); continue
+        n += 1
+        st = k.get("strona")
+        nm = e(k["imie"])
+        cls = ""
+        if st in PARY and st != p["id"]:
+            nm = f'<a href="{url(st)}">{nm}</a>'
+            cls = ' class="kl"' if PARY[st]["pokolenie"] == int(PARY[st]["pokolenie"]) else ""
+        sub = ""
+        if nested and st in PARY and PARY[st]["pokolenie"] != int(PARY[st]["pokolenie"]):
+            gk = [x["imie"] for x in (PARY[st].get("lista_dzieci") or PARY[st].get("dzieci") or []) if not x.get("grupa")]
+            if gk: sub = f'<div class="kk">dzieci: {e(", ".join(gk))}</div>'
+        items.append(f'<li{cls}>{nm}{sub}</li>')
+    if not n: return ""
+    return f'<details class="tkids" open><summary>Dzieci ({n})</summary><ul>{"".join(items)}</ul></details>'
 def t_node(pid):
     p = PARY[pid]
     cls = side.get(pid) or "main"
     ups = [p[w].get("rodzice") for w in ("ona", "on") if p[w].get("rodzice") in PARY]
     tog = (f'<button class="tog" type="button" aria-expanded="true" aria-label="Zwiń przodków: {e(couple_name(p))}">−</button>'
            if ups else "")
-    card = f'<div class="tnode {cls}" data-q="{_q(p)}">{t_person(p, p["ona"])}{t_person(p, p["on"])}{tog}</div>'
-    kids = "".join(f'<li>{t_node(u)}</li>' for u in ups)
-    return card + (f'<ul>{kids}</ul>' if kids else "")
+    kq = " ".join(k["imie"] for k in (p.get("lista_dzieci") or p.get("dzieci") or []) if not k.get("grupa"))
+    card = f'<div class="tnode {cls}" data-q="{_q(p)} {e(kq)}">{t_person(p, p["ona"])}{t_person(p, p["on"])}{t_kids(p)}{tog}</div>'
+    kids = "".join(f'<li class="b">{t_node(u)}</li>' for u in ups)
+    return card + (f'<ul class="b">{kids}</ul>' if kids else "")
 def l_node(pid, label=""):
     p = PARY[pid]
     cls = side.get(pid) or "main"
@@ -366,7 +388,7 @@ def l_node(pid, label=""):
                      + ", ".join(f'<a href="{url(q)}">{e(couple_name(PARY[q]))}</a>' for q, _ in sb) + '</p>')
     lab = f" · {label}" if label else ""
     head = f'<span class="lg">{e(GEN[str(p["pokolenie"])])}{lab}</span>{ppl}'
-    body = (f'<a class="lgo" href="{url(pid)}">Strona: {e(couple_name(p))} →</a>{sibs}'
+    body = (f'<a class="lgo" href="{url(pid)}">Strona: {e(couple_name(p))} →</a>{t_kids(p)}'
             + "".join(l_node(u, "rodzice: " + e(full(p[w]).strip())) for w, u in ups))
     if ups:
         return f'<details class="litem {cls}" data-q="{_q(p)}" open><summary>{head}</summary><div class="lkids">{body}</div></details>'
@@ -381,23 +403,24 @@ def tree_page():
   <header class="title">
     <div class="series">Historia rodziny · Całe drzewo</div>
     <h1>Drzewo rodziny</h1>
-    <p class="sub">{n_os} osób w {len(gens)} pokoleniach</p>
+    <p class="sub">Pokolenia 1–{max(gens)}, z dziećmi każdej pary</p>
   </header>
   <div class="tctl">
     <div class="tabs" role="tablist" aria-label="Widok drzewa">
       <button type="button" role="tab" id="tab-w" aria-selected="true" aria-controls="widok-w">Wykres</button>
       <button type="button" role="tab" id="tab-l" aria-selected="false" aria-controls="widok-l">Lista</button>
     </div>
+    <button type="button" class="kidtog" id="kidtog" aria-pressed="true">Dzieci: widoczne</button>
     <label class="tfind"><span class="label">Znajdź osobę</span><input type="search" id="tfind" placeholder="np. Murzyński" autocomplete="off"></label>
     <span class="tcount" id="tcount" aria-live="polite"></span>
   </div>
   <div class="legend"><span class="lg-main">Pokolenie 1</span><span class="lg-her">linia Zofii</span><span class="lg-his">linia Bronisława</span></div>
-  <p class="thint" id="thint">Każdy kafel prowadzi do strony pary. Im dalej w prawo, tym starsze pokolenie. Wykres przesuwasz palcem albo myszą, a znakiem − zwijasz gałąź.</p>
+  <p class="thint" id="thint">Każdy kafel prowadzi do strony pary, a pod nim są wszystkie dzieci tej pary (pogrubione: dziecko, od którego wiedzie linia). Im dalej w prawo, tym starsze pokolenie. Wykres przesuwasz palcem albo myszą, a znakiem − zwijasz gałąź.</p>
 </div>
 <div class="treebox" id="widok-w" role="tabpanel" aria-labelledby="tab-w">
   <div class="tscroll" id="tscroll">
     <div class="theads" aria-hidden="true">{heads}</div>
-    <ul class="ped"><li class="root">{t_node(HOME)}</li></ul>
+    <ul class="ped"><li class="b root">{t_node(HOME)}</li></ul>
   </div>
 </div>
 <div class="wrap" id="widok-l" role="tabpanel" aria-labelledby="tab-l" hidden>
