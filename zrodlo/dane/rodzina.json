@@ -2016,6 +2016,10 @@
           ],
           [
             "Ślub",
+            "1898, Łódź (parafia NMP, akt 681), z Aleksandrą Stokowską"
+          ],
+          [
+            "Ślub (2)",
             "7.01.1905, Łódź (parafia św. Krzyża, akt 12), z Feliksą Marianną Adamczyk"
           ]
         ]
@@ -2025,6 +2029,14 @@
         {
           "tytul": "Feliksa i Wojciech",
           "historie": [
+            {
+              "tytul": "Pierwsze małżeństwo Wojciecha",
+              "elementy": [
+                {
+                  "akapit": "W 1898 roku w Łodzi (parafia NMP, akt 681) Wojciech Starecki, syn Piotra i Antoniny, ożenił się z Aleksandrą Stokowską, córką Piotra i Konstancji z Godlewskich. Urodziły im się trzy córki: Marianna, Zofia i Klara."
+                }
+              ]
+            },
             {
               "tytul": "Ślub w Łodzi",
               "elementy": [
@@ -2042,7 +2054,7 @@
                     "naglowek": "Odczyt aktu (z języka rosyjskiego)",
                     "linie": [
                       "Nr 12. Działo się w mieście Łodzi, w parafii Świętego Krzyża, dnia 25 grudnia 1904 roku / 7 stycznia 1905 roku, o godzinie siódmej wieczorem.",
-                      "Oświadczamy, że w obecności świadków Jana Adamczyka i Stanisława Adamczyka, pełnoletnich robotników z Łodzi, zawarty został w dniu dzisiejszym religijny związek małżeński między Wojciechem Stareckim, robotnikiem, lat 35, zamieszkałym w Łodzi, urodzonym w Wojkowie w powiecie sieradzkim, synem Piotra i jego żony Antoniny o nieznanym nazwisku rodowym, wdowcem po zmarłej Aleksandrze z Stękowskich, a Feliksą Marianną Adamczyk, panną, robotnicą, lat 22, zamieszkałą w Łodzi, urodzoną we wsi Lutkówka w powiecie błońskim, córką Stanisława i jego żony Marianny z Żukowskich.",
+                      "Oświadczamy, że w obecności świadków Jana Adamczyka i Stanisława Adamczyka, pełnoletnich robotników z Łodzi, zawarty został w dniu dzisiejszym religijny związek małżeński między Wojciechem Stareckim, robotnikiem, lat 35, zamieszkałym w Łodzi, urodzonym w Wojkowie w powiecie sieradzkim, synem Piotra i jego żony Antoniny o nieznanym nazwisku rodowym, wdowcem po zmarłej Aleksandrze ze Stokowskich, a Feliksą Marianną Adamczyk, panną, robotnicą, lat 22, zamieszkałą w Łodzi, urodzoną we wsi Lutkówka w powiecie błońskim, córką Stanisława i jego żony Marianny z Żukowskich.",
                       "Małżeństwo poprzedziły trzy zapowiedzi ogłoszone w tutejszym kościele parafialnym: 5/18 grudnia 1904 roku i w dwie następne niedziele. Nowożeńcy oświadczyli, że nie zawierali umowy przedślubnej. Obrzędu religijnego dopełnił ksiądz Andrzej Rogoziński, miejscowy wikariusz.",
                       "Akt ten nowożeńcom i świadkom przeczytano i przez nas podpisano. Podpis księdza."
                     ]
@@ -2067,6 +2079,24 @@
         }
       ],
       "lista_dzieci": [
+        {
+          "grupa": "Dzieci Wojciecha i Aleksandry Stokowskiej"
+        },
+        {
+          "imie": "Marianna Starecka",
+          "opis": "ur. 1899, Łódź (parafia św. Krzyża, akt 3662); zm. 1899 (akt 2343)"
+        },
+        {
+          "imie": "Zofia Starecka",
+          "opis": "ur. 1900, Łódź (parafia św. Krzyża, akt 5092); zm. 1901 (akt 704)"
+        },
+        {
+          "imie": "Klara Starecka",
+          "opis": "ur. 1903, Łódź (parafia św. Krzyża, akt 6684)"
+        },
+        {
+          "grupa": "Dzieci Feliksy i Wojciecha"
+        },
         {
           "imie": "Konstanty Starecki",
           "opis": "ur. 1905, Łódź (parafia św. Krzyża, akt 6152); zm. 1907 (akt 2995)"
