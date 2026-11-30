@@ -1979,6 +1979,105 @@
       ]
     },
     {
+      "id": "feliksa-i-wojciech",
+      "pokolenie": 2.5,
+      "linia": "her",
+      "ona": {
+        "imie": "Feliksa Marianna",
+        "nazwisko": "Adamczyk",
+        "ur": "1881",
+        "ur_miejsce": "Lutkówka",
+        "ojciec": "Stanisław Józef Adamczyk",
+        "matka": "Marianna z d. Żukowska",
+        "rodzice": "stanislaw-i-marianna",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Starecka"
+          ],
+          [
+            "Ślub",
+            "7.01.1905, Łódź (parafia św. Krzyża, akt 12), z Wojciechem Stareckim"
+          ]
+        ]
+      },
+      "on": {
+        "imie": "Wojciech",
+        "nazwisko": "Starecki",
+        "ur": "ok. 1869",
+        "ur_data": "około 1869",
+        "ur_miejsce": "Wojków, powiat sieradzki",
+        "ojciec": "Piotr Starecki",
+        "matka": "Antonina",
+        "fakty": [
+          [
+            "Zawód",
+            "robotnik"
+          ],
+          [
+            "Ślub",
+            "7.01.1905, Łódź (parafia św. Krzyża, akt 12), z Feliksą Marianną Adamczyk"
+          ]
+        ]
+      },
+      "dzieci": [],
+      "tresc": [
+        {
+          "tytul": "Feliksa i Wojciech",
+          "historie": [
+            {
+              "tytul": "Ślub w Łodzi",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/akt-slubu-starecki-adamczyk-1905-12.jpg",
+                    "podpis": "Akt małżeństwa nr 12, Łódź, parafia św. Krzyża, 1905: Wojciech Starecki i Feliksa Marianna Adamczyk.",
+                    "zrodlo": "Archiwum Państwowe w Łodzi. Dostęp: Polskie Towarzystwo Genealogiczne, skanoteka.genealodzy.pl",
+                    "url": "https://skanoteka.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu (z języka rosyjskiego)",
+                    "linie": [
+                      "Nr 12. Działo się w mieście Łodzi, w parafii Świętego Krzyża, dnia 25 grudnia 1904 roku / 7 stycznia 1905 roku, o godzinie siódmej wieczorem.",
+                      "Oświadczamy, że w obecności świadków Jana Adamczyka i Stanisława Adamczyka, pełnoletnich robotników z Łodzi, zawarty został w dniu dzisiejszym religijny związek małżeński między Wojciechem Stareckim, robotnikiem, lat 35, zamieszkałym w Łodzi, urodzonym w Wojkowie w powiecie sieradzkim, synem Piotra i jego żony Antoniny o nieznanym nazwisku rodowym, wdowcem po zmarłej Aleksandrze z Stękowskich, a Feliksą Marianną Adamczyk, panną, robotnicą, lat 22, zamieszkałą w Łodzi, urodzoną we wsi Lutkówka w powiecie błońskim, córką Stanisława i jego żony Marianny z Żukowskich.",
+                      "Małżeństwo poprzedziły trzy zapowiedzi ogłoszone w tutejszym kościele parafialnym: 5/18 grudnia 1904 roku i w dwie następne niedziele. Nowożeńcy oświadczyli, że nie zawierali umowy przedślubnej. Obrzędu religijnego dopełnił ksiądz Andrzej Rogoziński, miejscowy wikariusz.",
+                      "Akt ten nowożeńcom i świadkom przeczytano i przez nas podpisano. Podpis księdza."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Wyjazd do Brazylii",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "zdjecia/feliksa-i-wojciech-pozegnanie-zdjecie-rodzinne.jpg",
+                    "podpis": "Zdjęcie rodzinne. Siedzą: Feliksa z córką Wacławą i Natalią oraz mąż Wojciech. Z tyłu, od prawej: siostra Stanisława z biletem i obok brat Wacław. Zdjęcie zrobiono na pamiątkę, na pożegnanie przed wyjazdem Feliksy i Wojciecha z dziećmi do Brazylii.",
+                    "zrodlo": "Zbiory rodzinne",
+                    "szeroko": true
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lista_dzieci": [
+        {
+          "imie": "Konstanty Starecki",
+          "opis": "ur. 1905, Łódź (parafia św. Krzyża, akt 6152); zm. 1907 (akt 2995)"
+        },
+        {
+          "imie": "Wacława Starecka",
+          "opis": "ur. 1907, Łódź (parafia św. Krzyża, akt 5740)"
+        }
+      ]
+    },
+    {
       "id": "jozefa-i-wladyslaw",
       "pokolenie": 2.5,
       "linia": "her",
@@ -2436,7 +2535,8 @@
         },
         {
           "imie": "Feliksa Marianna Adamczyk",
-          "opis": "ur. 1881, Lutkówka. Ślub 1905 w Łodzi (parafia św. Krzyża, akt 12) z Wojciechem Stareckim, synem Piotra i Antoniny. Dzieci (parafia św. Krzyża w Łodzi): Konstanty Starecki, ur. 1905 (akt 6152), zm. 1907 (akt 2995); Wacława Starecka, ur. 1907 (akt 5740)"
+          "opis": "ur. 1881, Lutkówka",
+          "strona": "feliksa-i-wojciech"
         },
         {
           "imie": "Zofia Adamczyk",
