@@ -4474,7 +4474,7 @@
         "rodzice": "franciszek-adamczyk-i-ewa",
         "ur_data": "27.11.1820",
         "ur_miejsce": "Sokule",
-        "zm_miejsce": "Mszczonów",
+        "zm_miejsce": "Bronisławów (parafia Mszczonów)",
         "fakty": [
           [
             "Ślub",
@@ -4486,9 +4486,10 @@
           ],
           [
             "Wiek",
-            "67 lat"
+            "75 lat (według aktu zgonu)"
           ]
-        ]
+        ],
+        "zm_data": "18.06.1887"
       },
       "dzieci": [
         {
@@ -4512,6 +4513,60 @@
               "elementy": [
                 {
                   "akapit": "Andrzej mieszkał we Władysławowie, w parafii Mszczonów."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Akty",
+          "historie": [
+            {
+              "tytul": "Akt urodzenia Andrzeja, 1820",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/wiskitki-urodzenia-1820-andrzej-adamczyk-287.jpg",
+                    "podpis": "Akt urodzenia nr 287/1820 (Sokule, gmina Wiskitki): Andrzej, syn Franciszka Adamczyka i Ewy z Badełków (lewa strona, środkowy wpis).",
+                    "zrodlo": "Archiwum Państwowe w Warszawie Oddział w Grodzisku Mazowieckim. Dostęp: Polskie Towarzystwo Genealogiczne, skanoteka.genealodzy.pl",
+                    "url": "https://skanoteka.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu",
+                    "linie": [
+                      "Nr 287, Sokule. Działo się 28 listopada 1820 roku o godzinie trzeciej po południu, przed dziekanem sochaczewskim, proboszczem i urzędnikiem stanu cywilnego gminy Wiskitki, w obwodzie sochaczewskim, w województwie mazowieckim.",
+                      "Stawił się Franciszek Adamczyk, ojciec, lat 40, gospodarz osiadły w Sokulu, i okazał dziecię płci męskiej, które urodziło się w jego domu poprzedniego dnia o godzinie dwunastej w nocy z niego i z Ewy z Badełków, jego małżonki, lat 36. Dziecku nadano imię Andrzej.",
+                      "Świadkami byli karczmarz i piwowar Antoni Kruk, obaj zamieszkali w Sokulu.",
+                      "Akt podpisał tylko ksiądz Józef Dobrowolski, dziekan, proboszcz i urzędnik stanu cywilnego, ponieważ stawający nie umieją pisać."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Akt zgonu Andrzeja, 1887",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/mszczonow-zgon-1887-andrzej-adamczyk-115.jpg",
+                    "podpis": "Akt zgonu nr 115/1887 (Bronisławów, parafia Mszczonów): Andrzej Adamczyk, syn Franciszka i Ewy z Badełków (prawa strona, górny wpis).",
+                    "zrodlo": "Archiwum Państwowe w Warszawie Oddział w Grodzisku Mazowieckim. Dostęp: Polskie Towarzystwo Genealogiczne, skanoteka.genealodzy.pl",
+                    "url": "https://skanoteka.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu (z języka rosyjskiego)",
+                    "linie": [
+                      "Nr 115, Bronisławów. Działo się w mieście Mszczonowie 20 czerwca (2 lipca) 1887 roku o godzinie pierwszej po południu.",
+                      "Stawili się Wojciech Adamczyk, lat 40, i drugi świadek, lat 57, rolnicy zamieszkali we wsi Bronisławów, i oświadczyli, że we wsi Bronisławów 18 (30) czerwca bieżącego roku o godzinie drugiej rano zmarł Andrzej Adamczyk (w akcie także po polsku: Andrzej Adamczyk), rolnik, lat 75, syn Franciszka i Ewy z Badełków, małżonków Adamczyków. Pozostawił owdowiałą żonę Wiktorię z Kołodziejczyków.",
+                      "Akt przeczytano obecnym, którzy nie umieją pisać, i podpisał go tylko ksiądz, administrator parafii Mszczonów."
+                    ]
+                  }
                 }
               ]
             }
@@ -4621,7 +4676,7 @@
         "imie": "Franciszek",
         "nazwisko": "Adamczyk",
         "ur": "",
-        "zm": "",
+        "zm": "1837",
         "ojciec": "Antoni Adamczyk",
         "matka": "Urszula",
         "fakty": [
@@ -4630,15 +4685,17 @@
             "komornik (bezrolny, wynajmujący kąt u gospodarza) / gospodarz"
           ],
           [
-            "Zmarł",
-            "przed 1839 rokiem"
-          ],
-          [
             "Ślub",
             "Ewa Badełek"
+          ],
+          [
+            "Wiek",
+            "60 lat"
           ]
         ],
-        "rodzice": "antoni-adamczyk-i-urszula"
+        "rodzice": "antoni-adamczyk-i-urszula",
+        "zm_data": "18.04.1837",
+        "zm_miejsce": "Budy Zasłona (parafia Osuchów)"
       },
       "dzieci": [
         {
@@ -4649,15 +4706,15 @@
       "lista_dzieci": [
         {
           "imie": "Katarzyna",
-          "opis": "ur. 10 lipca 1811, Sokule"
+          "opis": "ur. 29 lipca 1811, Sokule. Pierwszy mąż Franciszek Liward (zm. 1853). Drugi ślub w 1859 roku w Mszczonowie z Dominikiem Tomaszem Adamskim"
         },
         {
           "imie": "Maciej",
-          "opis": "ur. 21 lutego 1814, Tomaszew. Ślub w 1848 roku w Mszczonowie z Zuzanną Krüger. Zm. 1879, Mszczonów"
+          "opis": "ur. 19 lutego 1814, Tomaszew. Ślub w 1848 roku w Mszczonowie z Zuzanną Krüger. Zm. 1879, Mszczonów"
         },
         {
           "imie": "Marianna",
-          "opis": "ślub z Piotrem Kurowskim (1836, Osuchów). Zm. 1866, Mszczonów, jako Marianna Kurowska"
+          "opis": "ślub z Piotrem Kurowskim (1836, Osuchów). Zm. 1 stycznia 1866, Bronisławów (parafia Mszczonów), jako Marianna Kurowska"
         },
         {
           "imie": "Brygida",
@@ -4667,6 +4724,10 @@
           "imie": "Andrzej (Jędrzej)",
           "opis": "ur. 27 listopada 1820, Sokule",
           "strona": "andrzej-adamczyk-i-wiktoria"
+        },
+        {
+          "imie": "Józefa",
+          "opis": "zm. 1894, Długowola, jako Józefa Popkowicz"
         }
       ],
       "tresc": [
@@ -4678,6 +4739,183 @@
               "elementy": [
                 {
                   "akapit": "Franciszek mieszkał w gminie Wiskicka w powiecie sochaczewskim."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Akty",
+          "historie": [
+            {
+              "tytul": "Akt zgonu Franciszka Adamczyka, 1837",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/osuchow-zgon-1837-franciszek-adamczyk-51.jpg",
+                    "podpis": "Akt zgonu nr 51/1837 (Budy Zasłona, parafia Osuchów): Franciszek Adamczyk, syn Antoniego i Urszuli (prawa strona, trzeci wpis).",
+                    "zrodlo": "Archiwum Państwowe w Warszawie Oddział w Grodzisku Mazowieckim. Dostęp: Polskie Towarzystwo Genealogiczne, skanoteka.genealodzy.pl",
+                    "url": "https://skanoteka.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu",
+                    "linie": [
+                      "Nr 51, Budy Zasłona. Działo się w Osuchowie 20 kwietnia 1837 roku o godzinie dwunastej w południe.",
+                      "Stawili się Grzegorz Buczek, lat 33, i Maciej Adamczyk, lat 24, obaj zamieszkali w Budach Zasłona, i oświadczyli, że 18 kwietnia bieżącego roku o godzinie dziewiątej przed południem zmarł Franciszek Adamczyk, gospodarz rolny, lat 60, syn Antoniego i Urszuli, małżonków Adamczyków. Pozostawił owdowiałą żonę Ewę z Badełków.",
+                      "Akt przeczytano stawającym i podpisał go tylko proboszcz parafii Osuchów, ponieważ stawający i świadkowie nie umieją pisać."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Akt urodzenia Katarzyny, 1811",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/wiskitki-urodzenia-1811-katarzyna-adamczyk-168.jpg",
+                    "podpis": "Akt urodzenia nr 168/1811 (Sokule, gmina Wiskitki): Katarzyna, córka Franciszka Adamczyka i Ewy z Badełków (prawa strona).",
+                    "zrodlo": "Archiwum Państwowe w Warszawie Oddział w Grodzisku Mazowieckim. Dostęp: Polskie Towarzystwo Genealogiczne, skanoteka.genealodzy.pl",
+                    "url": "https://skanoteka.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu",
+                    "linie": [
+                      "Nr 168, Sokule. Działo się 29 lipca 1811 roku o godzinie dwunastej w południe, przed proboszczem i urzędnikiem stanu cywilnego gminy Wiskitki, w powiecie sochaczewskim, w departamencie warszawskim.",
+                      "Stawił się Franciszek Adamczyk, ojciec, lat 34, komornik zamieszkały we wsi Sokule, i okazał dziecię płci żeńskiej, które urodziło się tego dnia o godzinie dwunastej w południe z niego i z Ewy z Badełków, jego małżonki, lat 28. Dziecku nadano imię Katarzyna.",
+                      "Świadkami byli piwowar Antoni Kruk i Ignacy Bernatowicz, obaj w służbie dworskiej w Sokulu.",
+                      "Akt podpisał tylko ksiądz Józef Dobrowolski, proboszcz i urzędnik stanu cywilnego, ponieważ stawający nie umieją pisać."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Akt urodzenia Macieja, 1814",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/wiskitki-urodzenia-1814-maciej-adamczyk-24.jpg",
+                    "podpis": "Akt urodzenia nr 24/1814 (Tomaszew, gmina Wiskitki): Maciej, syn Franciszka Adamczyka i Ewy z Badełków (lewa strona, ostatni wpis).",
+                    "zrodlo": "Archiwum Państwowe w Warszawie Oddział w Grodzisku Mazowieckim. Dostęp: Polskie Towarzystwo Genealogiczne, skanoteka.genealodzy.pl",
+                    "url": "https://skanoteka.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu",
+                    "linie": [
+                      "Nr 24, Tomaszew. Działo się 20 lutego 1814 roku o godzinie drugiej po południu, przed proboszczem i urzędnikiem stanu cywilnego gminy Wiskitki, w powiecie sochaczewskim, w departamencie warszawskim.",
+                      "Stawił się Franciszek Adamczyk, ojciec, lat 30, gospodarz osiadły w Tomaszewie, i okazał dziecię płci męskiej, które urodziło się w jego domu poprzedniego dnia o godzinie drugiej po północy z niego i z Ewy z Badełków, jego małżonki, lat 30. Dziecku nadano imię Maciej.",
+                      "Świadkami byli dwaj gospodarze z Tomaszewa.",
+                      "Akt podpisał tylko ksiądz Józef Dobrowolski, proboszcz i urzędnik stanu cywilnego, ponieważ stawający nie umieją pisać."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Ślub Macieja z Zuzanną Krüger, 1848",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/mszczonow-slub-1848-maciej-adamczyk-49.jpg",
+                    "podpis": "Akt małżeństwa nr 49/1848 (Kolonia Dańkowska, parafia Mszczonów): Maciej Adamczyk i Zuzanna Krüger (prawa strona, górny wpis).",
+                    "zrodlo": "Archiwum Państwowe w Warszawie Oddział w Grodzisku Mazowieckim. Dostęp: Polskie Towarzystwo Genealogiczne, skanoteka.genealodzy.pl",
+                    "url": "https://skanoteka.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu",
+                    "linie": [
+                      "Nr 49, Kolonia Dańkowska. Działo się w mieście Mszczonowie 15 października 1848 roku o godzinie drugiej po południu.",
+                      "W obecności świadków Jana Gembickiego, lat 30, i Piotra Kurowskiego, lat 34, kolonistów z Kolonii Dańkowskiej, zawarto religijne małżeństwo między Maciejem Adamczykiem, wdowcem po żonie Marcjannie z Minkowskich, zmarłej w Kolonii Dańkowskiej 24 lipca bieżącego roku, urodzonym w Budach Tomaszewskich w parafii Wiskitki, synem Franciszka i Ewy z Badełków, małżonków Adamczyków, od kilku lat mieszkającym jako kolonista w Kolonii Dańkowskiej, lat 33, a Zuzanną Krüger, panną, córką Michała i Anny Karoliny z Krauzów, małżonków Krügerów, od kilku lat mieszkającą przy rodzicach w Kolonii Dańkowskiej, lat 21.",
+                      "Małżeństwo poprzedziły trzy zapowiedzi, ogłoszone 1, 8 i 15 bieżącego miesiąca w kościele parafialnym w Mszczonowie. Nowożeńcy oświadczyli, że nie zawierali umowy przedślubnej.",
+                      "Akt podpisał proboszcz mszczonowski, ponieważ stawający i świadkowie nie umieją pisać."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Drugi ślub Katarzyny, 1859",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/mszczonow-slub-1859-katarzyna-liward-adamski-42.jpg",
+                    "podpis": "Akt małżeństwa nr 42/1859 (Władysławów, parafia Mszczonów): Dominik Tomasz Adamski i Katarzyna z Adamczyków Liward, wdowa (prawa strona, dolny wpis).",
+                    "zrodlo": "Archiwum Państwowe w Warszawie Oddział w Grodzisku Mazowieckim. Dostęp: Polskie Towarzystwo Genealogiczne, skanoteka.genealodzy.pl",
+                    "url": "https://skanoteka.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu",
+                    "linie": [
+                      "Nr 42, Władysławów. Działo się w mieście Mszczonowie 28 lutego 1859 roku o godzinie szóstej wieczorem.",
+                      "W obecności świadków Piotra Kurowskiego, lat 43, i Macieja Adamczyka, lat 40, gospodarzy z Władysławowa, zawarto religijne małżeństwo między Dominikiem Tomaszem (dwojga imion) Adamskim, kawalerem, urodzonym w Warszawie, synem Łukasza i Marianny, małżonków Adamskich, piekarzem z zawodu, od kilku lat na służbie we Władysławowie, lat 25, a Katarzyną z Adamczyków Liward, wdową po mężu Franciszku Liwardzie, zmarłym w Kolonii Dańkowskiej 6 maja 1853 roku, urodzoną w Sokulu, córką Franciszka i Ewy z Badełków, małżonków Adamczyków, gospodarzy, od kilku lat na gospodarstwie, lat 38.",
+                      "Małżeństwo poprzedziły trzy zapowiedzi, ogłoszone 13, 20 i 27 bieżącego miesiąca. Nowożeńcy oświadczyli, że nie zawierali umowy przedślubnej.",
+                      "Akt podpisał proboszcz mszczonowski, ponieważ stawający i świadkowie nie umieją pisać."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Akt zgonu Marianny Kurowskiej, 1866",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/mszczonow-zgon-1866-marianna-kurowska-4.jpg",
+                    "podpis": "Akt zgonu nr 4/1866 (Bronisławów, parafia Mszczonów): Marianna Kurowska, córka Franciszka i Ewy z Badełków, małżonków Adamczyków (lewa strona, górny wpis).",
+                    "zrodlo": "Archiwum Państwowe w Warszawie Oddział w Grodzisku Mazowieckim. Dostęp: Polskie Towarzystwo Genealogiczne, skanoteka.genealodzy.pl",
+                    "url": "https://skanoteka.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu",
+                    "linie": [
+                      "Nr 4, Bronisławów. Działo się w mieście Mszczonowie 2 stycznia 1866 roku o godzinie trzeciej po południu.",
+                      "Stawili się Piotr Kurowski, mąż zmarłej, lat 50, i Maciej Adamczyk, lat 55, obaj gospodarze z Bronisławowa, i oświadczyli, że poprzedniego dnia o godzinie trzeciej po południu zmarła w Bronisławowie, gdzie mieszkała przy mężu, Marianna Kurowska, lat 67, córka zmarłych Franciszka i Ewy z Badełków, małżonków Adamczyków. Pozostawiła owdowiałego męża Piotra Kurowskiego.",
+                      "Akt przeczytano stawającym, którzy nie umieją pisać, i podpisał go ksiądz Polikarp Trzebicki, wikariusz mszczonowski."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Akt zgonu Józefy Popkowicz, 1894",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/dlugowola-zgon-1894-jozefa-popkowicz-24.jpg",
+                    "podpis": "Akt zgonu nr 24/1894 (Długowola): Józefa Popkowicz, córka Franciszka i Ewy, małżonków Adamczyków (lewa strona, dolny wpis).",
+                    "zrodlo": "Archiwum Państwowe w Radomiu. Dostęp: Polskie Towarzystwo Genealogiczne, skanoteka.genealodzy.pl",
+                    "url": "https://skanoteka.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu (z języka rosyjskiego)",
+                    "linie": [
+                      "Nr 24, wieś Długowola. Akt spisano w lutym 1894 roku, o godzinie ósmej rano.",
+                      "Stawili się dwaj pełnoletni rolnicy ze wsi Długowola i oświadczyli, że poprzedniego dnia w nocy zmarła we wsi Długowola Józefa Popkowicz (w akcie także po polsku: Józefa Popkowicz), wdowa, gospodyni, urodzona we wsi Długowola, córka Franciszka i Ewy, małżonków Adamczyków (w akcie także po polsku: córka Franciszka i Ewy małżonków Adamczyk).",
+                      "Akt przeczytano obecnym, którzy nie umieją pisać, i podpisał go tylko ksiądz administrator parafii."
+                    ]
+                  }
                 }
               ]
             }
