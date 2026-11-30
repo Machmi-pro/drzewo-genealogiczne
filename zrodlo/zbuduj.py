@@ -91,13 +91,17 @@ def nav(current):
                          f'<span class="yr">{" · ".join(y for y in (years(p["ona"]), years(p["on"])) if y)}</span>'
                          f'{f"<span class=side>{s}</span>" if s else ""}</a>')
         tiers.append(f'<section><h2 class="gen">{e(GEN[str(g)])}</h2><div class="tiles">{"".join(tiles)}</div></section>')
+    tc = current == "drzewo"
+    tree_tile = (f'<section><div class="tiles">'
+                 f'<a class="tile main{" cur" if tc else ""}" href="drzewo.html"{' aria-current="page"' if tc else ""}>'
+                 f'<span class="nm">Podsumowanie – całe drzewo</span></a></div></section>')
     return (f'<div class="site"><div class="wrap"><button class="burger" type="button" id="burger" aria-expanded="false" aria-controls="drawer" aria-label="Menu">'
             f'<span class="bars" aria-hidden="true"></span></button>'
             f'<a class="brand" href="{home()}"><span class="bt">{e(SITE)}</span><small>{e(SUB)}</small></a></div></div>'
             f'<div class="scrim" id="scrim" hidden></div>'
             f'<aside class="drawer" id="drawer" aria-label="Wszystkie strony" hidden>'
             f'<div class="dhead"><strong>Rodzina</strong><button class="dclose" type="button" id="dclose">Zamknij ✕</button></div>'
-            f'<p class="dnote">Od najmłodszego pokolenia do najstarszego</p>{"".join(tiers)}</aside>')
+            f'<p class="dnote">Od najmłodszego pokolenia do najstarszego</p>{tree_tile}{"".join(tiers)}</aside>')
 
 # --- strona pary --------------------------------------------------------------
 def facts(o, fem):
@@ -430,7 +434,7 @@ def tree_page():
     vc = _h.md5((SRC / "zasoby" / "drzewo.css").read_bytes()).hexdigest()[:8]
     vj = _h.md5((SRC / "zasoby" / "drzewo.js").read_bytes()).hexdigest()[:8]
     return (f'Drzewo rodziny · {SITE}',
-            f'<link rel="stylesheet" href="drzewo.css?v={vc}">' + nav(None) + body + f'<script src="drzewo.js?v={vj}" defer></script>')
+            f'<link rel="stylesheet" href="drzewo.css?v={vc}">' + nav("drzewo") + body + f'<script src="drzewo.js?v={vj}" defer></script>')
 t, b = tree_page()
 (OUT / "drzewo.html").write_text(doc(t, b), encoding="utf-8")
 if len(sys.argv) > 2:  # podgląd drzewa (fragment bez własnego <html>)
