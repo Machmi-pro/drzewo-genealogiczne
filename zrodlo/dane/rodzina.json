@@ -4486,7 +4486,7 @@
           ],
           [
             "Wiek",
-            "67 lat"
+            "75 lat (według aktu zgonu)"
           ]
         ],
         "zm_data": "18.06.1887"
@@ -4563,7 +4563,7 @@
                     "naglowek": "Odczyt aktu (z języka rosyjskiego)",
                     "linie": [
                       "Nr 115, Bronisławów. Działo się w mieście Mszczonowie 20 czerwca (2 lipca) 1887 roku o godzinie pierwszej po południu.",
-                      "Stawili się Wojciech Adamczyk, lat 40, i drugi świadek, lat 57, rolnicy zamieszkali we wsi Bronisławów, i oświadczyli, że we wsi Bronisławów 18 (30) czerwca bieżącego roku o godzinie drugiej rano zmarł Andrzej Adamczyk (w akcie także po polsku: Andrzej Adamczyk), rolnik, syn Franciszka i Ewy z Badełków, małżonków Adamczyków. Pozostawił owdowiałą żonę Wiktorię z Kołodziejczyków.",
+                      "Stawili się Wojciech Adamczyk, lat 40, i drugi świadek, lat 57, rolnicy zamieszkali we wsi Bronisławów, i oświadczyli, że we wsi Bronisławów 18 (30) czerwca bieżącego roku o godzinie drugiej rano zmarł Andrzej Adamczyk (w akcie także po polsku: Andrzej Adamczyk), rolnik, lat 75, syn Franciszka i Ewy z Badełków, małżonków Adamczyków. Pozostawił owdowiałą żonę Wiktorię z Kołodziejczyków.",
                       "Akt przeczytano obecnym, którzy nie umieją pisać, i podpisał go tylko ksiądz, administrator parafii Mszczonów."
                     ]
                   }
@@ -4724,6 +4724,10 @@
           "imie": "Andrzej (Jędrzej)",
           "opis": "ur. 27 listopada 1820, Sokule",
           "strona": "andrzej-adamczyk-i-wiktoria"
+        },
+        {
+          "imie": "Józefa",
+          "opis": "zm. 1894, Długowola, jako Józefa Popkowicz"
         }
       ],
       "tresc": [
@@ -4834,7 +4838,7 @@
                     "naglowek": "Odczyt aktu",
                     "linie": [
                       "Nr 49, Kolonia Dańkowska. Działo się w mieście Mszczonowie 15 października 1848 roku o godzinie drugiej po południu.",
-                      "W obecności świadków Jana Gembickiego, lat 30, i Piotra Kurowskiego, lat 34, kolonistów z Kolonii Dańkowskiej, zawarto religijne małżeństwo między Maciejem Adamczykiem, wdowcem po żonie Mariannie, zmarłej w Kolonii Dańkowskiej 24 lipca bieżącego roku, urodzonym w Budach Tomaszewskich w parafii Wiskitki, synem Franciszka i Ewy z Badełków, małżonków Adamczyków, od kilku lat mieszkającym jako kolonista w Kolonii Dańkowskiej, lat 33, a Zuzanną Krüger, panną, córką Michała i Anny Karoliny z Krauzów, małżonków Krügerów, od kilku lat mieszkającą przy rodzicach w Kolonii Dańkowskiej, lat 21.",
+                      "W obecności świadków Jana Gembickiego, lat 30, i Piotra Kurowskiego, lat 34, kolonistów z Kolonii Dańkowskiej, zawarto religijne małżeństwo między Maciejem Adamczykiem, wdowcem po żonie Marcjannie z Minkowskich, zmarłej w Kolonii Dańkowskiej 24 lipca bieżącego roku, urodzonym w Budach Tomaszewskich w parafii Wiskitki, synem Franciszka i Ewy z Badełków, małżonków Adamczyków, od kilku lat mieszkającym jako kolonista w Kolonii Dańkowskiej, lat 33, a Zuzanną Krüger, panną, córką Michała i Anny Karoliny z Krauzów, małżonków Krügerów, od kilku lat mieszkającą przy rodzicach w Kolonii Dańkowskiej, lat 21.",
                       "Małżeństwo poprzedziły trzy zapowiedzi, ogłoszone 1, 8 i 15 bieżącego miesiąca w kościele parafialnym w Mszczonowie. Nowożeńcy oświadczyli, że nie zawierali umowy przedślubnej.",
                       "Akt podpisał proboszcz mszczonowski, ponieważ stawający i świadkowie nie umieją pisać."
                     ]
@@ -4886,6 +4890,30 @@
                       "Nr 4, Bronisławów. Działo się w mieście Mszczonowie 2 stycznia 1866 roku o godzinie trzeciej po południu.",
                       "Stawili się Piotr Kurowski, mąż zmarłej, lat 50, i Maciej Adamczyk, lat 55, obaj gospodarze z Bronisławowa, i oświadczyli, że poprzedniego dnia o godzinie trzeciej po południu zmarła w Bronisławowie, gdzie mieszkała przy mężu, Marianna Kurowska, lat 67, córka zmarłych Franciszka i Ewy z Badełków, małżonków Adamczyków. Pozostawiła owdowiałego męża Piotra Kurowskiego.",
                       "Akt przeczytano stawającym, którzy nie umieją pisać, i podpisał go ksiądz Polikarp Trzebicki, wikariusz mszczonowski."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Akt zgonu Józefy Popkowicz, 1894",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/dlugowola-zgon-1894-jozefa-popkowicz-24.jpg",
+                    "podpis": "Akt zgonu nr 24/1894 (Długowola): Józefa Popkowicz, córka Franciszka i Ewy, małżonków Adamczyków (lewa strona, dolny wpis).",
+                    "zrodlo": "Archiwum Państwowe w Radomiu. Dostęp: Polskie Towarzystwo Genealogiczne, skanoteka.genealodzy.pl",
+                    "url": "https://skanoteka.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu (z języka rosyjskiego)",
+                    "linie": [
+                      "Nr 24, wieś Długowola. Akt spisano w lutym 1894 roku, o godzinie ósmej rano.",
+                      "Stawili się dwaj pełnoletni rolnicy ze wsi Długowola i oświadczyli, że poprzedniego dnia w nocy zmarła we wsi Długowola Józefa Popkowicz (w akcie także po polsku: Józefa Popkowicz), wdowa, gospodyni, urodzona we wsi Długowola, córka Franciszka i Ewy, małżonków Adamczyków (w akcie także po polsku: córka Franciszka i Ewy małżonków Adamczyk).",
+                      "Akt przeczytano obecnym, którzy nie umieją pisać, i podpisał go tylko ksiądz administrator parafii."
                     ]
                   }
                 }
