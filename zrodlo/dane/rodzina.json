@@ -2710,7 +2710,7 @@
         "zm": "1909",
         "ojciec": "Stanisław Bonisławski",
         "matka": "Marta z d. Rewna",
-        "ur_data": "23 lub 26 czerwca 1834",
+        "ur_data": "28 stycznia 1834",
         "ur_miejsce": "Płaucza Mała, dom nr 10",
         "zm_miejsce": "Płaucza Mała, dom nr 124",
         "fakty": [
@@ -2793,6 +2793,49 @@
         {
           "tytul": "Źródła",
           "historie": [
+            {
+              "tytul": "Akt chrztu Franciszka Bonisławskiego, 1834",
+              "elementy": [
+                {
+                  "akapit": "Franciszek Salezy Bonisławski urodził się 28 stycznia 1834 roku w Płauczy Małej, w domu nr 10, i został ochrzczony tego samego dnia. Jako rodziców podano Stanisława, syna Tomasza i Marii Zapotocznej, oraz Martę Rewną, córkę Łukasza i Marii Rzeźnikowej, rolników."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/budylow-chrzest-1834-franciszek-bonislawski.jpg",
+                    "podpis": "Księga urodzeń i chrztów, 1834. Wpis chrztu Franciszka Salezego Bonisławskiego (Płaucza Mała, 28 stycznia, dom nr 10).",
+                    "szeroko": true,
+                    "zrodlo": "FamilySearch",
+                    "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GRQD-4K7?wc=QVXK-CZ2%3A180600901%2C198905101%2C198924001%26cc%3D1910265&cc=1910265&lang=en&i=16&groupId=1910265"
+                  }
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/budylow-chrzest-1834-franciszek-bonislawski-zblizenie.jpg",
+                    "podpis": "Zbliżenie: rubryka rodziców w tym samym wpisie.",
+                    "zrodlo": "FamilySearch",
+                    "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GRQD-4K7?wc=QVXK-CZ2%3A180600901%2C198905101%2C198924001%26cc%3D1910265&cc=1910265&lang=en&i=16&groupId=1910265"
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu",
+                    "linie": [
+                      "„Płaucza parva”. Januarius (styczeń): urodzony 28, ochrzczony 28, nr domu 10. Franciscus Sales. (Franciszek Salezy), chłopiec (puer), z prawego łoża (legitimus). Religia katolicka.",
+                      "Parentes (rodzice): Stanislaus Bolesławski, Thomae et Mariae Zapotoczna, czyli Stanisław Bolesławski, syn Tomasza i Marii Zapotocznej; Martha Rewna, Lucae et Mariae Rzeźnikowa filia, czyli Marta Rewna, córka Łukasza i Marii Rzeźnikowej. Oboje: agricolae (rolnicy).",
+                      "Patrini (chrzestni): Andreas Paulowicz [?] agricola, czyli Andrzej Paulowicz [?], rolnik; Euphrosina [?] Drewnicki uxor agricola, czyli Eufrozyna, żona [?] Drewnickiego, rolnika.",
+                      "Obstetrix (położna): Theresia Trojan vidua, czyli Teresa Trojan, wdowa. Baptisavit (ochrzcił): Felix Mrzyczewski [?] Coop. (cooperator, czyli wikary), czyli ks. Feliks Mrzyczewski [?]."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt chrztu Franciszka Bonisławskiego, 1834, FamilySearch",
+                    "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GRQD-4K7?wc=QVXK-CZ2%3A180600901%2C198905101%2C198924001%26cc%3D1910265&cc=1910265&lang=en&i=16&groupId=1910265"
+                  }
+                }
+              ]
+            },
             {
               "tytul": "Akta parafialne",
               "elementy": [
