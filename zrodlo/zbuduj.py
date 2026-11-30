@@ -322,24 +322,28 @@ for p in data["pary"]:
 def _kids_src(p): return p.get("lista_dzieci") or p.get("dzieci") or []
 def _main(pid): return pid in PARY and PARY[pid]["pokolenie"] == int(PARY[pid]["pokolenie"])
 def t_kids(p, depth=0):
-    """Wszystkie dzieci pary (z listy dzieci na jej stronie); dla rodzeństwa z własną stroną także ich dzieci."""
+    """Wszystkie dzieci pary (z listy dzieci na jej stronie), domyślnie zwinięte.
+    Rodzeństwo z własną stroną można rozwinąć do jego dzieci (mini drzewo)."""
     items, n = [], 0
     for k in _kids_src(p):
         if k.get("grupa"):
             items.append(f'<li class="kg">{e(k["grupa"])}</li>'); continue
         n += 1
         st = k.get("strona")
-        nm, cls, sub = e(k["imie"]), "", ""
+        nm, cls = e(k["imie"]), ""
         if st in PARY and st != p["id"]:
             nm = f'<a href="{url(st)}">{nm}</a>'
             if _main(st):
                 cls = ' class="kl"'
             elif depth < 3:
                 sub = t_kids(PARY[st], depth + 1)
-        items.append(f'<li{cls}>{nm}{sub}</li>')
-    if not n: return ""
-    if depth: return f'<ul class="kn">{"".join(items)}</ul>'
-    return f'<div class="tkids"><div class="kh">Dzieci ({n})</div><ul>{"".join(items)}</ul></div>'
+                if sub[0]:
+                    items.append(f'<li><details class="kd"><summary>{nm} <span class="kc">dzieci ({sub[0]})</span></summary>{sub[1]}</details></li>')
+                    continue
+        items.append(f'<li{cls}>{nm}</li>')
+    if not n: return (0, "") if depth else ""
+    if depth: return (n, f'<ul class="kn">{"".join(items)}</ul>')
+    return f'<details class="tkids"><summary>Dzieci ({n})</summary><ul>{"".join(items)}</ul></details>'
 def _q(p):
     names = [full(p[w]) for w in ("ona", "on")]
     def walk_k(q, d=0):
@@ -368,8 +372,8 @@ def v_block(pid):
     p = PARY[pid]
     ups = " ".join(p[w]["rodzice"] for w in ("ona", "on") if p[w].get("rodzice") in PARY)
     return (f'<div class="vblock {side.get(pid) or "main"}" id="v-{pid}" data-gen="{int(p["pokolenie"])}" data-col="{_col[pid]}" '
-            f'data-up="{ups}" data-q="{_q(p)}"><div class="tnode">{t_person(p, p["ona"])}{t_person(p, p["on"])}</div>{t_kids(p)}</div>')
-def l_node(pid, label=""):
+            f'data-up="{ups}" data-q="{_q(p)}" data-c="{e(" ".join(full(p[w]) for w in ("ona", "on")))}"><div class="tnode">{t_person(p, p["ona"])}{t_person(p, p["on"])}</div>{t_kids(p)}</div>')
+def l_node(pid, label="", depth=0):
     p = PARY[pid]
     cls = side.get(pid) or "main"
     ups = [(w, p[w].get("rodzice")) for w in ("ona", "on") if p[w].get("rodzice") in PARY]
@@ -381,33 +385,37 @@ def l_node(pid, label=""):
     lab = f" · {label}" if label else ""
     head = f'<span class="lg">{e(GEN[str(p["pokolenie"])])}{lab}</span>{ppl}'
     body = (f'<a class="lgo" href="{url(pid)}">Strona: {e(couple_name(p))} →</a>{t_kids(p)}'
-            + "".join(l_node(u, "rodzice: " + e(full(p[w]).strip())) for w, u in ups))
+            + "".join(l_node(u, "rodzice: " + e(full(p[w]).strip()), depth + 1) for w, u in ups))
     if ups:
-        return f'<details class="litem {cls}" data-q="{_q(p)}" open><summary>{head}</summary><div class="lkids">{body}</div></details>'
+        return f'<details class="litem {cls}" data-q="{_q(p)}"{" open" if depth == 0 else ""}><summary>{head}</summary><div class="lkids">{body}</div></details>'
     return f'<div class="litem leaf {cls}" data-q="{_q(p)}"><div class="lsum">{head}</div><div class="lkids">{body}</div></div>'
 def tree_page():
     gens = sorted({int(g) for g in (PARY[i]["pokolenie"] for i in _col)})
     bands = "".join(f'<div class="vband" data-gen="{g}"><span>{e(GEN[str(g)])}</span></div>' for g in reversed(gens))
     blocks = "".join(v_block(pid) for pid in _col)
+    n_pary = sum(1 for q in data["pary"] for w in ("ona", "on") if q[w].get("imie"))
+    n_dz = sum(1 for q in data["pary"] for k in _kids_src(q) if not k.get("grupa") and k.get("strona") not in PARY)
+    n_all = n_pary + n_dz
     body = f'''
 <div class="wrap page treepage">
   <div class="crumbs"><a href="{home()}">Strona główna</a> › Całe drzewo</div>
   <header class="title">
     <div class="series">Historia rodziny · Całe drzewo</div>
     <h1>Drzewo rodziny</h1>
-    <p class="sub">Pokolenia {max(gens)}–1, z dziećmi każdej pary</p>
+    <p class="sub">{n_all} osób w drzewie</p>
+    <p class="tsum">{n_pary} na stronach par · {n_dz} w listach dzieci · {len(gens)} pokoleń</p>
   </header>
   <div class="tctl">
     <div class="tabs" role="tablist" aria-label="Widok drzewa">
       <button type="button" role="tab" id="tab-w" aria-selected="true" aria-controls="widok-w">Drzewo</button>
       <button type="button" role="tab" id="tab-l" aria-selected="false" aria-controls="widok-l">Lista</button>
     </div>
-    <button type="button" class="kidtog" id="kidtog" aria-pressed="true">Dzieci: widoczne</button>
+    <button type="button" class="kidtog" id="kidtog" aria-pressed="false">Rozwiń wszystkie dzieci</button>
     <label class="tfind"><span class="label">Znajdź osobę</span><input type="search" id="tfind" placeholder="np. Murzyński" autocomplete="off"></label>
     <span class="tcount" id="tcount" aria-live="polite"></span>
   </div>
   <div class="legend"><span class="lg-main">Pokolenie 1</span><span class="lg-her">linia Zofii</span><span class="lg-his">linia Bronisława</span></div>
-  <p class="thint" id="thint">Najstarsze pokolenie jest u góry, a linie prowadzą w dół do dzieci i ich dzieci. Pogrubione imię ze strzałką to dziecko, od którego linia biegnie dalej. Każdy kafel i podkreślone imię prowadzi do strony. Drzewo przesuwasz palcem albo myszą.</p>
+  <p class="thint" id="thint">Najstarsze pokolenie jest u góry, a linie prowadzą w dół do dzieci i ich dzieci. Kliknij „Dzieci (liczba)”, żeby zobaczyć dzieci pary, a strzałkę przy imieniu, żeby zobaczyć ich dzieci. Pogrubione imię ze strzałką w dół to dziecko, od którego linia biegnie dalej. Każdy kafel i podkreślone imię prowadzi do strony. Drzewo przesuwasz palcem albo myszą.</p>
 </div>
 <div class="treebox" id="widok-w" role="tabpanel" aria-labelledby="tab-w">
   <div class="vzoom"><button type="button" id="zout" aria-label="Pomniejsz">−</button><span id="zval">100%</span><button type="button" id="zin" aria-label="Powiększ">+</button></div>

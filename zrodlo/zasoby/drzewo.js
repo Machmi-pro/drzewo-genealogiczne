@@ -2,7 +2,7 @@
   var tw=document.getElementById('tab-w'),tl=document.getElementById('tab-l'),pw=document.getElementById('widok-w'),pl=document.getElementById('widok-l'),hint=document.getElementById('thint');
   var sc=document.getElementById('tscroll'),sizer=document.getElementById('vsizer'),cv=document.getElementById('vcanvas'),svg=document.getElementById('vlines');
   var blocks=[].slice.call(cv.querySelectorAll('.vblock')),bands=[].slice.call(cv.querySelectorAll('.vband'));
-  var S=window.innerWidth<640?0.65:1,W=0,H=0,laid=false;
+  var S=0.35,W=0,H=0,laid=false;
 
   // Układ pionowy: pasy pokoleń od najstarszego (góra) do Pokolenia 1 (dół)
   function layout(){
@@ -54,10 +54,13 @@
   layout();if(laid)home();
   if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){if(laid){layout();home();}});
 
-  // Dzieci: pokaż / ukryj
+  // Dzieci: rozwijanie zmienia wysokość kafli, więc układamy drzewo od nowa
+  var relay=null;
+  cv.addEventListener('toggle',function(){if(relay)return;relay=requestAnimationFrame(function(){relay=null;layout();});},true);
   var kt=document.getElementById('kidtog');
   kt.addEventListener('click',function(){var on=kt.getAttribute('aria-pressed')!=='true';kt.setAttribute('aria-pressed',on);
-    kt.textContent=on?'Dzieci: widoczne':'Dzieci: ukryte';document.body.classList.toggle('nokids',!on);laid=false;layout();});
+    kt.textContent=on?'Zwiń wszystkie dzieci':'Rozwiń wszystkie dzieci';
+    document.querySelectorAll('details.tkids,details.kd').forEach(function(d){d.open=on;});});
 
   // Przesuwanie drzewa myszą (na telefonie działa zwykłe przewijanie palcem)
   var down=null,moved=false;
@@ -79,6 +82,7 @@
     document.querySelectorAll(list?'.litem':'.vblock').forEach(function(x){
       if(norm(x.dataset.q).indexOf(q)<0)return;
       x.classList.add('hit');n++;
+      if(!list&&norm(x.dataset.c).indexOf(q)<0)x.querySelectorAll('details').forEach(function(d){d.open=true;});
       if(list){for(var d=x.parentElement;d;d=d.parentElement)if(d.tagName==='DETAILS')d.open=true;}
       if(!first)first=x;});
     cnt.textContent=n?('Znaleziono: '+n):'Brak wyników';
