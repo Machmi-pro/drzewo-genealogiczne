@@ -1,17 +1,30 @@
 /* Podstrona „Drzewo rodziny”: wykres przodków (poziomy, przewijany) + widok listy */
-.treepage{gap:1.5rem;padding-bottom:1.5rem}
-.tctl{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:center;gap:1rem 1.5rem}
+.treepage{gap:.9rem;padding-block:1.25rem 1rem}
+.treepage header.title{gap:.2rem}
+.treepage header.title h1{font-size:clamp(2rem,6vw,3rem)}
+.tsum{margin:0;font-family:var(--mono);font-size:.74rem;letter-spacing:.06em;color:var(--muted)}
+.tbar{display:flex;flex-wrap:wrap;align-items:stretch;justify-content:center;gap:.5rem}
 .tabs{display:inline-flex;border:1px solid var(--rule);background:var(--sheet)}
-.tabs button{font-family:var(--mono);font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;background:none;border:0;color:var(--muted);padding:.55rem 1rem;cursor:pointer}
+.tabs button{font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;background:none;border:0;color:var(--muted);padding:.5rem .8rem;cursor:pointer}
 .tabs button[aria-selected="true"]{background:var(--ink);color:var(--sheet)}
-.tfind{display:flex;flex-direction:column;gap:.25rem}
-.tfind input{font:inherit;font-size:1rem;color:var(--ink);background:var(--sheet);border:1px solid var(--rule);padding:.45rem .6rem;width:min(16rem,calc(100vw - 32px))}
-.tfind input:focus{outline:2px solid var(--link);outline-offset:1px}
-.tcount{font-family:var(--mono);font-size:.72rem;color:var(--muted);min-height:1em;align-self:center}
-.legend{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem 1.25rem;font-family:var(--mono);font-size:.7rem;color:var(--muted);letter-spacing:.04em}
-.legend span::before{content:"";display:inline-block;width:1.4rem;height:3px;vertical-align:middle;margin-right:.45rem;background:var(--sepia)}
+.kidtog{font-family:var(--mono);font-size:.72rem;letter-spacing:.06em;background:var(--sheet);border:1px solid var(--rule);color:var(--ink);padding:.5rem .7rem;cursor:pointer;white-space:nowrap}
+.kidtog[aria-pressed="true"]{background:var(--ph)}
+#tfind{font:inherit;font-size:.95rem;color:var(--ink);background:var(--sheet);border:1px solid var(--rule);padding:.4rem .6rem;width:13rem;min-width:0;flex:0 1 13rem}
+#tfind:focus{outline:2px solid var(--link);outline-offset:1px}
+.tcount{font-family:var(--mono);font-size:.7rem;color:var(--muted);align-self:center}
+.tcount:empty{display:none}
+.tinfo{display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;gap:.3rem 1.25rem}
+.legend{display:inline-flex;gap:1rem;font-family:var(--mono);font-size:.68rem;color:var(--muted);letter-spacing:.04em}
+.legend span::before{content:"";display:inline-block;width:1.1rem;height:3px;vertical-align:middle;margin-right:.4rem;background:var(--sepia)}
 .legend .lg-her::before{background:var(--her)}.legend .lg-his::before{background:var(--his)}
-.thint{margin:0;text-align:center;font-size:.92rem;color:var(--muted);font-style:italic}
+.thelp{font-family:var(--mono);font-size:.68rem;color:var(--muted);letter-spacing:.04em}
+.thelp summary{cursor:pointer;color:var(--link);text-decoration:underline;text-underline-offset:3px;list-style:none;text-align:center}
+.thelp summary::-webkit-details-marker{display:none}
+.thelp p{font-family:var(--body);font-size:.9rem;font-style:italic;letter-spacing:0;line-height:1.5;margin:.4rem 0 0;max-width:40rem;text-align:center}
+.thelp[open]{flex-basis:100%}
+@media (max-width:640px){
+  #tfind{flex:1 1 100%;width:auto}
+}
 
 /* Drzewo pionowe: przewijany obszar na całą szerokość okna */
 .treebox{--bw:12.5rem;border-block:1px solid var(--rule);background:var(--sheet);margin-bottom:2.5rem;position:relative}
@@ -60,7 +73,6 @@
 /* Dzieci pary: zwinięta lista pod kaflem, dzieci rodzeństwa jako mini drzewo */
 .kidtog{font-family:var(--mono);font-size:.72rem;letter-spacing:.06em;background:var(--sheet);border:1px solid var(--rule);color:var(--ink);padding:.55rem .8rem;cursor:pointer}
 .kidtog[aria-pressed="true"]{background:var(--ph)}
-.tsum{margin:0;font-family:var(--mono);font-size:.74rem;letter-spacing:.04em;color:var(--muted)}
 .tkids{border-top:1px dotted var(--rule);margin-top:.3rem;padding-top:.25rem}
 .tkids>summary{font-family:var(--mono);font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;color:var(--link);cursor:pointer;list-style:none;padding:.1rem 0}
 .tkids summary::-webkit-details-marker{display:none}

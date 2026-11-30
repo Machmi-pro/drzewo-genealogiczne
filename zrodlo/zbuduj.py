@@ -400,22 +400,23 @@ def tree_page():
 <div class="wrap page treepage">
   <div class="crumbs"><a href="{home()}">Strona główna</a> › Całe drzewo</div>
   <header class="title">
-    <div class="series">Historia rodziny · Całe drzewo</div>
     <h1>Drzewo rodziny</h1>
-    <p class="sub">{n_all} osób w drzewie</p>
-    <p class="tsum">{n_pary} na stronach par · {n_dz} w listach dzieci · {len(gens)} pokoleń</p>
+    <p class="tsum" title="{n_pary} osób ma swoje strony, {n_dz} to dzieci z list na stronach">{n_all} osób · {len(gens)} pokoleń</p>
   </header>
-  <div class="tctl">
+  <div class="tbar">
     <div class="tabs" role="tablist" aria-label="Widok drzewa">
       <button type="button" role="tab" id="tab-w" aria-selected="true" aria-controls="widok-w">Drzewo</button>
       <button type="button" role="tab" id="tab-l" aria-selected="false" aria-controls="widok-l">Lista</button>
     </div>
-    <button type="button" class="kidtog" id="kidtog" aria-pressed="false">Rozwiń wszystkie dzieci</button>
-    <label class="tfind"><span class="label">Znajdź osobę</span><input type="search" id="tfind" placeholder="np. Murzyński" autocomplete="off"></label>
+    <button type="button" class="kidtog" id="kidtog" aria-pressed="false">Rozwiń dzieci</button>
+    <input type="search" id="tfind" placeholder="Znajdź osobę" aria-label="Znajdź osobę" autocomplete="off">
     <span class="tcount" id="tcount" aria-live="polite"></span>
   </div>
-  <div class="legend"><span class="lg-main">Pokolenie 1</span><span class="lg-her">linia Zofii</span><span class="lg-his">linia Bronisława</span></div>
-  <p class="thint" id="thint">Najstarsze pokolenie jest u góry, a linie prowadzą w dół do dzieci i ich dzieci. Kliknij „Dzieci (liczba)”, żeby zobaczyć dzieci pary, a strzałkę przy imieniu, żeby zobaczyć ich dzieci. Pogrubione imię ze strzałką w dół to dziecko, od którego linia biegnie dalej. Każdy kafel i podkreślone imię prowadzi do strony. Drzewo przesuwasz palcem albo myszą.</p>
+  <div class="tinfo">
+    <span class="legend"><span class="lg-her">linia Zofii</span><span class="lg-his">linia Bronisława</span></span>
+    <details class="thelp" id="thint"><summary>Jak czytać?</summary>
+      <p>Najstarsze pokolenie jest u góry, linie prowadzą w dół do dzieci. „Dzieci (liczba)” rozwija dzieci pary, strzałka przy imieniu pokazuje ich dzieci. Imię ze strzałką ↓ to dziecko, od którego linia biegnie dalej. Kafle i podkreślone imiona prowadzą do stron.</p></details>
+  </div>
 </div>
 <div class="treebox" id="widok-w" role="tabpanel" aria-labelledby="tab-w">
   <div class="vzoom"><button type="button" id="zout" aria-label="Pomniejsz">−</button><span id="zval">100%</span><button type="button" id="zin" aria-label="Powiększ">+</button></div>

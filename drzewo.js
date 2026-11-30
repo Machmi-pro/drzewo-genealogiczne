@@ -59,7 +59,7 @@
   cv.addEventListener('toggle',function(){if(relay)return;relay=requestAnimationFrame(function(){relay=null;layout();});},true);
   var kt=document.getElementById('kidtog');
   kt.addEventListener('click',function(){var on=kt.getAttribute('aria-pressed')!=='true';kt.setAttribute('aria-pressed',on);
-    kt.textContent=on?'Zwiń wszystkie dzieci':'Rozwiń wszystkie dzieci';
+    kt.textContent=on?'Zwiń dzieci':'Rozwiń dzieci';
     document.querySelectorAll('details.tkids,details.kd').forEach(function(d){d.open=on;});});
 
   // Przesuwanie drzewa myszą (na telefonie działa zwykłe przewijanie palcem)
