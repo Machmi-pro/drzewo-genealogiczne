@@ -804,6 +804,21 @@
                   ]
                 },
                 {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie z niemieckiego: karta pracy przymusowej A 2162",
+                    "linie": [
+                      "Robotnik(-ca) cywilny(-a) narodowości polskiej. Numer dowodu: A 2162.",
+                      "Nazwisko (u kobiet także nazwisko rodowe): Nowalski. Imię: Wawrzyniec. Data i miejsce urodzenia: 8.08.1880 (miejsca nie wpisano).",
+                      "Zawód dawniej: robotnik. Zawód obecnie: robotnik.",
+                      "Stan cywilny: żonaty. Liczba dzieci: 2. Wyznanie: katolickie.",
+                      "Miejscowość pochodzenia (dystrykt lub okręg, powiat, miejscowość, ulica, nr): Lodsch [Łódź], Herbststr. 3; pod spodem skreślone: Karl Schaare.",
+                      "Znaki szczególne: brak prawego palca wskazującego.",
+                      "Odciski palców (palec wskazujący): lewy – odcisk; prawy – podpis.",
+                      "Na zdjęciu numer A2162. Adnotacja w prawym górnym rogu kopii: „Verkartet, erhalten 1992/93 vom PCK Warschau”, czyli „Skatalogowano, otrzymano w latach 1992/93 od PCK w Warszawie”."
+                    ]
+                  }
+                },
+                {
                   "zdjecie": {
                     "plik": "zdjecia/wawrzyniec-praca-przymusowa.jpg",
                     "podpis": "Wawrzyniec Nowalski (po lewej) w czasie pracy przymusowej.",
