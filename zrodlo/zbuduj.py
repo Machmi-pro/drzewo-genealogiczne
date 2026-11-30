@@ -307,7 +307,7 @@ def fragment(title, body):  # wersja do podglądu w Claude (bez własnego <html>
 
 OUT.mkdir(exist_ok=True)
 (OUT / ".nojekyll").write_text("", encoding="utf-8")
-for f in ("styl.css", "strona.js"): shutil.copy(SRC / "zasoby" / f, OUT / f)
+for f in ("styl.css", "strona.js", "drzewo.css", "drzewo.js"): shutil.copy(SRC / "zasoby" / f, OUT / f)
 for f in OUT.glob("*.html"): f.unlink()
 for p in data["pary"]:
     t, b = couple_page(p)
@@ -315,4 +315,101 @@ for p in data["pary"]:
     (OUT / name).write_text(_ver_img(doc(t, b)), encoding="utf-8")
     if p["id"] == HOME and len(sys.argv) > 1:
         Path(sys.argv[1]).write_text(fragment(SITE, b), encoding="utf-8")
+# --- drzewo całej rodziny (osobna podstrona drzewo.html, na razie poza menu) ---
+def _sort_key(pid):
+    return order.index(pid) if pid in order else 999
+def siblings_of(o):
+    """Strony rodzeństwa danej osoby: pary z pokoleń „.5”, w których ktoś ma tych samych rodziców."""
+    rp = o.get("rodzice")
+    if not rp: return []
+    out = []
+    for q in data["pary"]:
+        if q["pokolenie"] == int(q["pokolenie"]): continue
+        for w in ("ona", "on"):
+            if q[w].get("rodzice") == rp and full(q[w]) != full(o):
+                out.append((q["id"], q[w]))
+    return sorted(out, key=lambda x: _sort_key(x[0]))
+def t_person(p, o):
+    if not o.get("imie"): return ""
+    y = years(o)
+    sib = siblings_of(o)
+    sib_html = ""
+    if sib:
+        links = "".join(f'<a href="{url(qid)}">{e(s_["imie"])}</a>' for qid, s_ in sib)
+        sib_html = f'<div class="sib"><span>rodzeństwo:</span> {links}</div>'
+    yy = f'<span class="ty">{y}</span>' if y else ""
+    return f'<a class="tp" href="{url(p["id"])}"><span class="tn">{e(full(o).strip())}</span>{yy}</a>{sib_html}'
+def _q(p): return e(" ".join(full(p[w]) for w in ("ona", "on")))
+def t_node(pid):
+    p = PARY[pid]
+    cls = side.get(pid) or "main"
+    ups = [p[w].get("rodzice") for w in ("ona", "on") if p[w].get("rodzice") in PARY]
+    tog = (f'<button class="tog" type="button" aria-expanded="true" aria-label="Zwiń przodków: {e(couple_name(p))}">−</button>'
+           if ups else "")
+    card = f'<div class="tnode {cls}" data-q="{_q(p)}">{t_person(p, p["ona"])}{t_person(p, p["on"])}{tog}</div>'
+    kids = "".join(f'<li>{t_node(u)}</li>' for u in ups)
+    return card + (f'<ul>{kids}</ul>' if kids else "")
+def l_node(pid, label=""):
+    p = PARY[pid]
+    cls = side.get(pid) or "main"
+    ups = [(w, p[w].get("rodzice")) for w in ("ona", "on") if p[w].get("rodzice") in PARY]
+    ppl = ""
+    for w in ("ona", "on"):
+        if p[w].get("imie"):
+            y = years(p[w])
+            ppl += f'<span class="ln">{e(full(p[w]).strip())}{f" <small>{y}</small>" if y else ""}</span>'
+    sibs = ""
+    for w in ("ona", "on"):
+        sb = siblings_of(p[w])
+        if sb:
+            sibs += (f'<p class="lsib"><span class="lsl">{e(full(p[w]).strip())}, rodzeństwo:</span> '
+                     + ", ".join(f'<a href="{url(q)}">{e(couple_name(PARY[q]))}</a>' for q, _ in sb) + '</p>')
+    lab = f" · {label}" if label else ""
+    head = f'<span class="lg">{e(GEN[str(p["pokolenie"])])}{lab}</span>{ppl}'
+    body = (f'<a class="lgo" href="{url(pid)}">Strona: {e(couple_name(p))} →</a>{sibs}'
+            + "".join(l_node(u, "rodzice: " + e(full(p[w]).strip())) for w, u in ups))
+    if ups:
+        return f'<details class="litem {cls}" data-q="{_q(p)}" open><summary>{head}</summary><div class="lkids">{body}</div></details>'
+    return f'<div class="litem leaf {cls}" data-q="{_q(p)}"><div class="lsum">{head}</div><div class="lkids">{body}</div></div>'
+def tree_page():
+    gens = sorted({int(p["pokolenie"]) for p in data["pary"] if p["pokolenie"] == int(p["pokolenie"])})
+    heads = "".join(f'<div>{e(GEN[str(g)])}</div>' for g in gens)
+    n_os = sum(1 for p in data["pary"] for w in ("ona", "on") if p[w].get("imie"))
+    body = f'''
+<div class="wrap page treepage">
+  <div class="crumbs"><a href="{home()}">Strona główna</a> › Całe drzewo</div>
+  <header class="title">
+    <div class="series">Historia rodziny · Całe drzewo</div>
+    <h1>Drzewo rodziny</h1>
+    <p class="sub">{n_os} osób w {len(gens)} pokoleniach</p>
+  </header>
+  <div class="tctl">
+    <div class="tabs" role="tablist" aria-label="Widok drzewa">
+      <button type="button" role="tab" id="tab-w" aria-selected="true" aria-controls="widok-w">Wykres</button>
+      <button type="button" role="tab" id="tab-l" aria-selected="false" aria-controls="widok-l">Lista</button>
+    </div>
+    <label class="tfind"><span class="label">Znajdź osobę</span><input type="search" id="tfind" placeholder="np. Murzyński" autocomplete="off"></label>
+    <span class="tcount" id="tcount" aria-live="polite"></span>
+  </div>
+  <div class="legend"><span class="lg-main">Pokolenie 1</span><span class="lg-her">linia Zofii</span><span class="lg-his">linia Bronisława</span></div>
+  <p class="thint" id="thint">Każdy kafel prowadzi do strony pary. Im dalej w prawo, tym starsze pokolenie. Wykres przesuwasz palcem albo myszą, a znakiem − zwijasz gałąź.</p>
+</div>
+<div class="treebox" id="widok-w" role="tabpanel" aria-labelledby="tab-w">
+  <div class="tscroll" id="tscroll">
+    <div class="theads" aria-hidden="true">{heads}</div>
+    <ul class="ped"><li class="root">{t_node(HOME)}</li></ul>
+  </div>
+</div>
+<div class="wrap" id="widok-l" role="tabpanel" aria-labelledby="tab-l" hidden>
+  <div class="tlist">{l_node(HOME)}</div>
+</div>
+<div class="wrap tfoot"><footer><span>{e(SITE)}</span><a href="{home()}">Strona główna</a></footer></div>'''
+    vc = _h.md5((SRC / "zasoby" / "drzewo.css").read_bytes()).hexdigest()[:8]
+    vj = _h.md5((SRC / "zasoby" / "drzewo.js").read_bytes()).hexdigest()[:8]
+    return (f'Drzewo rodziny · {SITE}',
+            f'<link rel="stylesheet" href="drzewo.css?v={vc}">' + nav(None) + body + f'<script src="drzewo.js?v={vj}" defer></script>')
+t, b = tree_page()
+(OUT / "drzewo.html").write_text(doc(t, b), encoding="utf-8")
+if len(sys.argv) > 2:  # podgląd drzewa (fragment bez własnego <html>)
+    Path(sys.argv[2]).write_text(fragment(t.split(" · ")[0], b), encoding="utf-8")
 print("Zbudowano", len(data["pary"]), "stron w", OUT)

@@ -1,0 +1,70 @@
+/* Podstrona „Drzewo rodziny”: wykres przodków (poziomy, przewijany) + widok listy */
+.treepage{gap:1.5rem;padding-bottom:1.5rem}
+.tctl{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:center;gap:1rem 1.5rem}
+.tabs{display:inline-flex;border:1px solid var(--rule);background:var(--sheet)}
+.tabs button{font-family:var(--mono);font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;background:none;border:0;color:var(--muted);padding:.55rem 1rem;cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--ink);color:var(--sheet)}
+.tfind{display:flex;flex-direction:column;gap:.25rem}
+.tfind input{font:inherit;font-size:1rem;color:var(--ink);background:var(--sheet);border:1px solid var(--rule);padding:.45rem .6rem;width:min(16rem,calc(100vw - 32px))}
+.tfind input:focus{outline:2px solid var(--link);outline-offset:1px}
+.tcount{font-family:var(--mono);font-size:.72rem;color:var(--muted);min-height:1em;align-self:center}
+.legend{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem 1.25rem;font-family:var(--mono);font-size:.7rem;color:var(--muted);letter-spacing:.04em}
+.legend span::before{content:"";display:inline-block;width:1.4rem;height:3px;vertical-align:middle;margin-right:.45rem;background:var(--sepia)}
+.legend .lg-her::before{background:var(--her)}.legend .lg-his::before{background:var(--his)}
+.thint{margin:0;text-align:center;font-size:.92rem;color:var(--muted);font-style:italic}
+
+/* Wykres: przewijany obszar na całą szerokość okna */
+.treebox{--nw:13.5rem;--g:1.1rem;border-block:1px solid var(--rule);background:var(--sheet);margin-bottom:2.5rem}
+.tscroll{position:relative;overflow:auto;max-height:calc(100vh - 5rem);max-height:calc(100dvh - 5rem);overscroll-behavior:contain;cursor:grab;
+  padding:0 max(16px,env(safe-area-inset-right,0px)) 1.5rem max(16px,env(safe-area-inset-left,0px))}
+.tscroll.drag{cursor:grabbing;user-select:none}
+.theads{position:sticky;top:0;z-index:2;display:flex;gap:calc(var(--g) * 2);width:max-content;background:var(--sheet);padding:.7rem 0 .5rem;border-bottom:1px solid var(--rule);margin-bottom:.75rem}
+.theads div{width:var(--nw);flex:none;font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.ped,.ped ul{list-style:none;margin:0;padding:0}
+.ped{width:max-content}
+.ped li{display:flex;align-items:center;position:relative;padding:.3rem 0 .3rem var(--g)}
+.ped li.root{padding-left:0}
+.ped ul{display:flex;flex-direction:column;position:relative;padding-left:var(--g)}
+.ped ul::before{content:"";position:absolute;left:0;top:50%;width:var(--g);border-top:1px solid var(--sepia)}
+.ped li:not(.root)::before{content:"";position:absolute;left:0;top:50%;width:var(--g);border-top:1px solid var(--sepia)}
+.ped li:not(.root)::after{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1px solid var(--sepia)}
+.ped li:first-child::after{top:50%}
+.ped li:last-child::after{bottom:50%}
+.ped li:only-child::after{display:none}
+.ped li.shut>ul{display:none}
+
+.tnode{width:var(--nw);flex:none;position:relative;background:var(--paper);border:1px solid var(--rule);border-top:3px solid var(--line,var(--sepia));padding:.45rem .65rem .5rem;display:flex;flex-direction:column;gap:.15rem}
+.tnode.her{--line:var(--her)}.tnode.his{--line:var(--his)}
+.tnode .tp{display:block;text-decoration:none;color:var(--ink);padding-right:1.4rem}
+.tnode .tp+.tp,.tnode .sib+.tp{border-top:1px dotted var(--rule);padding-top:.2rem;margin-top:.1rem}
+.tnode .tp:hover .tn{color:var(--link);text-decoration:underline;text-underline-offset:3px}
+.tnode .tn{display:block;font-family:var(--display);font-size:1.05rem;line-height:1.2}
+.tnode .ty{display:block;font-family:var(--mono);font-size:.68rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.tnode .sib{font-family:var(--mono);font-size:.66rem;color:var(--muted);line-height:1.5;padding:.1rem 0 .15rem}
+.tnode .sib a{color:var(--link);margin-right:.45rem}
+.tnode.hit{outline:2px solid var(--link);outline-offset:2px;background:var(--ph)}
+.tog{position:absolute;top:.3rem;right:.3rem;width:1.5rem;height:1.5rem;border:1px solid var(--rule);background:var(--sheet);color:var(--muted);font-family:var(--mono);font-size:.85rem;line-height:1;cursor:pointer;padding:0}
+.tog:hover{border-color:var(--sepia);color:var(--ink)}
+
+/* Widok listy: zwijane gałęzie */
+.tlist{margin-bottom:2.5rem}
+.litem{border-left:3px solid var(--line,var(--sepia));background:var(--sheet);margin:.5rem 0}
+.litem.her{--line:var(--her)}.litem.his{--line:var(--his)}
+.litem>summary,.litem .lsum{cursor:pointer;padding:.55rem .75rem;display:flex;flex-direction:column;gap:.05rem;list-style:none}
+.litem .lsum{cursor:default}
+.litem>summary::-webkit-details-marker{display:none}
+.litem>summary::after{content:"▸ rozwiń";font-family:var(--mono);font-size:.66rem;color:var(--muted);margin-top:.15rem}
+.litem[open]>summary::after{content:"▾ zwiń"}
+.litem .lg{font-family:var(--mono);font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.litem .ln{font-family:var(--display);font-size:1.15rem;line-height:1.25}
+.litem .ln small{font-family:var(--mono);font-size:.7rem;color:var(--muted);margin-left:.3rem}
+.lkids{padding:0 0 .4rem .75rem;margin-left:.35rem}
+.lkids>.lgo{display:inline-block;font-size:.92rem;margin:0 0 .3rem .4rem}
+.lsib{margin:.1rem 0 .35rem .4rem;font-size:.92rem}
+.lsib .lsl{display:block;font-family:var(--mono);font-size:.7rem;color:var(--muted);letter-spacing:.04em}
+.litem.hit>summary,.litem.hit>.lsum{background:var(--ph)}
+
+@media (max-width:640px){
+  .treebox{--nw:11.5rem;--g:.8rem}
+  .tnode .tn{font-size:1rem}
+}
