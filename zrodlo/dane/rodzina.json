@@ -802,6 +802,13 @@
                       }
                     }
                   ]
+                },
+                {
+                  "zdjecie": {
+                    "plik": "zdjecia/wawrzyniec-praca-przymusowa.jpg",
+                    "podpis": "Wawrzyniec Nowalski (po lewej) w czasie pracy przymusowej.",
+                    "szeroko": false
+                  }
                 }
               ]
             },
