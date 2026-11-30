@@ -2794,6 +2794,38 @@
           "tytul": "Źródła",
           "historie": [
             {
+              "tytul": "Akt chrztu Franciszka Bonisławskiego, 1834",
+              "elementy": [
+                {
+                  "akapit": "Franciszek Salezy Bonisławski urodził się 28 stycznia 1834 roku w Płauczy Małej, w domu nr 10, i został ochrzczony tego samego dnia. Jako rodziców podano Stanisława, syna Tomasza i Marii Zapotocznej, oraz Martę Rewną, córkę Łukasza i Marii Rzeźnikowej, rolników."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/budylow-chrzest-1834-franciszek-bonislawski.jpg",
+                    "podpis": "Księga urodzeń i chrztów, 1834. Wpis chrztu Franciszka Salezego Bonisławskiego (Płaucza Mała, 28 stycznia, dom nr 10).",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/budylow-chrzest-1834-franciszek-bonislawski-zblizenie.jpg",
+                    "podpis": "Zbliżenie: rubryka rodziców w tym samym wpisie."
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu",
+                    "linie": [
+                      "„Płaucza parva”. Januarius (styczeń): urodzony 28, ochrzczony 28, nr domu 10. Franciscus Sales. (Franciszek Salezy), chłopiec (puer), z prawego łoża (legitimus). Religia katolicka.",
+                      "Parentes (rodzice): Stanislaus Bolesławski, Thomae et Mariae Zapotoczna, czyli Stanisław Bolesławski, syn Tomasza i Marii Zapotocznej; Martha Rewna, Lucae et Mariae Rzeźnikowa filia, czyli Marta Rewna, córka Łukasza i Marii Rzeźnikowej. Oboje: agricolae (rolnicy).",
+                      "Patrini (chrzestni): Andreas Paulowicz [?] agricola, czyli Andrzej Paulowicz [?], rolnik; Euphrosina [?] Drewnicki uxor agricola, czyli Eufrozyna, żona [?] Drewnickiego, rolnika.",
+                      "Obstetrix (położna): Theresia Trojan vidua, czyli Teresa Trojan, wdowa. Baptisavit (ochrzcił): Felix Mrzyczewski [?] Coop. (cooperator, czyli wikary), czyli ks. Feliks Mrzyczewski [?]."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
               "tytul": "Akta parafialne",
               "elementy": [
                 {
