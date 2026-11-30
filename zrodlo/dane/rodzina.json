@@ -4220,12 +4220,14 @@
         "nazwisko": "Kowalczyk",
         "ur": "",
         "zm": "",
+        "ur_data": "około 1817 (według wieku w akcie ślubu: 26 lat i 2 miesiące)",
+        "ur_miejsce": "Sójki",
         "ojciec": "Szczepan Kowalczyk",
         "matka": "Franciszka z d. Zarębska",
         "fakty": [
           [
             "Ślub",
-            "Jakub Nowalski, 4.02.1844, Kutno"
+            "Jakub Nowalski, 4.02.1844, Kutno (akt nr 7)"
           ],
           [
             "Rodzice",
@@ -4239,7 +4241,7 @@
         "nazwisko": "Nowalski",
         "ur": "",
         "zm": "",
-        "ur_data": "między rokiem 1815 a 1821",
+        "ur_data": "około 1823 (według wieku w akcie ślubu: 20 lat i 9 miesięcy)",
         "ur_miejsce": "Sójki",
         "ojciec": "Jan Nowalski",
         "matka": "Marianna (z d. Figlewska lub Szymańska)",
@@ -4252,7 +4254,7 @@
           ],
           [
             "Ślub",
-            "Katarzyna Kowalczyk, 4.02.1844, Kutno. Świadkowie: Franciszek Lawendowski i Jędrzej Kubicki"
+            "Katarzyna Kowalczyk, 4.02.1844, Kutno (akt nr 7). Świadkowie: Franciszek Lawendowski i Jędrzej Kubicki"
           ]
         ]
       },
@@ -4273,7 +4275,43 @@
           "strona": "piotr-i-marianna"
         }
       ],
-      "tresc": []
+      "tresc": [
+        {
+          "tytul": "Akt ślubu",
+          "historie": [
+            {
+              "tytul": "Akt ślubu nr 7, Kutno 1844",
+              "elementy": [
+                {
+                  "akapit": "Jakub Nowalski i Katarzyna Kowalczyk wzięli ślub 4 lutego 1844 roku w kościele parafialnym w Kutnie (akt nr 7). Oboje mieszkali w Sójkach."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/kutno-slub-1844-jakub-nowalski-katarzyna-kowalczyk-7.jpg",
+                    "podpis": "Akt ślubu nr 7/1844 (Sójki, parafia Kutno): Jakub Nowalski i Katarzyna Kowalczyk (lewa strona, pierwszy wpis).",
+                    "zrodlo": "Archiwum Państwowe w Łodzi. Dostęp: Polskie Towarzystwo Genealogiczne, skanoteka.genealodzy.pl",
+                    "url": "https://skanoteka.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu",
+                    "linie": [
+                      "Nr 7, Sójki. Działo się w mieście Kutnie 4 lutego 1844 roku o godzinie pierwszej po południu.",
+                      "W obecności świadków: Franciszka Lawendowskiego, czeladnika kowalskiego, lat 21, i Jędrzeja Kubickiego, wyrobnika, lat 30, obu zamieszkałych w Sójkach, zawarte zostało tego dnia religijne małżeństwo.",
+                      "Pan młody: Jakub Nowalski, kawaler, parobek, syn Jana Nowalskiego, wyrobnika z Sójek, i zmarłej tamże Marianny Szymańskiej, małżonków Nowalskich, urodzony i zamieszkały w Sójkach, lat 20 i 9 miesięcy.",
+                      "Panna młoda: Katarzyna Kowalczyk, włościanka, panna, córka Szczepana i Franciszki z Zarębskich, małżonków Kowalczyków, parobków, urodzona w Sójkach i mieszkająca przy rodzicach, lat 26 i 2 miesiące. Oboje z parafii kutnowskiej.",
+                      "Małżeństwo poprzedziły trzy zapowiedzi w kościele parafialnym w Kutnie: 21 i 28 stycznia oraz 4 lutego 1844 roku. Ustną zgodę wyrazili obecny ojciec pana młodego i rodzice panny młodej. Nikt nie zgłosił przeszkód. Nowożeńcy oświadczyli, że nie zawarli umowy przedślubnej.",
+                      "Akt przeczytano stawającym i świadkom i podpisał go tylko ks. Józef Kulmanowicz, wikariusz kutnowski, ponieważ stawający i świadkowie nie umieją pisać."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "jan-i-marianna",
@@ -4298,11 +4336,12 @@
         "nazwisko": "Nowalski",
         "ur": "",
         "zm": "",
-        "ur_data": "około 1796 do 1798",
-        "ur_miejsce": "Sójki",
+        "ur_data": "1798 (chrzest 21.06.1798)",
+        "ur_miejsce": "Śleszynek, parafia Sołek",
         "ojciec": "Wojciech Nowalski",
         "matka": "Kunegunda",
         "rodzice": "wojciech-i-kunegunda",
+        "uwaga": "Data i miejsce chrztu według uwagi w indeksie Geneteki.",
         "fakty": [
           [
             "Zawód",
@@ -4350,7 +4389,7 @@
         },
         {
           "imie": "Jakub",
-          "opis": "ur. między rokiem 1815 a 1821, Sójki",
+          "opis": "ur. około 1823, Sójki (według wieku w akcie ślubu z 1844 roku)",
           "strona": "jakub-i-katarzyna"
         },
         {
@@ -4409,7 +4448,7 @@
         },
         {
           "imie": "Jan",
-          "opis": "ur. około 1796 do 1798, Sójki",
+          "opis": "chrzest 21 czerwca 1798, Śleszynek, parafia Sołek",
           "strona": "jan-i-marianna"
         },
         {
@@ -5130,7 +5169,7 @@
       "lista_dzieci": [
         {
           "imie": "Katarzyna",
-          "opis": "",
+          "opis": "ur. około 1817, Sójki",
           "strona": "jakub-i-katarzyna"
         }
       ],
