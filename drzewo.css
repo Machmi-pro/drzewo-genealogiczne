@@ -20,8 +20,8 @@
 .thelp{font-family:var(--mono);font-size:.68rem;color:var(--muted);letter-spacing:.04em}
 .thelp summary{cursor:pointer;color:var(--link);text-decoration:underline;text-underline-offset:3px;list-style:none;text-align:center}
 .thelp summary::-webkit-details-marker{display:none}
-.thelp p{font-family:var(--body);font-size:.9rem;font-style:italic;letter-spacing:0;line-height:1.5;margin:.4rem 0 0;max-width:40rem;text-align:center}
-.thelp[open]{flex-basis:100%}
+.thelp p{position:absolute;left:50%;top:calc(100% + .5rem);transform:translateX(-50%);z-index:6;width:min(26rem,calc(100vw - 32px));box-sizing:border-box;margin:0;padding:.8rem 1rem;background:var(--sheet);border:1px solid var(--sepia);box-shadow:0 6px 20px rgb(0 0 0 / .18);font-family:var(--body);font-size:.92rem;font-style:normal;letter-spacing:0;line-height:1.5;color:var(--ink);text-align:left}
+.tinfo{position:relative}
 @media (max-width:640px){
   #tfind{flex:1 1 100%;width:auto}
 }

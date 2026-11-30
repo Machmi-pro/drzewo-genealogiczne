@@ -54,6 +54,11 @@
   layout();if(laid)home();
   if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){if(laid){layout();home();}});
 
+  // „Jak czytać?” jako dymek: zamyka się kliknięciem obok albo Esc
+  var help=document.getElementById('thint');
+  document.addEventListener('click',function(e){if(help.open&&!help.contains(e.target))help.open=false;});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')help.open=false;});
+
   // Dzieci: rozwijanie zmienia wysokość kafli, więc układamy drzewo od nowa
   var relay=null;
   cv.addEventListener('toggle',function(){if(relay)return;relay=requestAnimationFrame(function(){relay=null;layout();});},true);
