@@ -398,7 +398,6 @@ def tree_page():
     n_all = n_pary + n_dz
     body = f'''
 <div class="wrap page treepage">
-  <div class="crumbs"><a href="{home()}">Strona główna</a> › Całe drzewo</div>
   <header class="title">
     <h1>Drzewo rodziny</h1>
     <p class="tsum" title="{n_pary} osób ma swoje strony, {n_dz} to dzieci z list na stronach">{n_all} osób · {len(gens)} pokoleń</p>
