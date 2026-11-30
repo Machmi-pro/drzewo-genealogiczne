@@ -1571,7 +1571,7 @@
           ],
           [
             "Ślub",
-            "1906, Łódź (parafia św. Krzyża, akt 130), z Michałem Leśniakiem"
+            "21 stycznia / 3 lutego 1906, Łódź (parafia św. Krzyża, akt 130), z Michałem Leśniakiem"
           ],
           [
             "Ślub (2)",
@@ -1645,7 +1645,34 @@
               "tytul": "Stanisława i Michał Leśniak",
               "elementy": [
                 {
-                  "akapit": "W 1906 roku w Łodzi, w parafii św. Krzyża (akt 130), Stanisława Nowalska, córka Piotra i Marianny z Pietrasików, wyszła za Michała Leśniaka, syna Józefa i Józefy z Olszowiczów. W 1921 roku Michał był majstrem tkackim. Mieli synów Stefana, Zygmunta i Henryka."
+                  "akapit": "21 stycznia / 3 lutego 1906 roku w Łodzi, w parafii św. Krzyża (akt 130), Stanisława Nowalska, córka Piotra i Marianny z Pietrasików, wyszła za Michała Leśniaka, syna Józefa i Józefy z Olszowiczów. Jednym ze świadków był Wawrzyniec Nowalski. W 1921 roku Michał był majstrem tkackim. Mieli synów Stefana, Zygmunta i Henryka."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/akt-malzenstwa-michal-lesniak-stanislawa-nowalska-130.jpg",
+                    "podpis": "Akt małżeństwa nr 130 (Łódź, parafia św. Krzyża, 1906): Michał Leśniak i Stanisława Nowalska.",
+                    "zrodlo": "Archiwum Państwowe w Łodzi. Dostęp: Polskie Towarzystwo Genealogiczne, skanoteka.genealodzy.pl",
+                    "url": "https://skanoteka.genealodzy.pl",
+                    "szeroko": false
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu (z języka rosyjskiego)",
+                    "linie": [
+                      "Nr 130. Działo się w mieście Łodzi, w parafii Świętego Krzyża, dnia 21 stycznia / 3 lutego 1906 roku, o godzinie szóstej wieczorem.",
+                      "Oznajmiamy, że w obecności świadków Józefa Pająka i Wawrzyńca Nowalskiego, pełnoletnich robotników z Łodzi, zawarto dziś religijny związek małżeński między Michałem Leśniakiem, kawalerem, robotnikiem, lat 22, zamieszkałym w Łodzi, urodzonym w powiecie piotrkowskim, synem Józefa i żony jego Józefy z Olszowiczów, a Stanisławą Nowalską, panną, robotnicą, lat 19, zamieszkałą w Łodzi, urodzoną w powiecie kutnowskim, córką Piotra i żony jego Marianny z Pietrasików.",
+                      "Małżeństwo poprzedziły trzy zapowiedzi, ogłoszone w tutejszym kościele parafialnym 1/14 stycznia bieżącego roku i w dwie następne niedziele. Umowy przedślubnej nie zawarto. Pozwolenie na zawarcie małżeństwa ojciec panny młodej wyraził ustnie.",
+                      "Religijny obrzęd ślubu odprawił miejscowy wikariusz, ksiądz Józef. Akt ten nowożeńcom i świadkom przeczytano i przez Nas podpisano."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "Archiwum Państwowe w Łodzi, akta parafii św. Krzyża w Łodzi, akt małżeństwa nr 130/1906. Dostęp: skanoteka.genealodzy.pl",
+                    "url": "https://skanoteka.genealodzy.pl"
+                  }
                 }
               ]
             },
