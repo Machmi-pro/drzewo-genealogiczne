@@ -1613,6 +1613,7 @@
         "nazwisko": "Nowalski",
         "ur": "1884",
         "ur_data": "31.12.1884",
+        "ur_miejsce": "Witaszewice (powiat łęczycki)",
         "ojciec": "Piotr Nowalski",
         "matka": "Marianna z d. Pietrasik",
         "rodzice": "piotr-i-marianna",
@@ -1629,8 +1630,7 @@
             "Zamieszkanie",
             "Łódź, ul. Radwańska (1913, 1920)"
           ]
-        ],
-        "uwaga": "Na liście dzieci Piotra i Marianny jako miejsce urodzenia podano Kutno. W akcie ślubu z 1906 roku wpisano wieś Witaszewice w powiecie łęczyckim."
+        ]
       },
       "dzieci": [],
       "tresc": [
@@ -2722,7 +2722,7 @@
         },
         {
           "imie": "Andrzej",
-          "opis": "ur. 31 grudnia 1884 w Kutnie; ślub 1906 w Łodzi (parafia św. Krzyża, akt 242) z Bronisławą Jędrzejczak (ur. 1889, Kębliny); dzieci: Apolonia Sabina (1913 – 2010, Belleville, Francja) i Czesław Roman (ur. 1920)",
+          "opis": "ur. 31 grudnia 1884 w Witaszewicach (powiat łęczycki); ślub 1906 w Łodzi (parafia św. Krzyża, akt 242) z Bronisławą Jędrzejczak (ur. 1889, Kębliny); dzieci: Apolonia Sabina (1913 – 2010, Belleville, Francja) i Czesław Roman (ur. 1920)",
           "strona": "andrzej-i-bronislawa"
         },
         {
