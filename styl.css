@@ -172,3 +172,11 @@ footer{border-top:1px solid var(--rule);padding-top:1.25rem;display:flex;flex-wr
 
 /* strona bez portretu: sam podpis osoby, bez ramki na zdjęcie */
 .person figure.noportrait figcaption{margin-top:0}
+
+/* Desktop: tekst w blokach wyjustowany, grafiki wycentrowane (telefon bez zmian) */
+@media (min-width:641px){
+  .story p,.kidlist .kidmore p{max-width:none;text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+  .story>.inline,.story>.inline.right{align-self:center}
+  .story>.inline figcaption.cap,.gallery figcaption.cap{text-align:center}
+  .gallery{grid-template-columns:repeat(auto-fit,minmax(10.5rem,15rem));justify-content:center}
+}
