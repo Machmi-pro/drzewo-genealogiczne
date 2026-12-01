@@ -108,6 +108,8 @@ const ORIENTACJA = [
 ];
 const DO_ZLOKALIZOWANIA = [
 ];
+// Sekcja "Poza mapą" jest ukryta (decyzja Magdaleny); dane zostają, żeby ją łatwo włączyć: POKAZ_POZA_MAPA = true
+const POKAZ_POZA_MAPA = false;
 const POZA_MAPA = [
  ["Irati, Paraná (Brazylia)","emigracja Michała Bonisławskiego z rodziną, 1929","michal-i-paracewa","his","r"]
 ];
@@ -266,12 +268,13 @@ function renderPanel(){
 function renderLists(){
   const row=r=>`<li><span class="pl"><span class="dot d-${r[3]}"></span>${esc(r[0])}</span><span class="tx">${esc(r[1])} · <a href="${href(r[2])}">strona</a></span>${r[5]?`<span class="why">${esc(r[5])}</span>`:""}</li>`;
   const f=r=>(linia==="all"||r[3]===linia)&&(gen==="all"||r[4]===gen);
-  const a=DO_ZLOKALIZOWANIA.filter(f),b=POZA_MAPA.filter(f);
+  const PM=POKAZ_POZA_MAPA?POZA_MAPA:[];
+  const a=DO_ZLOKALIZOWANIA.filter(f),b=PM.filter(f);
   document.getElementById("todo").innerHTML=a.length?a.map(row).join(""):'<li><span class="tx">Brak przy wybranych filtrach.</span></li>';
   const hide=(id,all)=>{const sec=document.getElementById(id).closest("section");sec.style.display=all.length?"":"none"};
-  hide("todo",DO_ZLOKALIZOWANIA);hide("poza",POZA_MAPA);
-  const lists=document.querySelector(".lists");lists.style.display=(DO_ZLOKALIZOWANIA.length||POZA_MAPA.length)?"":"none";
-  lists.style.gridTemplateColumns=(DO_ZLOKALIZOWANIA.length&&POZA_MAPA.length)?"":"minmax(0,1fr)";
+  hide("todo",DO_ZLOKALIZOWANIA);hide("poza",PM);
+  const lists=document.querySelector(".lists");lists.style.display=(DO_ZLOKALIZOWANIA.length||PM.length)?"":"none";
+  lists.style.gridTemplateColumns=(DO_ZLOKALIZOWANIA.length&&PM.length)?"":"minmax(0,1fr)";
   document.getElementById("poza").innerHTML=b.length?b.map(row).join(""):'<li><span class="tx">Brak przy wybranych filtrach.</span></li>';
 }
 function bindFilter(id,set){for(const b of document.querySelectorAll(`#${id} .chip`)) b.addEventListener("click",()=>{
