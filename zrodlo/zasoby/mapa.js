@@ -260,7 +260,6 @@ function renderPanel(){
   es.sort((a,b)=>GORD.indexOf(a[3])-GORD.indexOf(b[3]));
   p.innerHTML=`<span class="label">Miejsce</span><h2>${esc(m.n)}</h2>`+
    (m.s?`<p class="where">${esc(m.s)}</p>`:"")+
-   `<span class="badge ${m.dok?"ok":"apx"}">${m.dok?"położenie pewne":"położenie przybliżone"}</span>`+
    (es.length?`<ul class="people">${es.map(e=>`<li><span class="dot d-${e[2]}"></span><div><span class="pg">${GEN[e[3]]} · ${e[2]==="her"?"linia Zofii":"linia Bronisława"}</span><a class="nm" href="${href(e[1])}">${esc(e[0])}</a></div><span class="tx">${esc(e[4])}</span></li>`).join("")}</ul>`
      :`<p class="empty">Przy wybranych filtrach nikt z tego miejsca.</p>`);
 }
@@ -282,7 +281,6 @@ bindFilter("f-linia",v=>linia=v);bindFilter("f-gen",v=>gen=v);
 for(const id of ["f-linia","f-gen"]) for(const o of document.querySelectorAll(`#${id} .chip`)) o.setAttribute("aria-pressed",o.dataset.v===(id==="f-linia"?linia:gen));
 for(const b of document.querySelectorAll("#zooms .chip")) b.addEventListener("click",()=>animateTo(b.dataset.z==="all"?FULL:regionBox(b.dataset.z),b.dataset.z));
 addEventListener("resize",draw);
-if(!MIEJSCA.some(m=>!m.dok)){const d=document.querySelector(".mlegend .lg-c.dash");if(d)d.parentNode.style.display="none";const n=document.getElementById("apx-note");if(n)n.style.display="none"}
 renderPanel();renderLists();draw();
 
 })();
