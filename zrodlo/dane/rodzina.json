@@ -2605,12 +2605,12 @@
       "on": {
         "imie": "Stanisław Józef",
         "nazwisko": "Adamczyk",
-        "ur": "1853",
+        "ur": "1851",
         "zm": "1919",
         "ojciec": "Andrzej Adamczyk",
         "matka": "Wiktoria z d. Kołodziejczyk",
         "rodzice": "andrzej-adamczyk-i-wiktoria",
-        "ur_data": "30.03.1853",
+        "ur_data": "5.03.1851",
         "ur_miejsce": "Władysławów (parafia Mszczonów)",
         "zm_data": "23.01.1919",
         "zm_miejsce": "Marianka (parafia Lutkówka), jako wdowiec",
@@ -2621,7 +2621,7 @@
           ],
           [
             "Ślub II",
-            "Florentyna Stefankiewicz, 1.01.1895, Mszczonów. Florentyna miała wówczas 21 lat, urodzona w Rudzie, zamieszkała w Grudzinach, córka zmarłego Grzegorza Stefankiewicza i żyjącej Teodozji z domu Nowak"
+            "Florentyna Stefankowicz, 21.01.1895, Mszczonów. Florentyna miała wówczas 21 lat, urodzona w Rudzie, córka zmarłego Grzegorza i żyjącej Balbiny z Nowaków, małżonków Stefankowiczów"
           ],
           [
             "Wiek",
@@ -2690,6 +2690,37 @@
               "elementy": [
                 {
                   "akapit": "Stanisław Józef mieszkał w Lutkówce i Mariance w powiecie błońskim."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Akty",
+          "historie": [
+            {
+              "tytul": "Drugi ślub Stanisława, 1895",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/mszczonow-malzenstwa-1895-stanislaw-adamczyk-florentyna-stefankowicz-4.jpg",
+                    "podpis": "Akt małżeństwa nr 4/1895 (parafia Mszczonów): Stanisław Adamczyk, wdowiec, i Florentyna Stefankowicz.",
+                    "zrodlo": "Archiwum Państwowe w Warszawie Oddział w Grodzisku Mazowieckim. Dostęp: Polskie Towarzystwo Genealogiczne, skanoteka.genealodzy.pl",
+                    "url": "https://skanoteka.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu (z języka rosyjskiego)",
+                    "linie": [
+                      "Nr 4. Działo się w mieście Mszczonowie 9 (21) stycznia 1895 roku o godzinie dziesiątej rano.",
+                      "W obecności świadków Wawrzyńca Nantasza, robotnika z Warszawy, i Marcina Borowskiego, lat 30, kamieniarza z Żyrardowa, zawarto religijny związek małżeński między Stanisławem Adamczykiem (w akcie także po polsku: Stanisław Adamczyk), rolnikiem, wdowcem po zmarłej w Mariance 3 (15) stycznia ubiegłego roku Mariannie z Żukowskich, urodzonym we Władysławowie, zamieszkałym w Mariance, synem zmarłych Andrzeja i Wiktorii z Kołodziejczyków, małżonków Adamczyków, lat 44,",
+                      "a Florentyną Stefankowicz (w akcie także po polsku: Florentyna Stefankowicz), panną przy matce, urodzoną w Rudzie, córką zmarłego Grzegorza i żyjącej Balbiny z Nowaków, małżonków Stefankowiczów, lat 21.",
+                      "Małżeństwo poprzedziły trzy zapowiedzi ogłoszone w kościołach parafialnych mszczonowskim i lutkowskim: 25 grudnia ubiegłego roku (6 stycznia) oraz 1 (13) i 8 (20) stycznia bieżącego roku. Nowożeńcy oświadczyli, że nie zawarli umowy przedślubnej. Ślubu udzielił ksiądz Józef, wikariusz.",
+                      "Akt przeczytano i podpisał go ksiądz oraz świadkowie. Nowożeńcy nie umieją pisać."
+                    ]
+                  }
                 }
               ]
             }
@@ -4533,7 +4564,7 @@
         "fakty": [
           [
             "Ślub",
-            "Andrzej Adamczyk"
+            "Andrzej (Jędrzej) Adamczyk, 1839, Osuchów"
           ],
           [
             "Rodzice",
@@ -4555,7 +4586,7 @@
         "fakty": [
           [
             "Ślub",
-            "Wiktoria Kołodziejczyk"
+            "Wiktoria Kołodziejczyk, 1839, Osuchów"
           ],
           [
             "Zawód",
@@ -4566,7 +4597,8 @@
             "75 lat (według aktu zgonu)"
           ]
         ],
-        "zm_data": "18.06.1887"
+        "zm_data": "18.06.1887",
+        "uwaga": "W akcie ślubu i w aktach urodzenia części dzieci zapisany jako Jędrzej."
       },
       "dzieci": [
         {
@@ -4576,12 +4608,65 @@
       ],
       "lista_dzieci": [
         {
+          "imie": "Katarzyna",
+          "opis": "ur. 1841, Budy Zasłona (parafia Osuchów)"
+        },
+        {
+          "imie": "Tomasz",
+          "opis": "ur. 1842, Budy Zasłona (parafia Osuchów)"
+        },
+        {
+          "imie": "Antonina",
+          "opis": "ur. 1844, Budy Zasłona (parafia Osuchów)"
+        },
+        {
+          "imie": "Jan",
+          "opis": "ur. 1845, Budy Zasłona (parafia Osuchów). Zm. 1857, parafia Mszczonów"
+        },
+        {
+          "imie": "Wojciech",
+          "opis": "ur. 1849, Władysławów (parafia Mszczonów). Ślub w 1871 roku w Mszczonowie z Antoniną Lipiec. Ślub w 1896 roku w Żyrardowie z Anną Pauliną Schmitke"
+        },
+        {
           "imie": "Stanisław Józef",
-          "opis": "ur. 1853",
+          "opis": "ur. 5 marca 1851, Władysławów (parafia Mszczonów). Ślub w 1875 roku z Marianną Żukowską, w 1895 roku z Florentyną Stefankowicz. Zm. 1919, Marianka",
           "strona": "stanislaw-i-marianna"
+        },
+        {
+          "imie": "Stanisław",
+          "opis": "ur. 30 marca 1853, Władysławów (parafia Mszczonów). Ślub w 1876 roku w Mszczonowie z Julią Sikorską. Zm. 11 stycznia 1896, parafia Mszczonów, w wieku 43 lat"
+        },
+        {
+          "imie": "Józefa",
+          "opis": "ur. 1857, parafia Mszczonów"
+        },
+        {
+          "imie": "Emilia",
+          "opis": "ur. 1859, parafia Mszczonów"
+        },
+        {
+          "imie": "Antoni",
+          "opis": "ur. 1862, parafia Mszczonów. Ślub w 1882 roku w Lutkówce z Antoniną Steczkowską"
         }
       ],
       "tresc": [
+        {
+          "tytul": "Dwaj synowie o imieniu Stanisław",
+          "po_dzieciach": true,
+          "historie": [
+            {
+              "tytul": "Dwaj synowie o imieniu Stanisław",
+              "elementy": [
+                {
+                  "akapit": "Andrzej i Wiktoria ochrzcili dwóch synów o imieniu Stanisław: pierwszego 5 marca 1851 roku, drugiego 30 marca 1853 roku. Obaj dożyli dorosłości. Starszy, Stanisław Józef, w 1875 roku ożenił się z Marianną Żukowską, a w styczniu 1895 roku jako wdowiec z Florentyną Stefankowicz. Zmarł w 1919 roku. Młodszy w listopadzie 1876 roku ożenił się w Mszczonowie z Julią Sikorską i zmarł 11 stycznia 1896 roku w parafii Mszczonów."
+                },
+                {
+                  "akapit": "Daty urodzenia przypisano według wieku podanego w aktach: mąż Julii miał 23 lata przy ślubie w 1876 roku i 43 lata przy zgonie w 1896 roku, a Stanisław Józef 44 lata przy ślubie w 1895 roku. Tylko akt zgonu Stanisława Józefa z 1919 roku podaje 65 lat, co pasowałoby do 1853 roku."
+                }
+              ]
+            }
+          ]
+        },
         {
           "tytul": "Miejsce zamieszkania",
           "historie": [
@@ -4642,6 +4727,82 @@
                       "Nr 115, Bronisławów. Działo się w mieście Mszczonowie 20 czerwca (2 lipca) 1887 roku o godzinie pierwszej po południu.",
                       "Stawili się Wojciech Adamczyk, lat 40, i drugi świadek, lat 57, rolnicy zamieszkali we wsi Bronisławów, i oświadczyli, że we wsi Bronisławów 18 (30) czerwca bieżącego roku o godzinie drugiej rano zmarł Andrzej Adamczyk (w akcie także po polsku: Andrzej Adamczyk), rolnik, lat 75, syn Franciszka i Ewy z Badełków, małżonków Adamczyków. Pozostawił owdowiałą żonę Wiktorię z Kołodziejczyków.",
                       "Akt przeczytano obecnym, którzy nie umieją pisać, i podpisał go tylko ksiądz, administrator parafii Mszczonów."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Akt urodzenia Stanisława, 1851",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/mszczonow-urodzenia-1851-stanislaw-adamczyk-68.jpg",
+                    "podpis": "Akt urodzenia nr 68/1851 (Władysławów, parafia Mszczonów): Stanisław, syn Andrzeja Adamczyka i Wiktorii z Kołodziejczyków.",
+                    "zrodlo": "Archiwum Państwowe w Warszawie Oddział w Grodzisku Mazowieckim. Dostęp: Polskie Towarzystwo Genealogiczne, skanoteka.genealodzy.pl",
+                    "url": "https://skanoteka.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu",
+                    "linie": [
+                      "Nr 68, Władysławów. Działo się w mieście Mszczonowie 10 marca 1851 roku o godzinie siódmej wieczorem.",
+                      "Stawił się Andrzej Adamczyk, gospodarz z Władysławowa, lat 31, w obecności Andrzeja Kołodziejczyka, parobka z Piekar, lat 25, i drugiego świadka, gospodarza, i okazał dziecię płci męskiej, urodzone we wsi Władysławów 5 bieżącego miesiąca o godzinie jedenastej przed południem z jego małżonki Wiktorii z Kołodziejczyków, lat 32. Dziecku na chrzcie świętym nadano imię Stanisław.",
+                      "Rodzicami chrzestnymi byli wspomniany Andrzej Kołodziejczyk i Katarzyna Steczkowska.",
+                      "Akt podpisał ksiądz, proboszcz mszczonowski, ponieważ stawający i świadkowie nie umieją pisać."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Akt urodzenia Stanisława, 1853",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/mszczonow-urodzenia-1853-stanislaw-adamczyk-81.jpg",
+                    "podpis": "Akt urodzenia nr 81/1853 (Władysławów, parafia Mszczonów): Stanisław, syn Andrzeja Adamczyka i Wiktorii z Kołodziejczyków (prawa strona, dolny wpis).",
+                    "zrodlo": "Archiwum Państwowe w Warszawie Oddział w Grodzisku Mazowieckim. Dostęp: Polskie Towarzystwo Genealogiczne, skanoteka.genealodzy.pl",
+                    "url": "https://skanoteka.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu",
+                    "linie": [
+                      "Nr 81, Władysławów. Działo się w mieście Mszczonowie 31 marca 1853 roku.",
+                      "Stawił się Andrzej Adamczyk, gospodarz z Władysławowa, lat 33, w obecności dwóch świadków, gospodarzy z Władysławowa, i okazał dziecię płci męskiej, urodzone we Władysławowie 30 bieżącego miesiąca i roku z jego małżonki Wiktorii z Kołodziejczyków, lat 34. Dziecku na chrzcie świętym nadano imię Stanisław.",
+                      "Rodzicami chrzestnymi byli Wincenty Malinowski i Józefa Linartówna.",
+                      "Akt podpisał ksiądz Antoni, wikariusz mszczonowski, ponieważ stawający i świadkowie nie umieją pisać."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Ślub Stanisława z Julią Sikorską, 1876",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/mszczonow-malzenstwa-1876-stanislaw-adamczyk-julia-sikorska-59.jpg",
+                    "podpis": "Akt małżeństwa nr 59/1876 (Mszczonów): Stanisław Adamczyk i Julia Sikorska.",
+                    "zrodlo": "Archiwum Państwowe w Warszawie Oddział w Grodzisku Mazowieckim. Dostęp: Polskie Towarzystwo Genealogiczne, skanoteka.genealodzy.pl",
+                    "url": "https://skanoteka.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu (z języka rosyjskiego)",
+                    "linie": [
+                      "Nr 59, Mszczonów. Działo się w mieście Mszczonowie 8 (20) listopada 1876 roku o godzinie siódmej wieczorem.",
+                      "W obecności świadków Jana Sikorskiego z miasta Mszczonowa, lat 36, i Pawła Maciejewskiego, lat 44, ze wsi Piekary, rolników, zawarto religijny związek małżeński między Stanisławem Adamczykiem (w akcie także po polsku: Stanisław Adamczyk), kawalerem, lat 23, synem Andrzeja i Wiktorii, urodzonym we wsi Bronisławów i tamże przy rodzicach na gospodarstwie pozostającym,",
+                      "a Julią Sikorską (w akcie także po polsku: Julia Sikorska), panną, lat 23, córką zmarłych Wojciecha i Marcjanny, urodzoną w mieście Mszczonowie i tamże w służbie pozostającą.",
+                      "Małżeństwo poprzedziły trzy zapowiedzi ogłoszone w tutejszym kościele parafialnym: 17 (29) i 24 października (5 listopada) oraz 31 października (12 listopada) bieżącego roku. Rodzice pana młodego, obecni przy akcie, wyrazili zgodę ustnie. Nowożeńcy oświadczyli, że nie zawarli umowy przedślubnej. Ślubu udzielił ksiądz, wikariusz.",
+                      "Akt przeczytano nowożeńcom i świadkom, którzy nie umieją pisać, i podpisał go tylko ksiądz, proboszcz parafii Mszczonów."
                     ]
                   }
                 }
