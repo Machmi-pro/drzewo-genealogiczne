@@ -38,10 +38,17 @@ const MIEJSCA = [
   ["Wojciech Starecki","feliksa-i-wojciech","her","r","urodzony około 1869"]]},
  {id:"wymyslow", n:"Wymysłów", s:"parafia Chojnata", lat:51.8855375, lon:20.4221406, dok:true, reg:"maz", e:[
   ["Marianna Żukowska","stanislaw-i-marianna","her","3","urodzona 1847"]]},
+ {id:"drwalew", ls:"l", n:"Drwalew", s:"", lat:51.9649375, lon:19.0708125, dok:true, reg:"lecz", e:[
+  ["Mikołaj Pietrasik","mikolaj-pietrasik-i-agnieszka","her","4","urodzony tu; ślub w Leźnicy Małej, 1838"]]},
+ {id:"borow", n:"Borów", s:"", lat:52.1004375, lon:19.5711875, dok:true, reg:"lecz", e:[
+  ["Agnieszka Antosiak","mikolaj-pietrasik-i-agnieszka","her","4","urodzona tu; ślub w Leźnicy Małej, 1838"]]},
+ {id:"troscianiec", n:"Trościaniec Wielki", s:"obwód tarnopolski, Ukraina", lat:49.7858767, lon:25.2849191, dok:true, reg:"kresy", e:[
+  ["Anna Bonisławska","anna-i-ludwik","his","r","od końca września 1939 roku pracowała w tamtejszej szkole (wg wspomnień Ludwika Pichura)"],
+  ["Agnieszka Bonisławska","agnieszka-i-michal","his","r","uczennica szkoły w Trościańcu Wielkim, rok urodzenia 1923"]]},
  {id:"gora", n:"Góra Świętej Małgorzaty", s:"parafia; tu także Czerników", lat:52.034, lon:19.287, dok:false, reg:"lecz", e:[
   ["Wawrzyniec Nowalski","wawrzyniec-i-stanislawa","her","2","urodzony 1880"],
   ["Piotr Nowalski i Marianna Pietrasik","piotr-i-marianna","her","3","ślub w Czernikowie, 1881; rodzina w parafii do 1881 roku"]]},
- {id:"topola", n:"Topola Królewska", s:"parafia; wieś Kozuby Średnie", lat:52.118, lon:19.198, dok:false, reg:"lecz", e:[
+ {id:"topola", ls:"l", n:"Topola Królewska", s:"parafia; wieś Kozuby Średnie", lat:52.118, lon:19.198, dok:false, reg:"lecz", e:[
   ["Marianna Pietrasik","piotr-i-marianna","her","3","urodzona w Kozubach Średnich"]]},
  {id:"leznica", ls:"l", n:"Leźnica Mała", s:"parafia; wsie Mniszki, Prusinowice", lat:52.075, lon:19.085, dok:false, reg:"lecz", e:[
   ["Mikołaj Pietrasik i Agnieszka Antosiak","mikolaj-pietrasik-i-agnieszka","her","4","ślub 1838; mieszkali w Mniszkach"],
@@ -96,10 +103,7 @@ const ORIENTACJA = [
  ["Tarnopol",49.553,25.594],["Łęczyca",52.059,19.200,"lecz"],["Zborów",49.662,25.142,"kresy"],["Brzeżany",49.451,24.936,"kresy"]
 ];
 const DO_ZLOKALIZOWANIA = [
- ["Borów","urodzenie Agnieszki Antosiak","mikolaj-pietrasik-i-agnieszka","her","4","Bardzo częsta nazwa; w akcie brak parafii."],
- ["Drwalew","urodzenie Mikołaja Pietrasika","mikolaj-pietrasik-i-agnieszka","her","4","Kilka miejscowości o tej nazwie; w akcie brak parafii."],
  ["Śleszynek (parafia Sołek)","urodzenie Jana Nowalskiego","jan-i-marianna","her","5","Trzeba ustalić, o którą parafię chodzi."],
- ["Trościaniec Wielki","Anna Bonisławska: praca w szkole od 1939 (wg wspomnień Ludwika Pichura); Agnieszka: uczennica tamtejszej szkoły","anna-i-ludwik","his","r","Dzisiejsza Ukraina; potrzebna dzisiejsza nazwa i położenie."]
 ];
 const POZA_MAPA = [
  ["Irati, Paraná (Brazylia)","emigracja Michała Bonisławskiego z rodziną, 1929","michal-i-paracewa","his","r"]
