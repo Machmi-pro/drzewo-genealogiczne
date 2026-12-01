@@ -1581,6 +1581,166 @@
       "linia": "his"
     },
     {
+      "id": "andrzej-i-bronislawa",
+      "pokolenie": 2.5,
+      "linia": "her",
+      "ona": {
+        "imie": "Bronisława",
+        "nazwisko": "Jędrzejczak",
+        "ur": "ok. 1889",
+        "ur_data": "około 1889",
+        "ur_miejsce": "Kębliny (powiat brzeziński)",
+        "ojciec": "Karol Jędrzejczak",
+        "matka": "Jadwiga z d. Walczak",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Nowalska"
+          ],
+          [
+            "Zawód",
+            "robotnica (1906)"
+          ],
+          [
+            "Ślub",
+            "29 stycznia / 11 lutego 1906, Łódź (parafia św. Krzyża, akt 242), z Andrzejem Nowalskim"
+          ]
+        ],
+        "uwaga": "W akcie urodzenia córki z 1913 roku nazwisko zapisano jako Jędrzejczyk."
+      },
+      "on": {
+        "imie": "Andrzej",
+        "nazwisko": "Nowalski",
+        "ur": "1884",
+        "ur_data": "31.12.1884",
+        "ojciec": "Piotr Nowalski",
+        "matka": "Marianna z d. Pietrasik",
+        "rodzice": "piotr-i-marianna",
+        "fakty": [
+          [
+            "Zawód",
+            "robotnik (1906), pisarz (1913), tkacz (1920)"
+          ],
+          [
+            "Ślub",
+            "29 stycznia / 11 lutego 1906, Łódź (parafia św. Krzyża, akt 242), z Bronisławą Jędrzejczak"
+          ],
+          [
+            "Zamieszkanie",
+            "Łódź, ul. Radwańska (1913, 1920)"
+          ]
+        ],
+        "uwaga": "Na liście dzieci Piotra i Marianny jako miejsce urodzenia podano Kutno. W akcie ślubu z 1906 roku wpisano wieś Witaszewice w powiecie łęczyckim."
+      },
+      "dzieci": [],
+      "tresc": [
+        {
+          "tytul": "Przed I wojną światową",
+          "historie": [
+            {
+              "tytul": "Ślub w parafii św. Krzyża",
+              "elementy": [
+                {
+                  "akapit": "29 stycznia / 11 lutego 1906 roku w Łodzi, w parafii św. Krzyża (akt 242), Andrzej Nowalski, syn Piotra i Marianny z Pietrasików, poślubił Bronisławę Jędrzejczak, córkę zmarłego Karola i Jadwigi z Walczaków. Andrzej miał 21 lat, Bronisława 17. Oboje byli robotnikami i mieszkali w Łodzi. Świadkami byli Wawrzyniec Nowalski i Antoni Jędrzejczak."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/lodz-sw-krzyza-slub-1906-andrzej-nowalski-bronislawa-jedrzejczak-242.jpg",
+                    "podpis": "Akt małżeństwa nr 242 (Łódź, parafia św. Krzyża, 1906): Andrzej Nowalski i Bronisława Jędrzejczak (lewa strona).",
+                    "zrodlo": "Archiwum Państwowe w Łodzi. Dostęp: Polskie Towarzystwo Genealogiczne, skanoteka.genealodzy.pl",
+                    "url": "https://skanoteka.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu (z języka rosyjskiego)",
+                    "linie": [
+                      "Nr 242. Działo się w mieście Łodzi, w parafii Świętego Krzyża, dnia 29 stycznia / 11 lutego 1906 roku, o godzinie siódmej wieczorem.",
+                      "Oznajmiamy, że w obecności świadków Wawrzyńca Nowalskiego i Antoniego Jędrzejczaka, pełnoletnich robotników z Łodzi, zawarto dziś religijny związek małżeński między Andrzejem Nowalskim (w akcie także po polsku: Andrzejem Nowalskim), kawalerem, robotnikiem, lat 21, zamieszkałym w Łodzi, urodzonym we wsi Witaszewice w powiecie łęczyckim, synem Piotra i żony jego Marianny z domu Pietrasik, a Bronisławą Jędrzejczak (w akcie także po polsku: Bronisławą Jędrzejczak), panną, robotnicą, lat 17, zamieszkałą w Łodzi, urodzoną we wsi Kębliny w powiecie brzezińskim, córką zmarłego Karola i żony jego Jadwigi z domu Walczak.",
+                      "Małżeństwo poprzedziły trzy zapowiedzi, ogłoszone w tutejszym kościele parafialnym 8/21 stycznia bieżącego roku i w dwie następne niedziele. Umowy przedślubnej nie zawarto. Pozwolenie na zawarcie małżeństwa przez pannę młodą wyraził ustnie jej starszy brat.",
+                      "Religijny obrzęd ślubu odprawił miejscowy wikariusz, ksiądz Andrzej Rogoziński. Akt ten nowożeńcom i świadkom przeczytano i przez Nas podpisano."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Narodziny Apolonii Sabiny",
+              "elementy": [
+                {
+                  "akapit": "Córka Apolonia Sabina urodziła się 23 stycznia / 5 lutego 1913 roku w Łodzi, przy ulicy Radwańskiej 47. Andrzej, wtedy pisarz, zgłosił jej narodziny w parafii św. Stanisława Kostki (akt 180). Rodzicami chrzestnymi byli Wawrzyniec Nowalski i Stanisława Jędrzejczyk. Na marginesie aktu dopisano później, że Apolonia Sabina zmarła 1 lipca 2010 roku w Belleville we Francji."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/lodz-sw-stanislawa-kostki-urodzenia-1913-apolonia-sabina-nowalska-180.jpg",
+                    "podpis": "Akt urodzenia nr 180 (Łódź, parafia św. Stanisława Kostki, 1913): Apolonia Sabina, córka Andrzeja Nowalskiego i Bronisławy z Jędrzejczyków (lewa strona, dolny wpis).",
+                    "zrodlo": "Archiwum Państwowe w Łodzi. Dostęp: Polskie Towarzystwo Genealogiczne, skanoteka.genealodzy.pl",
+                    "url": "https://skanoteka.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu (z języka rosyjskiego)",
+                    "linie": [
+                      "Nr 180. Działo się w mieście Łodzi, w parafii św. Stanisława Kostki, dnia 26 stycznia / 8 lutego 1913 roku, o godzinie siódmej wieczorem.",
+                      "Stawił się Andrzej Nowalski (w akcie także po polsku: Andrzej Nowalski), lat 28, pisarz, zamieszkały w Łodzi, w obecności Wawrzyńca Nowalskiego i Franciszka Zdzenickiego, obu pełnoletnich robotników, zamieszkałych tamże, i okazał Nam dziecię płci żeńskiej, oświadczając, że urodziło się ono przy ulicy Radwańskiej pod numerem 47, dnia 23 stycznia / 5 lutego bieżącego roku, o godzinie pierwszej w nocy, z jego prawowitej małżonki Bronisławy z domu Jędrzejczyk (w akcie także po polsku: Bronisławy z Jędrzejczyków), lat 24.",
+                      "Na chrzcie świętym, odbytym dziś, dziecku nadano imiona Apolonia Sabina, a rodzicami chrzestnymi byli Wawrzyniec Nowalski i Stanisława Jędrzejczyk. Akt ten stawającemu i świadkom przeczytano i przez Nas podpisano.",
+                      "Pieczątka na marginesie: Osoba, której akt dotyczy, zmarła w Belleville (Francja) dnia 1 lipca 2010 r. Akt zgonu sporządzono w USC Belleville."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Dwudziestolecie międzywojenne",
+          "historie": [
+            {
+              "tytul": "Narodziny Czesława Romana",
+              "elementy": [
+                {
+                  "akapit": "Syn Czesław Roman urodził się 31 stycznia 1920 roku w Łodzi, przy ulicy Radwańskiej 48. Andrzej, wtedy tkacz, zgłosił jego narodziny 5 kwietnia 1920 roku w parafii św. Stanisława Kostki (akt 278). Świadkami byli Stanisław Nowalski i Michał Leśniak, a rodzicami chrzestnymi Stanisław Nowalski i Stanisława Nawecka. W następnym roku Andrzej Nowalski był ojcem chrzestnym Henryka, syna Michała Leśniaka i Stanisławy z Nowalskich."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/lodz-sw-stanislawa-kostki-urodzenia-1920-czeslaw-roman-nowalski-278.jpg",
+                    "podpis": "Akt urodzenia nr 278 (Łódź, parafia św. Stanisława Kostki, 1920): Czesław Roman, syn Andrzeja Nowalskiego i Bronisławy z Jędrzejczaków (prawa strona, dolny wpis).",
+                    "zrodlo": "Archiwum Państwowe w Łodzi, skan: Hanna Ostoja. Dostęp: Polskie Towarzystwo Genealogiczne, skanoteka.genealodzy.pl",
+                    "url": "https://skanoteka.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu",
+                    "linie": [
+                      "Nr 278. Działo się w mieście Łodzi, w parafii świętego Stanisława Kostki, dnia piątego kwietnia tysiąc dziewięćset dwudziestego roku, o godzinie czwartej po południu.",
+                      "Stawił się Andrzej Nowalski, tkacz, zamieszkały w Łodzi, lat trzydzieści pięć mający, w obecności świadków Stanisława Nowalskiego i Michała Leśniaka, obydwóch pełnoletnich robotników zamieszkałych w Łodzi, i okazał nam dziecię płci męskiej, oświadczając, iż ono urodzone w Łodzi przy ulicy Radwańskiej pod numerem czterdziestym ósmym, dnia trzydziestego pierwszego stycznia bieżącego roku, o godzinie dziesiątej w nocy, z jego małżonki Bronisławy z Jędrzejczaków, lat trzydzieści jeden mającej.",
+                      "Dziecięciu temu na chrzcie św. dziś odbytym nadane zostały imiona Czesław Roman, a rodzicami chrzestnymi jego byli: Stanisław Nowalski i Stanisława Nawecka.",
+                      "Akt ten stawającemu i świadkom przeczytany, przez nas podpisany został."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lista_dzieci": [
+        {
+          "imie": "Apolonia Sabina",
+          "opis": "ur. 23 stycznia / 5 lutego 1913 w Łodzi, ul. Radwańska 47 (parafia św. Stanisława Kostki, akt 180); zm. 1 lipca 2010 w Belleville we Francji"
+        },
+        {
+          "imie": "Czesław Roman",
+          "opis": "ur. 31 stycznia 1920 w Łodzi, ul. Radwańska 48 (parafia św. Stanisława Kostki, akt 278)"
+        }
+      ]
+    },
+    {
       "id": "stanislawa-i-waclaw",
       "pokolenie": 2.5,
       "linia": "her",
@@ -2562,7 +2722,8 @@
         },
         {
           "imie": "Andrzej",
-          "opis": "ur. 31 grudnia 1884 w Kutnie; ślub 1906 w Łodzi (parafia św. Krzyża, akt 242) z Bronisławą Jędrzejczak (ur. 1889, Kębliny); dzieci: Apolonia Sabina (1913 – 2010, Belleville, Francja) i Czesław Roman (ur. 1920)"
+          "opis": "ur. 31 grudnia 1884 w Kutnie; ślub 1906 w Łodzi (parafia św. Krzyża, akt 242) z Bronisławą Jędrzejczak (ur. 1889, Kębliny); dzieci: Apolonia Sabina (1913 – 2010, Belleville, Francja) i Czesław Roman (ur. 1920)",
+          "strona": "andrzej-i-bronislawa"
         },
         {
           "imie": "Stanisława",

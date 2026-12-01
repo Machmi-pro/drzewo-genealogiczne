@@ -9,7 +9,9 @@ const MIEJSCA = [
   ["Piotr Nowalski","piotr-i-marianna","her","3","od około 1889 roku na Żubardziu; pochowany na cmentarzu św. Anny"],
   ["Władysław Nowalski","jozefa-i-wladyslaw","her","r","urodzony około 1900 (parafia św. Krzyża)"],
   ["Feliksa Marianna Adamczyk","feliksa-i-wojciech","her","r","ślub z Wojciechem Stareckim, 1905"],
-  ["Stanisława Nowalska (Leśniak)","stanislawa-i-waclaw","her","r","ślub w 1906; drugi ślub w Rudzie Pabianickiej, 1930"]]},
+  ["Stanisława Nowalska (Leśniak)","stanislawa-i-waclaw","her","r","ślub w 1906; drugi ślub w Rudzie Pabianickiej, 1930"],
+  ["Andrzej Nowalski","andrzej-i-bronislawa","her","r","ślub w 1906 (parafia św. Krzyża); mieszkał przy ul. Radwańskiej"],
+  ["Bronisława Jędrzejczak","andrzej-i-bronislawa","her","r","ślub w 1906; dzieci urodzone przy ul. Radwańskiej, 1913 i 1920"]]},
  {id:"kutno", n:"Kutno i Sójki", s:"parafia Kutno", lat:52.231, lon:19.364, dok:true, reg:"lecz", e:[
   ["Wawrzyniec Nowalski","wawrzyniec-i-stanislawa","her","2","w dokumentach z lat 30. „miejsce osiedlenia: gm. Sójki”"],
   ["Piotr Nowalski","piotr-i-marianna","her","3","pierwszy ślub w Kutnie, 1865 (Tekla Rosiak z Sójek)"],
