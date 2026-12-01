@@ -32,6 +32,12 @@ const MIEJSCA = [
   ["Maria Murzyńska","eustachy-i-maria","his","2","mieszkała pod nr 46; zmarła 1972"],
   ["Justyna Drewnicka","mikolaj-i-justyna","his","3","zmarła 1959, pochowana na miejscowym cmentarzu"],
   ["Agnieszka i Michał Bonisławscy","agnieszka-i-michal","his","r","oboje tu zmarli"]]},
+ {id:"rakow", ls:"l", n:"Raków Duży", s:"gm. Uszczyn", lat:51.4484375, lon:19.7106875, dok:true, reg:"lecz", e:[
+  ["Józefa Bogus","jozefa-i-wladyslaw","her","r","mieszkała w Rakowie Dużym, tu zmarła w 1926 roku"]]},
+ {id:"wojkow", n:"Wojków", s:"powiat sieradzki", lat:51.5903125, lon:18.4315625, dok:true, reg:null, e:[
+  ["Wojciech Starecki","feliksa-i-wojciech","her","r","urodzony około 1869"]]},
+ {id:"wymyslow", n:"Wymysłów", s:"parafia Chojnata", lat:51.8855375, lon:20.4221406, dok:true, reg:"maz", e:[
+  ["Marianna Żukowska","stanislaw-i-marianna","her","3","urodzona 1847"]]},
  {id:"gora", n:"Góra Świętej Małgorzaty", s:"parafia; tu także Czerników", lat:52.034, lon:19.287, dok:false, reg:"lecz", e:[
   ["Wawrzyniec Nowalski","wawrzyniec-i-stanislawa","her","2","urodzony 1880"],
   ["Piotr Nowalski i Marianna Pietrasik","piotr-i-marianna","her","3","ślub w Czernikowie, 1881; rodzina w parafii do 1881 roku"]]},
@@ -40,7 +46,7 @@ const MIEJSCA = [
  {id:"leznica", ls:"l", n:"Leźnica Mała", s:"parafia; wsie Mniszki, Prusinowice", lat:52.075, lon:19.085, dok:false, reg:"lecz", e:[
   ["Mikołaj Pietrasik i Agnieszka Antosiak","mikolaj-pietrasik-i-agnieszka","her","4","ślub 1838; mieszkali w Mniszkach"],
   ["Mateusz Pietrasik i Tekla Jakubczak","mateusz-pietrasik-i-tekla","her","5","dzieci urodzone w Prusinowicach, mieszkające w Mniszkach (śluby 1837, 1838)"]]},
- {id:"piotrkow", n:"Piotrków", s:"parafia św. Jakuba", lat:51.405, lon:19.703, dok:true, reg:null, e:[
+ {id:"piotrkow", n:"Piotrków", s:"parafia św. Jakuba", lat:51.405, lon:19.703, dok:true, reg:"lecz", e:[
   ["Józefa Bogus i Władysław Nowalski","jozefa-i-wladyslaw","her","r","ślub 1926; Władysław zmarł w szpitalu św. Trójcy, 1926"]]},
  {id:"mszczonow", n:"Mszczonów", s:"parafia; wsie Władysławów, Bronisławów", lat:51.974, lon:20.519, dok:true, reg:"maz", e:[
   ["Stanisław Józef Adamczyk","stanislaw-i-marianna","her","3","urodzony we Władysławowie, 1851; drugi ślub w Mszczonowie, 1895"],
@@ -81,7 +87,7 @@ const MIEJSCA = [
   ["Jan Murzyński i Katarzyna Strońska","jan-i-katarzyna","his","7","chrzest syna Józefa, 1789"]]}
 ];
 const REGIONY = {
- lecz:{n:"Kutno, Łęczyca, Łódź", lon:[18.85,19.95], lat:[51.62,52.44]},
+ lecz:{n:"Kutno, Łęczyca, Łódź", lon:[18.85,19.95], lat:[51.30,52.44]},
  maz:{n:"Mszczonów i Żyrardów", lon:[20.22,20.78], lat:[51.82,52.14]},
  kresy:{n:"Płaucza Mała i Kozłów", lon:[24.65,25.65], lat:[49.32,49.82]}
 };
@@ -90,12 +96,9 @@ const ORIENTACJA = [
  ["Tarnopol",49.553,25.594],["Łęczyca",52.059,19.200,"lecz"],["Zborów",49.662,25.142,"kresy"],["Brzeżany",49.451,24.936,"kresy"]
 ];
 const DO_ZLOKALIZOWANIA = [
- ["Wymysłów (parafia Chojnata)","urodzenie Marianny Żukowskiej, 1847","stanislaw-i-marianna","her","3","Kilkadziesiąt wsi o tej nazwie; znana tylko parafia."],
  ["Borów","urodzenie Agnieszki Antosiak","mikolaj-pietrasik-i-agnieszka","her","4","Bardzo częsta nazwa; w akcie brak parafii."],
  ["Drwalew","urodzenie Mikołaja Pietrasika","mikolaj-pietrasik-i-agnieszka","her","4","Kilka miejscowości o tej nazwie; w akcie brak parafii."],
  ["Śleszynek (parafia Sołek)","urodzenie Jana Nowalskiego","jan-i-marianna","her","5","Trzeba ustalić, o którą parafię chodzi."],
- ["Raków Duży (gm. Uszczyn)","śmierć Józefy Bogus, 1926","jozefa-i-wladyslaw","her","r","Gmina Uszczyn już nie istnieje; trzeba ustalić dzisiejsze położenie."],
- ["Wojków (pow. sieradzki)","urodzenie Wojciecha Stareckiego","feliksa-i-wojciech","her","r","Kilka miejscowości o tej nazwie."],
  ["Trościaniec Wielki","Anna Bonisławska: praca w szkole od 1939 (wg wspomnień Ludwika Pichura); Agnieszka: uczennica tamtejszej szkoły","anna-i-ludwik","his","r","Dzisiejsza Ukraina; potrzebna dzisiejsza nazwa i położenie."]
 ];
 const POZA_MAPA = [
@@ -143,7 +146,7 @@ function draw(){
     for(const m of shown){ if(m.reg){(byReg[m.reg]=byReg[m.reg]||[]).push(m)} else pin(m,f) }
     for(const r in byReg) cluster(r,byReg[r],f);
   } else {
-    for(const m of shown) if(!m.reg||m.reg===zoom||inView(m.lon,m.lat)) pin(m,f,true);
+    for(const m of shown) if(m.reg===zoom||(!m.reg&&inView(m.lon,m.lat))) pin(m,f,true);
   }
   for(const b of document.querySelectorAll("#zooms .chip")) b.setAttribute("aria-pressed",b.dataset.z===zoom);
 }
