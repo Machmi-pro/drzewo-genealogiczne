@@ -116,7 +116,7 @@ const NS="http://www.w3.org/2000/svg";
 const P=(lon,lat)=>[(lon-BM.LON0)*BM.C*BM.K,(BM.LAT1-lat)*BM.K];
 const svg=document.getElementById("map");
 const FULL=[0,0,BM.W,BM.H];
-let view=FULL.slice(), zoom="all", linia="all", gen="all", sel="lodz";
+let view=FULL.slice(), linia="all", gen="all", sel="lodz";
 
 
 function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
@@ -134,27 +134,13 @@ function regionBox(r){const R=REGIONY[r];const a=P(R.lon[0],R.lat[1]),b=P(R.lon[
   if(w/h<ar){const nw=h*ar;a[0]-=(nw-w)/2;w=nw}else{const nh=w/ar;a[1]-=(nh-h)/2;h=nh}
   return [a[0],a[1],w,h]}
 
-function draw(){
-  svg.setAttribute("viewBox",view.join(" "));
-  const s=view[2]/ (svg.clientWidth||600); // jednostek mapy na piksel ekranu
-  const f=Math.max(s,0.0001);
-  gTown.innerHTML="";gPins.innerHTML="";
-  // nazwy państw
-  if(zoom==="all") for(const [n,lo,la] of CN){const [x,y]=P(lo,la);const t=el("text",{x,y,class:"cname","font-size":10*f,"text-anchor":"middle"},gTown);t.textContent=n}
-  for(const [n,la,lo,r] of ORIENTACJA){ if(r&&r!==zoom) continue; if(!r&&zoom!=="all"&&!inView(lo,la)) continue;
-    const [x,y]=P(lo,la);const g=el("g",{class:"town"},gTown);el("circle",{cx:x,cy:y,r:2.2*f},g);
-    const t=el("text",{x:x+5*f,y:y+3.5*f,"font-size":10.5*f},g);t.textContent=n}
-  const shown=MIEJSCA.filter(m=>visible(m).length);
-  if(zoom==="all"){
-    const byReg={};
-    for(const m of shown){ if(m.reg){(byReg[m.reg]=byReg[m.reg]||[]).push(m)} else pin(m,f) }
-    for(const r in byReg) cluster(r,byReg[r],f);
-  } else {
-    for(const m of shown) if(m.reg===zoom||(!m.reg&&inView(m.lon,m.lat))) pin(m,f,true);
-  }
-  for(const b of document.querySelectorAll("#zooms .chip")) b.setAttribute("aria-pressed",b.dataset.z===zoom);
+const MINW=BM.W/60, ASP=BM.H/BM.W;
+let preset="all", anim=0;
+function clampView(){
+  const w=Math.min(BM.W,Math.max(MINW,view[2])),h=w*ASP;
+  view=[Math.min(Math.max(view[0],0),BM.W-w),Math.min(Math.max(view[1],0),BM.H-h),w,h];
 }
-function inView(lo,la){const [x,y]=P(lo,la);return x>view[0]&&x<view[0]+view[2]&&y>view[1]&&y<view[1]+view[3]}
+function inView(lo,la,m){const [x,y]=P(lo,la);m=(m||0)*view[2];return x>view[0]-m&&x<view[0]+view[2]+m&&y>view[1]-m&&y<view[1]+view[3]+m}
 function fillFor(es){const h=es.some(e=>e[2]==="her"),m=es.some(e=>e[2]==="his");return h&&m?"both":h?"her":"his"}
 function dot(g,x,y,r,kind){
   if(kind==="both"){
@@ -162,34 +148,108 @@ function dot(g,x,y,r,kind){
     el("path",{d:`M${x},${y-r}A${r},${r} 0 0 1 ${x},${y+r}Z`,fill:"var(--his)"},g);
   } else el("circle",{cx:x,cy:y,r,fill:`var(--${kind})`},g);
 }
-function pin(m,f,label){
-  const es=visible(m);const [x,y]=P(m.lon,m.lat);
-  const g=el("g",{class:"pin"+(m.dok?"":" approx")+(sel===m.id?" sel":""),tabindex:0,role:"button","aria-label":`${m.n}: ${es.length} wpisów`},gPins);
-  el("circle",{cx:x,cy:y,r:9*f,class:"halo"},g); dot(g,x,y,6*f,fillFor(es));
-  if(label||!m.reg){const right=m.ls!=="l";const t=el("text",{x:x+(right?13:-13)*f,y:y+5*f,"font-size":15*f,"stroke-width":3*f,"text-anchor":right?"start":"end"},g);t.textContent=m.n}
-  const go=()=>{sel=m.id;renderPanel();draw()};
-  g.addEventListener("click",go);g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();go()}});
+const hit=(a,b)=>a[0]<b[0]+b[2]&&b[0]<a[0]+a[2]&&a[1]<b[1]+b[3]&&b[1]<a[1]+a[3];
+
+function draw(){
+  clampView();
+  svg.setAttribute("viewBox",view.map(v=>+v.toFixed(3)).join(" "));
+  const f=view[2]/(svg.clientWidth||600), rel=view[2]/BM.W;
+  gTown.innerHTML="";gPins.innerHTML="";
+  const clus=rel>0.7;
+  if(rel>0.7) for(const [n,lo,la] of CN){const [x,y]=P(lo,la);const t=el("text",{x,y,class:"cname","font-size":10*f,"text-anchor":"middle"},gTown);t.textContent=n}
+  // elementy do narysowania: skupiska (przy widoku całości) albo pojedyncze miejsca
+  const shown=MIEJSCA.filter(m=>visible(m).length);
+  const items=[];
+  if(clus){
+    const byReg={};
+    for(const m of shown){ if(m.reg){(byReg[m.reg]=byReg[m.reg]||[]).push(m)} else items.push({m,es:visible(m)}) }
+    for(const r in byReg){const ms=byReg[r];let lo=0,la=0;ms.forEach(m=>{lo+=m.lon;la+=m.lat});lo/=ms.length;la/=ms.length;
+      if(r==="lecz"){lo=19.35;la=51.98}
+      items.push({r,ms,lon:lo,lat:la,es:ms.flatMap(visible)})}
+  } else for(const m of shown) if(inView(m.lon,m.lat)) items.push({m,es:visible(m)});
+  const rects=[],labels=[];
+  for(const it of items){
+    const m=it.m,[x,y]=P(m?m.lon:it.lon,m?m.lat:it.lat);it.x=x;it.y=y;
+    const isSel=m?sel===m.id:it.ms.some(q=>q.id===sel);
+    const R=it.r?15:9;it.R=R;
+    const g=el("g",{class:"pin"+(it.r?" cl":"")+(m&&!m.dok?" approx":"")+(isSel?" sel":""),tabindex:0,role:"button","aria-label":m?`${m.n}: ${it.es.length} wpisów`:`${REGIONY[it.r].n}: ${it.ms.length} miejsc, przybliż`},gPins);
+    el("title",{},g).textContent=m?m.n:REGIONY[it.r].n;
+    el("circle",{cx:x,cy:y,r:R*f,class:"halo"},g);dot(g,x,y,(it.r?12:6)*f,fillFor(it.es));
+    if(it.r){const c=el("text",{x,y:y+4.5*f,"font-size":13*f,"text-anchor":"middle",class:"cnt"},g);c.textContent=it.ms.length}
+    const go=m?()=>{sel=m.id;renderPanel();draw()}:()=>{animateTo(regionBox(it.r),it.r);if(!it.ms.some(q=>q.id===sel)){sel=it.ms[0].id;renderPanel()}};
+    g.__go=go;g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();go()}});
+    it.g=g;it.sel=isSel;
+    rects.push([x-R*f,y-R*f,2*R*f,2*R*f]);
+  }
+  for(const [n,la,lo,r] of ORIENTACJA){ if(r&&rel>0.45) continue; if(!inView(lo,la)) continue;
+    const [x,y]=P(lo,la); if(items.some(it=>Math.hypot(it.x-x,it.y-y)<34*f)) continue;const g=el("g",{class:"town"},gTown);el("circle",{cx:x,cy:y,r:2.2*f},g);
+    const t=el("text",{x:x+5*f,y:y+3.5*f,"font-size":10.5*f},g);t.textContent=n}
+  // podpisy: najpierw wybrane i większe skupiska; podpis, który się nie mieści, pomijamy (nazwa w dymku i w panelu)
+  items.sort((a,b)=>(b.sel-a.sel)||(b.es.length-a.es.length));
+  const fs=15*f;
+  for(const it of items){
+    const txt=it.m?it.m.n:REGIONY[it.r].k, w=txt.length*fs*0.5, h=fs*1.05, gap=(it.R+4)*f;
+    const pref=it.m?(it.m.ls==="l"?"l":"r"):(it.r==="maz"?"r":"l");
+    const order=pref==="l"?["l","r","t","b"]:["r","l","t","b"];
+    let pick=null;
+    for(const o of order){
+      const r=o==="r"?[it.x+gap,it.y-h*0.7,w,h]:o==="l"?[it.x-gap-w,it.y-h*0.7,w,h]:o==="t"?[it.x-w/2,it.y-gap-h,w,h]:[it.x-w/2,it.y+gap,w,h];
+      if(!rects.some(q=>hit(r,q))){pick={o,r};break}
+    }
+    if(!pick&&it.sel){const o=order[0];pick={o,r:o==="r"?[it.x+gap,it.y-h*0.7,w,h]:[it.x-gap-w,it.y-h*0.7,w,h]}}
+    if(!pick) continue;
+    rects.push(pick.r);
+    const o=pick.o,anchor=o==="r"?"start":o==="l"?"end":"middle";
+    const tx=o==="r"?it.x+gap:o==="l"?it.x-gap:it.x, ty=o==="t"?it.y-gap-h*0.2:o==="b"?it.y+gap+h*0.7:it.y+fs*0.33;
+    const t=el("text",{x:tx,y:ty,"font-size":fs,"stroke-width":3*f,"text-anchor":anchor},it.g);t.textContent=txt;
+  }
+  for(const b of document.querySelectorAll("#zooms .chip")) b.setAttribute("aria-pressed",b.dataset.z===preset);
 }
-function cluster(r,ms,f){
-  let lo=0,la=0;ms.forEach(m=>{lo+=m.lon;la+=m.lat});lo/=ms.length;la/=ms.length;
-  if(r==="lecz"){lo=19.35;la=51.98}
-  const [x,y]=P(lo,la);const es=ms.flatMap(visible);
-  const g=el("g",{class:"pin cl"+(ms.some(m=>m.id===sel)?" sel":""),tabindex:0,role:"button","aria-label":`${REGIONY[r].n}: ${ms.length} miejsc, przybliż`},gPins);
-  el("circle",{cx:x,cy:y,r:15*f,class:"halo"},g); dot(g,x,y,12*f,fillFor(es));
-  const c=el("text",{x,y:y+4.5*f,"font-size":13*f,"text-anchor":"middle",class:"cnt"},g);c.textContent=ms.length;
-  const right=r==="maz";
-  const t=el("text",{x:x+(right?20:-20)*f,y:y+5*f,"font-size":15*f,"stroke-width":3*f,"text-anchor":right?"start":"end"},g);t.textContent=REGIONY[r].k;
-  const go=()=>{setZoom(r);if(!ms.some(m=>m.id===sel)){sel=ms[0].id;renderPanel()}};
-  g.addEventListener("click",go);g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();go()}});
-}
-function setZoom(z){
-  zoom=z;const to=z==="all"?FULL:regionBox(z);const from=view.slice();
-  const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
-  if(reduce){view=to;draw();return}
+function cancelAnim(){anim++}
+function animateTo(to,name){
+  cancelAnim();const id=anim;preset=name||"";const from=view.slice();
+  if(matchMedia("(prefers-reduced-motion: reduce)").matches){view=to.slice();draw();return}
   const t0=performance.now(),D=450;
-  (function step(t){const k=Math.min(1,(t-t0)/D),e=1-Math.pow(1-k,3);
+  (function step(t){if(id!==anim)return;const k=Math.min(1,(t-t0)/D),e=1-Math.pow(1-k,3);
     view=from.map((v,i)=>v+(to[i]-v)*e);draw();if(k<1)requestAnimationFrame(step)})(t0);
 }
+function zoomAt(factor,cx,cy){ // cx, cy: punkt w jednostkach mapy, który zostaje w miejscu
+  const nw=Math.min(BM.W,Math.max(MINW,view[2]/factor)),k=nw/view[2];
+  view=[cx-(cx-view[0])*k,cy-(cy-view[1])*k,nw,nw*ASP];preset="";draw();
+}
+const toMap=(px,py)=>{const r=svg.getBoundingClientRect(),k=view[2]/r.width;return [view[0]+(px-r.left)*k,view[1]+(py-r.top)*k]};
+const centre=()=>[view[0]+view[2]/2,view[1]+view[3]/2];
+// gesty: przeciąganie, szczypanie dwoma palcami, kółko myszy
+const ptrs=new Map();let drag=null,pinch=null,moved=false,downPin=null;
+svg.addEventListener("pointerdown",e=>{
+  try{svg.setPointerCapture(e.pointerId)}catch(_){}
+  ptrs.set(e.pointerId,[e.clientX,e.clientY]);cancelAnim();
+  if(ptrs.size===1){moved=false;downPin=e.target.closest&&e.target.closest(".pin");drag={x:e.clientX,y:e.clientY,v:view.slice()}}
+  else if(ptrs.size===2){const [a,b]=[...ptrs.values()];moved=true;downPin=null;drag=null;
+    pinch={d:Math.hypot(a[0]-b[0],a[1]-b[1])||1,v:view.slice(),m:[(a[0]+b[0])/2,(a[1]+b[1])/2]}}
+});
+svg.addEventListener("pointermove",e=>{
+  if(!ptrs.has(e.pointerId))return;ptrs.set(e.pointerId,[e.clientX,e.clientY]);
+  const cw=svg.getBoundingClientRect().width;
+  if(pinch&&ptrs.size>=2){const [a,b]=[...ptrs.values()];const d=Math.hypot(a[0]-b[0],a[1]-b[1])||1,m=[(a[0]+b[0])/2,(a[1]+b[1])/2];
+    const nw=Math.min(BM.W,Math.max(MINW,pinch.v[2]*pinch.d/d)),r=svg.getBoundingClientRect();
+    const cx=pinch.v[0]+(pinch.m[0]-r.left)*pinch.v[2]/cw,cy=pinch.v[1]+(pinch.m[1]-r.top)*pinch.v[2]/cw;
+    view=[cx-(m[0]-r.left)*nw/cw,cy-(m[1]-r.top)*nw/cw,nw,nw*ASP];preset="";draw();return}
+  if(drag){const dx=e.clientX-drag.x,dy=e.clientY-drag.y;
+    if(!moved&&Math.hypot(dx,dy)<6)return;moved=true;
+    const sc=drag.v[2]/cw;view=[drag.v[0]-dx*sc,drag.v[1]-dy*sc,drag.v[2],drag.v[3]];preset="";draw()}
+});
+function up(e){
+  if(!ptrs.has(e.pointerId))return;ptrs.delete(e.pointerId);
+  if(ptrs.size<2)pinch=null;
+  if(ptrs.size===1){const [p]=[...ptrs.values()];drag={x:p[0],y:p[1],v:view.slice()}}
+  if(ptrs.size===0){drag=null;if(!moved&&downPin&&e.type==="pointerup"&&downPin.__go)downPin.__go();downPin=null}
+}
+svg.addEventListener("pointerup",up);svg.addEventListener("pointercancel",up);
+svg.addEventListener("wheel",e=>{e.preventDefault();cancelAnim();const [cx,cy]=toMap(e.clientX,e.clientY);zoomAt(Math.exp(-e.deltaY*(e.deltaMode===1?0.05:0.0015)),cx,cy)},{passive:false});
+document.getElementById("zin").addEventListener("click",()=>{cancelAnim();zoomAt(1.6,...centre())});
+document.getElementById("zout").addEventListener("click",()=>{cancelAnim();zoomAt(1/1.6,...centre())});
+document.getElementById("zreset").addEventListener("click",()=>animateTo(FULL,"all"));
 function renderPanel(){
   const p=document.getElementById("panel");const m=MIEJSCA.find(x=>x.id===sel);
   const es=m?visible(m):[];
@@ -213,7 +273,7 @@ function bindFilter(id,set){for(const b of document.querySelectorAll(`#${id} .ch
   renderPanel();renderLists();draw()})}
 bindFilter("f-linia",v=>linia=v);bindFilter("f-gen",v=>gen=v);
 for(const id of ["f-linia","f-gen"]) for(const o of document.querySelectorAll(`#${id} .chip`)) o.setAttribute("aria-pressed",o.dataset.v===(id==="f-linia"?linia:gen));
-for(const b of document.querySelectorAll("#zooms .chip")) b.addEventListener("click",()=>setZoom(b.dataset.z));
+for(const b of document.querySelectorAll("#zooms .chip")) b.addEventListener("click",()=>animateTo(b.dataset.z==="all"?FULL:regionBox(b.dataset.z),b.dataset.z));
 addEventListener("resize",draw);
 renderPanel();renderLists();draw();
 
