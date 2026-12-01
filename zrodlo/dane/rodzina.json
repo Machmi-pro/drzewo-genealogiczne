@@ -4629,11 +4629,11 @@
         },
         {
           "imie": "Stanisław",
-          "opis": "ur. 1851, Władysławów (parafia Mszczonów)"
+          "opis": "ur. 5 marca 1851 lub 30 marca 1853, Władysławów (parafia Mszczonów). Żona Julia z Sikorskich. Zm. 11 stycznia 1896, parafia Mszczonów, w wieku 43 lat"
         },
         {
           "imie": "Stanisław Józef",
-          "opis": "ur. 1853, Władysławów (parafia Mszczonów)",
+          "opis": "ur. 5 marca 1851 lub 30 marca 1853, Władysławów (parafia Mszczonów). Ślub w 1875 roku z Marianną Żukowską, w 1895 roku z Florentyną Stefankowicz. Zm. 1919, Marianka",
           "strona": "stanislaw-i-marianna"
         },
         {
@@ -4650,6 +4650,23 @@
         }
       ],
       "tresc": [
+        {
+          "tytul": "Dwaj synowie o imieniu Stanisław",
+          "po_dzieciach": true,
+          "historie": [
+            {
+              "tytul": "Dwaj synowie o imieniu Stanisław",
+              "elementy": [
+                {
+                  "akapit": "Andrzej i Wiktoria ochrzcili dwóch synów o imieniu Stanisław: pierwszego 5 marca 1851 roku, drugiego 30 marca 1853 roku. Obaj dożyli dorosłości. Jeden, Stanisław Józef, w styczniu 1895 roku jako wdowiec po Mariannie z Żukowskich ożenił się z Florentyną Stefankowicz i zmarł w 1919 roku. Drugi, mąż Julii z Sikorskich, zmarł 11 stycznia 1896 roku w parafii Mszczonów."
+                },
+                {
+                  "akapit": "Akty nie pozwalają ustalić na pewno, który z nich urodził się w 1851, a który w 1853 roku. W akcie ślubu z 1895 roku Stanisław Józef ma 44 lata, co pasuje do 1851 roku. W akcie zgonu z 1919 roku ma 65 lat, co pasuje do 1853 roku. Stanisław zmarły w 1896 roku miał 43 lata, co pasuje do 1853 roku."
+                }
+              ]
+            }
+          ]
+        },
         {
           "tytul": "Miejsce zamieszkania",
           "historie": [
