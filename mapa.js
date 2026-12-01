@@ -45,12 +45,14 @@ const MIEJSCA = [
  {id:"troscianiec", n:"Trościaniec Wielki", s:"obwód tarnopolski, Ukraina", lat:49.7858767, lon:25.2849191, dok:true, reg:"kresy", e:[
   ["Anna Bonisławska","anna-i-ludwik","his","r","od końca września 1939 roku pracowała w tamtejszej szkole (wg wspomnień Ludwika Pichura)"],
   ["Agnieszka Bonisławska","agnieszka-i-michal","his","r","uczennica szkoły w Trościańcu Wielkim, rok urodzenia 1923"]]},
- {id:"gora", n:"Góra Świętej Małgorzaty", s:"parafia; tu także Czerników", lat:52.034, lon:19.287, dok:false, reg:"lecz", e:[
+ {id:"sleszynek", n:"Śleszynek", s:"parafia Sołek", lat:52.22019, lon:19.67106, dok:true, reg:"lecz", e:[
+  ["Jan Nowalski","jan-i-marianna","her","5","urodzony tu, chrzest 21.06.1798"]]},
+ {id:"gora", n:"Góra Świętej Małgorzaty", s:"parafia; tu także Czerników", lat:52.05581, lon:19.31969, dok:true, reg:"lecz", e:[
   ["Wawrzyniec Nowalski","wawrzyniec-i-stanislawa","her","2","urodzony 1880"],
   ["Piotr Nowalski i Marianna Pietrasik","piotr-i-marianna","her","3","ślub w Czernikowie, 1881; rodzina w parafii do 1881 roku"]]},
- {id:"topola", ls:"l", n:"Topola Królewska", s:"parafia; wieś Kozuby Średnie", lat:52.118, lon:19.198, dok:false, reg:"lecz", e:[
+ {id:"topola", ls:"l", n:"Topola Królewska", s:"parafia; wieś Kozuby Średnie", lat:52.07856, lon:19.19719, dok:true, reg:"lecz", e:[
   ["Marianna Pietrasik","piotr-i-marianna","her","3","urodzona w Kozubach Średnich"]]},
- {id:"leznica", ls:"l", n:"Leźnica Mała", s:"parafia; wsie Mniszki, Prusinowice", lat:52.075, lon:19.085, dok:false, reg:"lecz", e:[
+ {id:"leznica", ls:"l", n:"Leźnica Mała", s:"parafia; wsie Mniszki, Prusinowice", lat:52.04044, lon:19.08619, dok:true, reg:"lecz", e:[
   ["Mikołaj Pietrasik i Agnieszka Antosiak","mikolaj-pietrasik-i-agnieszka","her","4","ślub 1838; mieszkali w Mniszkach"],
   ["Mateusz Pietrasik i Tekla Jakubczak","mateusz-pietrasik-i-tekla","her","5","dzieci urodzone w Prusinowicach, mieszkające w Mniszkach (śluby 1837, 1838)"]]},
  {id:"piotrkow", n:"Piotrków", s:"parafia św. Jakuba", lat:51.405, lon:19.703, dok:true, reg:"lecz", e:[
@@ -58,20 +60,22 @@ const MIEJSCA = [
  {id:"mszczonow", n:"Mszczonów", s:"parafia; wsie Władysławów, Bronisławów", lat:51.974, lon:20.519, dok:true, reg:"maz", e:[
   ["Stanisław Józef Adamczyk","stanislaw-i-marianna","her","3","urodzony we Władysławowie, 1851; drugi ślub w Mszczonowie, 1895"],
   ["Andrzej Adamczyk","andrzej-adamczyk-i-wiktoria","her","4","mieszkał we Władysławowie; zmarł w Bronisławowie, 1887"]]},
- {id:"lutkowka", n:"Lutkówka i Marianka", s:"parafia Lutkówka; gmina Piekary", lat:51.935, lon:20.605, dok:false, reg:"maz", e:[
-  ["Stanisława Adamczyk","wawrzyniec-i-stanislawa","her","2","urodzona w Mariance, 1885"],
-  ["Stanisław Józef Adamczyk i Marianna Żukowska","stanislaw-i-marianna","her","3","ślub w Lutkówce, 1875; mieszkali w Mariance, tam zmarli"],
-  ["Jan Adamczyk","wladyslawa-i-jan","her","r","urodzony w Mariance, 1876"],
-  ["Wacław Adamczyk","stanislawa-i-waclaw","her","r","urodzony w Mariance, 1878"],
-  ["Feliksa Marianna Adamczyk","feliksa-i-wojciech","her","r","urodzona w Mariance, 1881"]]},
- {id:"osuchow", n:"Osuchów", s:"parafia; wieś Budy Zasłona", lat:51.917, lon:20.448, dok:false, reg:"maz", e:[
+ {id:"lutkowka", n:"Lutkówka", s:"parafia", lat:51.92306, lon:20.62344, dok:true, reg:"maz", e:[
+  ["Stanisław Józef Adamczyk i Marianna Żukowska","stanislaw-i-marianna","her","3","ślub w Lutkówce, 1875"]]},
+ {id:"marianka", n:"Marianka", s:"parafia Lutkówka", lat:51.94619, lon:20.57631, dok:true, reg:"maz", e:[
+  ["Stanisława Adamczyk","wawrzyniec-i-stanislawa","her","2","urodzona 1885"],
+  ["Stanisław Józef Adamczyk i Marianna Żukowska","stanislaw-i-marianna","her","3","mieszkali tu, tu zmarli"],
+  ["Jan Adamczyk","wladyslawa-i-jan","her","r","urodzony 1876"],
+  ["Wacław Adamczyk","stanislawa-i-waclaw","her","r","urodzony 1878"],
+  ["Feliksa Marianna Adamczyk","feliksa-i-wojciech","her","r","urodzona 1881"]]},
+ {id:"osuchow", n:"Osuchów", s:"parafia; wieś Budy Zasłona", lat:51.89819, lon:20.58856, dok:true, reg:"maz", e:[
   ["Marianna Żukowska","stanislaw-i-marianna","her","3","pierwszy ślub, 1870"],
   ["Andrzej Adamczyk i Wiktoria Kołodziejczyk","andrzej-adamczyk-i-wiktoria","her","4","ślub 1839"],
   ["Franciszek Adamczyk","franciszek-adamczyk-i-ewa","her","5","zmarł w Budach Zasłona, 1837"]]},
- {id:"wiskitki", n:"Wiskitki", s:"gmina i parafia; wsie Sokule, Tomaszew", lat:52.087, lon:20.386, dok:false, reg:"maz", e:[
+ {id:"wiskitki", n:"Wiskitki", s:"gmina i parafia; wsie Sokule, Tomaszew", lat:52.08581, lon:20.38381, dok:true, reg:"maz", e:[
   ["Andrzej Adamczyk","andrzej-adamczyk-i-wiktoria","her","4","urodzony w Sokulu, 1820"],
   ["Franciszek Adamczyk i Ewa Badełek","franciszek-adamczyk-i-ewa","her","5","mieszkali w Sokulu i Tomaszewie (akty 1811–1820)"]]},
- {id:"radziejowice", n:"Radziejowice", s:"", lat:52.003, lon:20.553, dok:false, reg:"maz", e:[
+ {id:"radziejowice", n:"Radziejowice", s:"", lat:52.00444, lon:20.55594, dok:true, reg:"maz", e:[
   ["Władysława Śliżewska i Jan Adamczyk","wladyslawa-i-jan","her","r","Władysława urodzona tu w 1880; ślub 1918"]]},
  {id:"zyrardow", n:"Żyrardów i Korytów", s:"", lat:52.049, lon:20.445, dok:true, reg:"maz", e:[
   ["Wacław Adamczyk i Stanisława","stanislawa-i-waclaw","her","r","dom w Korytowie koło Żyrardowa (1936); Wacław pochowany w Żyrardowie"]]},
@@ -103,7 +107,6 @@ const ORIENTACJA = [
  ["Tarnopol",49.553,25.594],["Łęczyca",52.059,19.200,"lecz"],["Zborów",49.662,25.142,"kresy"],["Brzeżany",49.451,24.936,"kresy"]
 ];
 const DO_ZLOKALIZOWANIA = [
- ["Śleszynek (parafia Sołek)","urodzenie Jana Nowalskiego","jan-i-marianna","her","5","Trzeba ustalić, o którą parafię chodzi."],
 ];
 const POZA_MAPA = [
  ["Irati, Paraná (Brazylia)","emigracja Michała Bonisławskiego z rodziną, 1929","michal-i-paracewa","his","r"]
