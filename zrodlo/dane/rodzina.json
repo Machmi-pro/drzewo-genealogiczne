@@ -4629,7 +4629,7 @@
         },
         {
           "imie": "Stanisław",
-          "opis": "ur. 5 marca 1851 lub 30 marca 1853, Władysławów (parafia Mszczonów). Żona Julia z Sikorskich. Zm. 11 stycznia 1896, parafia Mszczonów, w wieku 43 lat"
+          "opis": "ur. 5 marca 1851 lub 30 marca 1853, Władysławów (parafia Mszczonów). Ślub w 1876 roku w Mszczonowie z Julią Sikorską. Zm. 11 stycznia 1896, parafia Mszczonów, w wieku 43 lat"
         },
         {
           "imie": "Stanisław Józef",
@@ -4658,10 +4658,10 @@
               "tytul": "Dwaj synowie o imieniu Stanisław",
               "elementy": [
                 {
-                  "akapit": "Andrzej i Wiktoria ochrzcili dwóch synów o imieniu Stanisław: pierwszego 5 marca 1851 roku, drugiego 30 marca 1853 roku. Obaj dożyli dorosłości. Jeden, Stanisław Józef, w styczniu 1895 roku jako wdowiec po Mariannie z Żukowskich ożenił się z Florentyną Stefankowicz i zmarł w 1919 roku. Drugi, mąż Julii z Sikorskich, zmarł 11 stycznia 1896 roku w parafii Mszczonów."
+                  "akapit": "Andrzej i Wiktoria ochrzcili dwóch synów o imieniu Stanisław: pierwszego 5 marca 1851 roku, drugiego 30 marca 1853 roku. Obaj dożyli dorosłości. Jeden, Stanisław Józef, w 1875 roku ożenił się z Marianną Żukowską, a w styczniu 1895 roku jako wdowiec z Florentyną Stefankowicz. Zmarł w 1919 roku. Drugi w listopadzie 1876 roku ożenił się w Mszczonowie z Julią Sikorską i zmarł 11 stycznia 1896 roku w parafii Mszczonów."
                 },
                 {
-                  "akapit": "Akty nie pozwalają ustalić na pewno, który z nich urodził się w 1851, a który w 1853 roku. W akcie ślubu z 1895 roku Stanisław Józef ma 44 lata, co pasuje do 1851 roku. W akcie zgonu z 1919 roku ma 65 lat, co pasuje do 1853 roku. Stanisław zmarły w 1896 roku miał 43 lata, co pasuje do 1853 roku."
+                  "akapit": "Wiek podany w aktach: mąż Julii miał 23 lata przy ślubie w 1876 roku i 43 lata przy zgonie w 1896 roku, co pasuje do urodzenia w 1853 roku. Stanisław Józef miał 44 lata przy ślubie w 1895 roku, co pasuje do 1851 roku, a 65 lat w akcie zgonu z 1919 roku, co pasuje do 1853 roku."
                 }
               ]
             }
@@ -4777,6 +4777,32 @@
                       "Stawił się Andrzej Adamczyk, gospodarz z Władysławowa, lat 33, w obecności dwóch świadków, gospodarzy z Władysławowa, i okazał dziecię płci męskiej, urodzone we Władysławowie 30 bieżącego miesiąca i roku z jego małżonki Wiktorii z Kołodziejczyków, lat 34. Dziecku na chrzcie świętym nadano imię Stanisław.",
                       "Rodzicami chrzestnymi byli Wincenty Malinowski i Józefa Linartówna.",
                       "Akt podpisał ksiądz Antoni, wikariusz mszczonowski, ponieważ stawający i świadkowie nie umieją pisać."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Ślub Stanisława z Julią Sikorską, 1876",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/mszczonow-malzenstwa-1876-stanislaw-adamczyk-julia-sikorska-59.jpg",
+                    "podpis": "Akt małżeństwa nr 59/1876 (Mszczonów): Stanisław Adamczyk i Julia Sikorska.",
+                    "zrodlo": "Archiwum Państwowe w Warszawie Oddział w Grodzisku Mazowieckim. Dostęp: Polskie Towarzystwo Genealogiczne, skanoteka.genealodzy.pl",
+                    "url": "https://skanoteka.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu (z języka rosyjskiego)",
+                    "linie": [
+                      "Nr 59, Mszczonów. Działo się w mieście Mszczonowie 8 (20) listopada 1876 roku o godzinie siódmej wieczorem.",
+                      "W obecności świadków Jana Sikorskiego z miasta Mszczonowa, lat 36, i Pawła Maciejewskiego, lat 44, ze wsi Piekary, rolników, zawarto religijny związek małżeński między Stanisławem Adamczykiem (w akcie także po polsku: Stanisław Adamczyk), kawalerem, lat 23, synem Andrzeja i Wiktorii, urodzonym we wsi Bronisławów i tamże przy rodzicach na gospodarstwie pozostającym,",
+                      "a Julią Sikorską (w akcie także po polsku: Julia Sikorska), panną, lat 23, córką zmarłych Wojciecha i Marcjanny, urodzoną w mieście Mszczonowie i tamże w służbie pozostającą.",
+                      "Małżeństwo poprzedziły trzy zapowiedzi ogłoszone w tutejszym kościele parafialnym: 17 (29) i 24 października (5 listopada) oraz 31 października (12 listopada) bieżącego roku. Rodzice pana młodego, obecni przy akcie, wyrazili zgodę ustnie. Nowożeńcy oświadczyli, że nie zawarli umowy przedślubnej. Ślubu udzielił ksiądz, wikariusz.",
+                      "Akt przeczytano nowożeńcom i świadkom, którzy nie umieją pisać, i podpisał go tylko ksiądz, proboszcz parafii Mszczonów."
                     ]
                   }
                 }
