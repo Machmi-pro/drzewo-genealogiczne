@@ -471,8 +471,6 @@ MAPA_BODY = r'''<main class="wrap page mappage">
       </div>
       <div class="mapbox"><svg class="map" id="map" role="img" aria-label="Mapa miejsc związanych z rodziną"></svg><div class="zbtns"><button type="button" id="zin" aria-label="Przybliż">+</button><button type="button" id="zout" aria-label="Oddal">−</button><button type="button" id="zreset" aria-label="Cała mapa" title="Cała mapa">⤢</button></div></div>
       <div class="mlegend">
-        <span><span class="lg-c"></span>położenie pewne</span>
-        <span><span class="lg-c dash"></span>położenie przybliżone</span>
         <span>kółko z liczbą to skupisko miejsc. Powiększ mapę (kółko myszy, dwa palce albo przyciski +/−) i przeciągaj ją, aby zobaczyć miejsca osobno.</span>
       </div>
     </div>
@@ -491,7 +489,7 @@ MAPA_BODY = r'''<main class="wrap page mappage">
     </section>
   </div>
 
-  <p class="mfoot">Granice na mapie są współczesne. <span id="apx-note">Pinezka z przerywaną obwódką oznacza położenie przybliżone: wieś albo parafię wskazano na mapie orientacyjnie. </span><a href="index.html">Strona główna</a></p>
+  <p class="mfoot">Granice na mapie są współczesne. <a href="index.html">Strona główna</a></p>
 </main>
 '''
 def map_page():
