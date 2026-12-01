@@ -4700,7 +4700,18 @@
         "ojciec": "Maciej Antosiak",
         "matka": "Helena",
         "rodzice": "maciej-antosiak-i-helena",
-        "fakty": []
+        "fakty": [
+          [
+            "Ślub",
+            "Mikołaj Pietrasik, 4.02.1838, Leźnica Mała (akt nr 2)"
+          ],
+          [
+            "Zamieszkanie",
+            "Mniszki, przy matce (1838)"
+          ]
+        ],
+        "ur_data": "około 1821 (według wieku w akcie ślubu: 17 lat)",
+        "ur_miejsce": "Borów"
       },
       "on": {
         "imie": "Mikołaj",
@@ -4710,7 +4721,18 @@
         "ojciec": "Mateusz Pietrasik",
         "matka": "Tekla",
         "rodzice": "mateusz-pietrasik-i-tekla",
-        "fakty": []
+        "fakty": [
+          [
+            "Ślub",
+            "Agnieszka Antosiak, 4.02.1838, Leźnica Mała (akt nr 2)"
+          ],
+          [
+            "Zamieszkanie",
+            "Mniszki (1838)"
+          ]
+        ],
+        "ur_data": "około 1817 (według wieku w akcie ślubu: 21 lat)",
+        "ur_miejsce": "Drwalew"
       },
       "dzieci": [
         {
@@ -4725,7 +4747,21 @@
           "strona": "piotr-i-marianna"
         }
       ],
-      "tresc": []
+      "tresc": [
+        {
+          "tytul": "Akt ślubu",
+          "historie": [
+            {
+              "tytul": "Akt ślubu nr 2, Leźnica Mała 1838",
+              "elementy": [
+                {
+                  "akapit": "Mikołaj Pietrasik i Agnieszka Antosiak wzięli ślub 4 lutego 1838 roku w parafii Leźnica Mała (akt nr 2). Mikołaj, syn Mateusza i Tekli, miał 21 lat, urodził się w Drwalewie i mieszkał w Mniszkach. Agnieszka, córka Macieja i Heleny, miała 17 lat, urodziła się w Borowie i mieszkała w Mniszkach przy matce. Jej matka wyszła powtórnie za mąż, za Andrzeja."
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "franciszek-adamczyk-i-ewa",
@@ -5117,17 +5153,28 @@
       "pokolenie": 5,
       "ona": {
         "imie": "Tekla",
-        "nazwisko": "",
+        "nazwisko": "Jakubczak",
         "ur": "",
         "zm": "",
-        "fakty": []
+        "fakty": [
+          [
+            "Ślub",
+            "Mateusz Pietrasik"
+          ]
+        ],
+        "uwaga": "Nazwisko panieńskie Tekli według aktu ślubu córki Marianny (Leźnica Mała 1837, akt nr 3). W akcie ślubu Mikołaja (1838) zapisano tylko jej imię."
       },
       "on": {
         "imie": "Mateusz",
         "nazwisko": "Pietrasik",
         "ur": "",
         "zm": "",
-        "fakty": []
+        "fakty": [
+          [
+            "Ślub",
+            "Tekla Jakubczak"
+          ]
+        ]
       },
       "dzieci": [
         {
@@ -5137,12 +5184,38 @@
       ],
       "lista_dzieci": [
         {
+          "imie": "Marianna",
+          "opis": "ur. około 1813, Prusinowice; ślub 5.02.1837, Leźnica Mała (akt nr 3), z Wojciechem Berezińskim; w indeksie nazwisko zapisano jako Pietrasiak"
+        },
+        {
           "imie": "Mikołaj",
-          "opis": "",
+          "opis": "ur. około 1817, Drwalew",
           "strona": "mikolaj-pietrasik-i-agnieszka"
         }
       ],
-      "tresc": []
+      "tresc": [
+        {
+          "tytul": "Akty ślubów dzieci",
+          "historie": [
+            {
+              "tytul": "Ślub Marianny, Leźnica Mała 1837",
+              "elementy": [
+                {
+                  "akapit": "5 lutego 1837 roku w parafii Leźnica Mała (akt nr 3) Marianna Pietrasiak, córka Mateusza i Tekli z Jakubczaków, wyszła za Wojciecha Berezińskiego, syna Felicjana i Rozalii. Marianna miała 24 lata, urodziła się w Prusinowicach i mieszkała w Mniszkach. Wojciech urodził się w 1817 roku i także mieszkał w Mniszkach. Świadkiem był jego brat, Andrzej Bereziński, lat 33."
+                }
+              ]
+            },
+            {
+              "tytul": "Ślub Mikołaja, Leźnica Mała 1838",
+              "elementy": [
+                {
+                  "akapit": "4 lutego 1838 roku w parafii Leźnica Mała (akt nr 2) Mikołaj Pietrasik, syn Mateusza i Tekli, ożenił się z Agnieszką Antosiak, córką Macieja i Heleny. Więcej na stronie Mikołaja i Agnieszki."
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "maciej-antosiak-i-helena",
@@ -5152,7 +5225,17 @@
         "nazwisko": "",
         "ur": "",
         "zm": "",
-        "fakty": []
+        "fakty": [
+          [
+            "Ślub",
+            "Maciej Antosiak"
+          ],
+          [
+            "Ślub II",
+            "Andrzej (przed 1838, według aktu ślubu córki Agnieszki)"
+          ]
+        ],
+        "uwaga": "W 1838 roku mieszkała w Mniszkach (parafia Leźnica Mała)."
       },
       "on": {
         "imie": "Maciej",
@@ -5170,7 +5253,7 @@
       "lista_dzieci": [
         {
           "imie": "Agnieszka",
-          "opis": "",
+          "opis": "ur. około 1821, Borów",
           "strona": "mikolaj-pietrasik-i-agnieszka"
         }
       ],
