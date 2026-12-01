@@ -2489,6 +2489,41 @@
           ]
         },
         {
+          "tytul": "Akt ślubu z Teklą",
+          "historie": [
+            {
+              "tytul": "Akt ślubu nr 47, Kutno 1865",
+              "elementy": [
+                {
+                  "akapit": "Piotr Nowalski i Tekla Rosiak wzięli ślub 2 października 1865 roku w kościele parafialnym w Kutnie (akt nr 47). Oboje mieszkali w Sójkach."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/kutno-slub-1865-piotr-nowalski-tekla-rosiak-47.jpg",
+                    "podpis": "Akt ślubu nr 47/1865 (Sójki, parafia Kutno): Piotr Paweł Nowalski i Tekla Rosiak (lewa strona, pierwszy wpis).",
+                    "zrodlo": "Archiwum Państwowe w Łodzi. Dostęp: Polskie Towarzystwo Genealogiczne, skanoteka.genealodzy.pl",
+                    "url": "https://skanoteka.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu",
+                    "linie": [
+                      "Nr 47, Sójki. Działo się w mieście Kutnie 2 października 1865 roku o godzinie dwunastej w południe.",
+                      "W obecności świadków: Józefa Kupryniaka, wyrobnika, lat 40, i Macieja Wawrzeniaka, włodarza (zarządcy folwarku), lat 42, obu zamieszkałych w Sójkach, zawarte zostało tego dnia religijne małżeństwo.",
+                      "Pan młody: Piotr Paweł (dwóch imion) Nowalski, młodzian, parobek, syn Jakuba, z pobytu niewiadomego (nie wiadomo, gdzie przebywa), i Katarzyny z Kowalczyków, małżonków Nowalskich, włościan, urodzony i zamieszkały w Sójkach, lat 20.",
+                      "Panna młoda: Tekla Rosiak, panna, córka Dionizego, zmarłego w Sójkach, i żyjącej Marianny z Szatkowskich, małżonków Rosiaków, włościan, urodzona w Sójkach i mieszkająca przy matce, wyrobnica, lat 20. Oboje z parafii kutnowskiej.",
+                      "Małżeństwo poprzedziły trzy zapowiedzi w kościele parafialnym w Kutnie: 17 i 24 września oraz 1 października 1865 roku. Zgodę na małżeństwo ustnie wyraziły obecne matki obojga nowożeńców. Nowożeńcy oświadczyli, że nie zawarli umowy przedślubnej. Ślubu udzielił ks. Brzezikowski, miejscowy wikariusz.",
+                      "Akt po przeczytaniu został podpisany przez urzędnika stanu cywilnego. Nowożeńcy i świadkowie nie umieją pisać."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
           "tytul": "Pochowany na Zarzewiu",
           "historie": [
             {
