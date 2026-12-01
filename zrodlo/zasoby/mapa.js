@@ -17,6 +17,15 @@ const MIEJSCA = [
   ["Jan Nowalski","jan-i-marianna","her","5","śluby w Kutnie: 1820, 1831, 1846"],
   ["Wojciech Nowalski","wojciech-i-kunegunda","her","6","w Sójkach od około 1817–1818 roku"],
   ["Kunegunda Skrocka","wojciech-i-kunegunda","her","6","zmarła w Sójkach"]]},
+ {id:"strzelce", n:"Strzelce", s:"parafia, pow. kutnowski (99-307)", lat:52.318528, lon:19.4090336, dok:true, reg:"lecz", e:[
+  ["Julianna Markowska","jan-i-marianna","her","5","urodzona w Strzelcach; druga żona Jana Nowalskiego, ślub w Kutnie 1831"],
+  ["Wojciech Nowalski i Kunegunda Skrocka","wojciech-i-kunegunda","her","6","Wojciech mieszkał w Wieszczycach w parafii Strzelce"]]},
+ {id:"wieszczyce", ls:"l", n:"Wieszczyce", s:"parafia Strzelce", lat:52.311791, lon:19.3798963, dok:true, reg:"lecz", e:[
+  ["Wojciech Nowalski","wojciech-i-kunegunda","her","6","mieszkał tu najpierw, od około 1817–1818 roku w Sójkach"]]},
+ {id:"wierzbica", n:"Wierzbica Górna", s:"okolice Wołczyna, pow. kluczborski", lat:51.0321943, lon:17.9816259, dok:true, reg:null, e:[
+  ["Maria Murzyńska","eustachy-i-maria","his","2","mieszkała pod nr 46; zmarła 1972"],
+  ["Justyna Drewnicka","mikolaj-i-justyna","his","3","zmarła 1959, pochowana na miejscowym cmentarzu"],
+  ["Agnieszka i Michał Bonisławscy","agnieszka-i-michal","his","r","oboje tu zmarli"]]},
  {id:"gora", n:"Góra Świętej Małgorzaty", s:"parafia; tu także Czerników", lat:52.034, lon:19.287, dok:false, reg:"lecz", e:[
   ["Wawrzyniec Nowalski","wawrzyniec-i-stanislawa","her","2","urodzony 1880"],
   ["Piotr Nowalski i Marianna Pietrasik","piotr-i-marianna","her","3","ślub w Czernikowie, 1881; rodzina w parafii do 1881 roku"]]},
@@ -66,7 +75,7 @@ const MIEJSCA = [
   ["Jan Murzyński i Katarzyna Strońska","jan-i-katarzyna","his","7","chrzest syna Józefa, 1789"]]}
 ];
 const REGIONY = {
- lecz:{n:"Kutno, Łęczyca, Łódź", lon:[18.85,19.95], lat:[51.62,52.36]},
+ lecz:{n:"Kutno, Łęczyca, Łódź", lon:[18.85,19.95], lat:[51.62,52.44]},
  maz:{n:"Mszczonów i Żyrardów", lon:[20.22,20.78], lat:[51.82,52.14]},
  kresy:{n:"Płaucza Mała i Kozłów", lon:[24.65,25.65], lat:[49.32,49.82]}
 };
@@ -76,13 +85,10 @@ const ORIENTACJA = [
 ];
 const DO_ZLOKALIZOWANIA = [
  ["Wymysłów (parafia Chojnata)","urodzenie Marianny Żukowskiej, 1847","stanislaw-i-marianna","her","3","Kilkadziesiąt wsi o tej nazwie; znana tylko parafia."],
- ["Wierzbica Górna","miejsce zamieszkania i zgonu po wojnie: Maria Murzyńska, Justyna Drewnicka, Agnieszka i Michał Bonisławscy","agnieszka-i-michal","his","r","Kilka miejscowości o tej nazwie; potrzebne potwierdzenie powiatu."],
  ["Horodyszcze","ślub Jana Murzyńskiego i Katarzyny Strońskiej, 1776; pochówek Józefa Strońskiego","jan-i-katarzyna","his","7","Kilka wsi o tej nazwie w dawnej Galicji i na Wołyniu."],
  ["Borów","urodzenie Agnieszki Antosiak","mikolaj-pietrasik-i-agnieszka","her","4","Bardzo częsta nazwa; w akcie brak parafii."],
  ["Drwalew","urodzenie Mikołaja Pietrasika","mikolaj-pietrasik-i-agnieszka","her","4","Kilka miejscowości o tej nazwie; w akcie brak parafii."],
  ["Śleszynek (parafia Sołek)","urodzenie Jana Nowalskiego","jan-i-marianna","her","5","Trzeba ustalić, o którą parafię chodzi."],
- ["Wieszczyce (parafia Strzelce)","wcześniejsze miejsce zamieszkania Wojciecha Nowalskiego","wojciech-i-kunegunda","her","6","Strzelce to częsta nazwa; potrzebne potwierdzenie powiatu."],
- ["Strzelce","urodzenie Julianny Markowskiej, drugiej żony Jana Nowalskiego","jan-i-marianna","her","5","Częsta nazwa, akt nie podaje powiatu."],
  ["Raków Duży (gm. Uszczyn)","śmierć Józefy Bogus, 1926","jozefa-i-wladyslaw","her","r","Gmina Uszczyn już nie istnieje; trzeba ustalić dzisiejsze położenie."],
  ["Wojków (pow. sieradzki)","urodzenie Wojciecha Stareckiego","feliksa-i-wojciech","her","r","Kilka miejscowości o tej nazwie."],
  ["Maszów (Wołyń)","urodzenie Ireny Nowalskiej, 1924","irena-i-telesfor","her","r","Dzisiejsza Ukraina; potrzebna dzisiejsza nazwa wsi."],
