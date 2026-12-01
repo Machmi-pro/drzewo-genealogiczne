@@ -59,3 +59,10 @@
 .mappage .todo .tx{font-size:.93rem;color:var(--muted)}
 .mappage .todo .dot{width:.55rem;height:.55rem;border-radius:50%;display:inline-block;flex:none}
 .mappage .mfoot{font-family:var(--mono);font-size:.7rem;color:var(--muted);letter-spacing:.03em;border-top:1px solid var(--rule);padding-top:1rem;margin:0}
+@media (max-width:560px){
+.mappage .filters{gap:.6rem}
+.mappage .fgroup{flex-basis:100%;gap:.3rem}
+.mappage .fgroup .label{flex-basis:100%;margin:0}
+.mappage #f-linia .chip{flex:0 0 auto;white-space:nowrap;padding:.32rem .5rem;font-size:.7rem}
+.mappage #f-linia .chip .dot{margin-right:.25rem}
+}

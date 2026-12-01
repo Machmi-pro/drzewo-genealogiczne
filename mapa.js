@@ -87,9 +87,9 @@ const MIEJSCA = [
   ["Jan Murzyński i Katarzyna Strońska","jan-i-katarzyna","his","7","chrzest syna Józefa, 1789"]]}
 ];
 const REGIONY = {
- lecz:{n:"Kutno, Łęczyca, Łódź", lon:[18.85,19.95], lat:[51.30,52.44]},
- maz:{n:"Mszczonów i Żyrardów", lon:[20.22,20.78], lat:[51.82,52.14]},
- kresy:{n:"Płaucza Mała i Kozłów", lon:[24.65,25.65], lat:[49.32,49.82]}
+ lecz:{n:"Kutno, Łęczyca, Łódź", k:"Kutno, Łódź", lon:[18.85,19.95], lat:[51.30,52.44]},
+ maz:{n:"Mszczonów i Żyrardów", k:"Mszczonów", lon:[20.22,20.78], lat:[51.82,52.14]},
+ kresy:{n:"Płaucza Mała i Kozłów", k:"Płaucza Mała", lon:[24.65,25.65], lat:[49.32,49.82]}
 };
 const ORIENTACJA = [
  ["Warszawa",52.230,21.011],["Kraków",50.062,19.937],["Wrocław",51.108,17.039],["Lwów",49.840,24.030],
@@ -174,7 +174,7 @@ function cluster(r,ms,f){
   el("circle",{cx:x,cy:y,r:15*f,class:"halo"},g); dot(g,x,y,12*f,fillFor(es));
   const c=el("text",{x,y:y+4.5*f,"font-size":13*f,"text-anchor":"middle",class:"cnt"},g);c.textContent=ms.length;
   const right=r==="maz";
-  const t=el("text",{x:x+(right?20:-20)*f,y:y+5*f,"font-size":15*f,"stroke-width":3*f,"text-anchor":right?"start":"end"},g);t.textContent=REGIONY[r].n;
+  const t=el("text",{x:x+(right?20:-20)*f,y:y+5*f,"font-size":15*f,"stroke-width":3*f,"text-anchor":right?"start":"end"},g);t.textContent=REGIONY[r].k;
   const go=()=>{setZoom(r);if(!ms.some(m=>m.id===sel)){sel=ms[0].id;renderPanel()}};
   g.addEventListener("click",go);g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();go()}});
 }
