@@ -2605,12 +2605,12 @@
       "on": {
         "imie": "Stanisław Józef",
         "nazwisko": "Adamczyk",
-        "ur": "1853",
+        "ur": "1851",
         "zm": "1919",
         "ojciec": "Andrzej Adamczyk",
         "matka": "Wiktoria z d. Kołodziejczyk",
         "rodzice": "andrzej-adamczyk-i-wiktoria",
-        "ur_data": "30.03.1853",
+        "ur_data": "5.03.1851",
         "ur_miejsce": "Władysławów (parafia Mszczonów)",
         "zm_data": "23.01.1919",
         "zm_miejsce": "Marianka (parafia Lutkówka), jako wdowiec",
@@ -4628,13 +4628,13 @@
           "opis": "ur. 1849, Władysławów (parafia Mszczonów). Ślub w 1871 roku w Mszczonowie z Antoniną Lipiec. Ślub w 1896 roku w Żyrardowie z Anną Pauliną Schmitke"
         },
         {
-          "imie": "Stanisław",
-          "opis": "ur. 5 marca 1851 lub 30 marca 1853, Władysławów (parafia Mszczonów). Ślub w 1876 roku w Mszczonowie z Julią Sikorską. Zm. 11 stycznia 1896, parafia Mszczonów, w wieku 43 lat"
+          "imie": "Stanisław Józef",
+          "opis": "ur. 5 marca 1851, Władysławów (parafia Mszczonów). Ślub w 1875 roku z Marianną Żukowską, w 1895 roku z Florentyną Stefankowicz. Zm. 1919, Marianka",
+          "strona": "stanislaw-i-marianna"
         },
         {
-          "imie": "Stanisław Józef",
-          "opis": "ur. 5 marca 1851 lub 30 marca 1853, Władysławów (parafia Mszczonów). Ślub w 1875 roku z Marianną Żukowską, w 1895 roku z Florentyną Stefankowicz. Zm. 1919, Marianka",
-          "strona": "stanislaw-i-marianna"
+          "imie": "Stanisław",
+          "opis": "ur. 30 marca 1853, Władysławów (parafia Mszczonów). Ślub w 1876 roku w Mszczonowie z Julią Sikorską. Zm. 11 stycznia 1896, parafia Mszczonów, w wieku 43 lat"
         },
         {
           "imie": "Józefa",
@@ -4658,10 +4658,10 @@
               "tytul": "Dwaj synowie o imieniu Stanisław",
               "elementy": [
                 {
-                  "akapit": "Andrzej i Wiktoria ochrzcili dwóch synów o imieniu Stanisław: pierwszego 5 marca 1851 roku, drugiego 30 marca 1853 roku. Obaj dożyli dorosłości. Jeden, Stanisław Józef, w 1875 roku ożenił się z Marianną Żukowską, a w styczniu 1895 roku jako wdowiec z Florentyną Stefankowicz. Zmarł w 1919 roku. Drugi w listopadzie 1876 roku ożenił się w Mszczonowie z Julią Sikorską i zmarł 11 stycznia 1896 roku w parafii Mszczonów."
+                  "akapit": "Andrzej i Wiktoria ochrzcili dwóch synów o imieniu Stanisław: pierwszego 5 marca 1851 roku, drugiego 30 marca 1853 roku. Obaj dożyli dorosłości. Starszy, Stanisław Józef, w 1875 roku ożenił się z Marianną Żukowską, a w styczniu 1895 roku jako wdowiec z Florentyną Stefankowicz. Zmarł w 1919 roku. Młodszy w listopadzie 1876 roku ożenił się w Mszczonowie z Julią Sikorską i zmarł 11 stycznia 1896 roku w parafii Mszczonów."
                 },
                 {
-                  "akapit": "Wiek podany w aktach: mąż Julii miał 23 lata przy ślubie w 1876 roku i 43 lata przy zgonie w 1896 roku, co pasuje do urodzenia w 1853 roku. Stanisław Józef miał 44 lata przy ślubie w 1895 roku, co pasuje do 1851 roku, a 65 lat w akcie zgonu z 1919 roku, co pasuje do 1853 roku."
+                  "akapit": "Daty urodzenia przypisano według wieku podanego w aktach: mąż Julii miał 23 lata przy ślubie w 1876 roku i 43 lata przy zgonie w 1896 roku, a Stanisław Józef 44 lata przy ślubie w 1895 roku. Tylko akt zgonu Stanisława Józefa z 1919 roku podaje 65 lat, co pasowałoby do 1853 roku."
                 }
               ]
             }
