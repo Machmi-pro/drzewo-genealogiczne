@@ -5001,7 +5001,7 @@
         },
         {
           "imie": "Józefa",
-          "opis": "zm. 1904, Długowola, jako Józefa Popkowicz"
+          "opis": "Ślub w 1855 roku w Goszczynie z Kazimierzem Popkowiczem. Zm. 1904, Długowola, jako Józefa Popkowicz"
         }
       ],
       "tresc": [
@@ -5170,6 +5170,30 @@
               ]
             },
             {
+              "tytul": "Ślub Józefy z Kazimierzem Popkowiczem, 1855",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/goszczyn-slub-1855-jozefa-adamczyk-2.jpg",
+                    "podpis": "Akt małżeństwa nr 2/1855 (Długowola, parafia Goszczyn): Kazimierz Popkowicz i Józefa Adamczyk (prawa strona, dolny wpis, początek aktu).",
+                    "zrodlo": "Archiwum Państwowe w Warszawie Oddział w Grodzisku Mazowieckim. Dostęp: Polskie Towarzystwo Genealogiczne, skanoteka.genealodzy.pl",
+                    "url": "https://skanoteka.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu",
+                    "linie": [
+                      "Nr 2, wieś Długowola. Działo się w mieście Goszczynie 15 stycznia 1855 roku o godzinie dwunastej w południe.",
+                      "Wiadomo czynimy, że w obecności świadków Marcina Rutki i Stanisława Rutki, obydwóch gospodarzy we wsi Długowola zamieszkałych, zawarto dziś religijne małżeństwo między Kazimierzem Popkowiczem, młodzieńcem, gospodarzem w Długowoli zamieszkałym, synem zmarłego Wawrzyńca i żyjącej Anny ze Stępniów, małżonków Popkowiczów, w Długowoli zamieszkałej…"
+                    ],
+                    "uwaga": "Dalsza część aktu jest na następnej stronie księgi. Według indeksu Geneteki: Kazimierz miał 23 lata, Józefa 20 lat, rodzice Józefy to Franciszek i Ewa, a świadek Marcin Rutka był ojczymem Kazimierza."
+                  }
+                }
+              ]
+            },
+            {
               "tytul": "Akt zgonu Józefy Popkowicz, 1904",
               "elementy": [
                 {
@@ -5189,6 +5213,47 @@
                       "Stawili się dwaj pełnoletni rolnicy ze wsi Długowola i oświadczyli, że poprzedniego dnia w nocy zmarła we wsi Długowola Józefa Popkowicz (w akcie także po polsku: Józefa Popkowicz), wdowa, gospodyni, urodzona we wsi Długowola, córka Franciszka i Ewy, małżonków Adamczyków (w akcie także po polsku: córka Franciszka i Ewy małżonków Adamczyk).",
                       "Akt przeczytano obecnym, którzy nie umieją pisać, i podpisał go tylko ksiądz administrator parafii."
                     ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Dzieci Józefy i Kazimierza Popkowiczów",
+          "historie": [
+            {
+              "tytul": "Dzieci Józefy i Kazimierza Popkowiczów",
+              "elementy": [
+                {
+                  "akapit": "Marianna, ur. 1860, Broniszew (parafia Goszczyn). Ślub w 1882 roku w Goszczynie z Józefem Rutką."
+                },
+                {
+                  "akapit": "Józef, ur. 1863, Długowola (parafia Goszczyn)."
+                },
+                {
+                  "akapit": "Walenty, ur. 1866, Długowola (parafia Goszczyn). Ślub w 1889 roku w Goszczynie z Franciszką Krzesińską."
+                },
+                {
+                  "akapit": "Franciszka i Stanisław, ur. 1869, Długowola (parafia Goszczyn), wpisani w jednym akcie urodzenia (nr 12)."
+                },
+                {
+                  "akapit": "Szczepan Jan, ur. 1871, Długowola (parafia Goszczyn). Ślub w 1898 roku w Goszczynie z Marianną Węgierską."
+                },
+                {
+                  "akapit": "Antonina, ur. 1875, Długowola (parafia Goszczyn). Ślub w 1895 roku w Goszczynie z Pawłem Kuligowskim."
+                },
+                {
+                  "akapit": "Anna, ur. 1878, Długowola (parafia Goszczyn). Ślub w 1900 roku w Goszczynie z Janem Wiewiórem."
+                },
+                {
+                  "akapit": "W indeksie są dwa śluby Stanisława Popkowicza, syna Kazimierza i Józefy z Adamczyków: w 1896 roku w Belsku Dużym z Zofią Tkaczyk i w 1898 roku w Goszczynie z Zofią Wiewiór. Z indeksu nie wynika, czy to ten sam Stanisław."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "Geneteka, indeks urodzeń i małżeństw parafii Goszczyn i Belsk Duży",
+                    "url": "https://geneteka.genealodzy.pl"
                   }
                 }
               ]
