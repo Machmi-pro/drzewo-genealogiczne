@@ -2621,7 +2621,7 @@
           ],
           [
             "Ślub II",
-            "Florentyna Stefankiewicz, 1.01.1895, Mszczonów. Florentyna miała wówczas 21 lat, urodzona w Rudzie, zamieszkała w Grudzinach, córka zmarłego Grzegorza Stefankiewicza i żyjącej Teodozji z domu Nowak"
+            "Florentyna Stefankowicz, 21.01.1895, Mszczonów. Florentyna miała wówczas 21 lat, urodzona w Rudzie, córka zmarłego Grzegorza i żyjącej Balbiny z Nowaków, małżonków Stefankowiczów"
           ],
           [
             "Wiek",
@@ -2690,6 +2690,37 @@
               "elementy": [
                 {
                   "akapit": "Stanisław Józef mieszkał w Lutkówce i Mariance w powiecie błońskim."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Akty",
+          "historie": [
+            {
+              "tytul": "Drugi ślub Stanisława, 1895",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/mszczonow-malzenstwa-1895-stanislaw-adamczyk-florentyna-stefankowicz-4.jpg",
+                    "podpis": "Akt małżeństwa nr 4/1895 (parafia Mszczonów): Stanisław Adamczyk, wdowiec, i Florentyna Stefankowicz.",
+                    "zrodlo": "Archiwum Państwowe w Warszawie Oddział w Grodzisku Mazowieckim. Dostęp: Polskie Towarzystwo Genealogiczne, skanoteka.genealodzy.pl",
+                    "url": "https://skanoteka.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu (z języka rosyjskiego)",
+                    "linie": [
+                      "Nr 4. Działo się w mieście Mszczonowie 9 (21) stycznia 1895 roku o godzinie dziesiątej rano.",
+                      "W obecności świadków Wawrzyńca Nantasza, robotnika z Warszawy, i Marcina Borowskiego, lat 30, kamieniarza z Żyrardowa, zawarto religijny związek małżeński między Stanisławem Adamczykiem (w akcie także po polsku: Stanisław Adamczyk), rolnikiem, wdowcem po zmarłej w Mariance 3 (15) stycznia ubiegłego roku Mariannie z Żukowskich, urodzonym we Władysławowie, zamieszkałym w Mariance, synem zmarłych Andrzeja i Wiktorii z Kołodziejczyków, małżonków Adamczyków, lat 44,",
+                      "a Florentyną Stefankowicz (w akcie także po polsku: Florentyna Stefankowicz), panną przy matce, urodzoną w Rudzie, córką zmarłego Grzegorza i żyjącej Balbiny z Nowaków, małżonków Stefankowiczów, lat 21.",
+                      "Małżeństwo poprzedziły trzy zapowiedzi ogłoszone w kościołach parafialnych mszczonowskim i lutkowskim: 25 grudnia ubiegłego roku (6 stycznia) oraz 1 (13) i 8 (20) stycznia bieżącego roku. Nowożeńcy oświadczyli, że nie zawarli umowy przedślubnej. Ślubu udzielił ksiądz Józef, wikariusz.",
+                      "Akt przeczytano i podpisał go ksiądz oraz świadkowie. Nowożeńcy nie umieją pisać."
+                    ]
+                  }
                 }
               ]
             }
@@ -4679,6 +4710,56 @@
                       "Nr 115, Bronisławów. Działo się w mieście Mszczonowie 20 czerwca (2 lipca) 1887 roku o godzinie pierwszej po południu.",
                       "Stawili się Wojciech Adamczyk, lat 40, i drugi świadek, lat 57, rolnicy zamieszkali we wsi Bronisławów, i oświadczyli, że we wsi Bronisławów 18 (30) czerwca bieżącego roku o godzinie drugiej rano zmarł Andrzej Adamczyk (w akcie także po polsku: Andrzej Adamczyk), rolnik, lat 75, syn Franciszka i Ewy z Badełków, małżonków Adamczyków. Pozostawił owdowiałą żonę Wiktorię z Kołodziejczyków.",
                       "Akt przeczytano obecnym, którzy nie umieją pisać, i podpisał go tylko ksiądz, administrator parafii Mszczonów."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Akt urodzenia Stanisława, 1851",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/mszczonow-urodzenia-1851-stanislaw-adamczyk-68.jpg",
+                    "podpis": "Akt urodzenia nr 68/1851 (Władysławów, parafia Mszczonów): Stanisław, syn Andrzeja Adamczyka i Wiktorii z Kołodziejczyków.",
+                    "zrodlo": "Archiwum Państwowe w Warszawie Oddział w Grodzisku Mazowieckim. Dostęp: Polskie Towarzystwo Genealogiczne, skanoteka.genealodzy.pl",
+                    "url": "https://skanoteka.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu",
+                    "linie": [
+                      "Nr 68, Władysławów. Działo się w mieście Mszczonowie 10 marca 1851 roku o godzinie siódmej wieczorem.",
+                      "Stawił się Andrzej Adamczyk, gospodarz z Władysławowa, lat 31, w obecności Andrzeja Kołodziejczyka, parobka z Piekar, lat 25, i drugiego świadka, gospodarza, i okazał dziecię płci męskiej, urodzone we wsi Władysławów 5 bieżącego miesiąca o godzinie jedenastej przed południem z jego małżonki Wiktorii z Kołodziejczyków, lat 32. Dziecku na chrzcie świętym nadano imię Stanisław.",
+                      "Rodzicami chrzestnymi byli wspomniany Andrzej Kołodziejczyk i Katarzyna Steczkowska.",
+                      "Akt podpisał ksiądz, proboszcz mszczonowski, ponieważ stawający i świadkowie nie umieją pisać."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Akt urodzenia Stanisława, 1853",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/mszczonow-urodzenia-1853-stanislaw-adamczyk-81.jpg",
+                    "podpis": "Akt urodzenia nr 81/1853 (Władysławów, parafia Mszczonów): Stanisław, syn Andrzeja Adamczyka i Wiktorii z Kołodziejczyków (prawa strona, dolny wpis).",
+                    "zrodlo": "Archiwum Państwowe w Warszawie Oddział w Grodzisku Mazowieckim. Dostęp: Polskie Towarzystwo Genealogiczne, skanoteka.genealodzy.pl",
+                    "url": "https://skanoteka.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu",
+                    "linie": [
+                      "Nr 81, Władysławów. Działo się w mieście Mszczonowie 31 marca 1853 roku.",
+                      "Stawił się Andrzej Adamczyk, gospodarz z Władysławowa, lat 33, w obecności dwóch świadków, gospodarzy z Władysławowa, i okazał dziecię płci męskiej, urodzone we Władysławowie 30 bieżącego miesiąca i roku z jego małżonki Wiktorii z Kołodziejczyków, lat 34. Dziecku na chrzcie świętym nadano imię Stanisław.",
+                      "Rodzicami chrzestnymi byli Wincenty Malinowski i Józefa Linartówna.",
+                      "Akt podpisał ksiądz Antoni, wikariusz mszczonowski, ponieważ stawający i świadkowie nie umieją pisać."
                     ]
                   }
                 }
