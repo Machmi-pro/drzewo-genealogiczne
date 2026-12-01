@@ -2831,6 +2831,42 @@
           ]
         },
         {
+          "tytul": "Drugi ślub Marianny",
+          "historie": [
+            {
+              "tytul": "Akt ślubu nr 813, Łódź 1908",
+              "elementy": [
+                {
+                  "akapit": "Po śmierci Piotra Marianna wyszła powtórnie za mąż. Ślub z Antonim Kubiakiem, wdowcem, odbył się 15/28 czerwca 1908 roku w Łodzi, w parafii Świętego Krzyża (akt nr 813). Jednym ze świadków był Michał Leśniak."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/lodz-sw-krzyza-slub-1908-kubiak-nowalska-813.jpg",
+                    "podpis": "Akt ślubu nr 813/1908 (Łódź, parafia Świętego Krzyża): Antoni Kubiak i Marianna Nowalska z domu Pietrasik (prawa strona).",
+                    "zrodlo": "Archiwum Państwowe w Łodzi. Dostęp: Polskie Towarzystwo Genealogiczne, skanoteka.genealodzy.pl",
+                    "url": "https://skanoteka.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu (z języka rosyjskiego)",
+                    "linie": [
+                      "Nr 813. Działo się w mieście Łodzi, w parafii Świętego Krzyża, dnia 15/28 czerwca 1908 roku o godzinie szóstej wieczorem.",
+                      "Oświadczamy, że w obecności świadków: Wawrzyńca Błaszczyka i Michała Leśniaka, pełnoletnich robotników w Łodzi, zawarty został dziś religijny związek małżeński.",
+                      "Pan młody: Antoni Kubiak, robotnik, lat 64, zamieszkały w Łodzi, urodzony we wsi Russocice, powiat koniński, syn Wojciecha i Katarzyny, wdowiec po zmarłej Zuzannie Szulc.",
+                      "Panna młoda: Marianna Nowalska, robotnica, lat 67, zamieszkała w Łodzi, urodzona we wsi Topola, powiat łęczycki, córka Michała i Agnieszki, małżonków Pietrasików, wdowa po zmarłym Piotrze.",
+                      "Małżeństwo poprzedziły trzy zapowiedzi w tutejszym kościele parafialnym: 25 maja / 7 czerwca bieżącego roku i w dwie następne niedziele. Nowożeńcy nie zawarli umowy przedślubnej. Obrzędu religijnego dopełnił miejscowy wikariusz, ks. Antoni.",
+                      "Akt ten nowożeńcom i świadkom przeczytano i przez nas podpisano.",
+                      "Na marginesie dopisano słowa: Pietrasik oraz „wdową po zmarłym Piotrze”."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
           "tytul": "Pochowany na Zarzewiu",
           "historie": [
             {
