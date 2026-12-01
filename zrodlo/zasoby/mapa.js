@@ -22,6 +22,12 @@ const MIEJSCA = [
   ["Wojciech Nowalski i Kunegunda Skrocka","wojciech-i-kunegunda","her","6","Wojciech mieszkał w Wieszczycach w parafii Strzelce"]]},
  {id:"wieszczyce", ls:"l", n:"Wieszczyce", s:"parafia Strzelce", lat:52.311791, lon:19.3798963, dok:true, reg:"lecz", e:[
   ["Wojciech Nowalski","wojciech-i-kunegunda","her","6","mieszkał tu najpierw, od około 1817–1818 roku w Sójkach"]]},
+ {id:"horodyszcze", n:"Horodyszcze", s:"", lat:49.500562, lon:25.347063, dok:true, reg:"kresy", e:[
+  ["Katarzyna Strońska i Jan Murzyński","jan-i-katarzyna","his","7","ślub 3.11.1776; Katarzyna określona jako panna z Horodyszcz"],
+  ["Józef Stroński","jan-i-katarzyna","his","7","pochowany w Horodyszczach, zgon 1776"]]},
+ {id:"maszow", n:"Maszów", s:"obwód wołyński, Ukraina", lat:51.1918177, lon:24.1106394, dok:true, reg:null, e:[
+  ["Wawrzyniec Nowalski i Stanisława Adamczyk","wawrzyniec-i-stanislawa","her","2","po przeniesieniu na Wołyń mieszkali tu z rodziną"],
+  ["Irena Nowalska","irena-i-telesfor","her","r","urodzona 4 maja 1924"]]},
  {id:"wierzbica", n:"Wierzbica Górna", s:"okolice Wołczyna, pow. kluczborski", lat:51.0321943, lon:17.9816259, dok:true, reg:null, e:[
   ["Maria Murzyńska","eustachy-i-maria","his","2","mieszkała pod nr 46; zmarła 1972"],
   ["Justyna Drewnicka","mikolaj-i-justyna","his","3","zmarła 1959, pochowana na miejscowym cmentarzu"],
@@ -70,7 +76,7 @@ const MIEJSCA = [
   ["Michał Bonisławski","michal-i-paracewa","his","r","urodzony 1879"],
   ["Anna Bonisławska","anna-i-ludwik","his","r","urodzona 1915"],
   ["Agnieszka i Michał Bonisławscy","agnieszka-i-michal","his","r","oboje urodzeni w Płauczy Małej"]]},
- {id:"kozlow", n:"Kozłów", s:"parafia", lat:49.555, lon:25.255, dok:false, reg:"kresy", e:[
+ {id:"kozlow", ls:"l", n:"Kozłów", s:"parafia", lat:49.555, lon:25.255, dok:false, reg:"kresy", e:[
   ["Michał Sarnicki","michal-i-franciszka","his","4","urodzony 1801"],
   ["Jan Murzyński i Katarzyna Strońska","jan-i-katarzyna","his","7","chrzest syna Józefa, 1789"]]}
 ];
@@ -85,13 +91,11 @@ const ORIENTACJA = [
 ];
 const DO_ZLOKALIZOWANIA = [
  ["Wymysłów (parafia Chojnata)","urodzenie Marianny Żukowskiej, 1847","stanislaw-i-marianna","her","3","Kilkadziesiąt wsi o tej nazwie; znana tylko parafia."],
- ["Horodyszcze","ślub Jana Murzyńskiego i Katarzyny Strońskiej, 1776; pochówek Józefa Strońskiego","jan-i-katarzyna","his","7","Kilka wsi o tej nazwie w dawnej Galicji i na Wołyniu."],
  ["Borów","urodzenie Agnieszki Antosiak","mikolaj-pietrasik-i-agnieszka","her","4","Bardzo częsta nazwa; w akcie brak parafii."],
  ["Drwalew","urodzenie Mikołaja Pietrasika","mikolaj-pietrasik-i-agnieszka","her","4","Kilka miejscowości o tej nazwie; w akcie brak parafii."],
  ["Śleszynek (parafia Sołek)","urodzenie Jana Nowalskiego","jan-i-marianna","her","5","Trzeba ustalić, o którą parafię chodzi."],
  ["Raków Duży (gm. Uszczyn)","śmierć Józefy Bogus, 1926","jozefa-i-wladyslaw","her","r","Gmina Uszczyn już nie istnieje; trzeba ustalić dzisiejsze położenie."],
  ["Wojków (pow. sieradzki)","urodzenie Wojciecha Stareckiego","feliksa-i-wojciech","her","r","Kilka miejscowości o tej nazwie."],
- ["Maszów (Wołyń)","urodzenie Ireny Nowalskiej, 1924","irena-i-telesfor","her","r","Dzisiejsza Ukraina; potrzebna dzisiejsza nazwa wsi."],
  ["Trościaniec Wielki","Anna Bonisławska: praca w szkole od 1939 (wg wspomnień Ludwika Pichura); Agnieszka: uczennica tamtejszej szkoły","anna-i-ludwik","his","r","Dzisiejsza Ukraina; potrzebna dzisiejsza nazwa i położenie."]
 ];
 const POZA_MAPA = [
