@@ -2758,6 +2758,40 @@
                   }
                 }
               ]
+            },
+            {
+              "tytul": "Księga ludności",
+              "elementy": [
+                {
+                  "akapit": "Rodzina Piotra Nowalskiego została wpisana do księgi ludności pod numerem 23. Wpisano Piotra, jego drugą żonę Mariannę, córkę Franciszkę z pierwszego małżeństwa oraz dzieci Piotra i Marianny: Józefa, Wawrzyńca, Andrzeja, Weronikę, Stanisława, Stanisławę i Janinę. Jako poprzednie miejsce zamieszkania rodziny podano wieś Sójki. W uwagach zapisano zgony Piotra, Franciszki, Józefa i Janiny, a także wyłączenie z księgi Marianny i córek, które wyszły za mąż."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/ksiega-ludnosci-piotr-nowalski-23.jpg",
+                    "podpis": "Księga ludności, wpis nr 23: Piotr Paweł Nowalski, Marianna z Pietrzaków i dzieci.",
+                    "zrodlo": "Archiwum Państwowe w Płocku Oddział w Kutnie",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu (z języka rosyjskiego)",
+                    "linie": [
+                      "Nr 23.",
+                      "1. Piotr Paweł (dwa imiona) Nowalski. Rodzice: Jakub i Katarzyna. Urodzony 5 czerwca 1845 we wsi i gminie Sójki, powiat kutnowski, gubernia warszawska. Żonaty. Pochodzenie: gminne (stan włościański). Wyznanie: rzymskokatolickie. Zajęcie: robotnik. Poprzednie miejsce zamieszkania: wieś Sójki, przeniesiony ze starej księgi, nr 20/320, tom II. Uwagi: zmarł 31 stycznia / 13 lutego 1906 roku.",
+                      "2. Franciszka Nowalska. Rodzice: Piotr i Tekla z domu Rosiak. Urodzona 25 maja / 6 czerwca 1875 we wsi i gminie Sójki, powiat kutnowski, gubernia warszawska. Panna. Pochodzenie: gminne. Wyznanie: rzymskokatolickie. Zajęcie: przy ojcu Piotrze. Poprzednie miejsce zamieszkania: wieś Sójki. Uwagi: zmarła 3/15 maja 1895 roku.",
+                      "3. Marianna Nowalska z domu Pietrzak. Rodzice: Mikołaj i Agnieszka z domu Antczak. Urodzona 23 marca 1841 we wsi Kozuby Średnie, gmina Topola, powiat łęczycki, gubernia kaliska. Zamężna. Pochodzenie: gminne. Wyznanie: rzymskokatolickie. Zajęcie: przy mężu Piotrze. Poprzednie miejsce zamieszkania: wieś Kozuby Średnie, wpisana na podstawie instrukcji o prowadzeniu ksiąg ludności. Uwagi: wyłączona na podstawie pisma prezydenta miasta Łodzi z 28 stycznia 1908 roku, nr 34521, jako wychodząca za mąż za Antoniego Kubiaka.",
+                      "4. Józef Nowalski. Rodzice: Piotr i Marianna z domu Pietrzak. Urodzony 16/28 listopada 1891 we wsi Drzewoszki Małe, gmina Wojszyce, powiat kutnowski, gubernia warszawska. Kawaler. Pochodzenie: gminne. Wyznanie: rzymskokatolickie. Zajęcie: przy rodzicach. Poprzednie miejsce zamieszkania: wieś Sójki. Uwagi: zmarł 24 listopada / 6 grudnia 1895 roku.",
+                      "5. Wawrzyniec (Ławrientij) Nowalski. Rodzice: Piotr i Marianna z domu Pietrzak. Urodzony w 1880 roku (dnia i miesiąca nie wpisano) we wsi Góra Świętej Małgorzaty, gmina Tum, powiat łęczycki, gubernia kaliska. Kawaler. Pochodzenie: gminne. Wyznanie: rzymskokatolickie. Zajęcie: przy rodzicach. Poprzednie miejsce zamieszkania: wieś Sójki. Uwagi: zaliczony do pospolitego ruszenia (opołczenia) 1. kategorii od 1901 roku; przepisany na stronę 686 tej księgi.",
+                      "6. Andrzej Nowalski. Rodzice: Piotr i Marianna z domu Pietrzak. Urodzony 18/30 października 1884 we wsi Witaszewice, gmina Tum, powiat łęczycki, gubernia kaliska. Kawaler. Pochodzenie: gminne. Wyznanie: rzymskokatolickie. Zajęcie: przy rodzicach. Poprzednie miejsce zamieszkania: wieś Sójki. Uwagi: przyjęty do służby wojskowej w 1906 roku; przepisany na stronę 684.",
+                      "7. Weronika Nowalska. Rodzice: Piotr i Marianna z domu Pietrzak. Urodzona 5/17 stycznia 1888 we wsi Solca Mała, gmina Tkaczew, powiat łęczycki, gubernia kaliska. Panna. Pochodzenie: gminne. Wyznanie: rzymskokatolickie. Zajęcie: przy rodzicach. Poprzednie miejsce zamieszkania: wieś Sójki. Uwagi: wymeldowana do miasta Łodzi po wyjściu za mąż za Stefana Orskiego.",
+                      "8. Stanisław Nowalski. Rodzice: Piotr i Marianna z domu Pietrzak. Urodzony 18/30 sierpnia 1889 we wsi Żubardź, powiat łódzki, gubernia piotrkowska. Kawaler. Pochodzenie: gminne. Wyznanie: rzymskokatolickie. Zajęcie: przy rodzicach. Poprzednie miejsce zamieszkania: wieś Sójki.",
+                      "9. Stanisława Nowalska. Rodzice: Piotr i Marianna z domu Pietrzak. Urodzona 8/20 września 1886 we wsi i gminie Krzyżanówek, powiat kutnowski. Panna. Pochodzenie: gminne. Wyznanie: rzymskokatolickie. Zajęcie: przy rodzicach. Poprzednie miejsce zamieszkania: wieś Sójki. Uwagi: wyłączona na podstawie pisma wójta gminy z 9 stycznia 1906 roku, nr 507, jako wychodząca za mąż za Michała Leśniaka.",
+                      "10. Janina Nowalska. Rodzice: Piotr i Marianna z domu Pietrzak. Urodzona 18/30 listopada 1898 w mieście Łodzi. Panna. Pochodzenie: gminne. Wyznanie: rzymskokatolickie. Zajęcie: przy rodzicach. Poprzednie miejsce zamieszkania: wieś Sójki. Uwagi: zmarła 28 grudnia 1901 / 10 stycznia 1902 roku."
+                    ]
+                  }
+                }
+              ]
             }
           ]
         },
