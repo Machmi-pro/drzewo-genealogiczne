@@ -1727,6 +1727,36 @@
               ]
             },
             {
+              "tytul": "Księga ludności",
+              "elementy": [
+                {
+                  "akapit": "Rodzina Andrzeja Nowalskiego została wpisana do księgi ludności pod numerem 23. Jako poprzednie miejsce zamieszkania Andrzeja podano wieś Sójki. W uwagach zapisano, że w 1906 roku przyjęto go do służby wojskowej. Bronisławę wpisano na podstawie pisma wójta gminy z 29 lutego 1908 roku. Apolonię i Czesława dopisano później po polsku. Księgę zamknięto 12 września 1931 roku."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/ksiega-ludnosci-andrzej-nowalski-23.jpg",
+                    "podpis": "Księga ludności, wpis nr 23: Andrzej Nowalski, Bronisława z Jędrzejczaków i dzieci Janina, Apolonia Sabina i Czesław Roman.",
+                    "zrodlo": "Archiwum Państwowe w Płocku Oddział w Kutnie",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu (z języka rosyjskiego, wiersze 4 i 5 po polsku)",
+                    "linie": [
+                      "Nr 23.",
+                      "1. Andrzej Nowalski. Rodzice: Piotr i Marianna z domu Pietrasik. Urodzony 18/30 października 1884 we wsi Witaszewice, gmina Tum, powiat łęczycki, gubernia kaliska. Żonaty. Pochodzenie: gminne (stan włościański). Wyznanie: rzymskokatolickie. Zajęcie: robotnik. Poprzednie miejsce zamieszkania: wieś Sójki. Uwagi: przyjęty do służby wojskowej w 1906 roku.",
+                      "2. Bronisława Nowalska z domu Jędrzejczak. Rodzice: Karol i Jadwiga z domu Walczak. Urodzona 6/18 sierpnia 1888 we wsi Kębliny, powiat łęczycki, gubernia kaliska. Zamężna. Pochodzenie: gminne. Wyznanie: rzymskokatolickie. Zajęcie: przy mężu Andrzeju. Poprzednie miejsce zamieszkania: wpisana na podstawie pisma wójta gminy z 29 lutego 1908 roku, nr 1743, zgodnie z § 68 instrukcji o prowadzeniu ksiąg ludności.",
+                      "3. Janina Nowalska. Rodzice: Andrzej i Bronisława z domu Jędrzejczak. Urodzona 22 stycznia / 4 lutego 1907 w mieście Łodzi. Panna. Wyznanie: rzymskokatolickie. Zajęcie: przy rodzicach. Poprzednie miejsce zamieszkania: wieś Sójki.",
+                      "4. Nowalska Apolonja Sabina. Rodzice: Andrzej i Bronisława z Jędrzejczyków. Urodzona 5 lutego 1913 w Łodzi. Panna, gminne, rzym.-kat., przy rodzicach.",
+                      "5. Nowalski Czesław Roman. Rodzice: Andrzej i Bronisława z Jędrzejczyków. Urodzony 31 stycznia 1920 w Łodzi. Kawaler, gminne, rzym.-kat., przy rodzicach.",
+                      "Pieczątka: Księgę niniejszą zamknięto w dniu 12 września 1931 r. na mocy rozporządzenia Ministra Spraw Wewnętrznych z dnia 16 X 1930 oraz zarządzenia starostwa kutnowskiego z dnia 23 sierpnia 1930 r."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
               "tytul": "Karta meldunkowa",
               "elementy": [
                 {
@@ -1748,7 +1778,7 @@
                       "Nazwisko: Nowalska. Nazwisko rodowe: z d. Jędrzejczak (przekreślone).",
                       "Imię: Bronisława (przekreślone), Andrzej. Imię ojca: Karol (przekreślone), Piotr.",
                       "Stan lub zawód: robotnik (wcześniejszy wpis przekreślony).",
-                      "Urodzony: 31.XII.1884 w Kutnie, ziemia: powiat kutnowski. Wcześniejszy wpis, przekreślony: 30.VIII.1889 w Kęblinach.",
+                      "Urodzony: 31.X.1884 w Kutnie, ziemia: powiat kutnowski. Wcześniejszy wpis, przekreślony: 30.VIII.1889 w Kęblinach.",
                       "Wyznanie: katolickie. Przynależność państwowa: polska. Stały mieszkaniec: Łodzi.",
                       "Mieszkanie: ulica Radwańska, dom nr 48. Uwagi: Mąż: Andrzej.",
                       "Członkowie rodziny:",
@@ -1825,7 +1855,7 @@
       "lista_dzieci": [
         {
           "imie": "Janina",
-          "opis": "ur. 1907 w Łodzi (według karty meldunkowej)"
+          "opis": "ur. 22 stycznia / 4 lutego 1907 w Łodzi (według księgi ludności)"
         },
         {
           "imie": "Apolonia Sabina",
