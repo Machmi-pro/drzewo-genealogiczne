@@ -1762,6 +1762,36 @@
               ]
             },
             {
+              "tytul": "Janina i Pola",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "zdjecia/janina-i-apolonia-nowalskie.jpg",
+                    "podpis": "Janina i Apolonia (Pola), córki Andrzeja i Bronisławy Nowalskich.",
+                    "szeroko": false
+                  }
+                },
+                {
+                  "zdjecie": {
+                    "plik": "zdjecia/janina-i-apolonia-nowalskie-odwrocie.jpg",
+                    "podpis": "Odwrocie zdjęcia Janiny i Apolonii z dedykacją.",
+                    "szeroko": false
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt napisu na odwrocie",
+                    "linie": [
+                      "W dowód szczerej „Miłości”",
+                      "Ofiarują starsze córki Andrzeja swą podobiznę",
+                      "Janka z Polką",
+                      "Wujostwu."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
               "tytul": "Czesław w St Priest",
               "elementy": [
                 {
