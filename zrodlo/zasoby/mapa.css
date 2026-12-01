@@ -1,0 +1,61 @@
+/* Podstrona „Mapa miejsc”: mapa SVG z pinezkami + lista osób z wybranego miejsca */
+.mappage{--land:#E4E2D9;--pl:#F7F6F1;max-width:68rem}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .mappage{--land:#21211F;--pl:#2C2B28}}
+:root[data-theme="dark"] .mappage{--land:#21211F;--pl:#2C2B28}
+.mappage{gap:2rem}
+.mappage .filters{display:flex;flex-wrap:wrap;gap:.75rem 1.75rem;align-items:center}
+.mappage .fgroup{display:flex;flex-wrap:wrap;gap:.35rem;align-items:center}
+.mappage .fgroup .label{margin-right:.35rem}
+.mappage .chip{font-family:var(--mono);font-size:.74rem;background:var(--sheet);color:var(--ink);border:1px solid var(--rule);padding:.32rem .6rem;cursor:pointer;line-height:1.2}
+.mappage .chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.mappage .chip .dot{display:inline-block;width:.55rem;height:.55rem;border-radius:50%;margin-right:.35rem;vertical-align:.02rem}
+.mappage .d-her{background:var(--her)}
+.mappage .d-his{background:var(--his)}
+.mappage .stage{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:1.25rem;align-items:start}
+@media (max-width:820px){.mappage .stage{grid-template-columns:1fr}}
+.mappage .mapcard{background:var(--sheet);border:1px solid var(--rule);display:flex;flex-direction:column;min-width:0}
+.mappage .zooms{display:flex;flex-wrap:wrap;gap:.35rem;padding:.6rem .7rem;border-bottom:1px solid var(--rule)}
+.mappage .mapbox{position:relative;width:100%}
+.mappage svg.map{display:block;width:100%;height:auto;touch-action:manipulation;user-select:none}
+.mappage .country{stroke:var(--rule);stroke-width:1;vector-effect:non-scaling-stroke;fill:var(--land)}
+.mappage .country.pl{fill:var(--pl)}
+.mappage .cname{font-family:var(--mono);fill:var(--muted);letter-spacing:.12em;text-transform:uppercase;opacity:.7}
+.mappage .town circle{fill:var(--muted)}
+.mappage .town text{font-family:var(--mono);fill:var(--muted)}
+.mappage .pin{cursor:pointer}
+.mappage .pin .halo{fill:var(--sheet);stroke:var(--ink);vector-effect:non-scaling-stroke}
+.mappage .pin.approx .halo{stroke-dasharray:2 2}
+.mappage .pin text{font-family:var(--display);fill:var(--ink);paint-order:stroke;stroke:var(--sheet);stroke-linejoin:round;font-weight:500}
+.mappage .pin.sel .halo{stroke:var(--sepia);stroke-width:2.5}
+.mappage .pin:focus{outline:none}
+.mappage .pin:focus-visible .halo{stroke:var(--link);stroke-width:3}
+.mappage .cl text.cnt{font-family:var(--mono);font-weight:500;fill:var(--sheet);stroke:none}
+.mappage .mlegend{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;padding:.55rem .7rem;border-top:1px solid var(--rule);font-family:var(--mono);font-size:.68rem;color:var(--muted)}
+.mappage .mlegend span{display:inline-flex;align-items:center;gap:.35rem}
+.mappage .lg-c{width:.8rem;height:.8rem;border-radius:50%;border:1.5px solid var(--ink);display:inline-block}
+.mappage .lg-c.dash{border-style:dashed}
+.mappage .panel{background:var(--sheet);border:1px solid var(--rule);padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.9rem;min-width:0}
+.mappage .panel h2{font-size:1.9rem}
+.mappage .panel .where{font-family:var(--mono);font-size:.72rem;color:var(--muted);letter-spacing:.04em;margin:0}
+.mappage .badge{font-family:var(--mono);font-size:.66rem;letter-spacing:.06em;text-transform:uppercase;padding:.12rem .45rem;border:1px solid var(--rule);color:var(--muted);align-self:flex-start}
+.mappage .badge.ok{border-color:var(--his);color:var(--his)}
+.mappage .badge.apx{border-style:dashed;border-color:var(--sepia);color:var(--sepia)}
+.mappage .people{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.mappage .people li{display:grid;grid-template-columns:.6rem minmax(0,1fr);gap:.2rem .7rem;padding:.6rem 0;border-top:1px solid var(--rule)}
+.mappage .people .dot{width:.6rem;height:.6rem;border-radius:50%;margin-top:.55rem}
+.mappage .people .nm{font-family:var(--display);font-size:1.15rem;line-height:1.25}
+.mappage .people .pg{font-family:var(--mono);font-size:.66rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:block}
+.mappage .people .tx{grid-column:2;font-size:.93rem;color:var(--muted);line-height:1.45}
+.mappage .empty{color:var(--muted);font-style:italic;margin:0}
+.mappage .lists{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:1.25rem;align-items:start}
+@media (max-width:820px){.mappage .lists{grid-template-columns:1fr}}
+.mappage .lists section{display:flex;flex-direction:column;gap:.7rem;min-width:0}
+.mappage .lists h2{font-size:1.7rem}
+.mappage .lists p.note{margin:0;color:var(--muted);font-size:.95rem}
+.mappage .todo{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+.mappage .todo li{padding:.6rem 0;border-bottom:1px solid var(--rule);display:flex;flex-direction:column;gap:.1rem}
+.mappage .todo .pl{font-family:var(--display);font-size:1.15rem;display:flex;align-items:center;gap:.45rem}
+.mappage .todo .why{font-family:var(--mono);font-size:.7rem;color:var(--sepia);letter-spacing:.02em}
+.mappage .todo .tx{font-size:.93rem;color:var(--muted)}
+.mappage .todo .dot{width:.55rem;height:.55rem;border-radius:50%;display:inline-block;flex:none}
+.mappage .mfoot{font-family:var(--mono);font-size:.7rem;color:var(--muted);letter-spacing:.03em;border-top:1px solid var(--rule);padding-top:1rem;margin:0}
