@@ -180,3 +180,7 @@ footer{border-top:1px solid var(--rule);padding-top:1.25rem;display:flex;flex-wr
   .story>.inline figcaption.cap,.gallery figcaption.cap{text-align:center}
   .gallery{grid-template-columns:repeat(auto-fit,minmax(10.5rem,15rem));justify-content:center}
 }
+@media (min-width:641px){
+  /* profil bez zdjęcia obok profilu ze zdjęciem: wyśrodkowany w pionie */
+  .pair:has(.portrait) .person:has(figure.noportrait){justify-content:center}
+}
