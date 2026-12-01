@@ -1587,8 +1587,8 @@
       "ona": {
         "imie": "Bronisława",
         "nazwisko": "Jędrzejczak",
-        "ur": "ok. 1889",
-        "ur_data": "około 1889",
+        "ur": "1889",
+        "ur_data": "30.08.1889",
         "ur_miejsce": "Kębliny (powiat brzeziński)",
         "ojciec": "Karol Jędrzejczak",
         "matka": "Jadwiga z d. Walczak",
@@ -1606,7 +1606,7 @@
             "29 stycznia / 11 lutego 1906, Łódź (parafia św. Krzyża, akt 242), z Andrzejem Nowalskim"
           ]
         ],
-        "uwaga": "W akcie urodzenia córki z 1913 roku nazwisko zapisano jako Jędrzejczyk."
+        "uwaga": "Data urodzenia według karty meldunkowej. W akcie urodzenia córki z 1913 roku nazwisko zapisano jako Jędrzejczyk."
       },
       "on": {
         "imie": "Andrzej",
@@ -1725,11 +1725,78 @@
                   }
                 }
               ]
+            },
+            {
+              "tytul": "Karta meldunkowa",
+              "elementy": [
+                {
+                  "akapit": "Rodzina Andrzeja Nowalskiego ma kartę meldunkową do spisu ludności z adresem Łódź, ulica Radwańska 48. Wpisano na niej Andrzeja, jego żonę Bronisławę z domu Jędrzejczak oraz dzieci: Janinę (ur. 1907), Apolonię (ur. 1913) i Czesława (ur. 1920). Kartę zaczęto wypełniać na Bronisławę, a potem jej dane przekreślono i wpisano dane Andrzeja."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/karta-meldunkowa-andrzej-nowalski-radwanska-48.jpg",
+                    "podpis": "Karta meldunkowa do spisu ludności (Personenblatt): Andrzej Nowalski i członkowie rodziny, Łódź, ul. Radwańska 48.",
+                    "zrodlo": "Archiwum Państwowe w Łodzi",
+                    "szeroko": false
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt karty",
+                    "linie": [
+                      "Personenblatt. Karta meldunkowa do spisu ludności.",
+                      "Nazwisko: Nowalska. Nazwisko rodowe: z d. Jędrzejczak (przekreślone).",
+                      "Imię: Bronisława (przekreślone), Andrzej. Imię ojca: Karol (przekreślone), Piotr.",
+                      "Stan lub zawód: robotnik (wcześniejszy wpis przekreślony).",
+                      "Urodzony: 31.XII.1884 w Kutnie, ziemia: powiat kutnowski. Wcześniejszy wpis, przekreślony: 30.VIII.1889 w Kęblinach.",
+                      "Wyznanie: katolickie. Przynależność państwowa: polska. Stały mieszkaniec: Łodzi.",
+                      "Mieszkanie: ulica Radwańska, dom nr 48. Uwagi: Mąż: Andrzej.",
+                      "Członkowie rodziny:",
+                      "1. Janina, ur. 1907 w Łodzi, katoliczka.",
+                      "2. Apolonja, ur. 1913 w Łodzi, katoliczka.",
+                      "Żona: Bronisława N. z d. Jędrzejczak, ur. 30.VIII.1889 w Kęblinach.",
+                      "Czesław, ur. 31 … 1920 w Łodzi (miesiąca nie wpisano), katolik."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Czesław w St Priest",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "zdjecia/czeslaw-nowalski-1931.jpg",
+                    "podpis": "Czesław Nowalski.",
+                    "szeroko": false
+                  }
+                },
+                {
+                  "zdjecie": {
+                    "plik": "zdjecia/czeslaw-nowalski-1931-odwrocie.jpg",
+                    "podpis": "Odwrocie zdjęcia Czesława Nowalskiego z datą i podpisem.",
+                    "szeroko": false
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt napisu na odwrocie",
+                    "linie": [
+                      "St Priest le 26-VII-31 (z francuskiego: St Priest, dnia 26 lipca 1931).",
+                      "Podpis: Nowalski."
+                    ]
+                  }
+                }
+              ]
             }
           ]
         }
       ],
       "lista_dzieci": [
+        {
+          "imie": "Janina",
+          "opis": "ur. 1907 w Łodzi (według karty meldunkowej)"
+        },
         {
           "imie": "Apolonia Sabina",
           "opis": "ur. 23 stycznia / 5 lutego 1913 w Łodzi, ul. Radwańska 47 (parafia św. Stanisława Kostki, akt 180); zm. 1 lipca 2010 w Belleville we Francji"
