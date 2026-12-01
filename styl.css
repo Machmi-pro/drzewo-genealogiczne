@@ -181,6 +181,9 @@ footer{border-top:1px solid var(--rule);padding-top:1.25rem;display:flex;flex-wr
   .gallery{grid-template-columns:repeat(auto-fit,minmax(10.5rem,15rem));justify-content:center}
 }
 @media (min-width:641px){
-  /* profil bez zdjęcia obok profilu ze zdjęciem: wyśrodkowany w pionie */
-  .pair:has(.portrait) .person:has(figure.noportrait){justify-content:center}
+  /* mniejsze zdjęcia profilowe; profil bez zdjęcia obok profilu ze zdjęciem
+     zaczyna się na wysokości podpisu, żeby imiona i dane stały w jednej linii */
+  .person button.zoom:has(.portrait),.person .portrait{width:16rem;max-width:100%;margin-inline:auto}
+  .person button.zoom .portrait{width:100%}
+  .pair:has(.portrait) .person figure.noportrait{padding-top:calc(16rem * 4 / 3)}
 }
