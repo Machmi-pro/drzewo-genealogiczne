@@ -94,7 +94,9 @@ def nav(current):
     tc = current == "drzewo"
     tree_tile = (f'<section><div class="tiles">'
                  f'<a class="tile main{" cur" if tc else ""}" href="drzewo.html"{' aria-current="page"' if tc else ""}>'
-                 f'<span class="nm">Podsumowanie – całe drzewo</span></a></div></section>')
+                 f'<span class="nm">Podsumowanie – całe drzewo</span></a>'
+                 f'<a class="tile main{" cur" if current == "mapa" else ""}" href="mapa.html"{' aria-current="page"' if current == "mapa" else ""}>'
+                 f'<span class="nm">Mapa miejsc</span></a></div></section>')
     return (f'<div class="site"><div class="wrap"><button class="burger" type="button" id="burger" aria-expanded="false" aria-controls="drawer" aria-label="Menu">'
             f'<span class="bars" aria-hidden="true"></span></button>'
             f'<a class="brand" href="{home()}"><span class="bt">{e(SITE)}</span><small>{e(SUB)}</small></a></div></div>'
@@ -311,7 +313,7 @@ def fragment(title, body):  # wersja do podglądu w Claude (bez własnego <html>
 
 OUT.mkdir(exist_ok=True)
 (OUT / ".nojekyll").write_text("", encoding="utf-8")
-for f in ("styl.css", "strona.js", "drzewo.css", "drzewo.js"): shutil.copy(SRC / "zasoby" / f, OUT / f)
+for f in ("styl.css", "strona.js", "drzewo.css", "drzewo.js", "mapa.css", "mapa.js"): shutil.copy(SRC / "zasoby" / f, OUT / f)
 for f in OUT.glob("*.html"): f.unlink()
 for p in data["pary"]:
     t, b = couple_page(p)
@@ -439,4 +441,64 @@ t, b = tree_page()
 (OUT / "drzewo.html").write_text(doc(t, b), encoding="utf-8")
 if len(sys.argv) > 2:  # podgląd drzewa (fragment bez własnego <html>)
     Path(sys.argv[2]).write_text(fragment(t.split(" · ")[0], b), encoding="utf-8")
+# --- mapa miejsc (podstrona mapa.html, w menu pod „Podsumowanie – całe drzewo”) ---
+MAPA_BODY = r'''<main class="wrap page mappage">
+  <header class="title">
+    <h1>Mapa miejsc</h1>
+    <p class="sub">Miejsca urodzeń, ślubów, zamieszkania i zgonów zapisane na stronach rodziny. Kliknij pinezkę, aby zobaczyć osoby z tego miejsca.</p>
+  </header>
+
+  <div class="filters" role="group" aria-label="Filtry">
+    <div class="fgroup" id="f-linia"><span class="label">Linia</span>
+      <button class="chip" data-v="all" aria-pressed="true">obie</button>
+      <button class="chip" data-v="her" aria-pressed="false"><span class="dot d-her"></span>linia Zofii</button>
+      <button class="chip" data-v="his" aria-pressed="false"><span class="dot d-his"></span>linia Bronisława</button>
+    </div>
+    <div class="fgroup" id="f-gen"><span class="label">Pokolenie</span>
+      <button class="chip" data-v="all" aria-pressed="true">wszystkie</button>
+      <button class="chip" data-v="1" aria-pressed="false">1</button><button class="chip" data-v="2" aria-pressed="false">2</button><button class="chip" data-v="3" aria-pressed="false">3</button><button class="chip" data-v="4" aria-pressed="false">4</button><button class="chip" data-v="5" aria-pressed="false">5</button><button class="chip" data-v="6" aria-pressed="false">6</button><button class="chip" data-v="7" aria-pressed="false">7</button>
+      <button class="chip" data-v="r" aria-pressed="false">rodzeństwo</button>
+    </div>
+  </div>
+
+  <div class="stage">
+    <div class="mapcard">
+      <div class="zooms" id="zooms">
+        <button class="chip" data-z="all" aria-pressed="true">Cała mapa</button>
+        <button class="chip" data-z="lecz" aria-pressed="false">Kutno, Łęczyca, Łódź</button>
+        <button class="chip" data-z="maz" aria-pressed="false">Mszczonów i Żyrardów</button>
+        <button class="chip" data-z="kresy" aria-pressed="false">Płaucza Mała i Kozłów</button>
+      </div>
+      <div class="mapbox"><svg class="map" id="map" role="img" aria-label="Mapa miejsc związanych z rodziną"></svg></div>
+      <div class="mlegend">
+        <span><span class="lg-c"></span>położenie pewne</span>
+        <span><span class="lg-c dash"></span>położenie przybliżone</span>
+        <span>liczba w kółku = skupisko miejsc, kliknij, aby przybliżyć</span>
+      </div>
+    </div>
+    <aside class="panel" id="panel" aria-live="polite"></aside>
+  </div>
+
+  <div class="lists">
+    <section>
+      <h2>Do zlokalizowania</h2>
+      <p class="note">Miejscowości, których nie da się dziś pewnie wskazać na mapie. Nie mają pinezki, dopóki nie ustalimy, o którą wieś chodzi.</p>
+      <ul class="todo" id="todo"></ul>
+    </section>
+    <section>
+      <h2>Poza mapą</h2>
+      <ul class="todo" id="poza"></ul>
+    </section>
+  </div>
+
+  <p class="mfoot">Granice na mapie są współczesne. Pinezka z przerywaną obwódką oznacza położenie przybliżone: wieś albo parafię wskazano na mapie orientacyjnie. <a href="index.html">Strona główna</a></p>
+</main>
+'''
+def map_page():
+    vc = _h.md5((SRC / "zasoby" / "mapa.css").read_bytes()).hexdigest()[:8]
+    vj = _h.md5((SRC / "zasoby" / "mapa.js").read_bytes()).hexdigest()[:8]
+    return (f'Mapa miejsc · {SITE}',
+            f'<link rel="stylesheet" href="mapa.css?v={vc}">' + nav("mapa") + MAPA_BODY + f'<script src="mapa.js?v={vj}" defer></script>')
+t, b = map_page()
+(OUT / "mapa.html").write_text(doc(t, b), encoding="utf-8")
 print("Zbudowano", len(data["pary"]), "stron w", OUT)
