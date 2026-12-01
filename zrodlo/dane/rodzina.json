@@ -4322,7 +4322,8 @@
         "ur": "",
         "zm": "",
         "ojciec": "Andrzej Figlewski",
-        "matka": "Małgorzata Figlewska",
+        "matka": "Małgorzata",
+        "rodzice": "andrzej-figlewski-i-malgorzata",
         "uwaga": "Pierwsza żona Jana. Zmarła przed 1831 rokiem.",
         "fakty": [
           [
@@ -4479,6 +4480,43 @@
           ]
         }
       ]
+    },
+    {
+      "id": "andrzej-figlewski-i-malgorzata",
+      "pokolenie": 6,
+      "ona": {
+        "imie": "Małgorzata",
+        "nazwisko": "",
+        "ur": "",
+        "zm": "",
+        "fakty": [
+          [
+            "Ślub",
+            "Andrzej Figlewski"
+          ]
+        ]
+      },
+      "on": {
+        "imie": "Andrzej",
+        "nazwisko": "Figlewski",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      },
+      "dzieci": [
+        {
+          "imie": "Marianna Figlewska",
+          "strona": "jan-i-marianna"
+        }
+      ],
+      "lista_dzieci": [
+        {
+          "imie": "Marianna",
+          "opis": "",
+          "strona": "jan-i-marianna"
+        }
+      ],
+      "tresc": []
     },
     {
       "id": "andrzej-adamczyk-i-wiktoria",
