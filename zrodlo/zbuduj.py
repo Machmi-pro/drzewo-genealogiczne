@@ -491,7 +491,7 @@ MAPA_BODY = r'''<main class="wrap page mappage">
     </section>
   </div>
 
-  <p class="mfoot">Granice na mapie są współczesne. Pinezka z przerywaną obwódką oznacza położenie przybliżone: wieś albo parafię wskazano na mapie orientacyjnie. <a href="index.html">Strona główna</a></p>
+  <p class="mfoot">Granice na mapie są współczesne. <span id="apx-note">Pinezka z przerywaną obwódką oznacza położenie przybliżone: wieś albo parafię wskazano na mapie orientacyjnie. </span><a href="index.html">Strona główna</a></p>
 </main>
 '''
 def map_page():

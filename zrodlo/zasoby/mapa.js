@@ -79,7 +79,7 @@ const MIEJSCA = [
   ["Władysława Śliżewska i Jan Adamczyk","wladyslawa-i-jan","her","r","Władysława urodzona tu w 1880; ślub 1918"]]},
  {id:"zyrardow", n:"Żyrardów i Korytów", s:"", lat:52.049, lon:20.445, dok:true, reg:"maz", e:[
   ["Wacław Adamczyk i Stanisława","stanislawa-i-waclaw","her","r","dom w Korytowie koło Żyrardowa (1936); Wacław pochowany w Żyrardowie"]]},
- {id:"plaucza", ls:"l", n:"Płaucza Mała", s:"parafia Budyłów, wcześniej Kozłów; pow. brzeżański", lat:49.555, lon:25.045, dok:false, reg:"kresy", e:[
+ {id:"plaucza", ls:"l", n:"Płaucza Mała", s:"parafia Budyłów, wcześniej Kozłów; pow. brzeżański", lat:49.58619, lon:25.19506, dok:true, reg:"kresy", e:[
   ["Bronisław Bonisławski","zofia-i-bronislaw","his","1","urodzony 1917"],
   ["Eustachy Bonisławski","eustachy-i-maria","his","2","urodzony 1884 (dom nr 124), zmarł 1940"],
   ["Maria Murzyńska","eustachy-i-maria","his","2","urodzona 1892 (dom nr 129)"],
@@ -93,7 +93,7 @@ const MIEJSCA = [
   ["Michał Bonisławski","michal-i-paracewa","his","r","urodzony 1879"],
   ["Anna Bonisławska","anna-i-ludwik","his","r","urodzona 1915"],
   ["Agnieszka i Michał Bonisławscy","agnieszka-i-michal","his","r","oboje urodzeni w Płauczy Małej"]]},
- {id:"kozlow", ls:"l", n:"Kozłów", s:"parafia", lat:49.555, lon:25.255, dok:false, reg:"kresy", e:[
+ {id:"kozlow", ls:"l", n:"Kozłów", s:"parafia", lat:49.55531, lon:25.34494, dok:true, reg:"kresy", e:[
   ["Michał Sarnicki","michal-i-franciszka","his","4","urodzony 1801"],
   ["Jan Murzyński i Katarzyna Strońska","jan-i-katarzyna","his","7","chrzest syna Józefa, 1789"]]}
 ];
@@ -269,6 +269,10 @@ function renderLists(){
   const f=r=>(linia==="all"||r[3]===linia)&&(gen==="all"||r[4]===gen);
   const a=DO_ZLOKALIZOWANIA.filter(f),b=POZA_MAPA.filter(f);
   document.getElementById("todo").innerHTML=a.length?a.map(row).join(""):'<li><span class="tx">Brak przy wybranych filtrach.</span></li>';
+  const hide=(id,all)=>{const sec=document.getElementById(id).closest("section");sec.style.display=all.length?"":"none"};
+  hide("todo",DO_ZLOKALIZOWANIA);hide("poza",POZA_MAPA);
+  const lists=document.querySelector(".lists");lists.style.display=(DO_ZLOKALIZOWANIA.length||POZA_MAPA.length)?"":"none";
+  lists.style.gridTemplateColumns=(DO_ZLOKALIZOWANIA.length&&POZA_MAPA.length)?"":"minmax(0,1fr)";
   document.getElementById("poza").innerHTML=b.length?b.map(row).join(""):'<li><span class="tx">Brak przy wybranych filtrach.</span></li>';
 }
 function bindFilter(id,set){for(const b of document.querySelectorAll(`#${id} .chip`)) b.addEventListener("click",()=>{
@@ -278,6 +282,7 @@ bindFilter("f-linia",v=>linia=v);bindFilter("f-gen",v=>gen=v);
 for(const id of ["f-linia","f-gen"]) for(const o of document.querySelectorAll(`#${id} .chip`)) o.setAttribute("aria-pressed",o.dataset.v===(id==="f-linia"?linia:gen));
 for(const b of document.querySelectorAll("#zooms .chip")) b.addEventListener("click",()=>animateTo(b.dataset.z==="all"?FULL:regionBox(b.dataset.z),b.dataset.z));
 addEventListener("resize",draw);
+if(!MIEJSCA.some(m=>!m.dok)){const d=document.querySelector(".mlegend .lg-c.dash");if(d)d.parentNode.style.display="none";const n=document.getElementById("apx-note");if(n)n.style.display="none"}
 renderPanel();renderLists();draw();
 
 })();
