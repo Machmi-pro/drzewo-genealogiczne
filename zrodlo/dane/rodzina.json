@@ -4533,7 +4533,7 @@
         "fakty": [
           [
             "Ślub",
-            "Andrzej Adamczyk"
+            "Andrzej (Jędrzej) Adamczyk, 1839, Osuchów"
           ],
           [
             "Rodzice",
@@ -4555,7 +4555,7 @@
         "fakty": [
           [
             "Ślub",
-            "Wiktoria Kołodziejczyk"
+            "Wiktoria Kołodziejczyk, 1839, Osuchów"
           ],
           [
             "Zawód",
@@ -4566,7 +4566,8 @@
             "75 lat (według aktu zgonu)"
           ]
         ],
-        "zm_data": "18.06.1887"
+        "zm_data": "18.06.1887",
+        "uwaga": "W akcie ślubu i w aktach urodzenia części dzieci zapisany jako Jędrzej."
       },
       "dzieci": [
         {
@@ -4576,9 +4577,45 @@
       ],
       "lista_dzieci": [
         {
+          "imie": "Katarzyna",
+          "opis": "ur. 1841, Budy Zasłona (parafia Osuchów)"
+        },
+        {
+          "imie": "Tomasz",
+          "opis": "ur. 1842, Budy Zasłona (parafia Osuchów)"
+        },
+        {
+          "imie": "Antonina",
+          "opis": "ur. 1844, Budy Zasłona (parafia Osuchów)"
+        },
+        {
+          "imie": "Jan",
+          "opis": "ur. 1845, Budy Zasłona (parafia Osuchów). Zm. 1857, parafia Mszczonów"
+        },
+        {
+          "imie": "Wojciech",
+          "opis": "ur. 1849, Władysławów (parafia Mszczonów). Ślub w 1871 roku w Mszczonowie z Antoniną Lipiec. Ślub w 1896 roku w Żyrardowie z Anną Pauliną Schmitke"
+        },
+        {
+          "imie": "Stanisław",
+          "opis": "ur. 1851, Władysławów (parafia Mszczonów)"
+        },
+        {
           "imie": "Stanisław Józef",
-          "opis": "ur. 1853",
+          "opis": "ur. 1853, Władysławów (parafia Mszczonów)",
           "strona": "stanislaw-i-marianna"
+        },
+        {
+          "imie": "Józefa",
+          "opis": "ur. 1857, parafia Mszczonów"
+        },
+        {
+          "imie": "Emilia",
+          "opis": "ur. 1859, parafia Mszczonów"
+        },
+        {
+          "imie": "Antoni",
+          "opis": "ur. 1862, parafia Mszczonów. Ślub w 1882 roku w Lutkówce z Antoniną Steczkowską"
         }
       ],
       "tresc": [
