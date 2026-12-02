@@ -2041,6 +2041,30 @@
               "elementy": [
                 {
                   "akapit": "Po latach zesłania Wacław wrócił i przez wiele lat żył w Łodzi."
+                },
+                {
+                  "akapit": "14 lipca 1919 roku Wacław Adamczyk został zameldowany w Łodzi, w domu przy ulicy Gubernatorskiej 34. Przybył z Rosji."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/karta-adresowa-waclaw-adamczyk-1919-383.jpg",
+                    "podpis": "Karta adresowa: Wacław Adamczyk, Łódź, ul. Gubernatorska 34, 1919.",
+                    "zrodlo": "Archiwum Państwowe w Łodzi",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt karty",
+                    "linie": [
+                      "Karta adresowa. W prawym górnym rogu numer 383.",
+                      "Nazwisko: Adamczyk. Imię: Wacław. Imię ojca: Stanisław.",
+                      "Stan lub zawód: kawaler, tkacz.",
+                      "Urodzony: 18/51 w Piekarach. Wyznanie: katolickie. Przynależność państwowa: polska.",
+                      "Przybył dnia 14.7.1919 r. z Rosji.",
+                      "Dzień przeprowadzki: 14.7.1919. Mieszkanie: ulica Gubernatorska, dom nr 34, dzielnica podatkowa 12."
+                    ]
+                  }
                 }
               ]
             },
