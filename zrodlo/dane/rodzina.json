@@ -2349,6 +2349,140 @@
       ]
     },
     {
+      "id": "weronika-i-stefan",
+      "pokolenie": 2.5,
+      "linia": "her",
+      "ona": {
+        "imie": "Weronika",
+        "nazwisko": "Orska",
+        "ur": "1888",
+        "zm": "1919",
+        "ur_data": "17.01.1888",
+        "ur_miejsce": "Solca Mała (gmina Tkaczew, powiat łęczycki)",
+        "zm_data": "13.03.1919",
+        "zm_miejsce": "Łódź, szpital św. Aleksandra",
+        "ojciec": "Piotr Nowalski",
+        "matka": "Marianna z d. Pietrasik",
+        "rodzice": "piotr-i-marianna",
+        "fakty": [
+          [
+            "Nazwisko rodowe",
+            "Nowalska"
+          ],
+          [
+            "Zawód",
+            "robotnica (1906)"
+          ],
+          [
+            "Ślub",
+            "28 czerwca / 11 lipca 1906, Łódź (parafia św. Krzyża, akt 831), ze Stefanem Orskim"
+          ],
+          [
+            "Akt zgonu",
+            "Łódź, parafia św. Stanisława Kostki, akt 139/1919"
+          ]
+        ],
+        "uwaga": "Data i miejsce urodzenia według księgi ludności (5/17 stycznia 1888). W akcie małżeństwa z 1906 roku jako miejsce urodzenia podano wieś Solca Wielka w powiecie łęczyckim."
+      },
+      "on": {
+        "imie": "Stefan",
+        "nazwisko": "Orski",
+        "ur": "ok. 1881",
+        "ur_miejsce": "Piotrków",
+        "ojciec": "Franciszek Orski",
+        "matka": "Florentyna z d. Mularska",
+        "puste_pomin": true,
+        "fakty": [
+          [
+            "Zawód",
+            "ślusarz"
+          ],
+          [
+            "Ślub",
+            "28 czerwca / 11 lipca 1906, Łódź (parafia św. Krzyża, akt 831), z Weroniką Nowalską"
+          ]
+        ]
+      },
+      "dzieci": [],
+      "tresc": [
+        {
+          "tytul": "Przed I wojną światową",
+          "historie": [
+            {
+              "tytul": "Ślub w parafii św. Krzyża",
+              "elementy": [
+                {
+                  "akapit": "28 czerwca / 11 lipca 1906 roku w Łodzi, w parafii św. Krzyża (akt 831), Stefan Orski, syn Franciszka i Florentyny z Mularskich, poślubił Weronikę Nowalską, córkę Piotra i Marianny z Pietrasików. Stefan był ślusarzem, miał 25 lat i urodził się w Piotrkowie. Weronika była robotnicą, miała 18 lat i urodziła się we wsi Solca Wielka w powiecie łęczyckim. Oboje mieszkali w Łodzi. Świadkami byli Władysław i Jan Czawarscy."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/lodz-sw-krzyza-slub-1906-stefan-orski-weronika-nowalska-831.jpg",
+                    "podpis": "Akt małżeństwa nr 831 (Łódź, parafia św. Krzyża, 1906): Stefan Orski i Weronika Nowalska (prawa strona).",
+                    "zrodlo": "Archiwum Państwowe w Łodzi. Dostęp: Polskie Towarzystwo Genealogiczne, skanoteka.genealodzy.pl",
+                    "url": "https://skanoteka.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu (z języka rosyjskiego)",
+                    "linie": [
+                      "Nr 831. Działo się w mieście Łodzi, w parafii Świętego Krzyża, dnia 28 czerwca / 11 lipca 1906 roku, o godzinie szóstej wieczorem.",
+                      "Oznajmiamy, że w obecności świadków Władysława i Jana Czawarskich, pełnoletnich mieszkańców Łodzi, zawarto dziś religijny związek małżeński między Stefanem Orskim (w akcie także po polsku: Stefanem Orskim), kawalerem, ślusarzem, lat 25, zamieszkałym w Łodzi, urodzonym w Piotrkowie, synem Franciszka i żony jego Florentyny z domu Mularska (w akcie także po polsku: z Mularskich), a Weroniką Nowalską (w akcie także po polsku: Weroniką Nowalską), panną, robotnicą, lat 18, zamieszkałą w Łodzi, urodzoną we wsi Solca Wielka w powiecie łęczyckim, córką Piotra i Marianny z domu Pietrzak (w akcie także po polsku: Pietrzak).",
+                      "Małżeństwo poprzedziły trzy zapowiedzi, ogłoszone w tutejszym kościele parafialnym 11/24 czerwca bieżącego roku i w dwie następne niedziele. Umowy przedślubnej nie zawarto.",
+                      "Religijny obrzęd ślubu odprawił miejscowy wikariusz, ksiądz Józef Rogoziński. Akt ten nowożeńcom i świadkom przeczytano i przez Nas podpisano."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Śmierć Weroniki",
+          "historie": [
+            {
+              "tytul": "Akt zgonu nr 139, Łódź 1919",
+              "elementy": [
+                {
+                  "akapit": "Weronika Orska zmarła 13 marca 1919 roku o ósmej wieczorem w szpitalu św. Aleksandra w Łodzi. Miała 30 lat. Śmierć zgłosili 15 marca w parafii św. Stanisława Kostki (akt 139) dwaj służący szpitala. W akcie zapisano, że była żoną ślusarza i pozostawiła owdowiałego męża Stefana."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/lodz-sw-stanislawa-kostki-zgon-1919-weronika-orska-139.jpg",
+                    "podpis": "Akt zgonu nr 139 (Łódź, parafia św. Stanisława Kostki, 1919): Weronika Orska (lewa strona, górny wpis).",
+                    "zrodlo": "Archiwum Państwowe w Łodzi. Dostęp: Polskie Towarzystwo Genealogiczne, skanoteka.genealodzy.pl",
+                    "url": "https://skanoteka.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu",
+                    "linie": [
+                      "Nr 139. Działo się w mieście Łodzi, w parafii świętego Stanisława Kostki, dnia piętnastego marca tysiąc dziewięćset dziewiętnastego roku, o godzinie trzeciej po południu.",
+                      "Stawili się: Andrzej Przepiórka i Michał Rewniak, obydwaj pełnoletni, służący szpitala świętego Aleksandra w Łodzi, i oświadczyli, że w tymże szpitalu, dnia trzynastego marca bieżącego roku, o godzinie ósmej wieczór, umarła Weronika Orska, żona ślusarza, trzydzieści lat mająca, córka Piotra i Marjanny z Pietrasików, małżonków Nowalskich, stała mieszkanka gminy Krzyżanów, powiatu piotrkowskiego, pozostawiwszy owdowiałego męża Stefana.",
+                      "Po przekonaniu się o jej zgonie, akt ten stawającym przeczytany, przez nas podpisany został."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lista_dzieci": [
+        {
+          "imie": "Irena",
+          "opis": "ur. 1907 w Łodzi (parafia św. Krzyża, akt 1628); zm. 1907 (parafia św. Krzyża, akt 3552)"
+        },
+        {
+          "imie": "Stefan",
+          "opis": "ur. 1908 w Łodzi (parafia św. Krzyża, akt 4152); ślub 1933 w Łodzi (parafia św. Stanisława Kostki, akt 54) z Anielą Miller, córką Stanisława i Stanisławy z Zambrzyckich"
+        }
+      ]
+    },
+    {
       "id": "wladyslawa-i-jan",
       "pokolenie": 2.5,
       "linia": "her",
@@ -3168,7 +3302,8 @@
         },
         {
           "imie": "Weronika",
-          "opis": "ślub 1906 w Łodzi (parafia św. Krzyża, akt 831) ze Stefanem Orskim; zm. 1919 w Łodzi"
+          "opis": "ur. 5/17 stycznia 1888 w Solcy Małej (powiat łęczycki); ślub 1906 w Łodzi (parafia św. Krzyża, akt 831) ze Stefanem Orskim; zm. 13 marca 1919 w Łodzi (parafia św. Stanisława Kostki, akt 139)",
+          "strona": "weronika-i-stefan"
         },
         {
           "imie": "Stanisław",
