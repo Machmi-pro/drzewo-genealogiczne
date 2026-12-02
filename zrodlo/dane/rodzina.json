@@ -2141,6 +2141,35 @@
               ]
             },
             {
+              "tytul": "Karta adresowa Michała Leśniaka",
+              "elementy": [
+                {
+                  "akapit": "Na karcie adresowej z Łodzi zapisano Michała Leśniaka, tkacza, syna Józefa, urodzonego w 1883 roku, oraz członków jego rodziny: żonę Stanisławę z Nowalskich i synów Stefana i Zygmunta. Rodzina mieszkała przy ulicy Długiej 154."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/karta-adresowa-michal-lesniak-968.jpg",
+                    "podpis": "Karta adresowa: Michał Leśniak z rodziną, Łódź, ul. Długa 154.",
+                    "zrodlo": "Archiwum Państwowe w Łodzi",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt karty",
+                    "linie": [
+                      "Karta adresowa. W prawym górnym rogu numer 968.",
+                      "Nazwisko: Leśniak. Imię: Michał. Imię ojca: Józef.",
+                      "Stan lub zawód: tkacz.",
+                      "Urodzony: 1883 w Chabielicach. Wyznanie: katolickie. Przynależność państwowa: polska.",
+                      "Członkowie rodziny: Stanisława z domu Nowalska, ur. 1889 w Sójkach; Stefan, ur. 1907 w Łodzi; Zygmunt, ur. 10.X.1917.",
+                      "Mieszkanie: ulica Długa, dom nr 154."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
               "tytul": "Akty urodzenia Zygmunta i Henryka Leśniaków",
               "elementy": [
                 {
