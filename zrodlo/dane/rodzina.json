@@ -2469,6 +2469,29 @@
               ]
             }
           ]
+        },
+        {
+          "tytul": "II wojna światowa",
+          "historie": [
+            {
+              "tytul": "Stefan Orski, syn Stefana i Weroniki",
+              "elementy": [
+                {
+                  "akapit": "Stefan Orski, syn Stefana i Weroniki z Nowalskich, urodził się 26 lipca 1908 roku w Łodzi. 29 maja 1940 roku został wywieziony na roboty przymusowe do Brunszwiku (Braunschweig). Następnie został aresztowany i osadzony w więzieniu lub obozie w Wawelsburgu. Zginął 13 marca 1942 roku."
+                },
+                {
+                  "akapit": "W materiałach Instytutu Pamięci Narodowej w Łodzi miejsce jego śmierci zapisano jako Wawelsburg, raz z oznaczeniem „obóz koncentracyjny”, a raz „więzienie”. W bazie ITS Arolsen jako miejsce osadzenia podano obóz koncentracyjny Niederhagen, a jako miejsce zamieszkania przed zatrzymaniem Litzmannstadt (tak Niemcy nazywali wtedy Łódź). Po wojnie Sąd Grodzki w Łodzi uznał go za zmarłego (akt zgonu nr 8/47). Figuruje w wykazie osób uznanych za zmarłych na skutek działalności eksterminacyjnej Niemców w okresie okupacji."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródła",
+                    "tekst": "straty.pl: Oddziałowe Archiwum IPN w Łodzi, Materiały ankietyzacji miejsc i faktów zbrodni hitlerowskich, sygn. IPN Ld 11/294 oraz IPN Ld 11/264 (Akta Okręgowej Komisji Badania Zbrodni przeciwko Narodowi Polskiemu – IPN w Łodzi); baza danych ITS Arolsen",
+                    "url": "https://straty.pl"
+                  }
+                }
+              ]
+            }
+          ]
         }
       ],
       "lista_dzieci": [
@@ -2478,7 +2501,7 @@
         },
         {
           "imie": "Stefan",
-          "opis": "ur. 1908 w Łodzi (parafia św. Krzyża, akt 4152); ślub 1933 w Łodzi (parafia św. Stanisława Kostki, akt 54) z Anielą Miller, córką Stanisława i Stanisławy z Zambrzyckich"
+          "opis": "ur. 26 lipca 1908 w Łodzi (parafia św. Krzyża, akt 4152); ślub 1933 w Łodzi (parafia św. Stanisława Kostki, akt 54) z Anielą Miller, córką Stanisława i Stanisławy z Zambrzyckich; zm. 13 marca 1942 w Wawelsburgu"
         }
       ]
     },
