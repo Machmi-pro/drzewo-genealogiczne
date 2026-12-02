@@ -1356,6 +1356,177 @@
       ]
     },
     {
+      "id": "tekla-i-stanislaw",
+      "pokolenie": 2.5,
+      "linia": "his",
+      "ona": {
+        "imie": "Tekla",
+        "nazwisko": "Bonisławska",
+        "ur": "ok. 1865",
+        "zm": "1907",
+        "ojciec": "Franciszek Bonisławski",
+        "matka": "Klara z d. Sarnicka",
+        "rodzice": "franciszek-i-klara",
+        "zm_data": "8 lutego 1907 (akt 2)",
+        "zm_miejsce": "Płaucza Wielka, dom nr 36",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Błaszków"
+          ],
+          [
+            "Ślub",
+            "6 lutego 1887, Budyłów (akt 1), ze Stanisławem Błaszkowem"
+          ],
+          [
+            "Pochowana",
+            "10 lutego 1907"
+          ],
+          [
+            "Przyczyna śmierci",
+            "dolore pectorali et asthma (ból w piersiach i astma)"
+          ]
+        ],
+        "uwaga": "W akcie ślubu (1887) Tekla ma 22 lata, a w akcie zgonu (1907) 37 lat, więc rok urodzenia wychodzi około 1865 albo około 1870."
+      },
+      "on": {
+        "imie": "Stanisław",
+        "nazwisko": "Błaszków",
+        "ur": "ok. 1862",
+        "ojciec": "Maciej Błaszków",
+        "matka": "Dorota z d. Pauliszyn",
+        "fakty": [
+          [
+            "Zawód",
+            "rolnik"
+          ],
+          [
+            "Dom",
+            "Płaucza Wielka, nr 36"
+          ],
+          [
+            "Ślub",
+            "6 lutego 1887, Budyłów (akt 1), z Teklą Bonisławską"
+          ]
+        ]
+      },
+      "dzieci": [],
+      "lista_dzieci": [
+        {
+          "imie": "Klara",
+          "opis": "ur. 1888, Płaucza Wielka (akt 2); zm. 1888"
+        },
+        {
+          "imie": "Klara",
+          "opis": "ur. 1889, Płaucza Wielka (akt 5)"
+        },
+        {
+          "imie": "Eudoksja",
+          "opis": "ur. 1892, Płaucza Wielka (akt 1)"
+        },
+        {
+          "imie": "Maria",
+          "opis": "ur. 1894, Płaucza Wielka (akt 5); zm. 1898 (akt 4)"
+        },
+        {
+          "imie": "Paweł",
+          "opis": "ur. 1896, Płaucza Wielka (akt 4)"
+        },
+        {
+          "imie": "Michał",
+          "opis": "ur. 1899, Płaucza Wielka (akt 6)"
+        },
+        {
+          "imie": "Anna",
+          "opis": "ur. 1902, Płaucza Wielka (akt 2)"
+        },
+        {
+          "imie": "Maria",
+          "opis": "ur. 1904, Płaucza Wielka (akt 5b); zm. 1905 (akt 9)"
+        }
+      ],
+      "tresc": [
+        {
+          "tytul": "Tekla i Stanisław",
+          "historie": [
+            {
+              "tytul": "Ślub w Budyłowie, 1887",
+              "elementy": [
+                {
+                  "akapit": "Tekla Bonisławska, córka Franciszka Bonisławskiego i Klary z d. Sarnickiej, rolników z Płauczy Małej, 6 lutego 1887 roku w parafii Budyłów (akt 1) poślubiła Stanisława Błaszkowa, rolnika z Płauczy Wielkiej, syna Macieja Błaszkowa i Doroty Pauliszyn. Stanisław miał 25 lat i mieszkał w domu nr 36, Tekla miała 22 lata i mieszkała w domu nr 124. Oboje byli stanu wolnego. Tekla była niepełnoletnia, więc zgodę na ślub wyraził jej ojciec. Świadkiem był między innymi Bartłomiej Sarnicki, rolnik z Płauczy Małej."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/budylow-slub-1887-stanislaw-blaszkow-tekla-bonislawska.jpg",
+                    "podpis": "Księga ślubów parafii Budyłów, 1887. Wpis ślubu Stanisława Błaszkowa i Tekli Bonisławskiej (Płaucza Mała, poz. 1, środkowa część strony).",
+                    "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 1610",
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%201610/pages/PL_1_301_1610_0189.htm",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu",
+                    "linie": [
+                      "Pagus: Płaucza mała, Tomo XXIII, pag. 5. Poz. 1. Dies et mensis (dzień i miesiąc): 6 februarii 1887, czyli 6 lutego 1887. Numerus domus (nr domu): 36 (pan młody) i 124 (panna młoda).",
+                      "Sponsus (pan młody): Stanislaus Błaszków filius p. d. Matthiae et Dorotheae Pauliszyn agricolarum e Płaucza wielka, czyli Stanisław Błaszków, syn zmarłego [?] Macieja i Doroty Pauliszyn, rolników z Płauczy Wielkiej. Religia rzymskokatolicka, lat 25, kawaler (caelebs).",
+                      "Sponsa (panna młoda): Thecla Bonisławska filia Francisci et Clarae Sarnicka agricolarum e Płaucza mała, czyli Tekla Bonisławska, córka Franciszka i Klary Sarnickiej, rolników z Płauczy Małej. Religia rzymskokatolicka, lat 22, panna (caelebs).",
+                      "Inspectis libris metricalibus, czyli po sprawdzeniu ksiąg metrykalnych. Dato consensu pro minorenni sponsa a patre, czyli ojciec dał zgodę na ślub niepełnoletniej panny młodej. W akcie dopisano po polsku: „Ja znakiem krzyża św. podpisany ojciec” [?].",
+                      "Proclamatis tribus bannis, instituto Examine antenuptiali, omnibusque servandis rite servatis. Benedixit hocce Matrimonium: Joannes Fijałkowski Curatus, czyli po trzech zapowiedziach i egzaminie przedślubnym, z zachowaniem wszystkich przepisów. Ślubu udzielił Jan Fijałkowski, kurat.",
+                      "Testes (świadkowie): (+) Bartholomaeus Sarnicki agricola e Płaucza mała, (+) Joannes Kotowaty [?] agricola e Płaucza wielka, czyli Bartłomiej Sarnicki, rolnik z Płauczy Małej, i Jan Kotowaty [?], rolnik z Płauczy Wielkiej. Krzyżyki przy nazwiskach oznaczają podpis znakiem krzyża."
+                    ],
+                    "uwaga": "Imię panny młodej zapisano w akcie jako „Thecla”, a nazwisko pana młodego jako „Błaszków”."
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt ślubu nr 1, 1887, parafia Budyłów, Archiwum Główne Akt Dawnych, zespół 301, sygn. 1610",
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%201610/pages/PL_1_301_1610_0189.htm"
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Śmierć Tekli, 1907",
+              "elementy": [
+                {
+                  "akapit": "Tekla Błaszków z d. Bonisławska zmarła 8 lutego 1907 roku w Płauczy Wielkiej, w domu nr 36 (akt 2). Pochowano ją 10 lutego. Miała 37 lat. Jako przyczynę śmierci zapisano dolore pectorali et asthma (ból w piersiach i astma). Pozostawiła męża Stanisława. Pochował ją Jan Fijałkowski, kurat i kanonik."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/budylow-zgon-1907-tekla-blaszkow.jpg",
+                    "podpis": "Księga zmarłych parafii Budyłów, 1907. Wpis zgonu Tekli Błaszków (pierwszy wpis na stronie).",
+                    "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 1831",
+                    "url": "http://agadd2.home.net.pl/metrykalia/301/sygn.%201831/pages/1_301_0_0_1831_0271.htm",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu",
+                    "linie": [
+                      "Liber mortuorum 1907. Zmarła 8 lutego, pochowana 10 lutego 1907, nr domu 36.",
+                      "Thecla Błaszków uxor derelicti mariti Stanislai nata Bonisławska Francisci agricolarum, czyli Tekla Błaszków, żona pozostawionego męża Stanisława, z domu Bonisławska, córka Franciszka, rolników.",
+                      "Religia rzymskokatolicka, płeć żeńska. Wiek: 37 lat. Przyczyna: dolore pectorali et asthma (ból w piersiach i astma).",
+                      "Sepelivit: Joannes Fijałkowski Curatus et Canonicus, czyli pochował Jan Fijałkowski, kurat i kanonik."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt zgonu nr 2, 1907, parafia Budyłów, Archiwum Główne Akt Dawnych, zespół 301, sygn. 1831",
+                    "url": "http://agadd2.home.net.pl/metrykalia/301/sygn.%201831/pages/1_301_0_0_1831_0271.htm"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "szymon-i-maria",
       "pokolenie": 2.5,
       "linia": "his",
@@ -3857,6 +4028,10 @@
       },
       "dzieci": [
         {
+          "imie": "Tekla Bonisławska",
+          "strona": "tekla-i-stanislaw"
+        },
+        {
           "imie": "Szymon Bonisławski",
           "strona": "szymon-i-maria"
         },
@@ -3889,7 +4064,8 @@
         },
         {
           "imie": "Tekla",
-          "opis": "mąż: Stanisław Błaszków, rolnik, dom nr 36 (Płaucza Wielka), syn Macieja Błaszkowa i Doroty Pauliszyn; ślub 6 lutego 1887, akt nr 1, parafia Budyłów (Stanisław: 25 lat; Tekla: 22 lata, dom nr 124)"
+          "opis": "ur. ok. 1865; mąż: Stanisław Błaszków, rolnik z Płauczy Wielkiej (dom nr 36), syn Macieja Błaszkowa i Doroty Pauliszyn; ślub 6 lutego 1887, akt nr 1, parafia Budyłów; zm. 8 lutego 1907, Płaucza Wielka (akt 2)",
+          "strona": "tekla-i-stanislaw"
         },
         {
           "imie": "Maria",
