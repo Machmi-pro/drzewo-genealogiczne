@@ -2495,7 +2495,14 @@
               "tytul": "Akt zgonu nr 86/1942, Wewelsburg",
               "elementy": [
                 {
-                  "akapit": "Urząd stanu cywilnego w Wewelsburgu (powiat Büren w Westfalii) wystawił 26 kwietnia 1946 roku akt zgonu Stefana Orskiego (nr 86/1942). Zapisano w nim, że Stefan, ślusarz, Polak, zamieszkały w Wewelsburgu, zmarł tam 13 marca 1942 roku o godzinie 7.30. Urodził się 26 lipca 1908 roku w Łodzi. Jego żoną była Aniela z domu Miller, mieszkająca w Łodzi (Litzmannstadt) przy Tauentzinestr. 149."
+                  "akapit": "Urząd stanu cywilnego w Wewelsburgu (powiat Büren w Westfalii) wystawił 26 kwietnia 1946 roku akt zgonu Stefana Orskiego (nr 86/1942). Zapisano w nim, że Stefan, ślusarz, Polak, zamieszkały w Wewelsburgu, zmarł tam 13 marca 1942 roku o godzinie 7.30. Urodził się 26 lipca 1908 roku w Łodzi. Jego żoną była Aniela z domu Miller, mieszkająca w Łodzi (Litzmannstadt) przy Tauentzinestr. 149 (dziś ulica 28 Pułku Strzelców Kaniowskich w Łodzi)."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Nazwa ulicy",
+                    "tekst": "JewishGen, Lodz Streets (baza ulic Łodzi)",
+                    "url": "https://www.jewishgen.org/databases/holocaust/reference/LodzStreets.html"
+                  }
                 },
                 {
                   "zdjecie": {
