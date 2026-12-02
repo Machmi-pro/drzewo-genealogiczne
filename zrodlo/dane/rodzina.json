@@ -1874,6 +1874,9 @@
       "ona": {
         "imie": "Stanisława",
         "nazwisko": "Leśniak",
+        "ur": "1886",
+        "ur_data": "24.09.1886",
+        "ur_miejsce": "parafia Łęki Kościelne",
         "ojciec": "Piotr Nowalski",
         "matka": "Marianna z d. Pietrasik",
         "rodzice": "piotr-i-marianna",
@@ -1959,6 +1962,40 @@
               ]
             },
             {
+              "tytul": "Akt urodzenia Stanisławy Nowalskiej",
+              "elementy": [
+                {
+                  "akapit": "Stanisława Nowalska urodziła się 12/24 września 1886 roku o godzinie pierwszej w nocy w parafii Łęki Kościelne (akt 90). Była córką Piotra Nowalskiego, wyrobnika, i Marianny z Pietrasików. Ochrzczono ją tego samego dnia."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/leki-koscielne-urodzenie-1886-stanislawa-nowalska-90.jpg",
+                    "podpis": "Akt urodzenia nr 90 (parafia Łęki Kościelne, 1886): Stanisława, córka Piotra Nowalskiego i Marianny z Pietrasików.",
+                    "zrodlo": "Archiwum Państwowe w Łodzi",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu (z języka rosyjskiego)",
+                    "linie": [
+                      "Nr 90. Stanisława Nowalska.",
+                      "Działo się we wsi Łęki dnia 12/24 września 1886 roku o godzinie dziesiątej rano. Stawił się Piotr Nowalski, wyrobnik, lat 42, w obecności Wawrzyńca Wawrzoniaka, rolnika, lat 28, i Pawła Seńczkowskiego, rolnika, lat 41, mieszkańców tej samej wsi co on, i okazał Nam dziecię płci żeńskiej, urodzone dziś o godzinie pierwszej w nocy z jego prawowitej żony Marianny z Pietrasików, lat 24.",
+                      "Dziecięciu temu na chrzcie świętym, odprawionym dnia dzisiejszego, nadano imię Stanisława, a rodzicami chrzestnymi byli Wawrzyniec Wawrzoniak i Florentyna Wojciechowska.",
+                      "Akt ten oznajmiającemu i świadkom, niepiśmiennym, przeczytano i przez Nas podpisano.",
+                      "Na marginesie: wydano jedno świadectwo."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "Archiwum Państwowe w Łodzi, akta parafii Łęki Kościelne, akt urodzenia nr 90/1886."
+                  }
+                }
+              ]
+            },
+            {
               "tytul": "Stanisława i Michał Leśniak",
               "elementy": [
                 {
@@ -1988,6 +2025,41 @@
                   "przypis": {
                     "etykieta": "Źródło:",
                     "tekst": "Archiwum Państwowe w Łodzi, akta parafii św. Krzyża w Łodzi, akt małżeństwa nr 130/1906. Dostęp: skanoteka.genealodzy.pl",
+                    "url": "https://skanoteka.genealodzy.pl"
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Akt urodzenia Stefana Leśniaka",
+              "elementy": [
+                {
+                  "akapit": "Stefan Leśniak, pierwszy syn Stanisławy i Michała, urodził się w Łodzi 18/31 lipca 1907 roku o godzinie trzeciej rano. Ochrzczono go 19 lipca / 1 sierpnia w parafii św. Krzyża w Łodzi (akt 4184). Rodzicami chrzestnymi byli Wawrzyniec Nowalski i Bronisława Nowalska."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/lodz-sw-krzyza-urodzenie-1907-stefan-lesniak-4184.jpg",
+                    "podpis": "Akt urodzenia nr 4184 (Łódź, parafia św. Krzyża, 1907): Stefan, syn Michała Leśniaka i Stanisławy z Nowalskich.",
+                    "zrodlo": "Archiwum Państwowe w Łodzi. Dostęp: Polskie Towarzystwo Genealogiczne, skanoteka.genealodzy.pl",
+                    "url": "https://skanoteka.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu (z języka rosyjskiego)",
+                    "linie": [
+                      "Nr 4184. Łódź. Działo się w parafii Łódź Świętego Krzyża dnia 19 lipca / 1 sierpnia 1907 roku o godzinie szóstej wieczorem.",
+                      "Stawił się Michał Leśniak, robotnik z Łodzi, lat 24, w obecności Wawrzyńca Nowalskiego i Stefana Orskiego, pełnoletnich robotników z Łodzi, i okazał Nam dziecię płci męskiej, urodzone w Łodzi 18/31 lipca bieżącego roku o godzinie trzeciej rano z jego żony Stanisławy z Nowalskich, lat 20.",
+                      "Dziecięciu temu na chrzcie świętym, odprawionym dnia dzisiejszego, nadano imię Stefan, a rodzicami chrzestnymi byli Wawrzyniec Nowalski i Bronisława Nowalska.",
+                      "Akt ten oznajmiającemu i świadkom przeczytano i przez Nas podpisano."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "Archiwum Państwowe w Łodzi, akta parafii św. Krzyża w Łodzi, akt urodzenia nr 4184/1907. Dostęp: skanoteka.genealodzy.pl",
                     "url": "https://skanoteka.genealodzy.pl"
                   }
                 }
@@ -2064,6 +2136,61 @@
                       "Przybył dnia 14.7.1919 r. z Rosji.",
                       "Dzień przeprowadzki: 14.7.1919. Mieszkanie: ulica Gubernatorska, dom nr 34, dzielnica podatkowa 12."
                     ]
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Akty urodzenia Zygmunta i Henryka Leśniaków",
+              "elementy": [
+                {
+                  "akapit": "25 czerwca 1921 roku Michał Leśniak zgłosił w parafii św. Stanisława Kostki w Łodzi urodzenie dwóch synów. Zygmunt urodził się 8 października 1917 roku we wsi Moników i został ochrzczony 28 października w parafii Bogdanów (akt 443). Henryk urodził się 31 maja 1921 roku w Łodzi, przy ulicy Łaskiej 154, i został ochrzczony w dniu zgłoszenia (akt 442)."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/lodz-kostki-urodzenie-1921-zygmunt-lesniak-443.jpg",
+                    "podpis": "Akt urodzenia nr 443 (Łódź, parafia św. Stanisława Kostki, 1921): Zygmunt, syn Michała Leśniaka i Stanisławy z Nowalskich.",
+                    "zrodlo": "Archiwum Państwowe w Łodzi. Dostęp: Polskie Towarzystwo Genealogiczne, metryki.genealodzy.pl",
+                    "url": "https://metryki.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu",
+                    "linie": [
+                      "Nr 443. Działo się w mieście Łodzi w parafii św. Stanisława Kostki, dnia dwudziestego piątego czerwca tysiąc dziewięćset dwudziestego pierwszego roku, o godzinie czwartej po południu.",
+                      "Stawił się Michał Leśniak, majster tkacki, lat trzydzieści siedem mający, zamieszkały w Łodzi, w obecności świadków Andrzeja Nowalskiego i Chryzostoma Witkowskiego, obydwóch pełnoletnich robotników zamieszkałych w Łodzi, i okazał nam dziecię płci męskiej, oświadczając, że ono urodzone we wsi Monikowie dnia ósmego października tysiąc dziewięćset siedemnastego roku, z jego małżonki Stanisławy z Nowalskich, lat trzydzieści pięć mającej.",
+                      "Dziecięciu temu na chrzcie św. odbytym w parafii Bogdanów dnia dwudziestym ósmym października roku bieżącego nadane zostało imię Zygmunt, a rodzicami chrzestnymi jego byli: Wawrzyniec Nowalski i Anna Kundasińska.",
+                      "Akt ten stawającemu i świadkom przeczytany przez nas podpisany został. Ks. St. Nowicki"
+                    ]
+                  }
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/lodz-kostki-urodzenie-1921-henryk-lesniak-442.jpg",
+                    "podpis": "Akt urodzenia nr 442 (Łódź, parafia św. Stanisława Kostki, 1921): Henryk, syn Michała Leśniaka i Stanisławy z Nowalskich.",
+                    "zrodlo": "Archiwum Państwowe w Łodzi. Dostęp: Polskie Towarzystwo Genealogiczne, metryki.genealodzy.pl",
+                    "url": "https://metryki.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu",
+                    "linie": [
+                      "Nr 442. Działo się w mieście Łodzi w parafii św. Stanisława Kostki, dnia dwudziestego piątego czerwca tysiąc dziewięćset dwudziestego pierwszego roku, o godzinie czwartej po południu.",
+                      "Stawił się Michał Leśniak, majster tkacki, lat trzydzieści siedem mający, zamieszkały w Łodzi, w obecności świadków Andrzeja Nowalskiego i Chryzostoma Witkowskiego, obydwóch pełnoletnich robotników zamieszkałych w Łodzi, i okazał nam dziecię płci męskiej, oświadczając, że ono urodzone przy ulicy Łaskiej pod numerem sto pięćdziesiątym czwartym, dnia trzydziestego pierwszego maja bieżącego roku, o godzinie piątej rano, z jego małżonki Stanisławy z Nowalskich, lat trzydzieści pięć mającej.",
+                      "Dziecięciu temu na chrzcie św. dziś odbytym nadane zostało imię Henryk, a rodzicami chrzestnymi jego byli: Andrzej Nowalski i Jadwiga Łebowska.",
+                      "Akt ten stawającemu i świadkom przeczytany przez nas podpisany został. Ks. St. Nowicki"
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "Archiwum Państwowe w Łodzi, akta parafii św. Stanisława Kostki w Łodzi, akty urodzenia nr 442 i 443/1921. Dostęp: metryki.genealodzy.pl",
+                    "url": "https://metryki.genealodzy.pl"
                   }
                 }
               ]
@@ -2213,37 +2340,11 @@
         },
         {
           "imie": "Zygmunt Leśniak",
-          "opis": "ur. 8 października 1917 we wsi Moników; ochrzczony 28 października w parafii Bogdanów; akt urodzenia spisany 25 czerwca 1921 w parafii św. Stanisława Kostki w Łodzi (akt 443). Rodzice chrzestni: Wawrzyniec Nowalski i Anna Kundasińska",
-          "elementy": [
-            {
-              "transkrypcja": {
-                "naglowek": "Odczyt aktu",
-                "linie": [
-                  "Nr 443. Działo się w mieście Łodzi w parafii św. Stanisława Kostki, dnia dwudziestego piątego czerwca tysiąc dziewięćset dwudziestego pierwszego roku, o godzinie czwartej po południu.",
-                  "Stawił się Michał Leśniak, majster tkacki, lat trzydzieści siedem mający, zamieszkały w Łodzi, w obecności świadków Andrzeja Nowalskiego i Chryzostoma Witkowskiego, obydwóch pełnoletnich robotników zamieszkałych w Łodzi, i okazał nam dziecię płci męskiej, oświadczając, że ono urodzone we wsi Monikowie dnia ósmego października tysiąc dziewięćset siedemnastego roku, z jego małżonki Stanisławy z Nowalskich, lat trzydzieści pięć mającej.",
-                  "Dziecięciu temu na chrzcie św. odbytym w parafii Bogdanów dnia dwudziestym ósmym października roku bieżącego nadane zostało imię Zygmunt, a rodzicami chrzestnymi jego byli: Wawrzyniec Nowalski i Anna Kundasińska.",
-                  "Akt ten stawającemu i świadkom przeczytany przez nas podpisany został. Ks. St. Nowicki"
-                ]
-              }
-            }
-          ]
+          "opis": "ur. 8 października 1917 we wsi Moników; ochrzczony 28 października w parafii Bogdanów; akt urodzenia spisany 25 czerwca 1921 w parafii św. Stanisława Kostki w Łodzi (akt 443). Rodzice chrzestni: Wawrzyniec Nowalski i Anna Kundasińska"
         },
         {
           "imie": "Henryk Leśniak",
-          "opis": "ur. 31 maja 1921 o piątej rano w Łodzi, przy ulicy Łaskiej 154; ochrzczony 25 czerwca 1921 w parafii św. Stanisława Kostki w Łodzi (akt 442). Rodzice chrzestni: Andrzej Nowalski i Jadwiga Łebowska",
-          "elementy": [
-            {
-              "transkrypcja": {
-                "naglowek": "Odczyt aktu",
-                "linie": [
-                  "Nr 442. Działo się w mieście Łodzi w parafii św. Stanisława Kostki, dnia dwudziestego piątego czerwca tysiąc dziewięćset dwudziestego pierwszego roku, o godzinie czwartej po południu.",
-                  "Stawił się Michał Leśniak, majster tkacki, lat trzydzieści siedem mający, zamieszkały w Łodzi, w obecności świadków Andrzeja Nowalskiego i Chryzostoma Witkowskiego, obydwóch pełnoletnich robotników zamieszkałych w Łodzi, i okazał nam dziecię płci męskiej, oświadczając, że ono urodzone przy ulicy Łaskiej pod numerem sto pięćdziesiątym czwartym, dnia trzydziestego pierwszego maja bieżącego roku, o godzinie piątej rano, z jego małżonki Stanisławy z Nowalskich, lat trzydzieści pięć mającej.",
-                  "Dziecięciu temu na chrzcie św. dziś odbytym nadane zostało imię Henryk, a rodzicami chrzestnymi jego byli: Andrzej Nowalski i Jadwiga Łebowska.",
-                  "Akt ten stawającemu i świadkom przeczytany przez nas podpisany został. Ks. St. Nowicki"
-                ]
-              }
-            }
-          ]
+          "opis": "ur. 31 maja 1921 o piątej rano w Łodzi, przy ulicy Łaskiej 154; ochrzczony 25 czerwca 1921 w parafii św. Stanisława Kostki w Łodzi (akt 442). Rodzice chrzestni: Andrzej Nowalski i Jadwiga Łebowska"
         }
       ]
     },
@@ -3062,7 +3163,7 @@
         },
         {
           "imie": "Stanisława",
-          "opis": "ur. około 1887–1888; ślub 1906 w Łodzi (parafia św. Krzyża, akt 130) z Michałem Leśniakiem; owdowiała w 1930; ślub 15 sierpnia 1934 w Rudzie Pabianickiej z Wacławem Adamczykiem",
+          "opis": "ur. 12/24 września 1886 w parafii Łęki Kościelne (akt 90); ślub 1906 w Łodzi (parafia św. Krzyża, akt 130) z Michałem Leśniakiem; owdowiała w 1930; ślub 15 sierpnia 1934 w Rudzie Pabianickiej z Wacławem Adamczykiem",
           "strona": "stanislawa-i-waclaw"
         },
         {
