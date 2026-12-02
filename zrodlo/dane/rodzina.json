@@ -2069,6 +2069,39 @@
               ]
             },
             {
+              "tytul": "Śmierć Michała Leśniaka",
+              "elementy": [
+                {
+                  "akapit": "Michał Leśniak, tkacz, zmarł w Łodzi 16 kwietnia 1930 roku, w wieku 47 lat. Jego zgon zgłoszono tego samego dnia w parafii Matki Boskiej Anielskiej w Łodzi (akt 151). Pozostawił żonę Stanisławę z Nowalskich. Na marginesie aktu dopisano później, że Stanisława Leśniak poślubiła Wacława Adamczyka w Rudzie Pabianickiej 15 sierpnia 1930 roku."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/lodz-mb-anielskiej-zgon-1930-michal-lesniak-151.jpg",
+                    "podpis": "Akt zgonu nr 151 (Łódź, parafia Matki Boskiej Anielskiej, 1930): Michał Leśniak. Na marginesie dopisek o ślubie Stanisławy z Wacławem Adamczykiem.",
+                    "zrodlo": "Archiwum Państwowe w Łodzi",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu",
+                    "linie": [
+                      "Nr 151. Michał Leśniak.",
+                      "Dnia szesnastego kwietnia tysiąc dziewięćset trzydziestego roku o godzinie osiemnastej stawili się w kancelarii parafii Matki Boskiej Anielskiej w Łodzi pełnoletni świadkowie: Maksymiljan Borczyk, zamieszkały w Łodzi, i Wawrzyniec Głowacki, zamieszkały w Łodzi, i oświadczyli, że dnia szesnastego kwietnia roku bieżącego o godzinie czwartej zmarł w Łodzi Michał Leśniak, tkacz, żonaty, w wieku lat czterdziestu siedmiu, urodzony w Mysiakach, pow. piotrkowski, zamieszkały w Łodzi, przynależny do gminy Chruściechów, syn Józefa i Józefy z Olszowców, małżonków Leśniaków. Pozostawił owdowiałą żonę Stanisławę z Nowalskich.",
+                      "Akt ten został stawającym przeczytany, przyjęty i podpisany. Podpisali: urzędnik stanu cywilnego, ksiądz, oraz świadkowie M. Borczyk i Głowacki.",
+                      "Dopisek na marginesie: Stanisława Leśniak poślubiła Wacława Adamczyka w Rudzie Pabianickiej dn. 15-8-1930 r."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "Archiwum Państwowe w Łodzi, akta parafii Matki Boskiej Anielskiej w Łodzi, akt zgonu nr 151/1930."
+                  }
+                }
+              ]
+            },
+            {
               "tytul": "Stanisława i Wacław",
               "elementy": [
                 {
