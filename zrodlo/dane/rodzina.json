@@ -1581,6 +1581,97 @@
       "linia": "his"
     },
     {
+      "id": "mateusz-i-antonina",
+      "pokolenie": 2.5,
+      "linia": "her",
+      "ona": {
+        "imie": "Antonina",
+        "nazwisko": "Brudnicka",
+        "ur": "ok. 1866",
+        "ojciec": "Walenty Brudnicki",
+        "matka": "Marianna z d. Lewandowska",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Nowalska"
+          ],
+          [
+            "Ślub",
+            "9/21 lutego 1892, Grochów (akt 7), z Mateuszem Nowalskim"
+          ]
+        ]
+      },
+      "on": {
+        "imie": "Mateusz",
+        "nazwisko": "Nowalski",
+        "ur": "ok. 1867",
+        "ur_miejsce": "Sójki",
+        "ojciec": "Piotr Nowalski",
+        "matka": "Tekla z d. Rosiak",
+        "rodzice": "piotr-i-marianna",
+        "fakty": [
+          [
+            "Zawód",
+            "kowal (1892)"
+          ],
+          [
+            "Ślub",
+            "9/21 lutego 1892, Grochów (akt 7), z Antoniną Brudnicką"
+          ]
+        ]
+      },
+      "dzieci": [],
+      "tresc": [
+        {
+          "tytul": "Przed I wojną światową",
+          "historie": [
+            {
+              "tytul": "Ślub w Grochowie",
+              "elementy": [
+                {
+                  "akapit": "9/21 lutego 1892 roku w Grochowie (akt 7) Mateusz Nowalski poślubił Antoninę Brudnicką. Mateusz był kawalerem i kowalem, miał 25 lat i urodził się w Sójkach. Był synem żyjącego Piotra i zmarłej Tekli z Rosiaków. Antonina była panną, miała 26 lat i była córką Walentego i Marianny z Lewandowskich. Oboje mieszkali w tej samej wsi. Świadkami byli Józef Kamiński, gospodarz z Michałowa, lat 40, i Andrzej Rosiak, robotnik, lat 45. Akt podpisał tylko ksiądz, bo obecni nie umieli pisać."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/grochow-slub-1892-mateusz-nowalski-antonina-brudnicka-7.jpg",
+                    "podpis": "Akt małżeństwa nr 7 (Grochów, 1892): Mateusz Nowalski i Antonina Brudnicka (prawa strona).",
+                    "zrodlo": "Archiwum Państwowe w Łodzi. Dostęp: Polskie Towarzystwo Genealogiczne, skanoteka.genealodzy.pl",
+                    "url": "https://skanoteka.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu (z języka rosyjskiego)",
+                    "linie": [
+                      "Nr 7. Działo się we wsi Grochów dnia 9/21 lutego 1892 roku o godzinie piątej po południu.",
+                      "Oznajmiamy, że w obecności świadków Józefa Kamińskiego, gospodarza z Michałowa, lat 40, i Andrzeja Rosiaka, robotnika z Sójek [?], lat 45, zawarto dziś religijny związek małżeński między Mateuszem Nowalskim (w akcie także po polsku: Mateusz Nowalski), lat 25, kawalerem, kowalem, urodzonym we wsi Sójki, synem żyjącego Piotra i zmarłej Tekli z Rosiaków, małżonków Nowalskich, sługi [?] zamieszkałego we wsi Drzewoszki, zamieszkałym we wsi [nazwa nieodczytana], a Antoniną Brudnicką (w akcie także po polsku: Antonina Brudnicka), panną, urodzoną we wsi Skrzany [?], córką żyjących Walentego i Marianny z Lewandowskich, małżonków Brudnickich, kołodziejów [?] zamieszkałych we wsi Klonowiec Szlachecki [?], lat 26, zamieszkałą we wsi [nazwa nieodczytana].",
+                      "Małżeństwo poprzedziły trzy zapowiedzi, ogłoszone w tutejszym kościele parafialnym grochowskim 19/31 stycznia, 26 stycznia / 7 lutego i 2/14 lutego bieżącego roku. Nowożeńcy oświadczają, że umowy przedślubnej nie zawarli.",
+                      "Religijny obrzęd ślubu odprawił ksiądz Julian Jędrkiewicz [?], administrator parafii Grochów. Akt ten obecnym przeczytano, a z powodu ich niepiśmienności tylko przez Nas podpisano."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lista_dzieci": [
+        {
+          "imie": "Jan",
+          "opis": "zm. 1894 w parafii Krośniewice (akt 68)"
+        },
+        {
+          "imie": "Józef",
+          "opis": "ur. 1894 w parafii Krośniewice (akt 280); ślub 1917 w Żychlinie (akt 11) z Zofią Radziejewską, córką Antoniego i Katarzyny z Popławskich; zm. 1928 w Dobrzelinie, parafia Żychlin (akt 138)"
+        },
+        {
+          "imie": "Eleonora",
+          "opis": "ur. 1896 w Pomarzanach, parafia Krośniewice (akt 43)"
+        }
+      ]
+    },
+    {
       "id": "andrzej-i-bronislawa",
       "pokolenie": 2.5,
       "linia": "her",
@@ -3386,7 +3477,8 @@
         },
         {
           "imie": "Mateusz",
-          "opis": "ślub 1892 w Grochowie z Antoniną Brudnicką, córką Walentego i Marianny z Lewandowskich (akt 7). Według przekazu rodzinnego imię otrzymał po zmarłym bracie."
+          "opis": "ur. około 1867 w Sójkach; ślub 1892 w Grochowie z Antoniną Brudnicką, córką Walentego i Marianny z Lewandowskich (akt 7). Według przekazu rodzinnego imię otrzymał po zmarłym bracie.",
+          "strona": "mateusz-i-antonina"
         },
         {
           "grupa": "Dzieci Piotra i Marianny Pietrasik"
