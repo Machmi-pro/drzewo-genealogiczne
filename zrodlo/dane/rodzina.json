@@ -1356,6 +1356,121 @@
       ]
     },
     {
+      "id": "szymon-i-maria",
+      "pokolenie": 2.5,
+      "linia": "his",
+      "ona": {
+        "imie": "Maria",
+        "nazwisko": "Lissowska",
+        "ur": "ok. 1876",
+        "ojciec": "Marcin Lisowski",
+        "matka": "Magdalena z d. Czosnowicz",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Bonisławska"
+          ],
+          [
+            "Ślub",
+            "18 lipca 1897, Budyłów (akt 4), z Szymonem Bonisławskim"
+          ]
+        ],
+        "uwaga": "W akcie ślubu i w indeksach urodzeń dzieci nazwisko zapisano jako Lissowska lub Lisowska."
+      },
+      "on": {
+        "imie": "Szymon",
+        "nazwisko": "Bonisławski",
+        "ur": "1872",
+        "ur_data": "1872",
+        "ur_miejsce": "Płaucza Mała, dom nr 10",
+        "ojciec": "Franciszek Bonisławski",
+        "matka": "Klara z d. Sarnicka",
+        "rodzice": "franciszek-i-klara",
+        "fakty": [
+          [
+            "Zawód",
+            "rolnik (1897)"
+          ],
+          [
+            "Ślub",
+            "18 lipca 1897, Budyłów (akt 4), z Marią Lissowską"
+          ]
+        ],
+        "uwaga": "Dom nr 10 był domem Bonisławskich, w którym urodził się Franciszek. Dom nr 124, wcześniej dom Klary Sarnickiej, przeszedł potem w ręce Bonisławskich i w nim zmarli Franciszek i Klara. Rodzina miała więc dwa domy: nr 10 i nr 124."
+      },
+      "dzieci": [],
+      "lista_dzieci": [
+        {
+          "imie": "Paweł",
+          "opis": "ur. 1898, Płaucza Mała (akt 5); w indeksie nazwisko zapisano jako Bonissławski"
+        },
+        {
+          "imie": "Anna",
+          "opis": "ur. 1901, Płaucza Mała (akt 5); zm. 1901 (akt 6)"
+        },
+        {
+          "imie": "Michał",
+          "opis": "ur. 1903, Płaucza Mała (akt 6)"
+        },
+        {
+          "imie": "Michał",
+          "opis": "ur. 1905, Płaucza Mała (akt 10)"
+        },
+        {
+          "imie": "Julia",
+          "opis": "ur. 1909, Płaucza Mała (akt 2)"
+        }
+      ],
+      "tresc": [
+        {
+          "tytul": "Szymon i Maria",
+          "historie": [
+            {
+              "tytul": "Ślub w Budyłowie, 1897",
+              "elementy": [
+                {
+                  "akapit": "Szymon Bonisławski urodził się w 1872 roku w Płauczy Małej, w domu nr 10, jako syn Franciszka Bonisławskiego i Klary z d. Sarnickiej. 18 lipca 1897 roku w parafii Budyłów (akt 4) poślubił Marię Lissowską z domu nr 14, córkę Marcina Lisowskiego (szlachcica, nobilis) i Magdaleny Czosnowicz. Szymon był kawalerem, rolnikiem, miał 25 lat i mieszkał w domu nr 124. Maria była panną i miała 21 lat."
+                },
+                {
+                  "akapit": "Zgodę na ślub Marii uzyskano drogą sądową (Kozowa, 12 lipca 1897, nr 4450), bo oboje rodzice już nie żyli. Ojciec, Marcin, zmarł 26/28 lutego 1896 roku w domu nr 14, w wieku 51 lat, na gastritis (zapalenie żołądka). Matka, Magdalena, zmarła wcześniej."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/budylow-slub-1897-szymon-bonislawski-maria-lissowska.jpg",
+                    "podpis": "Księga ślubów parafii Budyłów, 1897, strona 59. Wpis ślubu Szymona Bonisławskiego i Marii Lissowskiej (poz. 4, górna część strony).",
+                    "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 1831",
+                    "url": "http://agadd2.home.net.pl/metrykalia/301/sygn.%201831/pages/1_301_0_0_1831_0033.htm",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu",
+                    "linie": [
+                      "Poz. 4. Dies et mensis (dzień i miesiąc): 18 Julii 1897, czyli 18 lipca 1897. Numerus domus (nr domu): 124 (pan młody) i 14 (panna młoda).",
+                      "Sponsus (pan młody): Simeon Bonistanski, agricola e Płaucza mała, filius leg[itimus] Francisci et Clarae Sarnicka agricolarum, czyli Szymon Bonisławski, rolnik z Płauczy Małej, syn prawego łoża Franciszka i Klary Sarnickiej, rolników. Religia rzymskokatolicka, lat 25, kawaler (caelebs).",
+                      "Sponsa (panna młoda): Maria Lisowska, filia leg[itima] p. d. Martini et Magdalenae Czosnowicz agricolarum e Płaucza mała, czyli Maria Lisowska, córka prawego łoża zmarłych [?] Marcina i Magdaleny Czosnowicz, rolników z Płauczy Małej. Religia rzymskokatolicka, lat 21, panna (caelebs).",
+                      "Inspectis libris metricalibus [?], czyli po sprawdzeniu ksiąg metrykalnych. Sponsa protulit Consensum ab instantia judiciali e Kozowa de dato 12 Julii 1897 Nro 4450, czyli panna młoda przedstawiła zgodę władzy sądowej z Kozowej z dnia 12 lipca 1897, nr 4450.",
+                      "Proclamatis tribus bannis, instituto Examine antenuptiali. Benedixit hocce Matrimonium: Joannes Fijałkowski Curatus, czyli po trzech zapowiedziach i egzaminie przedślubnym. Ślubu udzielił Jan Fijałkowski, kurat.",
+                      "Testes (świadkowie): (+) Joannes Jasiński agricola, (+) Ignatius Lisowski agricola, czyli Jan Jasiński, rolnik, i Ignacy Lisowski, rolnik. Krzyżyki przy nazwiskach oznaczają podpis znakiem krzyża."
+                    ],
+                    "uwaga": "Nazwisko pana młodego zapisano w akcie jako „Bonistanski”, a panny młodej jako „Lisowska”."
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt ślubu nr 4, 1897, parafia Budyłów, Archiwum Główne Akt Dawnych, zespół 301, sygn. 1831",
+                    "url": "http://agadd2.home.net.pl/metrykalia/301/sygn.%201831/pages/1_301_0_0_1831_0033.htm"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "michal-i-paracewa",
       "pokolenie": 2.5,
       "ona": {
@@ -3742,6 +3857,10 @@
       },
       "dzieci": [
         {
+          "imie": "Szymon Bonisławski",
+          "strona": "szymon-i-maria"
+        },
+        {
           "imie": "Michał Bonisławski",
           "strona": "michal-i-paracewa"
         },
@@ -3761,7 +3880,8 @@
         },
         {
           "imie": "Szymon",
-          "opis": "ur. 1872, Płaucza Mała, dom nr 10; żona: Maria Lissowska (dom nr 14), córka Marcina Lisowskiego (szlachcica, nobilis) i Magdaleny Czosnowicz; ślub 18 lipca 1897, akt nr 4, parafia Budyłów (Szymon: kawaler, 25 lat, dom nr 124; Maria: panna, 21 lat). Zgodę na ślub Marii uzyskano drogą sądową (Kozowa, 12 lipca 1897, nr 4450), bo oboje rodzice już nie żyli: ojciec Marcin zmarł 26/28 lutego 1896 w domu nr 14, w wieku 51 lat, na gastritis (zapalenie żołądka), a matka Magdalena zmarła wcześniej"
+          "opis": "ur. 1872, Płaucza Mała, dom nr 10; żona: Maria Lissowska (dom nr 14), córka Marcina Lisowskiego i Magdaleny Czosnowicz; ślub 18 lipca 1897, akt nr 4, parafia Budyłów",
+          "strona": "szymon-i-maria"
         },
         {
           "imie": "Maria",

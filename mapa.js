@@ -92,6 +92,7 @@ const MIEJSCA = [
   ["Tomasz Bolesławski","tomasz-i-maria","his","5","urodzony około 1773"],
   ["Mateusz Pichur","mateusz-pichur-i-agnieszka","his","5","urodzony 1782"],
   ["Jan Murzyński","jan-i-katarzyna","his","7","„młodzieniec z Płauczy Małej” w akcie ślubu, 1776"],
+  ["Szymon Bonisławski i Maria Lissowska","szymon-i-maria","his","r","Szymon urodzony 1872 (dom nr 10), Maria z domu nr 14; ślub 1897"],
   ["Michał Bonisławski","michal-i-paracewa","his","r","urodzony 1879"],
   ["Anna Bonisławska","anna-i-ludwik","his","r","urodzona 1915"],
   ["Agnieszka i Michał Bonisławscy","agnieszka-i-michal","his","r","oboje urodzeni w Płauczy Małej"]]},
