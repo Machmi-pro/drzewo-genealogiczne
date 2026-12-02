@@ -1959,6 +1959,40 @@
               ]
             },
             {
+              "tytul": "Akt urodzenia Stanisławy Nowalskiej",
+              "elementy": [
+                {
+                  "akapit": "Stanisława Nowalska urodziła się 12/24 września 1886 roku o godzinie pierwszej w nocy we wsi Siemienice, w parafii Łęki Kościelne (akt 90). Była córką Piotra Nowalskiego, wyrobnika, i Marianny z Pietrasików. Ochrzczono ją tego samego dnia."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/leki-koscielne-urodzenie-1886-stanislawa-nowalska-90.jpg",
+                    "podpis": "Akt urodzenia nr 90 (parafia Łęki Kościelne, 1886): Stanisława, córka Piotra Nowalskiego i Marianny z Pietrasików.",
+                    "zrodlo": "Archiwum Państwowe w Łodzi",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu (z języka rosyjskiego)",
+                    "linie": [
+                      "Nr 90. Siemienice. Stanisława Nowalska.",
+                      "Działo się we wsi Łęki dnia 12/24 września 1886 roku o godzinie dziesiątej rano. Stawił się Piotr Nowalski, wyrobnik, lat 42, zamieszkały we wsi Siemienice, w obecności Wawrzyńca Wawrzoniaka, rolnika, lat 28, i Pawła Seńczkowskiego, rolnika, lat 41, zamieszkałych we wsi Siemienice, i okazał Nam dziecię płci żeńskiej, urodzone dziś o godzinie pierwszej w nocy z jego prawowitej żony Marianny z Pietrasików, lat 24.",
+                      "Dziecięciu temu na chrzcie świętym, odprawionym dnia dzisiejszego, nadano imię Stanisława, a rodzicami chrzestnymi byli Wawrzyniec Wawrzoniak i Florentyna Wojciechowska.",
+                      "Akt ten oznajmiającemu i świadkom, niepiśmiennym, przeczytano i przez Nas podpisano.",
+                      "Na marginesie: wydano jedno świadectwo."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "Archiwum Państwowe w Łodzi, akta parafii Łęki Kościelne, akt urodzenia nr 90/1886."
+                  }
+                }
+              ]
+            },
+            {
               "tytul": "Stanisława i Michał Leśniak",
               "elementy": [
                 {
