@@ -2031,6 +2031,41 @@
               ]
             },
             {
+              "tytul": "Akt urodzenia Stefana Leśniaka",
+              "elementy": [
+                {
+                  "akapit": "Stefan Leśniak, pierwszy syn Stanisławy i Michała, urodził się w Łodzi 18/31 lipca 1907 roku o godzinie trzeciej rano. Ochrzczono go 19 lipca / 1 sierpnia w parafii św. Krzyża w Łodzi (akt 4184). Rodzicami chrzestnymi byli Wawrzyniec Nowalski i Bronisława Nowalska."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/lodz-sw-krzyza-urodzenie-1907-stefan-lesniak-4184.jpg",
+                    "podpis": "Akt urodzenia nr 4184 (Łódź, parafia św. Krzyża, 1907): Stefan, syn Michała Leśniaka i Stanisławy z Nowalskich.",
+                    "zrodlo": "Archiwum Państwowe w Łodzi. Dostęp: Polskie Towarzystwo Genealogiczne, skanoteka.genealodzy.pl",
+                    "url": "https://skanoteka.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu (z języka rosyjskiego)",
+                    "linie": [
+                      "Nr 4184. Łódź. Działo się w parafii Łódź Świętego Krzyża dnia 19 lipca / 1 sierpnia 1907 roku o godzinie szóstej wieczorem.",
+                      "Stawił się Michał Leśniak, robotnik z Łodzi, lat 24, w obecności Wawrzyńca Nowalskiego i Stefana Orskiego, pełnoletnich robotników z Łodzi, i okazał Nam dziecię płci męskiej, urodzone w Łodzi 18/31 lipca bieżącego roku o godzinie trzeciej rano z jego żony Stanisławy z Nowalskich, lat 20.",
+                      "Dziecięciu temu na chrzcie świętym, odprawionym dnia dzisiejszego, nadano imię Stefan, a rodzicami chrzestnymi byli Wawrzyniec Nowalski i Bronisława Nowalska.",
+                      "Akt ten oznajmiającemu i świadkom przeczytano i przez Nas podpisano."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "Archiwum Państwowe w Łodzi, akta parafii św. Krzyża w Łodzi, akt urodzenia nr 4184/1907. Dostęp: skanoteka.genealodzy.pl",
+                    "url": "https://skanoteka.genealodzy.pl"
+                  }
+                }
+              ]
+            },
+            {
               "tytul": "PPS Frakcja Rewolucyjna",
               "elementy": [
                 {
