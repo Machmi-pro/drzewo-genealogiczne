@@ -2501,7 +2501,9 @@
                   "zdjecie": {
                     "plik": "skany/wewelsburg-zgon-1942-stefan-orski-86.jpg",
                     "podpis": "Akt zgonu nr 86/1942 (Standesamt Wewelsburg, wystawiony 26.04.1946): Stefan Orski.",
-                    "szeroko": true
+                    "szeroko": true,
+                    "zrodlo": "Arolsen Archives",
+                    "url": "https://collections.arolsen-archives.org"
                   }
                 },
                 {
