@@ -2311,6 +2311,61 @@
                   "akapit": "7 lipca 1918 roku w Radziejowicach ożenił się z Władysławą Śliżewską. Od 1921 do 1924 roku mieszkał w Łodzi u siostry Stanisławy, przy ul. Gubernatorskiej."
                 }
               ]
+            },
+            {
+              "tytul": "Karty meldunkowe",
+              "elementy": [
+                {
+                  "akapit": "W 1921 roku Jan Adamczyk i jego syn Eugeniusz zostali zameldowani w Łodzi, w domu przy ulicy Gubernatorskiej 34. Obaj przybyli z Radziejowic."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/karta-meldunkowa-jan-adamczyk-1921-303.jpg",
+                    "podpis": "Karta dla wprowadzających się: Jan Adamczyk, Łódź, ul. Gubernatorska 34, 1921.",
+                    "zrodlo": "Archiwum Państwowe w Łodzi",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt karty",
+                    "linie": [
+                      "Karta dla wprowadzających się. Ks. m. nr 124/1. Łódź, VII Komisariat.",
+                      "Obok wymieniona osoba wprowadziła się do domu przy ulicy Gubernatorskiej, nr policyjny 34, hipoteczny 1076. Kiedy przybył: 21.III.1921. Skąd przybył: z Radziejowic.",
+                      "Nazwisko: Adamczyk. Imię: Jan. Imiona rodziców: Stanisław i Marcyjanna.",
+                      "Rok urodzenia: 1875 (wcześniejszy wpis „40 lat” przekreślony). Miejsce urodzenia: Marianka, gmina Piekary.",
+                      "Wyznanie: katolickie. Przynależność państwowa: polska. Stan rodzinny: żonaty. Zawód: zegarmistrz.",
+                      "Zameldowany na podstawie paszportu wewnętrznego wydanego w Łodzi 24.9.1915, nr 8544.",
+                      "Stały mieszkaniec: Marianka. Piętro i numer mieszkania: sublokator, nr 40, III piętro.",
+                      "Na marginesie: Zameldowany 21.III.1921."
+                    ]
+                  }
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/karta-meldunkowa-eugeniusz-adamczyk-1921-304.jpg",
+                    "podpis": "Karta dla wprowadzających się: Eugeniusz Adamczyk, syn Władysławy i Jana, Łódź, ul. Gubernatorska 34, 1921.",
+                    "zrodlo": "Archiwum Państwowe w Łodzi",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt karty",
+                    "linie": [
+                      "Karta dla wprowadzających się. Łódź, XI Komisariat (wcześniejszy wpis „VII” przekreślony).",
+                      "Adnotacja o stosunku do wojskowości: Adamczyk Jan.",
+                      "Obok wymieniona osoba wprowadziła się do domu przy ulicy Gubernatorskiej, nr policyjny 34, hipoteczny 1076. Kiedy przybył: 4.V.1921. Skąd przybył: z Radziejowic.",
+                      "Nazwisko: Adamczyk. Imię: Eugeniusz. Imiona rodziców: Władysława i Jan.",
+                      "Data urodzenia: 9.IX.1921. Miejsce urodzenia: Radziejowice.",
+                      "Wyznanie: katolickie. Przynależność państwowa: polska. Stan rodzinny: kawaler. Zawód: przy rodzicach.",
+                      "Zameldowany na podstawie świadectwa urodzenia wydanego w parafii w Radziejowicach 30.III.1921, nr 103.",
+                      "Stały mieszkaniec: Radziejowice. Piętro i numer mieszkania: nr 40, III piętro.",
+                      "Na marginesie: Zameldowany 7.V.1921. Pieczęć: Zameldowano dn. 26.5.1921, XI Komisariat Pol. Państw. m. Łodzi."
+                    ]
+                  }
+                }
+              ]
             }
           ]
         }
