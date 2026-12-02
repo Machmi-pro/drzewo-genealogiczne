@@ -2329,6 +2329,32 @@
               ]
             },
             {
+              "tytul": "Akt urodzenia Eugeniusza",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/radziejowice-urodzenia-1919-eugeniusz-adamczyk-103.jpg",
+                    "podpis": "Akt urodzenia nr 103, Radziejowice, 1919: Eugeniusz, syn Jana Adamczyka i Władysławy ze Śliżewskich (lewa strona rozkładu, górny akt).",
+                    "zrodlo": "Archiwum Państwowe w Warszawie Oddział w Grodzisku Mazowieckim, fot. B. Popkowicz. Dostęp: Polskie Towarzystwo Genealogiczne, skanoteka.genealodzy.pl",
+                    "url": "https://skanoteka.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu",
+                    "linie": [
+                      "Nr 103, Radziejowice. Działo się we wsi Radziejowice dnia dwunastego października tysiąc dziewięćset dziewiętnastego roku, o godzinie piątej po południu.",
+                      "Stawił się Jan Adamczyk, wyrobnik, lat czterdzieści cztery, z Radziejowic, w obecności świadków Henryka Zawadzkiego, technika z Żyrardowa, i Władysława Bulińskiego, urzędnika, lat trzydzieści trzy, z Żyrardowa, i okazał Nam dziecię płci męskiej, oświadczając, iż takowe jest urodzone w Radziejowicach dnia drugiego września roku bieżącego, o godzinie dwunastej w nocy, z jego małżonki Władysławy ze Śliżewskich, lat czterdzieści dwa mającej.",
+                      "Dziecięciu temu na chrzcie świętym, w dniu dzisiejszym odbytym, nadane zostało imię Eugeniusz, a rodzicami chrzestnymi jego byli Władysław Buliński i Stanisława Bulińska.",
+                      "Opóźnienie niniejszego aktu nastąpiło z przyczyny niestawienia się ojca dziecięcia.",
+                      "Akt ten stawającemu i świadkom był przeczytany, przez Nas, stawającego i świadków podpisany został. Podpisali: ksiądz Aleksander, Jan Adamczyk, Henryk Zawadzki i W. Buliński."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
               "tytul": "W Łodzi",
               "elementy": [
                 {
