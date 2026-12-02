@@ -2477,7 +2477,7 @@
               "tytul": "Stefan Orski, syn Stefana i Weroniki",
               "elementy": [
                 {
-                  "akapit": "Stefan Orski, syn Stefana i Weroniki z Nowalskich, urodził się 26 lipca 1908 roku w Łodzi. 29 maja 1940 roku został wywieziony na roboty przymusowe do Brunszwiku (Braunschweig). Następnie został aresztowany i osadzony w więzieniu lub obozie w Wawelsburgu. Zginął 13 marca 1942 roku."
+                  "akapit": "Stefan Orski, syn Stefana i Weroniki z Nowalskich, urodził się 26 lipca 1908 roku w Łodzi. 29 maja 1940 roku został wywieziony na roboty przymusowe do Brunszwiku (Braunschweig). Następnie został aresztowany i osadzony w więzieniu lub obozie w Wewelsburgu. Zginął 13 marca 1942 roku."
                 },
                 {
                   "akapit": "W materiałach Instytutu Pamięci Narodowej w Łodzi miejsce jego śmierci zapisano jako Wawelsburg, raz z oznaczeniem „obóz koncentracyjny”, a raz „więzienie”. W bazie ITS Arolsen jako miejsce osadzenia podano obóz koncentracyjny Niederhagen, a jako miejsce zamieszkania przed zatrzymaniem Litzmannstadt (tak Niemcy nazywali wtedy Łódź). Po wojnie Sąd Grodzki w Łodzi uznał go za zmarłego (akt zgonu nr 8/47). Figuruje w wykazie osób uznanych za zmarłych na skutek działalności eksterminacyjnej Niemców w okresie okupacji."
@@ -2487,6 +2487,53 @@
                     "etykieta": "Źródła",
                     "tekst": "straty.pl: Oddziałowe Archiwum IPN w Łodzi, Materiały ankietyzacji miejsc i faktów zbrodni hitlerowskich, sygn. IPN Ld 11/294 oraz IPN Ld 11/264 (Akta Okręgowej Komisji Badania Zbrodni przeciwko Narodowi Polskiemu – IPN w Łodzi); baza danych ITS Arolsen",
                     "url": "https://straty.pl"
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Akt zgonu nr 86/1942, Wewelsburg",
+              "elementy": [
+                {
+                  "akapit": "Urząd stanu cywilnego w Wewelsburgu (powiat Büren w Westfalii) wystawił 26 kwietnia 1946 roku akt zgonu Stefana Orskiego (nr 86/1942). Zapisano w nim, że Stefan, ślusarz, Polak, zamieszkały w Wewelsburgu, zmarł tam 13 marca 1942 roku o godzinie 7.30. Urodził się 26 lipca 1908 roku w Łodzi. Jego żoną była Aniela z domu Miller, mieszkająca w Łodzi (Litzmannstadt) przy Tauentzinestr. 149."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/wewelsburg-zgon-1942-stefan-orski-86.jpg",
+                    "podpis": "Akt zgonu nr 86/1942 (Standesamt Wewelsburg, wystawiony 26.04.1946): Stefan Orski.",
+                    "szeroko": true,
+                    "zrodlo": "Arolsen Archives",
+                    "url": "https://collections.arolsen-archives.org"
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu (po niemiecku)",
+                    "linie": [
+                      "Kreis Büren/Westf.",
+                      "Gemeinde: Wewelsburg. Sterbeurkunde. Kategorie B",
+                      "Standesamt Wewelsburg Nr. 86/1942.",
+                      "Der Schlosser Stefan Orski (Pole) wohnhaft in Wewelsburg ist am 13. März 1942 um 7 Uhr 30 Minuten in Wewelsburg verstorben.",
+                      "Der Verstorbene war geboren am 26. Juli 1908 in Lodsch jetzt Litzmannstadt.",
+                      "Der Verstorbene war verheiratet mit Aniela geborne Miller, wohnhaft in Litzmannstadt, Tauentzinestr. 149.",
+                      "Wewelsburg, den 26. April 1946.",
+                      "Der Standesbeamte. (podpis) Pieczęć: Standesamt Wewelsburg, Kreis Büren (Westf.)."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "Powiat Büren/Westfalia.",
+                      "Gmina: Wewelsburg. Akt zgonu. Kategoria B",
+                      "Urząd stanu cywilnego Wewelsburg, nr 86/1942.",
+                      "Ślusarz Stefan Orski (Polak), zamieszkały w Wewelsburgu, zmarł 13 marca 1942 roku o godzinie 7.30 w Wewelsburgu.",
+                      "Zmarły urodził się 26 lipca 1908 roku w Łodzi (Lodsch), obecnie Litzmannstadt.",
+                      "Zmarły był żonaty z Anielą z domu Miller, zamieszkałą w Litzmannstadt, Tauentzinestr. 149.",
+                      "Wewelsburg, dnia 26 kwietnia 1946 roku.",
+                      "Urzędnik stanu cywilnego. (podpis) Pieczęć: Urząd stanu cywilnego Wewelsburg, powiat Büren (Westfalia)."
+                    ]
                   }
                 }
               ]
@@ -2501,7 +2548,7 @@
         },
         {
           "imie": "Stefan",
-          "opis": "ur. 26 lipca 1908 w Łodzi (parafia św. Krzyża, akt 4152); ślub 1933 w Łodzi (parafia św. Stanisława Kostki, akt 54) z Anielą Miller, córką Stanisława i Stanisławy z Zambrzyckich; zm. 13 marca 1942 w Wawelsburgu"
+          "opis": "ur. 26 lipca 1908 w Łodzi (parafia św. Krzyża, akt 4152); ślub 1933 w Łodzi (parafia św. Stanisława Kostki, akt 54) z Anielą Miller, córką Stanisława i Stanisławy z Zambrzyckich; zm. 13 marca 1942 w Wewelsburgu (Standesamt Wewelsburg, akt 86/1942)"
         }
       ]
     },
