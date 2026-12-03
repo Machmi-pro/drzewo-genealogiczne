@@ -1964,6 +1964,146 @@
       "linia": "his"
     },
     {
+      "id": "franciszka-i-edward",
+      "pokolenie": 2.5,
+      "linia": "his",
+      "ona": {
+        "imie": "Franciszka",
+        "nazwisko": "Murzyńska",
+        "ojciec": "Mikołaj Murzyński",
+        "matka": "Justyna z d. Drewnicka",
+        "rodzice": "mikolaj-i-justyna",
+        "fakty": [
+          [
+            "Zwana",
+            "Frania"
+          ],
+          [
+            "Nazwisko po mężu",
+            "Haupt"
+          ],
+          [
+            "Ślub",
+            "Edward Haupt"
+          ],
+          [
+            "Dom",
+            "Płaucza, przy uliczce Małaczyńskich"
+          ]
+        ]
+      },
+      "on": {
+        "imie": "Edward",
+        "nazwisko": "Haupt",
+        "ur": "1886",
+        "ur_data": "8 stycznia 1886",
+        "ur_miejsce": "Płaucza Mała, dom nr 147",
+        "ojciec": "Karol Haupt",
+        "matka": "Karolina z d. Szala",
+        "fakty": [
+          [
+            "Zawód",
+            "kowal"
+          ],
+          [
+            "Chrzest",
+            "8 stycznia 1886"
+          ],
+          [
+            "Ślub",
+            "Franciszka Murzyńska"
+          ],
+          [
+            "Dom",
+            "Płaucza, przy uliczce Małaczyńskich"
+          ]
+        ]
+      },
+      "dzieci": [],
+      "lista_dzieci": [
+        {
+          "imie": "Karolina",
+          "opis": "zwana Karolcią; mąż: Franciszek Sarnicki; mieszkała w Płauczy"
+        },
+        {
+          "imie": "Helena",
+          "opis": "zm. 1945, Płaucza Mała; według wspomnień zamordowana przez banderowców"
+        },
+        {
+          "imie": "Mieczysław",
+          "opis": "według wspomnień wywieziony na roboty do Niemiec"
+        }
+      ],
+      "tresc": [
+        {
+          "tytul": "Franciszka i Edward",
+          "historie": [
+            {
+              "tytul": "Rodzina",
+              "elementy": [
+                {
+                  "akapit": "Franciszka Murzyńska, córka Mikołaja i Justyny z Drewnickich, była w rodzinie nazywana Franią. Jej mężem był Edward Haupt, kowal. Mieszkali w Płauczy, przy uliczce Małaczyńskich. Mieli troje dzieci: Karolinę, Helenę i Mieczysława."
+                },
+                {
+                  "akapit": "Karolina, zwana Karolcią, wyszła za Franciszka Sarnickiego i mieszkała w Płauczy. Według wspomnień Helena została zamordowana przez banderowców, a Mieczysława wywieziono na roboty do Niemiec."
+                }
+              ]
+            },
+            {
+              "tytul": "Akt urodzenia Edwarda Haupta, 1886",
+              "elementy": [
+                {
+                  "akapit": "Edward Haupt urodził się 8 stycznia 1886 roku w Płauczy Małej, w domu nr 147, i został ochrzczony tego samego dnia. Jako rodziców podano Karola Haupta, kowala, syna Andrzeja i Franciszki Weirnich, oraz Karolinę, córkę Wojciecha Szali i Franciszki Szorawurskiej, rolników. Położną była Agnieszka Małaczyńska, a chrztu udzielił ks. Piotr Sosenko, proboszcz greckokatolicki. Rodzicami chrzestnymi byli Karol Radaczyński, rolnik z Płauczy Wielkiej, oraz Paulina Lattaka, żona ekonoma z Płauczy Wielkiej."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/budylow-urodzenia-1886-edward-haupt.jpg",
+                    "podpis": "Liber natorum, 1886, strona 9 (skan 170). Wpis urodzenia Edwarda Haupta (Płaucza mała, dom nr 147).",
+                    "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 1610",
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%201610/pages/PL_1_301_1610_0170.htm",
+                    "szeroko": false
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu",
+                    "linie": [
+                      "Pagus: Płaucza mała. Januarius (styczeń): natus 8, baptisatus 8, czyli urodzony 8 stycznia, ochrzczony 8 stycznia 1886. Numerus domus (nr domu): 147. Eduardus (Edward), chłopiec (puer), z prawego łoża (legitimus). Religia katolicka.",
+                      "Parentes (rodzice): Carolus Haupt faber ferri, filius Andreae et Franciscae Weirnicha [?], czyli Karol Haupt, kowal, syn Andrzeja i Franciszki Weirnich [?]. Mater (matka): Carolina, filia Adalberti Szala et Franciscae Szorawurska [?] agricolarum, czyli Karolina, córka Wojciecha Szali i Franciszki Szorawurskiej [?], rolników.",
+                      "Obstetrix (położna): Agnes Małaczyńska, czyli Agnieszka Małaczyńska. Baptisavit (ochrzcił): R[evere]n[dus] D[omi]nus Petrus Sosenko gr[aeco-catholicus] parochus, czyli ks. Piotr Sosenko, proboszcz greckokatolicki.",
+                      "Patrini (chrzestni): Carolus Radaczyński [?] agricola e Płaucza wielka, czyli Karol Radaczyński [?], rolnik z Płauczy Wielkiej; Paulina Lattaka [?] uxor Oeconomi e Płaucza magna, czyli Paulina Lattaka [?], żona ekonoma z Płauczy Wielkiej."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt urodzenia, 1886, Płaucza mała, dom nr 147, Archiwum Główne Akt Dawnych, zespół 301, sygn. 1610",
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%201610/pages/PL_1_301_1610_0170.htm"
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Helena Haupt",
+              "elementy": [
+                {
+                  "akapit": "Wspomnienie o śmierci Heleny potwierdza baza strat osobowych straty.pl. Helena Haupt, zamieszkała w Płauczy Małej (gmina Płaucza Mała), figuruje tam jako cywilna ofiara wojny, ofiara mordu dokonanego nie przez władze okupacyjne. Zmarła w 1945 roku w Płauczy Małej, w powiecie brzeżańskim, w województwie tarnopolskim."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "straty.pl, za: Henryk Komański, Szczepan Siekierka, „Ludobójstwo dokonane przez nacjonalistów ukraińskich na Polakach w województwie tarnopolskim 1939–1946”, 2006",
+                    "url": "https://straty.pl"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "mateusz-i-antonina",
       "pokolenie": 2.5,
       "linia": "her",
@@ -4415,7 +4555,8 @@
         },
         {
           "imie": "Franciszka",
-          "opis": "zwana Franią; mąż: Edward Haupt, kowal. Mieszkali w Płauczy, przy uliczce Małaczyńskich. Mieli troje dzieci: Karolinę, Helenę i Mieczysława. Karolina, zwana Karolcią, wyszła za Franciszka Sarnickiego i mieszkała w Płauczy. Według wspomnień Helena została zamordowana przez banderowców, a Mieczysława wywieziono na roboty do Niemiec."
+          "opis": "zwana Franią; mąż: Edward Haupt, kowal",
+          "strona": "franciszka-i-edward"
         },
         {
           "imie": "Bartłomiej",
