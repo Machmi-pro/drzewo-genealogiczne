@@ -2226,6 +2226,145 @@
       ]
     },
     {
+      "id": "jozef-i-anna",
+      "pokolenie": 2.5,
+      "linia": "his",
+      "ona": {
+        "imie": "Anna",
+        "nazwisko": "Łuków",
+        "ur": "1912",
+        "zm": "1940",
+        "ojciec": "Maksym Łuków",
+        "matka": "Józefa z d. Dobrowolska",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Murzyńska"
+          ],
+          [
+            "Ślub",
+            "Józef Murzyński"
+          ],
+          [
+            "Dom rodzinny",
+            "Tomaszówka"
+          ]
+        ]
+      },
+      "on": {
+        "imie": "Józef",
+        "nazwisko": "Murzyński",
+        "ur": "1906",
+        "ur_data": "19 czerwca 1906",
+        "ur_miejsce": "dom nr 129",
+        "zm": "1960",
+        "zm_data": "10 października 1960",
+        "ojciec": "Mikołaj Murzyński",
+        "matka": "Justyna z d. Drewnicka",
+        "rodzice": "mikolaj-i-justyna",
+        "fakty": [
+          [
+            "Chrzest",
+            "20 czerwca 1906"
+          ],
+          [
+            "Ślub",
+            "Anna Łuków"
+          ],
+          [
+            "Druga żona",
+            "Wiktoria Jasińska"
+          ],
+          [
+            "Pochowany",
+            "Wierzbica Górna"
+          ]
+        ]
+      },
+      "dzieci": [],
+      "lista_dzieci": [
+        {
+          "imie": "Rysia",
+          "opis": "ur. 11 września 1939; córka Józefa i Anny"
+        },
+        {
+          "imie": "Danuta",
+          "opis": "z drugiego małżeństwa, z Wiktorią z Jasińskich"
+        },
+        {
+          "imie": "Tadeusz",
+          "opis": "z drugiego małżeństwa, z Wiktorią z Jasińskich"
+        }
+      ],
+      "tresc": [
+        {
+          "tytul": "Józef i Anna",
+          "historie": [
+            {
+              "tytul": "Rodzina",
+              "elementy": [
+                {
+                  "akapit": "Józef Murzyński, syn Mikołaja i Justyny z Drewnickich, urodził się 19 czerwca 1906 roku, a ochrzczony został 20 czerwca 1906 roku. Zmarł 10 października 1960 roku. Poślubił Annę z Łuków. Po śmierci Mikołaja zamieszkała z nimi Justyna, wdowa po nim. Józef i Anna mieli dwoje dzieci, w tym córkę Rysię, urodzoną 11 września 1939 roku. Anna zmarła w 1940 roku."
+                },
+                {
+                  "akapit": "Józef ożenił się ponownie z Wiktorią z Jasińskich. Z tego małżeństwa urodzili się Danuta i Tadeusz."
+                },
+                {
+                  "akapit": "Według zestawienia grobów z cmentarza parafialnego w Wierzbicy Górnej spoczywa tam Józef Murzyński (19/20.06.1906 – 10.10.1960, 54 lata)."
+                }
+              ]
+            },
+            {
+              "tytul": "Rodzina Anny",
+              "elementy": [
+                {
+                  "akapit": "Anna urodziła się w 1912 roku jako córka Maksyma Łukowa i Józefy z Dobrowolskich. Józefa wyjechała do Argentyny wraz z kuzynem Julianem Dobrowolskim. Tam, u krewnego, poznała Maksyma. Po pewnym czasie wróciła do Płauczy, gdzie wzięli ślub. Wybudowali dom na Tomaszówce i mieli dwoje dzieci: Michała oraz młodszą od niego Annę."
+                },
+                {
+                  "akapit": "Józefa zmarła młodo. Maksym wkrótce potem poślubił Nastię, którą we wspomnieniach oceniono jako niedobrą macochę."
+                }
+              ]
+            },
+            {
+              "tytul": "Akt urodzenia Józefa Murzyńskiego",
+              "elementy": [
+                {
+                  "akapit": "Józef urodził się 19 czerwca 1906 roku w domu nr 129, a ochrzczony został 20 czerwca. Jako rodziców podano Mikołaja Murzyńskiego, szlachcica i rolnika, syna Franciszka i Eufrozyny (w akcie: Euphrosinae) Małaczyńskiej, oraz Justynę Drewnicką, córkę Ignacego i Marii Didyk, rolników. Położną była Katarzyna Małaczyńska, a chrztu udzielił ks. Jan Fijałkowski, kurat i kanonik. Rodzicami chrzestnymi byli Eliasz Szczawurski, rolnik, oraz Emilia Małaczyńska, żona rolnika Wiktora."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/agad-301-1831-skan235-jozef-murzynski.jpg",
+                    "podpis": "Liber natorum 1906 (skan 235). Wpis nr 7: urodzenie Józefa Murzyńskiego (dom nr 129).",
+                    "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 1831",
+                    "url": "https://agadd2.home.net.pl/metrykalia/301/sygn.%201831/pages/1_301_0_0_1831_0235.htm",
+                    "szeroko": false
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu",
+                    "linie": [
+                      "Rok 1906. Num. curr. 7: natus 19, baptisatus 20, czyli urodzony 19, ochrzczony 20 (czerwca). Numerus domus (nr domu): 129. Josephus (Józef), chłopiec (puer), z prawego łoża (legitimus). Religia katolicka.",
+                      "Parentes (rodzice): Nicolaus Murzyński, nobilis agricola, fil[ius] leg[itimus] Francisci et Euphrosinae Małaczyńska, czyli Mikołaj Murzyński, szlachcic, rolnik, syn Franciszka i Eufrozyny Małaczyńskiej. Mater (matka): Justina Drewnicka, filia leg[itima] Ignatii et Mariae Didyk agricolar[um], czyli Justyna Drewnicka, córka Ignacego i Marii Didyk, rolników.",
+                      "Obstetrix (położna): Catharina Małaczyńska, czyli Katarzyna Małaczyńska. Baptisavit (ochrzcił): Joannes Fijałkowski Curatus et Canonicus, czyli ks. Jan Fijałkowski, kurat i kanonik.",
+                      "Patrini (chrzestni): (+) Elias Szczawurski agricola, (+) Aemilia Małaczyńska uxor Victoris agricolae, czyli Eliasz Szczawurski, rolnik, i Emilia Małaczyńska, żona rolnika Wiktora. Krzyżyki przy nazwiskach oznaczają podpis znakiem krzyża."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt urodzenia Józefa Murzyńskiego, wpis nr 7, Archiwum Główne Akt Dawnych, zespół 301, sygn. 1831, skan 235",
+                    "url": "https://agadd2.home.net.pl/metrykalia/301/sygn.%201831/pages/1_301_0_0_1831_0235.htm"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "mateusz-i-antonina",
       "pokolenie": 2.5,
       "linia": "her",
@@ -4691,7 +4830,8 @@
         },
         {
           "imie": "Józef",
-          "opis": "ur. 19 czerwca 1906, chrzest 20 czerwca 1906, zm. 10 października 1960; poślubił Annę z Łuków. Po śmierci Mikołaja zamieszkała z nimi Justyna, wdowa po nim. Józef i Anna mieli dwoje dzieci, w tym córkę Rysię, urodzoną 11 września 1939 roku. Anna zmarła w 1940 roku. Józef ożenił się ponownie z Wiktorią z Jasińskich. Z tego małżeństwa urodzili się Danuta i Tadeusz. Anna urodziła się w 1912 roku jako córka Maksyma Łukowa i Józefy z Dobrowolskich. Józefa wyjechała do Argentyny wraz z kuzynem Julianem Dobrowolskim. Tam, u krewnego, poznała Maksyma. Po pewnym czasie wróciła do Płauczy, gdzie wzięli ślub. Wybudowali dom na Tomaszówce i mieli dwoje dzieci: Michała oraz młodszą od niego Annę. Józefa zmarła młodo. Maksym wkrótce potem poślubił Nastię, którą we wspomnieniach oceniono jako niedobrą macochę."
+          "opis": "ur. 19 czerwca 1906, zm. 10 października 1960; żona: Anna z Łuków, druga żona: Wiktoria z Jasińskich",
+          "strona": "jozef-i-anna"
         },
         {
           "imie": "Katarzyna",
