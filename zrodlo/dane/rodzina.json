@@ -2378,6 +2378,81 @@
       ]
     },
     {
+      "id": "katarzyna-i-feldman",
+      "pokolenie": 2.5,
+      "linia": "his",
+      "ona": {
+        "imie": "Katarzyna",
+        "nazwisko": "Murzyńska",
+        "ojciec": "Mikołaj Murzyński",
+        "matka": "Justyna z d. Drewnicka",
+        "rodzice": "mikolaj-i-justyna",
+        "fakty": [
+          [
+            "Zwana",
+            "Kasia"
+          ],
+          [
+            "Nazwisko po mężu",
+            "Feldman"
+          ],
+          [
+            "Ślub",
+            "Feldman"
+          ],
+          [
+            "Mieszkała",
+            "Glinna"
+          ]
+        ]
+      },
+      "on": {
+        "imie": "Feldman",
+        "nazwisko": "",
+        "fakty": [
+          [
+            "Zawód",
+            "kowal"
+          ],
+          [
+            "Ślub",
+            "Katarzyna Murzyńska"
+          ],
+          [
+            "Mieszkał",
+            "Glinna"
+          ]
+        ]
+      },
+      "dzieci": [],
+      "lista_dzieci": [
+        {
+          "imie": "Stanisława"
+        },
+        {
+          "imie": "Władysław"
+        },
+        {
+          "imie": "Kazimierz"
+        }
+      ],
+      "tresc": [
+        {
+          "tytul": "Katarzyna i Feldman",
+          "historie": [
+            {
+              "tytul": "Rodzina",
+              "elementy": [
+                {
+                  "akapit": "Katarzyna Murzyńska, córka Mikołaja i Justyny z Drewnickich, była w rodzinie nazywana Kasią. Jej mężem był Feldman, kowal, mieszkający w Glinnej. Mieli troje dzieci: Stanisławę, Władysława i Kazimierza."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "franciszek-murzynski",
       "pokolenie": 2.5,
       "linia": "his",
@@ -4929,7 +5004,8 @@
         },
         {
           "imie": "Katarzyna",
-          "opis": "zwana Kasią; mąż: Feldman, kowal, mieszkający w Glinnej. Mieli troje dzieci: Stanisławę, Władysława i Kazimierza."
+          "opis": "zwana Kasią; mąż: Feldman, kowal, mieszkający w Glinnej. Mieli troje dzieci: Stanisławę, Władysława i Kazimierza.",
+          "strona": "katarzyna-i-feldman"
         },
         {
           "imie": "Franciszek",
