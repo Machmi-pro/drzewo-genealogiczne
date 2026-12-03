@@ -2226,6 +2226,84 @@
       ]
     },
     {
+      "id": "anna-i-jan",
+      "pokolenie": 2.5,
+      "linia": "his",
+      "ona": {
+        "imie": "Anna",
+        "nazwisko": "Murzyńska",
+        "ur": "",
+        "zm": "",
+        "ojciec": "Mikołaj Murzyński",
+        "matka": "Justyna z d. Drewnicka",
+        "rodzice": "mikolaj-i-justyna",
+        "fakty": [
+          [
+            "Zwana",
+            "Hania"
+          ],
+          [
+            "Nazwisko po mężu",
+            "Starościak"
+          ],
+          [
+            "Ślub",
+            "Jan Starościak"
+          ],
+          [
+            "Dom",
+            "kolonia w Glinnej"
+          ]
+        ]
+      },
+      "on": {
+        "imie": "Jan",
+        "nazwisko": "Starościak",
+        "ur": "",
+        "zm": "",
+        "fakty": [
+          [
+            "Ślub",
+            "Anna Murzyńska"
+          ],
+          [
+            "Dom",
+            "kolonia w Glinnej"
+          ]
+        ]
+      },
+      "dzieci": [],
+      "lista_dzieci": [
+        {
+          "imie": "Marian",
+          "opis": ""
+        },
+        {
+          "imie": "Tadeusz",
+          "opis": ""
+        },
+        {
+          "imie": "Zbigniew",
+          "opis": ""
+        }
+      ],
+      "tresc": [
+        {
+          "tytul": "Anna i Jan",
+          "historie": [
+            {
+              "tytul": "Rodzina",
+              "elementy": [
+                {
+                  "akapit": "Anna Murzyńska, córka Mikołaja i Justyny z Drewnickich, była w rodzinie nazywana Hanią. Jej mężem był Jan Starościak. Zamieszkali na kolonii w Glinnej. Mieli trzech synów: Mariana, Tadeusza i Zbigniewa."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "jozef-i-anna",
       "pokolenie": 2.5,
       "linia": "his",
@@ -4920,7 +4998,8 @@
         },
         {
           "imie": "Anna",
-          "opis": "zwana Hanią; mąż: Jan Starościak. Zamieszkali na kolonii w Glinnej. Mieli trzech synów: Mariana, Tadeusza i Zbigniewa."
+          "opis": "zwana Hanią; mąż: Jan Starościak",
+          "strona": "anna-i-jan"
         },
         {
           "imie": "Józef",
