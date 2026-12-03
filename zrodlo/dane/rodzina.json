@@ -1964,6 +1964,102 @@
       "linia": "his"
     },
     {
+      "id": "franciszka-i-edward",
+      "pokolenie": 2.5,
+      "linia": "his",
+      "ona": {
+        "imie": "Franciszka",
+        "nazwisko": "Murzyńska",
+        "ojciec": "Mikołaj Murzyński",
+        "matka": "Justyna z d. Drewnicka",
+        "rodzice": "mikolaj-i-justyna",
+        "fakty": [
+          [
+            "Zwana",
+            "Frania"
+          ],
+          [
+            "Nazwisko po mężu",
+            "Haupt"
+          ],
+          [
+            "Ślub",
+            "Edward Haupt"
+          ],
+          [
+            "Dom",
+            "Płaucza, przy uliczce Małaczyńskich"
+          ]
+        ]
+      },
+      "on": {
+        "imie": "Edward",
+        "nazwisko": "Haupt",
+        "fakty": [
+          [
+            "Zawód",
+            "kowal"
+          ],
+          [
+            "Ślub",
+            "Franciszka Murzyńska"
+          ],
+          [
+            "Dom",
+            "Płaucza, przy uliczce Małaczyńskich"
+          ]
+        ]
+      },
+      "dzieci": [],
+      "lista_dzieci": [
+        {
+          "imie": "Karolina",
+          "opis": "zwana Karolcią; mąż: Franciszek Sarnicki; mieszkała w Płauczy"
+        },
+        {
+          "imie": "Helena",
+          "opis": "zm. 1945, Płaucza Mała; według wspomnień zamordowana przez banderowców"
+        },
+        {
+          "imie": "Mieczysław",
+          "opis": "według wspomnień wywieziony na roboty do Niemiec"
+        }
+      ],
+      "tresc": [
+        {
+          "tytul": "Franciszka i Edward",
+          "historie": [
+            {
+              "tytul": "Rodzina",
+              "elementy": [
+                {
+                  "akapit": "Franciszka Murzyńska, córka Mikołaja i Justyny z Drewnickich, była w rodzinie nazywana Franią. Jej mężem był Edward Haupt, kowal. Mieszkali w Płauczy, przy uliczce Małaczyńskich. Mieli troje dzieci: Karolinę, Helenę i Mieczysława."
+                },
+                {
+                  "akapit": "Karolina, zwana Karolcią, wyszła za Franciszka Sarnickiego i mieszkała w Płauczy. Według wspomnień Helena została zamordowana przez banderowców, a Mieczysława wywieziono na roboty do Niemiec."
+                }
+              ]
+            },
+            {
+              "tytul": "Helena Haupt",
+              "elementy": [
+                {
+                  "akapit": "Wspomnienie o śmierci Heleny potwierdza baza strat osobowych straty.pl. Helena Haupt, zamieszkała w Płauczy Małej (gmina Płaucza Mała), figuruje tam jako cywilna ofiara wojny, ofiara mordu dokonanego nie przez władze okupacyjne. Zmarła w 1945 roku w Płauczy Małej, w powiecie brzeżańskim, w województwie tarnopolskim."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "straty.pl, za: Henryk Komański, Szczepan Siekierka, „Ludobójstwo dokonane przez nacjonalistów ukraińskich na Polakach w województwie tarnopolskim 1939–1946”, 2006",
+                    "url": "https://straty.pl"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "mateusz-i-antonina",
       "pokolenie": 2.5,
       "linia": "her",
@@ -4415,7 +4511,8 @@
         },
         {
           "imie": "Franciszka",
-          "opis": "zwana Franią; mąż: Edward Haupt, kowal. Mieszkali w Płauczy, przy uliczce Małaczyńskich. Mieli troje dzieci: Karolinę, Helenę i Mieczysława. Karolina, zwana Karolcią, wyszła za Franciszka Sarnickiego i mieszkała w Płauczy. Według wspomnień Helena została zamordowana przez banderowców, a Mieczysława wywieziono na roboty do Niemiec."
+          "opis": "zwana Franią; mąż: Edward Haupt, kowal",
+          "strona": "franciszka-i-edward"
         },
         {
           "imie": "Bartłomiej",
