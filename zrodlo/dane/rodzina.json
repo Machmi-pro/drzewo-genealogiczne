@@ -2284,6 +2284,19 @@
       "dzieci": [],
       "lista_dzieci": [
         {
+          "imie": "Zdzisław Teodor",
+          "opis": "ur. 7 sierpnia 1932, zm. 21 lutego 2021; syn Józefa i Anny",
+          "elementy": [
+            {
+              "przypis": {
+                "etykieta": "Źródło:",
+                "tekst": "Grób Zdzisława Teodora Murzyńskiego (ecmentarze.pl)",
+                "url": "https://www.ecmentarze.pl/cmentarz/osobowice/grave/detail/5121385"
+              }
+            }
+          ]
+        },
+        {
           "imie": "Rysia",
           "opis": "ur. 11 września 1939; córka Józefa i Anny"
         },
@@ -2304,7 +2317,7 @@
               "tytul": "Rodzina",
               "elementy": [
                 {
-                  "akapit": "Józef Murzyński, syn Mikołaja i Justyny z Drewnickich, urodził się 19 czerwca 1906 roku, a ochrzczony został 20 czerwca 1906 roku. Zmarł 10 października 1960 roku. Poślubił Annę z Łuków. Po śmierci Mikołaja zamieszkała z nimi Justyna, wdowa po nim. Józef i Anna mieli dwoje dzieci, w tym córkę Rysię, urodzoną 11 września 1939 roku. Anna zmarła w 1940 roku."
+                  "akapit": "Józef Murzyński, syn Mikołaja i Justyny z Drewnickich, urodził się 19 czerwca 1906 roku, a ochrzczony został 20 czerwca 1906 roku. Zmarł 10 października 1960 roku. Poślubił Annę z Łuków. Po śmierci Mikołaja zamieszkała z nimi Justyna, wdowa po nim. Józef i Anna mieli dwoje dzieci: syna Zdzisława Teodora, urodzonego 7 sierpnia 1932 roku, i córkę Rysię, urodzoną 11 września 1939 roku. Anna zmarła w 1940 roku."
                 },
                 {
                   "akapit": "Józef ożenił się ponownie z Wiktorią z Jasińskich. Z tego małżeństwa urodzili się Danuta i Tadeusz."
