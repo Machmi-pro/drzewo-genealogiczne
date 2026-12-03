@@ -1129,7 +1129,7 @@
         },
         {
           "imie": "Jadwiga",
-          "opis": "ur. 15 maja 1921, zm. 1995; mąż: Wojciech Dereń",
+          "opis": "ur. 15 maja 1921, zm. 12 marca 1995; mąż: Wojciech Dereń",
           "strona": "jadwiga-i-wojciech"
         },
         {
@@ -5339,9 +5339,10 @@
           ],
           [
             "Wiek",
-            "74 lata"
+            "73 lata"
           ]
-        ]
+        ],
+        "zm_data": "12 marca 1995"
       },
       "on": {
         "imie": "Wojciech",
@@ -5355,18 +5356,54 @@
           ],
           [
             "Wiek",
-            "72 lata"
+            "71 lat"
           ]
-        ]
+        ],
+        "ur_data": "12 kwietnia 1919",
+        "zm_data": "17 stycznia 1991"
       },
       "dzieci": [],
       "lista_dzieci": [
         {
           "imie": "Krzysztof Wojciech",
-          "opis": "1952–2006"
+          "opis": "ur. 3 września 1952, zm. 1 listopada 2006",
+          "elementy": [
+            {
+              "przypis": {
+                "etykieta": "Źródło:",
+                "tekst": "Grób Krzysztofa Derenia (grobonet.com)",
+                "url": "https://rzepin36.grobonet.com/osoba/4613"
+              }
+            }
+          ]
         }
       ],
-      "tresc": []
+      "tresc": [
+        {
+          "tytul": "Groby",
+          "historie": [
+            {
+              "tytul": "Jadwiga i Wojciech",
+              "elementy": [
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "Grób Jadwigi Dereń (grobonet.com)",
+                    "url": "https://rzepin36.grobonet.com/osoba/2807"
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "Grób Wojciecha Derenia (grobonet.com)",
+                    "url": "https://rzepin36.grobonet.com/osoba/1210"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "agnieszka-i-michal",
