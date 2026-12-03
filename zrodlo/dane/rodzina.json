@@ -2104,6 +2104,128 @@
       ]
     },
     {
+      "id": "bartlomiej-i-tekla",
+      "pokolenie": 2.5,
+      "linia": "his",
+      "ona": {
+        "imie": "Tekla",
+        "nazwisko": "Nietrebska",
+        "ur": "1901",
+        "ur_data": "7 czerwca 1901",
+        "zm": "1976",
+        "zm_data": "27 września 1976",
+        "puste_pomin": true,
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Murzyńska"
+          ],
+          [
+            "Ślub",
+            "Bartłomiej Murzyński"
+          ],
+          [
+            "Pochowana",
+            "Wierzbica Górna, w wieku 75 lat"
+          ]
+        ]
+      },
+      "on": {
+        "imie": "Bartłomiej",
+        "nazwisko": "Murzyński",
+        "ur": "1899",
+        "ur_data": "8 czerwca 1899",
+        "ur_miejsce": "dom nr 129",
+        "zm": "1967",
+        "zm_data": "3 listopada 1967",
+        "ojciec": "Mikołaj Murzyński",
+        "matka": "Justyna z d. Drewnicka",
+        "rodzice": "mikolaj-i-justyna",
+        "fakty": [
+          [
+            "Zwany",
+            "Bartek"
+          ],
+          [
+            "Chrzest",
+            "8 czerwca 1899"
+          ],
+          [
+            "Ślub",
+            "Tekla Nietrebska"
+          ],
+          [
+            "Pochowany",
+            "Wierzbica Górna"
+          ]
+        ]
+      },
+      "dzieci": [],
+      "lista_dzieci": [
+        {
+          "imie": "Maria",
+          "opis": ""
+        },
+        {
+          "imie": "Stanisław",
+          "opis": ""
+        }
+      ],
+      "tresc": [
+        {
+          "tytul": "Bartłomiej i Tekla",
+          "historie": [
+            {
+              "tytul": "Rodzina",
+              "elementy": [
+                {
+                  "akapit": "Bartłomiej Murzyński, syn Mikołaja i Justyny z Drewnickich, urodził się i został ochrzczony 8 czerwca 1899 roku. Zmarł 3 listopada 1967 roku. W rodzinie nazywano go Bartkiem. Jego żoną była Tekla z Nietrebskich. Podczas I wojny światowej Bartłomiej służył w armii austriackiej, brał także udział w wojnie polsko-ukraińskiej. Mieli dwoje dzieci: Marię i Stanisława."
+                },
+                {
+                  "akapit": "Według zestawienia grobów z cmentarza parafialnego w Wierzbicy Górnej spoczywają tam Bartłomiej Murzyński (zm. 3.11.1967, 70 lat) oraz Tekla Murzyńska (7.06.1901 – 27.09.1976, 75 lat)."
+                }
+              ]
+            },
+            {
+              "tytul": "Akt urodzenia Bartłomieja Murzyńskiego",
+              "elementy": [
+                {
+                  "akapit": "Bartłomiej urodził się 8 czerwca w domu nr 129 i tego samego dnia został ochrzczony. Jako rodziców podano Mikołaja Murzyńskiego, rolnika, syna Franciszka, szlachcica, i Fewronii Małaczyńskiej, oraz Justynę Drewnicką, córkę Ignacego i Marii Didyk, rolników. Położną była Justyna Małaczyńska, a chrztu udzielił ks. Jan Fijałkowski, kurat. Rodzicami chrzestnymi byli Cyryl Netrebski, rolnik, oraz Agnieszka Babiak, żona rolnika Piotra."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/agad-301-1831-skan71-bartlomiej-murzynski.jpg",
+                    "podpis": "Liber natorum, strona 429 (skan 71). Wpis nr 5: urodzenie Bartłomieja Murzyńskiego (dom nr 129).",
+                    "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 1831",
+                    "url": "https://agadd2.home.net.pl/metrykalia/301/sygn.%201831/pages/1_301_0_0_1831_0071.htm",
+                    "szeroko": false
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu",
+                    "linie": [
+                      "Num. curr. 5. Junius (czerwiec): natus 8, baptisatus 8, czyli urodzony 8 czerwca, ochrzczony 8 czerwca. Numerus domus (nr domu): 129. Bartholomaeus (Bartłomiej), chłopiec (puer), z prawego łoża (legitimus). Religia katolicka.",
+                      "Parentes (rodzice): Nicolaus Murzyński agr[icola], filius leg[itimus] Francisci nobilis et Jeuroniae [Fewronii] Małaczyńska, czyli Mikołaj Murzyński, rolnik, syn Franciszka, szlachcica, i Fewronii Małaczyńskiej. Mater (matka): Justina Drewnicka, fil[ia] leg[itima] Ignatii et Mariae Didyk agricolar[um], czyli Justyna Drewnicka, córka Ignacego i Marii Didyk, rolników.",
+                      "Obstetrix (położna): Justina Małaczyńska, czyli Justyna Małaczyńska. Baptisavit (ochrzcił): Joannes Fijałkowski Curatus, czyli ks. Jan Fijałkowski, kurat.",
+                      "Patrini (chrzestni): (+) Cyrillus Netrebski agricola, (+) Agnes Babiak uxor Petri agricolae, czyli Cyryl Netrebski, rolnik, i Agnieszka Babiak, żona rolnika Piotra. Krzyżyki przy nazwiskach oznaczają podpis znakiem krzyża."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt urodzenia Bartłomieja Murzyńskiego, wpis nr 5, Archiwum Główne Akt Dawnych, zespół 301, sygn. 1831, skan 71",
+                    "url": "https://agadd2.home.net.pl/metrykalia/301/sygn.%201831/pages/1_301_0_0_1831_0071.htm"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "mateusz-i-antonina",
       "pokolenie": 2.5,
       "linia": "her",
@@ -4560,7 +4682,8 @@
         },
         {
           "imie": "Bartłomiej",
-          "opis": "ur. i ochrzczony 8 czerwca 1899, zm. 3 listopada 1967; zwany Bartkiem; żona: Tekla z Nietrebskich. Podczas I wojny światowej Bartłomiej służył w armii austriackiej, brał także udział w wojnie polsko-ukraińskiej. Mieli dwoje dzieci: Marię i Stanisława."
+          "opis": "ur. 8 czerwca 1899, zm. 3 listopada 1967; zwany Bartkiem; żona: Tekla z Nietrebskich",
+          "strona": "bartlomiej-i-tekla"
         },
         {
           "imie": "Anna",
