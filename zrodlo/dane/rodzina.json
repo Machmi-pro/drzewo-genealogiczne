@@ -2734,15 +2734,18 @@
         "imie": "Andrzej",
         "nazwisko": "Nowalski",
         "ur": "1884",
-        "ur_data": "31.12.1884",
+        "ur_data": "30.10.1884",
         "ur_miejsce": "Witaszewice (powiat łęczycki)",
+        "zm": "1929",
+        "zm_data": "21.03.1929",
+        "zm_miejsce": "Saint-Pierre-de-Chandieu (Rhône, Francja)",
         "ojciec": "Piotr Nowalski",
         "matka": "Marianna z d. Pietrasik",
         "rodzice": "piotr-i-marianna",
         "fakty": [
           [
             "Zawód",
-            "robotnik (1906), pisarz (1913), tkacz (1920)"
+            "robotnik (1906), pisarz (1913), tkacz (1920), robotnik tkacki (1929)"
           ],
           [
             "Ślub",
@@ -2944,6 +2947,34 @@
               ]
             },
             {
+              "tytul": "Śmierć Andrzeja",
+              "elementy": [
+                {
+                  "akapit": "Andrzej Nowalski zmarł 21 marca 1929 roku o piątej rano w swoim domu w miejscowości La Place w gminie Saint-Pierre-de-Chandieu we Francji (departament Rodan). Był robotnikiem tkackim. Zgon zgłosił tego samego dnia Rémy Demas, nauczyciel z tej gminy (akt nr 8)."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/saint-pierre-de-chandieu-zgon-1929-andrzej-nowalski-8.jpg",
+                    "podpis": "Akt zgonu nr 8/1929 (Saint-Pierre-de-Chandieu): André Nowalski.",
+                    "zrodlo": "Saint-Pierre-de-Chandieu (Rhône, Francja), akta stanu cywilnego, zgony 1929. Dostęp: Geneanet",
+                    "url": "https://www.geneanet.org/registres/view/145325/2",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu (z języka francuskiego)",
+                    "linie": [
+                      "Nr 8. Zgon Nowalski André.",
+                      "Dnia dwudziestego pierwszego marca tysiąc dziewięćset dwudziestego dziewiątego roku, o godzinie piątej, zmarł w swoim domu w miejscu zwanym La Place André Nowalski, urodzony w Kutnie (Polska) trzydziestego października tysiąc osiemset osiemdziesiątego czwartego roku, robotnik tkacki, syn Piotra (w akcie: Pioth) Nowalskiego i Marii Piedrzak, małżonków zmarłych, mąż Bronisławy Jędrzejczak (w akcie: Bronislawa Jedrzejczak).",
+                      "Akt sporządzono dwudziestego pierwszego marca tysiąc dziewięćset dwudziestego dziewiątego roku, o godzinie piętnastej, na podstawie oświadczenia Rémy’ego Demasa, lat czterdzieści sześć, nauczyciela zamieszkałego w tej gminie, który po odczytaniu aktu podpisał go wraz z Nami, Émile’em Vernayem, merem (burmistrzem) Saint-Pierre-de-Chandieu.",
+                      "Podpisy: R. Demas, É. Vernay."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
               "tytul": "Czesław w St Priest",
               "elementy": [
                 {
@@ -2985,7 +3016,7 @@
         },
         {
           "imie": "Czesław Roman",
-          "opis": "ur. 31 stycznia 1920 w Łodzi, ul. Radwańska 48 (parafia św. Stanisława Kostki, akt 278)"
+          "opis": "ur. 31 stycznia 1920 w Łodzi, ul. Radwańska 48 (parafia św. Stanisława Kostki, akt 278); zm. 12 stycznia 1974 w Saint-Chamond (departament Loara, Francja), w wieku 53 lat; żona Yvonne Léonie Pinatel; syn Noël Jean Christian"
         }
       ]
     },
@@ -4521,7 +4552,7 @@
         },
         {
           "imie": "Andrzej",
-          "opis": "ur. 31 grudnia 1884 w Witaszewicach (powiat łęczycki); ślub 1906 w Łodzi (parafia św. Krzyża, akt 242) z Bronisławą Jędrzejczak (ur. 1889, Kębliny); dzieci: Apolonia Sabina (1913 – 2010, Belleville, Francja) i Czesław Roman (ur. 1920)",
+          "opis": "ur. 30 października 1884 w Witaszewicach (powiat łęczycki); zm. 21 marca 1929 w Saint-Pierre-de-Chandieu (Francja); ślub 1906 w Łodzi (parafia św. Krzyża, akt 242) z Bronisławą Jędrzejczak (ur. 1889, Kębliny); dzieci: Apolonia Sabina (1913 – 2010, Belleville, Francja) i Czesław Roman (ur. 1920)",
           "strona": "andrzej-i-bronislawa"
         },
         {
