@@ -3766,6 +3766,77 @@
       ]
     },
     {
+      "id": "stanislaw-nowalski",
+      "pokolenie": 2.5,
+      "linia": "her",
+      "ona": {
+        "imie": "",
+        "nazwisko": "",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      },
+      "on": {
+        "imie": "Stanisław",
+        "nazwisko": "Nowalski",
+        "ur": "1889",
+        "ur_data": "31.08.1889",
+        "ur_miejsce": "Żubardź (Łódź)",
+        "ojciec": "Piotr Nowalski",
+        "matka": "Marianna z d. Pietrasik",
+        "rodzice": "piotr-i-marianna",
+        "fakty": [
+          [
+            "Chrzest",
+            "1.09.1889, Łódź"
+          ]
+        ]
+      },
+      "dzieci": [],
+      "tresc": [
+        {
+          "tytul": "Stanisław",
+          "historie": [
+            {
+              "tytul": "Akt urodzenia Stanisława Nowalskiego",
+              "elementy": [
+                {
+                  "akapit": "Stanisław Nowalski urodził się 19/31 sierpnia 1889 roku o godzinie dziewiątej rano na Żubardziu (akt 1361). Był synem Piotra Nowalskiego, wyrobnika z Żubardzia, i Marianny z Piotrzaków. Ochrzczono go następnego dnia, 20 sierpnia / 1 września, w Łodzi. Rodzicami chrzestnymi byli Andrzej Jasiński i Marianna Drwalowska."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/lodz-urodzenie-1889-stanislaw-nowalski-1361.jpg",
+                    "podpis": "Akt urodzenia nr 1361 (Łódź, 1889), wpis górny: Stanisław, syn Piotra Nowalskiego i Marianny z Piotrzaków.",
+                    "zrodlo": "Archiwum Państwowe w Łodzi. Dostęp: Polskie Towarzystwo Genealogiczne, metryki.genealodzy.pl",
+                    "url": "https://metryki.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu (z języka rosyjskiego)",
+                    "linie": [
+                      "Nr 1361. Żubardź. Stanisław Nowalski.",
+                      "Działo się w mieście Łodzi dnia 20 sierpnia / 1 września 1889 roku o godzinie szóstej po południu. Stawił się Piotr Nowalski, wyrobnik, lat 45, z Żubardzia, w obecności Andrzeja Jasińskiego i Marcina Stakowskiego [?], pełnoletnich wyrobników z Żubardzia, i okazał Nam dziecię płci męskiej, urodzone tamże wczoraj o godzinie dziewiątej rano z jego żony Marianny z Piotrzaków, lat 26.",
+                      "Dziecięciu temu na chrzcie świętym, odprawionym dnia dzisiejszego, nadano imię Stanisław, a rodzicami chrzestnymi byli Andrzej Jasiński i Marianna Drwalowska [?].",
+                      "Akt ten oznajmiającemu i świadkom przeczytano. Podpis księdza."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "Archiwum Państwowe w Łodzi, akta parafii rzymskokatolickiej w Łodzi, akt urodzenia nr 1361/1889. Dostęp: metryki.genealodzy.pl",
+                    "url": "https://metryki.genealodzy.pl"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "wladyslawa-i-jan",
       "pokolenie": 2.5,
       "linia": "her",
@@ -4610,7 +4681,8 @@
         },
         {
           "imie": "Stanisław",
-          "opis": "ur. 20 sierpnia / 1 września 1889 na Żubardziu w Łodzi"
+          "opis": "ur. 19/31 sierpnia 1889 na Żubardziu w Łodzi (akt 1361)",
+          "strona": "stanislaw-nowalski"
         },
         {
           "imie": "Stefan",
