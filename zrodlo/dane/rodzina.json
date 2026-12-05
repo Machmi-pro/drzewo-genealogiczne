@@ -1769,10 +1769,6 @@
           [
             "Ślub",
             "Paracewa"
-          ],
-          [
-            "Emigracja",
-            "1929, do Brazylii, Irati w stanie Paraná (według artykułu)"
           ]
         ],
         "uwaga": "Dom nr 10 był domem Bonisławskich, w którym urodził się Franciszek. Dom nr 124, wcześniej dom Klary Sarnickiej, przeszedł potem w ręce Bonisławskich i w nim zmarli Franciszek i Klara. Rodzina miała więc dwa domy: nr 10 i nr 124."
@@ -2006,10 +2002,6 @@
             "kowal"
           ],
           [
-            "Chrzest",
-            "8 stycznia 1886"
-          ],
-          [
             "Ślub",
             "Franciszka Murzyńska"
           ],
@@ -2149,10 +2141,6 @@
           [
             "Zwany",
             "Bartek"
-          ],
-          [
-            "Chrzest",
-            "8 czerwca 1899"
           ],
           [
             "Ślub",
@@ -2332,7 +2320,7 @@
             "Józef Murzyński"
           ],
           [
-            "Dom rodzinny",
+            "Dom",
             "Tomaszówka"
           ]
         ]
@@ -2350,15 +2338,11 @@
         "rodzice": "mikolaj-i-justyna",
         "fakty": [
           [
-            "Chrzest",
-            "20 czerwca 1906"
-          ],
-          [
             "Ślub",
             "Anna Łuków"
           ],
           [
-            "Druga żona",
+            "Ślub (2)",
             "Wiktoria Jasińska"
           ],
           [
@@ -2491,7 +2475,7 @@
             "Feldman"
           ],
           [
-            "Mieszkała",
+            "Dom",
             "Glinna"
           ]
         ]
@@ -2509,7 +2493,7 @@
             "Katarzyna Murzyńska"
           ],
           [
-            "Mieszkał",
+            "Dom",
             "Glinna"
           ]
         ]
@@ -2565,16 +2549,8 @@
         "rodzice": "mikolaj-i-justyna",
         "fakty": [
           [
-            "Stopień wojskowy",
-            "plutonowy"
-          ],
-          [
-            "Praca",
-            "policja"
-          ],
-          [
-            "W 1939 roku",
-            "zastępca komendanta w Bóbrce"
+            "Zawód",
+            "policjant"
           ],
           [
             "Pochowany",
@@ -3785,12 +3761,7 @@
         "ojciec": "Piotr Nowalski",
         "matka": "Marianna z d. Pietrasik",
         "rodzice": "piotr-i-marianna",
-        "fakty": [
-          [
-            "Chrzest",
-            "1.09.1889, Łódź"
-          ]
-        ]
+        "fakty": []
       },
       "dzieci": [],
       "tresc": [
