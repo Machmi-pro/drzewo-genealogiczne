@@ -3763,10 +3763,25 @@
         "rodzice": "piotr-i-marianna",
         "fakty": [
           [
+            "Przyczyna śmierci",
+            "rozstrzelanie"
+          ],
+          [
+            "Wiek",
+            "48 lat"
+          ],
+          [
+            "Zawód",
+            "elektromonter"
+          ],
+          [
             "Zamieszkanie",
             "Mińsk"
           ]
-        ]
+        ],
+        "zm": "1937",
+        "zm_data": "3.12.1937",
+        "zm_miejsce": "Smoleńsk"
       },
       "dzieci": [],
       "tresc": [
@@ -3809,13 +3824,23 @@
               ]
             },
             {
-              "tytul": "Wpis w białoruskim „Memoriale”",
+              "tytul": "Mińsk, aresztowanie i wyrok",
               "elementy": [
                 {
-                  "akapit": "W białoruskim „Memoriale” znajduje się wpis: Nowalski Stanisław, syn Piotra, urodzony w 1889 roku w Łodzi, narodowości polskiej, z wykształceniem podstawowym. Mieszkał w Mińsku (obwód miński) przy ulicy Ługowaja 3, w mieszkaniu 1."
+                  "akapit": "Według danych zebranych na Białorusi (białoruski „Memoriał”, Otwarta Lista) Stanisław Nowalski, syn Piotra, urodził się w 1889 roku w Łodzi. Był narodowości polskiej, pochodził z rodziny robotniczej i miał wykształcenie podstawowe. Pracował jako elektromonter na odcinku wagonowym stacji Mińsk. Mieszkał w Mińsku (obwód miński) przy ulicy Ługowaja 3, w mieszkaniu 1."
                 },
                 {
-                  "akapit": "Wyrok w jego sprawie wydała Komisja NKWD ZSRR i Prokuratora ZSRR. Zarzucono mu „agitację kontrrewolucyjną” z artykułu 72a Kodeksu karnego Białoruskiej SRR. Sprawa ma sygnaturę 12253-с w archiwum KGB Republiki Białorusi."
+                  "akapit": "5 listopada 1937 roku został aresztowany. Zarzucono mu „agitację kontrrewolucyjną” z artykułu 72a Kodeksu karnego Białoruskiej SRR. 20 listopada 1937 roku Komisja NKWD ZSRR i Prokuratora ZSRR skazała go na najwyższy wymiar kary, rozstrzelanie. Został rozstrzelany 3 grudnia 1937 roku w Smoleńsku."
+                },
+                {
+                  "akapit": "26 sierpnia 1957 roku Kolegium do spraw karnych Sądu Najwyższego Białoruskiej SRR zrehabilitowało go. Akta sprawy mają sygnaturę 12253-с w archiwum KGB Republiki Białorusi."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "Otwarta Lista (openlist.wiki), hasło „Новальский Станислав Петрович (1889)”",
+                    "url": "https://ru.openlist.wiki/%D0%9D%D0%BE%D0%B2%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D0%B9_%D0%A1%D1%82%D0%B0%D0%BD%D0%B8%D1%81%D0%BB%D0%B0%D0%B2_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%87_(1889)"
+                  }
                 },
                 {
                   "przypis": {
@@ -4675,7 +4700,7 @@
         },
         {
           "imie": "Stanisław",
-          "opis": "ur. 19/31 sierpnia 1889 na Żubardziu w Łodzi (akt 1361)",
+          "opis": "ur. 19/31 sierpnia 1889 na Żubardziu w Łodzi (akt 1361); zm. 3 grudnia 1937 w Smoleńsku",
           "strona": "stanislaw-nowalski"
         },
         {
