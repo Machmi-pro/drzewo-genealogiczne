@@ -1401,7 +1401,7 @@
             "rolnik"
           ],
           [
-            "Dom",
+            "Zamieszkanie",
             "Płaucza Wielka, nr 36"
           ],
           [
@@ -1678,7 +1678,7 @@
             "rolnik"
           ],
           [
-            "Dom",
+            "Zamieszkanie",
             "nr 121/16"
           ],
           [
@@ -1971,10 +1971,6 @@
         "rodzice": "mikolaj-i-justyna",
         "fakty": [
           [
-            "Zwana",
-            "Frania"
-          ],
-          [
             "Nazwisko po mężu",
             "Haupt"
           ],
@@ -1983,7 +1979,7 @@
             "Edward Haupt"
           ],
           [
-            "Dom",
+            "Zamieszkanie",
             "Płaucza, przy uliczce Małaczyńskich"
           ]
         ]
@@ -2006,7 +2002,7 @@
             "Franciszka Murzyńska"
           ],
           [
-            "Dom",
+            "Zamieszkanie",
             "Płaucza, przy uliczce Małaczyńskich"
           ]
         ]
@@ -2139,10 +2135,6 @@
         "rodzice": "mikolaj-i-justyna",
         "fakty": [
           [
-            "Zwany",
-            "Bartek"
-          ],
-          [
             "Ślub",
             "Tekla Nietrebska"
           ],
@@ -2235,10 +2227,6 @@
         "rodzice": "mikolaj-i-justyna",
         "fakty": [
           [
-            "Zwana",
-            "Hania"
-          ],
-          [
             "Nazwisko po mężu",
             "Starościak"
           ],
@@ -2247,7 +2235,7 @@
             "Jan Starościak"
           ],
           [
-            "Dom",
+            "Zamieszkanie",
             "kolonia w Glinnej"
           ]
         ]
@@ -2263,7 +2251,7 @@
             "Anna Murzyńska"
           ],
           [
-            "Dom",
+            "Zamieszkanie",
             "kolonia w Glinnej"
           ]
         ]
@@ -2320,7 +2308,7 @@
             "Józef Murzyński"
           ],
           [
-            "Dom",
+            "Zamieszkanie",
             "Tomaszówka"
           ]
         ]
@@ -2463,10 +2451,6 @@
         "rodzice": "mikolaj-i-justyna",
         "fakty": [
           [
-            "Zwana",
-            "Kasia"
-          ],
-          [
             "Nazwisko po mężu",
             "Feldman"
           ],
@@ -2475,7 +2459,7 @@
             "Feldman"
           ],
           [
-            "Dom",
+            "Zamieszkanie",
             "Glinna"
           ]
         ]
@@ -2493,7 +2477,7 @@
             "Katarzyna Murzyńska"
           ],
           [
-            "Dom",
+            "Zamieszkanie",
             "Glinna"
           ]
         ]
@@ -4442,7 +4426,7 @@
         "uwaga": "Data urodzenia według nagrobka rodzinnego (1845); według wieku podanego w aktach urodzeń dzieci z 1889 i 1899 roku około 1840. Dokładna data pozostaje niepewna.",
         "fakty": [
           [
-            "Powstanie",
+            "Uwagi",
             "uczestnik powstania styczniowego 1863"
           ],
           [
@@ -5088,7 +5072,7 @@
             "Mikołaj Murzyński"
           ],
           [
-            "Dom",
+            "Zamieszkanie",
             "Płaucza Mała, nr 129"
           ],
           [
@@ -5113,7 +5097,7 @@
         "puste_pomin": true,
         "fakty": [
           [
-            "Określenie",
+            "Uwagi",
             "nobilis agricola"
           ],
           [
@@ -5121,7 +5105,7 @@
             "Justyna Drewnicka"
           ],
           [
-            "Dom",
+            "Zamieszkanie",
             "Płaucza Mała, nr 129"
           ]
         ],
@@ -5950,7 +5934,7 @@
             "Franciszek Murzyński"
           ],
           [
-            "Dom",
+            "Zamieszkanie",
             "94, później 125"
           ]
         ],
@@ -5966,7 +5950,7 @@
         "rodzice": "tomasz-i-antonina",
         "fakty": [
           [
-            "Określenie",
+            "Uwagi",
             "agricola, nobilis"
           ],
           [
@@ -5974,7 +5958,7 @@
             "Fewronia Małaczyńska"
           ],
           [
-            "Dom",
+            "Zamieszkanie",
             "94, później 125"
           ]
         ]
@@ -6058,7 +6042,7 @@
         "zm_miejsce": "dom 94",
         "fakty": [
           [
-            "Określenie",
+            "Uwagi",
             "nobilis"
           ],
           [
@@ -6142,7 +6126,7 @@
             "Józefa Szczaurska"
           ],
           [
-            "Dom",
+            "Zamieszkanie",
             "37"
           ]
         ]
@@ -6204,7 +6188,7 @@
         "zm": "",
         "fakty": [
           [
-            "Określenie",
+            "Uwagi",
             "nobilis (senior)"
           ],
           [

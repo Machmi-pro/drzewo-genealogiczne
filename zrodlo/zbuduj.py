@@ -130,12 +130,13 @@ def facts(o, fem):
     r_wiek = pick(lambda k: k == "Wiek")
     r_zaw = pick(lambda k: k == "Zawód")
     r_slub = pick(lambda k: k.startswith("Ślub"))
+    r_uwagi = pick(lambda k: k == "Uwagi")  # zawsze na końcu profilu
     rest = "".join(f'<dt>{e(x)}</dt><dd>{e(y)}</dd>' for x, y in rows)
     return ('<dl class="facts">'
             + r_ur + r_zm + r_przyc + r_wiek + r_zaw + r_slub
             + parent("Ojciec", o.get("ojciec"), o.get("rodzice"))
             + parent("Matka", o.get("matka"), o.get("rodzice"))
-            + rest
+            + rest + r_uwagi
             + '</dl>'
             + (f'<p class="factnote">{e(o["uwaga"])}</p>' if o.get("uwaga") else ''))
 
