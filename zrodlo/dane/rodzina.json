@@ -3761,7 +3761,12 @@
         "ojciec": "Piotr Nowalski",
         "matka": "Marianna z d. Pietrasik",
         "rodzice": "piotr-i-marianna",
-        "fakty": []
+        "fakty": [
+          [
+            "Zamieszkanie",
+            "Mińsk"
+          ]
+        ]
       },
       "dzieci": [],
       "tresc": [
@@ -3799,6 +3804,24 @@
                     "etykieta": "Źródło:",
                     "tekst": "Archiwum Państwowe w Łodzi, akta parafii rzymskokatolickiej w Łodzi, akt urodzenia nr 1361/1889. Dostęp: metryki.genealodzy.pl",
                     "url": "https://metryki.genealodzy.pl"
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Wpis w białoruskim „Memoriale”",
+              "elementy": [
+                {
+                  "akapit": "W białoruskim „Memoriale” znajduje się wpis: Nowalski Stanisław, syn Piotra, urodzony w 1889 roku w Łodzi, narodowości polskiej, z wykształceniem podstawowym. Mieszkał w Mińsku (obwód miński) przy ulicy Ługowaja 3, w mieszkaniu 1."
+                },
+                {
+                  "akapit": "Wyrok w jego sprawie wydała Komisja NKWD ZSRR i Prokuratora ZSRR. Zarzucono mu „agitację kontrrewolucyjną” z artykułu 72a Kodeksu karnego Białoruskiej SRR. Sprawa ma sygnaturę 12253-с w archiwum KGB Republiki Białorusi."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "białoruski „Memoriał”; Ostatni Adres (poslednyadres.ru), wpis 10664",
+                    "url": "https://www.poslednyadres.ru/order_sign/10664/"
                   }
                 }
               ]
