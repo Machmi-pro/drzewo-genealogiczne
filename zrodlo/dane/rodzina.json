@@ -4344,19 +4344,44 @@
       "ona": {
         "imie": "Marianna",
         "nazwisko": "Pietrasik",
-        "ur": "",
+        "ur": "1841",
+        "ur_data": "23.03.1841",
         "zm": "",
         "ojciec": "Mikołaj Pietrasik",
         "matka": "Agnieszka z d. Antczak",
         "puste_pomin": true,
-        "ur_miejsce": "Kozuby Średnie (parafia Topola Królewska)",
+        "ur_miejsce": "Kozuby Średnie, gmina Topola, powiat łęczycki, gubernia kaliska (parafia Topola Królewska)",
         "fakty": [
+          [
+            "Nazwisko po mężach",
+            "Nowalska, Kubiak"
+          ],
+          [
+            "Zajęcie",
+            "przy mężu Piotrze"
+          ],
           [
             "Ślub",
             "9.10.1881, Czerników, parafia Góra św. Małgorzaty (akt nr 41), z Piotrem Nowalskim"
+          ],
+          [
+            "Ślub (2)",
+            "15/28 czerwca 1908, Łódź (parafia św. Krzyża, akt nr 813), z Antonim Kubiakiem"
+          ],
+          [
+            "Pochodzenie",
+            "gminne"
+          ],
+          [
+            "Wyznanie",
+            "rzymskokatolickie"
+          ],
+          [
+            "Księga ludności",
+            "wpis nr 23 (rodzina Piotra Nowalskiego), jako zamężna; poprzednie miejsce zamieszkania: wieś Kozuby Średnie, wpisana na podstawie instrukcji o prowadzeniu ksiąg ludności; wyłączona na podstawie pisma prezydenta miasta Łodzi z 28 stycznia 1908 roku, nr 34521, jako wychodząca za mąż za Antoniego Kubiaka"
           ]
         ],
-        "uwaga": "W indeksie Geneteki nazwisko Marianny zapisano jako Pietrzak.",
+        "uwaga": "W indeksie Geneteki i w księdze ludności nazwisko Marianny zapisano jako Pietrzak.",
         "rodzice": "mikolaj-pietrasik-i-agnieszka"
       },
       "on": {
