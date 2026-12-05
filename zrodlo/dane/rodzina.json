@@ -1769,10 +1769,6 @@
           [
             "Ślub",
             "Paracewa"
-          ],
-          [
-            "Emigracja",
-            "1929, do Brazylii, Irati w stanie Paraná (według artykułu)"
           ]
         ],
         "uwaga": "Dom nr 10 był domem Bonisławskich, w którym urodził się Franciszek. Dom nr 124, wcześniej dom Klary Sarnickiej, przeszedł potem w ręce Bonisławskich i w nim zmarli Franciszek i Klara. Rodzina miała więc dwa domy: nr 10 i nr 124."
@@ -2006,10 +2002,6 @@
             "kowal"
           ],
           [
-            "Chrzest",
-            "8 stycznia 1886"
-          ],
-          [
             "Ślub",
             "Franciszka Murzyńska"
           ],
@@ -2149,10 +2141,6 @@
           [
             "Zwany",
             "Bartek"
-          ],
-          [
-            "Chrzest",
-            "8 czerwca 1899"
           ],
           [
             "Ślub",
@@ -2332,7 +2320,7 @@
             "Józef Murzyński"
           ],
           [
-            "Dom rodzinny",
+            "Dom",
             "Tomaszówka"
           ]
         ]
@@ -2350,15 +2338,11 @@
         "rodzice": "mikolaj-i-justyna",
         "fakty": [
           [
-            "Chrzest",
-            "20 czerwca 1906"
-          ],
-          [
             "Ślub",
             "Anna Łuków"
           ],
           [
-            "Druga żona",
+            "Ślub (2)",
             "Wiktoria Jasińska"
           ],
           [
@@ -2491,7 +2475,7 @@
             "Feldman"
           ],
           [
-            "Mieszkała",
+            "Dom",
             "Glinna"
           ]
         ]
@@ -2509,7 +2493,7 @@
             "Katarzyna Murzyńska"
           ],
           [
-            "Mieszkał",
+            "Dom",
             "Glinna"
           ]
         ]
@@ -2565,16 +2549,8 @@
         "rodzice": "mikolaj-i-justyna",
         "fakty": [
           [
-            "Stopień wojskowy",
-            "plutonowy"
-          ],
-          [
-            "Praca",
-            "policja"
-          ],
-          [
-            "W 1939 roku",
-            "zastępca komendanta w Bóbrce"
+            "Zawód",
+            "policjant"
           ],
           [
             "Pochowany",
@@ -3787,8 +3763,8 @@
         "rodzice": "piotr-i-marianna",
         "fakty": [
           [
-            "Chrzest",
-            "1.09.1889, Łódź"
+            "Zamieszkanie",
+            "Mińsk"
           ]
         ]
       },
@@ -3828,6 +3804,24 @@
                     "etykieta": "Źródło:",
                     "tekst": "Archiwum Państwowe w Łodzi, akta parafii rzymskokatolickiej w Łodzi, akt urodzenia nr 1361/1889. Dostęp: metryki.genealodzy.pl",
                     "url": "https://metryki.genealodzy.pl"
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Wpis w białoruskim „Memoriale”",
+              "elementy": [
+                {
+                  "akapit": "W białoruskim „Memoriale” znajduje się wpis: Nowalski Stanisław, syn Piotra, urodzony w 1889 roku w Łodzi, narodowości polskiej, z wykształceniem podstawowym. Mieszkał w Mińsku (obwód miński) przy ulicy Ługowaja 3, w mieszkaniu 1."
+                },
+                {
+                  "akapit": "Wyrok w jego sprawie wydała Komisja NKWD ZSRR i Prokuratora ZSRR. Zarzucono mu „agitację kontrrewolucyjną” z artykułu 72a Kodeksu karnego Białoruskiej SRR. Sprawa ma sygnaturę 12253-с w archiwum KGB Republiki Białorusi."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "białoruski „Memoriał”; Ostatni Adres (poslednyadres.ru), wpis 10664",
+                    "url": "https://www.poslednyadres.ru/order_sign/10664/"
                   }
                 }
               ]
