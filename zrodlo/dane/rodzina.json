@@ -4102,6 +4102,16 @@
                     "zrodlo": "Zbiory rodzinne",
                     "szeroko": true
                   }
+                },
+                {
+                  "akapit": "29 maja 1926 roku w Itaguaí, w stanie Rio de Janeiro w Brazylii, zarejestrowano ślub Wacławy Stareckiej (w rejestrze: Wenceslava Starecki) z José Gallindo. Jako rodziców Wacławy podano Wojciecha i Felicię Stareckich, a jako rodziców pana młodego José Antonio Gallindo i Marię Amelię Gallindę. Wpis nr 34, strona 170."
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "FamilySearch, rejestracja małżeństwa, Itaguaí, Rio de Janeiro, Brasil, 1926",
+                    "url": "https://www.familysearch.org/ark:/61903/1:1:QGJB-C3LS?lang=pl"
+                  }
                 }
               ]
             }
@@ -4133,7 +4143,7 @@
         },
         {
           "imie": "Wacława Starecka",
-          "opis": "ur. 1907, Łódź (parafia św. Krzyża, akt 5740)"
+          "opis": "ur. 1907, Łódź (parafia św. Krzyża, akt 5740); ślub 29.05.1926, Itaguaí (Rio de Janeiro, Brazylia), z José Gallindo"
         }
       ]
     },
