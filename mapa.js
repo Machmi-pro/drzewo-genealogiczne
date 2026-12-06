@@ -56,14 +56,23 @@ const MIEJSCA = [
  {id:"gora", n:"Góra Świętej Małgorzaty", s:"parafia; tu także Czerników", lat:52.05581, lon:19.31969, dok:true, reg:"lecz", e:[
   ["Wawrzyniec Nowalski","wawrzyniec-i-stanislawa","her","2","urodzony 1880"],
   ["Piotr Nowalski i Marianna Pietrasik","piotr-i-marianna","her","3","ślub w Czernikowie, 1881; rodzina w parafii do 1881 roku"]]},
- {id:"witaszewice", ls:"r", n:"Witaszewice", s:"powiat łęczycki", lat:52.083, lon:19.267, dok:false, reg:"lecz", e:[
+ {id:"witaszewice", ls:"r", n:"Witaszewice", s:"powiat łęczycki", lat:52.082503, lon:19.276253, dok:true, reg:"lecz", e:[
   ["Andrzej Nowalski","andrzej-i-bronislawa","her","r","urodzony 1884"]]},
- {id:"solca", ls:"l", n:"Solca Mała", s:"dawniej gmina Tkaczew", lat:52.000, lon:19.233, dok:false, reg:"lecz", e:[
+ {id:"solca", ls:"l", n:"Solca Mała", s:"dawniej gmina Tkaczew", lat:52.003003, lon:19.219378, dok:true, reg:"lecz", e:[
   ["Weronika Nowalska","weronika-i-stefan","her","r","urodzona 1888"]]},
- {id:"leki", n:"Łęki Kościelne", s:"parafia", lat:52.167, lon:19.500, dok:false, reg:"lecz", e:[
-  ["Stanisława Nowalska","stanislawa-i-waclaw","her","r","urodzona 1886"],
+ {id:"leki", n:"Łęki Kościelne", s:"parafia; wieś Krzyżanówek", lat:52.162253, lon:19.511128, dok:true, reg:"lecz", e:[
   ["Mateusz Nowalski","piotr-i-marianna","her","r","syn Piotra i Tekli, zmarł 1879"]]},
- {id:"drzewoszki", n:"Drzewoszki Małe", s:"parafia Bedlno", lat:52.232, lon:19.540, dok:false, reg:"lecz", e:[
+ {id:"krzyzanowek", ls:"l", n:"Krzyżanówek", s:"parafia Łęki Kościelne", lat:52.190003, lon:19.488378, dok:true, reg:"lecz", e:[
+  ["Stanisława Nowalska","stanislawa-i-waclaw","her","r","urodzona tu, 1886 (parafia Łęki Kościelne)"]]},
+ {id:"piekary", n:"Piekary", s:"", lat:52.090753, lon:19.483378, dok:true, reg:"lecz", e:[
+  ["Jakub Nowalski","piotr-i-marianna","her","r","syn Piotra i Tekli, urodzony tu około 1880"]]},
+ {id:"gaj", ls:"l", n:"Gaj", s:"", lat:52.064253, lon:19.405878, dok:true, reg:"lecz", e:[
+  ["Jakub Nowalski","piotr-i-marianna","her","r","syn Piotra i Tekli, zmarł tu w 1881 roku"]]},
+ {id:"grochow", n:"Grochów", s:"parafia", lat:52.280128, lon:19.256753, dok:true, reg:"lecz", e:[
+  ["Mateusz Nowalski i Antonina Brudnicka","mateusz-i-antonina","her","r","ślub 1892 (akt 7)"]]},
+ {id:"kebliny", n:"Kębliny", s:"", lat:51.934253, lon:19.496878, dok:true, reg:"lecz", e:[
+  ["Bronisława Jędrzejczak","andrzej-i-bronislawa","her","r","urodzona tu (1888 lub 1889)"]]},
+ {id:"drzewoszki", n:"Drzewoszki Małe", s:"parafia Bedlno", lat:52.229753, lon:19.540753, dok:true, reg:"lecz", e:[
   ["Franciszka Nowalska","piotr-i-marianna","her","r","zmarła 1895"],
   ["Józef Nowalski","piotr-i-marianna","her","r","urodzony 1891, zmarł 1895"]]},
  {id:"topola", ls:"l", n:"Topola Królewska", s:"parafia; wieś Kozuby Średnie", lat:52.07856, lon:19.19719, dok:true, reg:"lecz", e:[
@@ -117,6 +126,9 @@ const MIEJSCA = [
  {id:"pwielka", n:"Płaucza Wielka", s:"parafia Budyłów; pow. brzeżański", lat:49.5925, lon:25.22194, dok:true, reg:"kresy", e:[
   ["Tekla Bonisławska i Stanisław Błaszków","tekla-i-stanislaw","his","r","po ślubie w 1887 mieszkali tu (dom nr 36); Tekla zmarła tu w 1907 roku"],
   ["Antoni Czepiżak","maria-i-antoni","his","r","mąż Marii Bonisławskiej, rolnik z Płauczy Wielkiej (ślub 1897)"]]},
+ {id:"glinna", ls:"l", n:"Glinna", s:"kolonia", lat:49.587253, lon:25.178503, dok:true, reg:"kresy", e:[
+  ["Anna Murzyńska i Jan Starościak","anna-i-jan","his","r","zamieszkali na kolonii w Glinnej"],
+  ["Katarzyna Murzyńska","katarzyna-i-feldman","his","r","jej mąż Feldman, kowal, mieszkał w Glinnej"]]},
  {id:"bobrka", n:"Bóbrka", s:"obwód lwowski, Ukraina", lat:49.6383, lon:24.285, dok:true, reg:null, e:[
   ["Franciszek Murzyński","franciszek-murzynski","his","r","w 1939 roku zastępca komendanta policji w Bóbrce"]]},
  {id:"leczyca", ls:"l", n:"Łęczyca", s:"miasto powiatowe", lat:52.059, lon:19.200, dok:true, reg:"lecz", e:[
@@ -130,8 +142,10 @@ const MIEJSCA = [
   ["Czesław Nowalski","andrzej-i-bronislawa","her","r","syn Andrzeja i Bronisławy; zdjęcie z St Priest, 26.07.1931"]]},
  {id:"venissieux", ls:"l", map:"fr", n:"Vénissieux", s:"departament Rodan", lat:45.697, lon:4.886, dok:true, reg:"rodan", e:[
   ["Bronisława Jędrzejczak","andrzej-i-bronislawa","her","r","zdjęcie rodzinne z zakładu fotograficznego w Vénissieux, 1930"]]},
- {id:"chandieu", map:"fr", n:"Saint-Pierre-de-Chandieu", s:"departament Rodan; miejsce zwane La Place", lat:45.646, lon:5.016, dok:true, reg:"rodan", e:[
+ {id:"chandieu", map:"fr", n:"Saint-Pierre-de-Chandieu", s:"departament Rodan; miejsce zwane La Place", lat:45.648003, lon:5.006628, dok:true, reg:"rodan", e:[
   ["Andrzej Nowalski","andrzej-i-bronislawa","her","r","zmarł w swoim domu w La Place, 21.03.1929 (akt 8)"]]},
+ {id:"belleville", map:"fr", n:"Belleville", s:"departament Rodan (dziś Belleville-en-Beaujolais)", lat:46.109, lon:4.749, dok:true, reg:"rodan", e:[
+  ["Apolonia Sabina (Pola) Nowalska","andrzej-i-bronislawa","her","r","córka Andrzeja i Bronisławy; zmarła tu 1.07.2010"]]},
  {id:"stchamond", ls:"l", map:"fr", n:"Saint-Chamond", s:"departament Loara", lat:45.476, lon:4.514, dok:true, reg:"rodan", e:[
   ["Czesław Roman Nowalski","andrzej-i-bronislawa","her","r","syn Andrzeja i Bronisławy; zmarł tu 12.01.1974"],
   ["Daniela Nowalska","andrzej-i-bronislawa","her","r","córka Andrzeja i Bronisławy; zmarła tu 1.06.2012 (akt 277)"]]},
@@ -150,7 +164,7 @@ const REGIONY = {
  maz:{n:"Mszczonów i Żyrardów", k:"Mszczonów", lon:[20.22,20.78], lat:[51.82,52.14]},
  kresy:{n:"Płaucza Mała i Kozłów", k:"Płaucza Mała", lon:[24.65,25.65], lat:[49.32,49.82]},
  wsch:{n:"Mińsk i Smoleńsk", lon:[26.3,33.2], lat:[53.4,55.3], tylko:true},
- rodan:{n:"Lyon i Saint-Étienne", k:"Lyon i okolice", map:"fr", lon:[3.3,5.8], lat:[44.9,45.85]},
+ rodan:{n:"Lyon i okolice", k:"Lyon i okolice", map:"fr", lon:[3.3,5.8], lat:[44.9,46.25]},
  parana:{n:"Irati i Prudentópolis", k:"Irati", map:"br", lon:[-51.4,-50.2], lat:[-25.75,-24.95]}
 };
 // mapy podkładowe: Polska i okolice (z Mińskiem), Francja, Brazylia
@@ -167,12 +181,6 @@ const ORIENTACJA = {
  br:[["Kurytyba",-25.429,-49.271],["São Paulo",-23.550,-46.633]]
 };
 const DO_ZLOKALIZOWANIA = [
- ["Belleville (Francja)","zgon Apolonii Sabiny (Poli), córki Andrzeja i Bronisławy, 2010","andrzej-i-bronislawa","her","r","W zapisie tylko „Belleville”. Najpewniej Belleville w departamencie Rodan (dziś Belleville-en-Beaujolais), ale tak nazywa się też dzielnica Paryża."],
- ["Kębliny","urodzenie Bronisławy Jędrzejczak, 1888 lub 1889","andrzej-i-bronislawa","her","r","Dokumenty podają raz powiat brzeziński, raz łęczycki. Dzisiejsze Kębliny leżą w gminie Zgierz."],
- ["Glinna","kolonia, na której zamieszkali Anna Murzyńska i Jan Starościak; kowal Feldman, mąż Katarzyny","anna-i-jan","his","r","Kilka wsi o tej nazwie; nie wiadomo, o którą chodzi."],
- ["Grochów","ślub Mateusza Nowalskiego z Antoniną Brudnicką, 1892","mateusz-i-antonina","her","r","Parafia Grochów; trzeba potwierdzić, o którą wieś chodzi."],
- ["Piekary","urodzenie Jakuba, syna Piotra i Tekli, około 1880","piotr-i-marianna","her","r","Kilka wsi o tej nazwie; brak parafii w zapisie."],
- ["Gaj","zgon Jakuba, syna Piotra i Tekli, 1881","piotr-i-marianna","her","r","Kilka wsi o tej nazwie; brak parafii w zapisie."]
 ];
 // Sekcja "Poza mapą" jest ukryta (decyzja Magdaleny); dane zostają, żeby ją łatwo włączyć: POKAZ_POZA_MAPA = true
 const POKAZ_POZA_MAPA = false;
