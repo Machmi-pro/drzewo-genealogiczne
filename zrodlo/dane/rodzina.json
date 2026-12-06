@@ -4620,6 +4620,51 @@
           ]
         },
         {
+          "tytul": "Urodzenie Tekli",
+          "historie": [
+            {
+              "tytul": "Akt urodzenia nr 187, Kutno 1845",
+              "elementy": [
+                {
+                  "akapit": "W księdze urodzeń parafii Kutno z 1845 roku zapisano pod numerem 187 urodzenie Tekli Rosiak. Urodziła się 21 czerwca 1845 roku o dziewiątej rano w Bocieńcu [?], a ochrzczono ją 23 czerwca. Jej ojcem był Dionizy Rosiak, parobek mieszkający w Sójkach, lat 23, a matką Marianna z Szatkowskich, lat 21. Rodzicami chrzestnymi byli Hilary Nowakowski i Franciszka Gałandowicz [?]."
+                },
+                {
+                  "akapit": "Akt zgadza się z aktem ślubu z 1865 roku w imionach obojga rodziców (Dionizy i Marianna z Szatkowskich) i w wieku Tekli (20 lat przy ślubie 2 października 1865). Różnice: według aktu ślubu Tekla urodziła się w Sójkach, a według tego aktu w Bocieńcu [?]; w Sójkach mieszkał wtedy jej ojciec. W akcie zgonu z 1881 roku ojcem jest Andrzej, a wiek to 37 lat, podczas gdy według daty urodzenia Tekla miała wtedy 36 lat."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/kutno-urodzenie-1845-tekla-rosiak-187.jpg",
+                    "podpis": "Akt urodzenia nr 187/1845 (parafia Kutno): Tekla, córka Dionizego Rosiaka i Marianny z Szatkowskich.",
+                    "zrodlo": "Dostęp: Polskie Towarzystwo Genealogiczne, metryki.genealodzy.pl",
+                    "url": "https://metryki.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu",
+                    "linie": [
+                      "Nr 187, Bocieniec [?]. Działo się w mieście Kutnie dnia dwudziestego trzeciego czerwca tysiąc osiemset czterdziestego piątego roku o godzinie pierwszej po południu.",
+                      "Stawił się Dyonizy Rosiak, parobek w Sujkach (Sójkach) zamieszkały, lat dwadzieścia trzy liczący, w obecności Hilarego Nowakowskiego, kowala z Sujek, lat trzydzieści sześć [?], i Wojciecha Grudzińskiego, gospodarza z Bocieńca [?], lat czterdzieści liczących, i okazał Nam dziecię płci żeńskiej, urodzone w Bocieńcu [?] dnia dwudziestego pierwszego miesiąca i roku bieżącego o godzinie dziewiątej z rana, z jego małżonki Maryanny z Szatkowskich, lat dwadzieścia jeden mającej.",
+                      "Dziecięciu temu na chrzcie świętym w dniu dzisiejszym odbytym nadane zostało imię Tekla, rodzicami zaś jego chrzestnymi byli Hilary Nowakowski i Franciszka Gałandowicz [?].",
+                      "Akt ten stawającemu i świadkom został przeczytany, przez nich nie podpisany, gdyż pisać nie umieją. [podpis duchownego nieodczytany]",
+                      "Na marginesie: „dwadzieścia in fide” (potwierdzenie poprawki wieku ojca w tekście na „dwadzieścia”)."
+                    ],
+                    "uwaga": "Akt napisano po polsku. Nazwę wsi Sójki zapisano jako „Sujki”, a imię ojca jako „Dyonizy”."
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt urodzenia nr 187, 1845, parafia Kutno, metryki.genealodzy.pl",
+                    "url": "https://metryki.genealodzy.pl"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
           "tytul": "Akt ślubu z Teklą",
           "historie": [
             {
