@@ -4631,7 +4631,8 @@
         "imie": "Piotr",
         "nazwisko": "Nowalski",
         "ur": "1845",
-        "zm": "1907",
+        "zm": "1906",
+        "zm_data": "13.02.1906",
         "ojciec": "Jakub Nowalski",
         "matka": "Katarzyna z d. Kowalczyk",
         "puste_pomin": true,
@@ -4661,7 +4662,7 @@
           ],
           [
             "Wiek",
-            "62 lata"
+            "60 lat"
           ]
         ],
         "rodzice": "jakub-i-katarzyna"
@@ -6742,7 +6743,7 @@
         },
         {
           "imie": "Piotr",
-          "opis": "ur. 1845; zm. 1907; zwany też Piotr Paweł",
+          "opis": "ur. 1845; zm. 13 lutego 1906; zwany też Piotr Paweł",
           "strona": "piotr-i-marianna"
         }
       ],
