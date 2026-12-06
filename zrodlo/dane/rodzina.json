@@ -4234,6 +4234,65 @@
       ]
     },
     {
+      "id": "katarzyna-adamczyk",
+      "pokolenie": 2.5,
+      "linia": "her",
+      "ona": {
+        "imie": "Katarzyna",
+        "nazwisko": "Adamczyk",
+        "ur": "1887",
+        "ur_data": "17.02.1887",
+        "ur_miejsce": "Marianka (parafia Lutkówka)",
+        "ojciec": "Stanisław Józef Adamczyk",
+        "matka": "Marianna z d. Żukowska",
+        "rodzice": "stanislaw-i-marianna",
+        "fakty": []
+      },
+      "on": {
+        "imie": "",
+        "nazwisko": "",
+        "ur": "",
+        "zm": "",
+        "fakty": []
+      },
+      "dzieci": [],
+      "tresc": [
+        {
+          "tytul": "Katarzyna",
+          "historie": [
+            {
+              "tytul": "Akt urodzenia Katarzyny",
+              "elementy": [
+                {
+                  "akapit": "Katarzyna Adamczyk urodziła się 5/17 lutego 1887 roku o godzinie siódmej wieczorem we wsi Marianka (akt 26, parafia Lutkówka). Była córką Stanisława Adamczyka, rolnika z Marianki, i Marianny z Żukowskich. Ochrzczono ją 8/20 lutego w Lutkówce. Rodzicami chrzestnymi byli Adam Ronk [?] i Marianna Adamczyk."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/akt-urodzenia-katarzyna-adamczyk-1887-26.jpg",
+                    "podpis": "Akt urodzenia nr 26/1887 (Marianka, parafia Lutkówka): Katarzyna, córka Stanisława Adamczyka i Marianny z Żukowskich.",
+                    "zrodlo": "Archiwum Państwowe w Warszawie Oddział w Grodzisku Mazowieckim. Dostęp: Polskie Towarzystwo Genealogiczne, metryki.genealodzy.pl",
+                    "url": "https://metryki.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu (z języka rosyjskiego)",
+                    "linie": [
+                      "Nr 26, Marianka. Działo się we wsi Lutkówka dnia 8/20 lutego 1887 roku o godzinie pierwszej po południu.",
+                      "Stawił się Stanisław Adamczyk (w akcie także po polsku: Stanisław Adamczyk), lat 37, rolnik zamieszkały w Mariance, w obecności Franciszka Steczkowskiego [?], lat 45, i Kazimierza Marczaka, lat 50, rolników zamieszkałych w Mariance, i okazał Nam dziecię płci żeńskiej, oświadczając, że urodziło się ono w Mariance dnia 5/17 lutego bieżącego roku o godzinie siódmej wieczorem z jego prawowitej małżonki Marianny z Żukowskich (w akcie: z Żukoskiej), lat 32.",
+                      "Dziecięciu temu na chrzcie świętym, odbytym w dniu dzisiejszym, nadano imię Katarzyna, a rodzicami chrzestnymi byli Adam Ronk [?] i Marianna Adamczyk.",
+                      "Akt ten oświadczającemu i świadkom, niepiśmiennym, przeczytano i przez Nas tylko podpisano. Podpis księdza."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "jozefa-i-wladyslaw",
       "pokolenie": 2.5,
       "linia": "her",
@@ -4809,7 +4868,8 @@
         },
         {
           "imie": "Katarzyna Adamczyk",
-          "opis": "ur. 1887"
+          "opis": "ur. 1887, Marianka",
+          "strona": "katarzyna-adamczyk"
         },
         {
           "imie": "Kazimiera Adamczyk",
