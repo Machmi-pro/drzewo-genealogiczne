@@ -20,14 +20,8 @@ const MIEJSCA = [
   ["Mateusz Nowalski","mateusz-i-antonina","her","r","urodzony w Sójkach około 1867"],
   ["Franciszka Nowalska","piotr-i-marianna","her","r","urodzona w Sójkach, 1875"],
   ["Jakub Nowalski i Katarzyna Kowalczyk","jakub-i-katarzyna","her","4","oboje z Sójek; ślub w Kutnie, 1844"],
-  ["Jan Nowalski","jan-i-marianna","her","5","śluby w Kutnie: 1820, 1831, 1846"],
-  ["Wojciech Nowalski","wojciech-i-kunegunda","her","6","w Sójkach od około 1817–1818 roku"],
-  ["Kunegunda Skrocka (Gajeska)","wojciech-i-kunegunda","her","6","zmarła w Sójkach"]]},
- {id:"strzelce", n:"Strzelce", s:"parafia, pow. kutnowski (99-307)", lat:52.318528, lon:19.4090336, dok:true, reg:"lecz", e:[
-  ["Julianna Markowska","jan-i-marianna","her","5","urodzona w Strzelcach; druga żona Jana Nowalskiego, ślub w Kutnie 1831"],
-  ["Wojciech Nowalski i Kunegunda Skrocka (Gajeska)","wojciech-i-kunegunda","her","6","Wojciech mieszkał w Wieszczycach w parafii Strzelce"]]},
- {id:"wieszczyce", ls:"l", n:"Wieszczyce", s:"parafia Strzelce", lat:52.311791, lon:19.3798963, dok:true, reg:"lecz", e:[
-  ["Wojciech Nowalski","wojciech-i-kunegunda","her","6","mieszkał tu najpierw, od około 1817–1818 roku w Sójkach"]]},
+  ["Jan Nowalski","jan-i-marianna","her","5","wyrobnik z Sójek, 1844"],
+  ["Marianna Szymańska","jan-i-marianna","her","5","zmarła w Sójkach przed 1844"]]},
  {id:"horodyszcze", n:"Horodyszcze", s:"", lat:49.500562, lon:25.347063, dok:true, reg:"kresy", e:[
   ["Katarzyna Strońska i Jan Murzyński","jan-i-katarzyna","his","7","ślub 3.11.1776; Katarzyna określona jako panna z Horodyszcz"],
   ["Józef Stroński","jan-i-katarzyna","his","7","pochowany w Horodyszczach, zgon 1776"]]},
@@ -51,8 +45,6 @@ const MIEJSCA = [
  {id:"troscianiec", n:"Trościaniec Wielki", s:"obwód tarnopolski, Ukraina", lat:49.7858767, lon:25.2849191, dok:true, reg:"kresy", e:[
   ["Anna Bonisławska","anna-i-ludwik","his","r","od końca września 1939 roku pracowała w tamtejszej szkole (wg wspomnień Ludwika Pichura)"],
   ["Agnieszka Bonisławska","agnieszka-i-michal","his","r","uczennica szkoły w Trościańcu Wielkim, rok urodzenia 1923"]]},
- {id:"sleszynek", n:"Śleszynek", s:"parafia Sołek", lat:52.22019, lon:19.67106, dok:true, reg:"lecz", e:[
-  ["Jan Nowalski","jan-i-marianna","her","5","urodzony tu, chrzest 21.06.1798"]]},
  {id:"gora", n:"Góra Świętej Małgorzaty", s:"parafia; tu także Czerników", lat:52.05581, lon:19.31969, dok:true, reg:"lecz", e:[
   ["Wawrzyniec Nowalski","wawrzyniec-i-stanislawa","her","2","urodzony 1880"],
   ["Piotr Nowalski i Marianna Pietrasik","piotr-i-marianna","her","3","ślub w Czernikowie, 1881; rodzina w parafii do 1881 roku"]]},

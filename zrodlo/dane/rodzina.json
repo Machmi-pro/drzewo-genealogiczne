@@ -6761,9 +6761,8 @@
         "ur_data": "około 1823 (według wieku w akcie ślubu: 20 lat i 9 miesięcy)",
         "ur_miejsce": "Sójki",
         "ojciec": "Jan Nowalski",
-        "matka": "Marianna (z d. Figlewska lub Szymańska)",
+        "matka": "Marianna Szymańska",
         "rodzice": "jan-i-marianna",
-        "uwaga": "Nazwisko panieńskie matki Jakuba zapisano niespójnie: w akcie ślubu Jana z 1820 roku jako Marianna Figlewska, a w akcie ślubu samego Jakuba z 1844 roku jako Marianna Szymańska. Rozbieżność jest niewyjaśniona.",
         "fakty": [
           [
             "Zawód",
@@ -6835,48 +6834,32 @@
       "pokolenie": 5,
       "ona": {
         "imie": "Marianna",
-        "nazwisko": "Figlewska",
+        "nazwisko": "Szymańska",
         "ur": "",
         "zm": "",
-        "ojciec": "Andrzej Figlewski",
-        "matka": "Małgorzata",
-        "rodzice": "andrzej-figlewski-i-malgorzata",
-        "uwaga": "Pierwsza żona Jana. Zmarła przed 1831 rokiem. Wiek według aktu ślubu z 1820 roku (akt nr 8): „kończy rok dwudziesty pierwszy”, metryka z księgi kościoła parafialnego w Kutnie.",
+        "zm_miejsce": "Sójki",
+        "uwaga": "Według aktu ślubu syna Jakuba (Kutno, 4.02.1844, akt nr 7) zmarła w Sójkach przed jego ślubem.",
         "fakty": [
           [
             "Ślub",
-            "Jan Nowalski, 23.01.1820, Kutno"
+            "Jan Nowalski"
           ]
-        ],
-        "ur_data": "około 1799 (w styczniu 1820 roku kończyła 21 lat)"
+        ]
       },
       "on": {
         "imie": "Jan",
         "nazwisko": "Nowalski",
         "ur": "",
         "zm": "",
-        "ur_data": "1798 (chrzest 21.06.1798)",
-        "ur_miejsce": "Śleszynek, parafia Sołek",
-        "ojciec": "Wojciech Nowalski",
-        "matka": "Kunegunda",
-        "rodzice": "wojciech-i-kunegunda",
-        "uwaga": "Data i miejsce chrztu według uwagi w indeksie Geneteki.",
+        "uwaga": "Według aktu ślubu syna Jakuba (Kutno, 4.02.1844, akt nr 7) żył w lutym 1844 roku i był obecny na ślubie syna.",
         "fakty": [
           [
             "Zawód",
             "wyrobnik (robotnik najemny, bez własnej ziemi)"
           ],
           [
-            "Ślub I",
-            "Marianna Figlewska, córka Andrzeja i Małgorzaty, 23.01.1820, Kutno. Zmarła przed 1831 r."
-          ],
-          [
-            "Ślub II",
-            "Julianna Markowska, córka Karola i Marianny Markowskich, ur. w Strzelcach, 29.10.1831, Kutno. Zmarła 9.12.1844, Sójki"
-          ],
-          [
-            "Ślub III",
-            "Magdalena Dziedziczak, wdowa po Bartłomieju Dziedziczaku, córka Józefa i Barbary, 8.02.1846, Kutno"
+            "Zamieszkanie",
+            "Sójki (1844)"
           ]
         ]
       },
@@ -6888,376 +6871,29 @@
       ],
       "lista_dzieci": [
         {
-          "grupa": "Dzieci Jana i Marianny Figlewskiej"
-        },
-        {
-          "imie": "Franciszka",
-          "opis": "ur. 1821, Kutno; w 1844 wyszła za Franciszka Wojtczaka; zm. 1844, Strzelce"
-        },
-        {
-          "imie": "Teresa",
-          "opis": "ur. 1827, Sójki; zm. 1828, Kutno"
-        },
-        {
-          "imie": "Joanna",
-          "opis": "ur. 1829, Sójki; zm. 1831, Kutno"
-        },
-        {
-          "imie": "Jadwiga",
-          "opis": "zm. 1831, Kutno; akt urodzenia nieodnaleziony"
-        },
-        {
           "imie": "Jakub",
           "opis": "ur. około 1823, Sójki (według wieku w akcie ślubu z 1844 roku)",
           "strona": "jakub-i-katarzyna"
-        },
-        {
-          "grupa": "Dziecko Jana i Julianny Markowskiej"
-        },
-        {
-          "imie": "Marianna",
-          "opis": "ur. 1840, Sójki (w akcie matka zapisana jako Justyna Marczewska; rozbieżność niewyjaśniona)"
         }
       ],
       "tresc": [
         {
-          "tytul": "Akt ślubu",
+          "tytul": "Akt ślubu syna Jakuba",
           "historie": [
             {
-              "tytul": "Akt ślubu nr 8, Kutno 1820",
+              "tytul": "Akt ślubu nr 7, Kutno 1844",
               "elementy": [
                 {
-                  "akapit": "Jan Nowalski i Marianna Figlewska wzięli ślub 23 stycznia 1820 roku o godzinie jedenastej przed południem przed proboszczem kutnowskim, który pełnił obowiązki urzędnika stanu cywilnego gminy Kutno (akt nr 8, wieś Sójki). Akt zaczyna się na dole lewej strony i kończy na górze prawej."
-                },
-                {
-                  "akapit": "Jan był kawalerem i według metryki z księgi kościoła parafialnego w Sołku miał skończone 22 lata. Służył w Sójkach u Jakuba W…skiego [?]. Ślub odbył się w obecności jego rodziców, Wojciecha i Kunegundy Nowalskich, małżonków osiadłych na gospodarstwie w Sójkach."
-                },
-                {
-                  "akapit": "Marianna była panną i według metryki z księgi kościoła parafialnego w Kutnie kończyła 21 lat. Mieszkała przy rodzicach, Andrzeju Figlewskim i jego żonie Małgorzacie, osiadłych na gospodarstwie we wsi Sójki. Akt nie podaje nazwiska panieńskiego Małgorzaty."
-                },
-                {
-                  "akapit": "Zapowiedzi ogłoszono 9 i 16 stycznia 1820 roku przed drzwiami domu gminnego. Świadkami Jana byli Wincenty Kierzkowski, lat 27, i Szczepan Stasiak, lat 30, a świadkami Marianny Józef Felczak, lat 60, i Adrian Garbarczyk, lat 45; wszyscy osiadli na gospodarstwie w Sójkach. Akt nie podaje numerów domów. Podpisał go tylko proboszcz, bo pozostałe osoby nie umiały pisać."
-                },
-                {
-                  "zdjecie": {
-                    "plik": "skany/kutno-slub-1820-jan-nowalski-marianna-figlewska-8.jpg",
-                    "podpis": "Akt ślubu nr 8/1820 (Sójki, parafia Kutno): Jan Nowalski i Marianna Figlewska (dół lewej strony i góra prawej).",
-                    "zrodlo": "Dostęp: Polskie Towarzystwo Genealogiczne, metryki.genealodzy.pl",
-                    "url": "https://metryki.genealodzy.pl",
-                    "szeroko": true
-                  }
+                  "akapit": "Jan Nowalski i Marianna Szymańska są zapisani w akcie ślubu ich syna Jakuba z Katarzyną Kowalczyk, zawartego 4 lutego 1844 roku w Kutnie (akt nr 7). Skan i pełny odczyt aktu są na stronie Jakuba i Katarzyny."
                 },
                 {
                   "transkrypcja": {
-                    "naglowek": "Odczyt aktu",
+                    "naglowek": "Fragment odczytu aktu",
                     "linie": [
-                      "Nr 8, Sójki. Roku tysiąc ośmset dwudziestego, dnia dwudziestego trzeciego stycznia, o godzinie jedenastej przed południem.",
-                      "Przed nami, proboszczem kutnowskim, sprawującym obowiązki urzędnika stanu cywilnego gminy parafii kutnowskiej, w obwodzie gostyńskim, powiecie orłowskim, województwie mazowieckiem, stawił się Jan Nowalski, kawaler, mający podług złożonej przed nami metryki, wyjętej z księgi kościoła parafialnego sołeckiego, lat dwadzieścia dwa skończonych, w Sójkach u Jakuba W…skiego [?] służący, w asystencji swych rodziców Wojciecha i Kunegundy Nowalskich, małżonków, w Sójkach na gospodarstwie osiadłych,",
-                      "tudzież panna Marianna Figlewska, dowodząca złożoną przed nami metryką, wyjętą z księgi kościoła parafialnego kutnowskiego, iż kończy rok dwudziesty pierwszy wieku swego, dotąd przy rodzicach swych zostająca, w asystencji tychże rodziców Andrzeja Figlewskiego i Małgorzaty, jego małżonki, we wsi Sójkach na gospodarstwie osiadłych.",
-                      "Strony stawające żądają, abyśmy do ułożonego między nimi obchodu małżeństwa przystąpili, którego zapowiedzi uczynione były przed drzwiami naszego domu gminnego, to jest pierwsza dnia dziewiątego, a druga dnia szesnastego miesiąca i roku bieżących, o godzinie dwunastej w południe.",
-                      "Gdy o żadnym tamowaniu rzeczonego małżeństwa uwiadomieni nie zostaliśmy, a rodzice niniejszym na obchód małżeństwa zezwalają, przychylając się zatem do żądania stron, po przeczytaniu wszystkich wyżej wspomnianych papierów i działu szóstego w tytule Kodeksu Cywilnego o małżeństwie, zapytaliśmy się przyszłego małżonka i przyszłej małżonki, czyli chcą połączyć się z sobą związkiem małżeńskim, na co gdy każde z nich oddzielnie odpowiedziało, iż taka ich jest wola, ogłaszamy w imieniu prawa, iż Jan Nowalski, kawaler, i panna Marianna Figlewska są połączeni z sobą węzłem małżeństwa.",
-                      "Czego spisaliśmy akt w przytomności Wincentego Kierzkowskiego, lat dwadzieścia siedem, i Szczepana Stasiaka, lat trzydzieści liczących, obydwóch przyjaciół wstępującego w stan małżeński Jana Nowalskiego, w Sójkach na gospodarstwie osiadłych, nie mniej Józefa Felczaka, lat sześćdziesiąt, i Adriana Garbarczyka, lat czterdzieści pięć liczących, obydwóch przyjaciół zaślubionej Marianny Figlewskiej, w Sójkach na gospodarstwie osiadłych.",
-                      "Akt niniejszy zaślubienia stawającym przeczytany i przez nas tylko podpisany został. Inne w akcie wyrażone osoby pisać nie umieją.",
-                      "Xiądz Tomasz Orłowicki [?], proboszcz kutnowski, sprawujący obowiązki urzędnika stanu cywilnego."
+                      "Pan młody: Jakub Nowalski, kawaler, parobek, syn Jana Nowalskiego, wyrobnika z Sójek, i zmarłej tamże Marianny Szymańskiej, małżonków Nowalskich, urodzony i zamieszkały w Sójkach, lat 20 i 9 miesięcy.",
+                      "Ustną zgodę wyrazili obecny ojciec pana młodego i rodzice panny młodej."
                     ]
                   }
-                }
-              ]
-            },
-            {
-              "tytul": "Czy ojcem Jana jest Wojciech z Wieszczyc?",
-              "elementy": [
-                {
-                  "akapit": "Akt ślubu mówi wprost, że rodzicami Jana są Wojciech i Kunegunda Nowalscy, którzy w styczniu 1820 roku byli osiadli na gospodarstwie w Sójkach i byli obecni na ślubie. Metryka Jana pochodziła z księgi parafii Sołek, co zgadza się z chrztem z 21 czerwca 1798 roku w Śleszynku w parafii Sołek, podanym w indeksie Geneteki. Zgon Kunegundy w Sójkach w 1831 roku zgłosił syn Jan."
-                },
-                {
-                  "akapit": "Niepewne pozostaje kilka rzeczy:"
-                },
-                {
-                  "akapit": "1. Wiek. Akt z 23 stycznia 1820 roku podaje 22 lata skończone, czyli urodzenie między styczniem 1797 a styczniem 1798 roku. Chrzest z 21 czerwca 1798 roku dawałby w dniu ślubu 21 lat i 7 miesięcy. To różnica około roku."
-                },
-                {
-                  "akapit": "2. Wieszczyce. Akt ślubu nie mówi, gdzie Wojciech i Kunegunda mieszkali wcześniej. Powiązanie z Wojciechem i Kunegundą z Wieszczyc w parafii Strzelce (dzieci urodzone w latach 1808–1816) opiera się na tych samych imionach i na tym, że rodzina z Wieszczyc pojawia się później w Sójkach; żaden znaleziony dotąd akt nie mówi o przeprowadzce."
-                },
-                {
-                  "akapit": "3. Lata 1798–1808. Między chrztem Jana w Śleszynku (1798) a pierwszym aktem z Wieszczyc (1808) nie ma na stronie żadnego aktu tej rodziny. Odczytu samego aktu chrztu z 1798 roku, z imionami rodziców, na stronie też jeszcze nie ma."
-                },
-                {
-                  "akapit": "4. Nazwisko matki. Akt ślubu nie podaje nazwiska Kunegundy. W akcie urodzenia Antoniego z 1811 roku zapisano ją jako Gajeską, w innych źródłach jako Skrocką."
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "wojciech-i-kunegunda",
-      "pokolenie": 6,
-      "ona": {
-        "imie": "Kunegunda",
-        "nazwisko": "Skrocka (Gajeska)",
-        "ur": "",
-        "zm": "",
-        "ur_data": "prawdopodobnie około 1771 do 1774 (dwa niezależne szacunki wieku z różnych aktów są zbliżone)",
-        "zm_data": "7.11.1831",
-        "zm_miejsce": "Sójki",
-        "uwaga": "Akt zgonu (akt 319, parafia Kutno) podaje wiek około 60 lat i stan: mężatka. Zgon zgłosił syn Jan. Akt określa ją jako „córkę rodziców niewiadomych”, więc nazwisko panieńskie „Skrocka” pochodzi z innego dokumentu, nie z aktu zgonu. W akcie urodzenia syna Antoniego (1811, akt 48) matka zapisana jest jako „Gaieski” (Gajeska). Akty urodzenia Maryanny (1808) i Grzegorza (1816) nie podają jej nazwiska. Nie wiadomo jeszcze, czy oba nazwiska dotyczą tej samej Kunegundy.",
-        "fakty": [
-          [
-            "Ślub",
-            "Wojciech Nowalski"
-          ]
-        ]
-      },
-      "on": {
-        "imie": "Wojciech",
-        "nazwisko": "Nowalski",
-        "ur": "",
-        "zm": "",
-        "ur_data": "około 1778",
-        "uwaga": "Żył jeszcze w listopadzie 1831 roku (Kunegunda zmarła jako zamężna). Jego akt zgonu nie został jeszcze odnaleziony.",
-        "fakty": [
-          [
-            "Zawód",
-            "włościanin (chłop posiadający ziemię)"
-          ]
-        ]
-      },
-      "dzieci": [
-        {
-          "imie": "Jan Nowalski",
-          "strona": "jan-i-marianna"
-        }
-      ],
-      "lista_dzieci": [
-        {
-          "imie": "Jan",
-          "opis": "chrzest 21 czerwca 1798, Śleszynek, parafia Sołek",
-          "strona": "jan-i-marianna"
-        },
-        {
-          "imie": "Marianna",
-          "opis": "ur. około 1805; zm. 11 lutego 1824, panna, w wieku 19 lat, Sójki, dom nr 4"
-        },
-        {
-          "imie": "Maryanna",
-          "opis": "ur. 14 sierpnia 1808, Wieszczyce, dom nr 5; zm. 2 lutego 1812, Wieszczyce, dom nr 7"
-        },
-        {
-          "imie": "Antoni",
-          "opis": "ur. 29 maja 1811, Wieszczyce, dom nr 4; zm. 18 kwietnia 1812, Wieszczyce, dom nr 7"
-        },
-        {
-          "imie": "Helena",
-          "opis": "ur. 26 lutego 1814, Wieszczyce, dom nr 6; zm. w styczniu 1815, Wieszczyce, dom nr 5"
-        },
-        {
-          "imie": "Grzegorz",
-          "opis": "ur. 16 kwietnia 1816, Wieszczyce, dom nr 5"
-        },
-        {
-          "imie": "Jerzy",
-          "opis": "ur. około 1818; zm. 13 kwietnia 1824, w wieku 6 lat, Sójki, dom nr 4"
-        }
-      ],
-      "tresc": [
-        {
-          "tytul": "Miejsce zamieszkania",
-          "historie": [
-            {
-              "tytul": "Miejsce zamieszkania",
-              "elementy": [
-                {
-                  "akapit": "Wojciech mieszkał najpierw w Wieszczycach w parafii Strzelce, a od około 1817–1818 roku w Sójkach w parafii Kutno, gdzie mieszkał do końca życia."
-                },
-                {
-                  "akapit": "W akcie ślubu syna Jana z 23 stycznia 1820 roku (akt nr 8, Kutno) Wojciech i Kunegunda są zapisani jako małżonkowie osiadli na gospodarstwie w Sójkach. Akt nie wspomina o Wieszczycach."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "tytul": "Dzieci",
-          "historie": [
-            {
-              "tytul": "Akt urodzenia Maryanny, 1808",
-              "elementy": [
-                {
-                  "akapit": "15 sierpnia 1808 roku w Strzelcach (akt nr 29) Wojciech Nowalski, włościanin, lat 30, zamieszkały w Wieszczycach, zgłosił urodzenie córki Maryanny. Dziewczynka urodziła się 14 sierpnia 1808 roku w domu nr 5. Matką była Kunegunda, lat 30; akt nie podaje jej nazwiska. Świadkami byli Piotr Jankowski, włościanin, lat 30, i Franciszek Michalski, lat 32, obaj z Wieszczyc."
-                },
-                {
-                  "akapit": "Maryanna zmarła 2 lutego 1812 roku (akt zgonu niżej). Akt zgonu podaje jej wiek jako „pół trzecia roku”, czyli dwa i pół roku, choć od urodzenia minęły około trzy i pół roku."
-                },
-                {
-                  "zdjecie": {
-                    "plik": "skany/strzelce-urodzenia-1808-maryanna-nowalska-29.jpg",
-                    "podpis": "Akt urodzenia nr 29 (Strzelce, 1808): Maryanna, córka Wojciecha Nowalskiego i Kunegundy (pierwszy akt na stronie).",
-                    "zrodlo": "Dostęp: Polskie Towarzystwo Genealogiczne, metryki.genealodzy.pl",
-                    "url": "https://metryki.genealodzy.pl",
-                    "szeroko": true
-                  }
-                },
-                {
-                  "transkrypcja": {
-                    "naglowek": "Odczyt aktu",
-                    "linie": [
-                      "Nr 29, Wieszczyce. Roku tysiącznego ośmsetnego ósmego, dnia piętnastego miesiąca sierpnia, o godzinie piątej po południu.",
-                      "Przed nami, proboszczem strzeleckim, sprawującym obowiązki urzędnika stanu cywilnego gminy strzeleckiej, powiatu gostyńskiego, w Departamencie Warszawskim, stawił się Wojciech Nowalski, włościanin, liczący lat trzydzieści, w Wieszczycach zamieszkały, i okazał nam dziecię płci żeńskiej, które urodziło się w domu jego pod numerem piątym, na dniu czternastym miesiąca sierpnia roku bieżącego, oświadczając, iż jest spłodzone z niego i Kunegundy, trzydzieści lat mającej, jego małżonki, i że życzeniem jego jest nadać mu imię Maryanna.",
-                      "Po uczynieniu powyższego oświadczenia i okazania dziecięcia, w przytomności Piotra Jankowskiego [?], włościanina, liczącego lat trzydzieści, z Wieszczyc, tudzież Franciszka Michalskiego [?], liczącego lat trzydzieści dwa, z Wieszczyc.",
-                      "Po czem niniejszy akt urodzenia stawającym przeczytany i podpisany został przez nas, ile że inne w akcie wyrażone osoby pisać nie umieją.",
-                      "Xiądz Mikołaj Komorowski, proboszcz strzelecki, sprawujący obowiązki urzędnika stanu cywilnego."
-                    ]
-                  }
-                }
-              ]
-            },
-            {
-              "tytul": "Akt urodzenia Antoniego, 1811",
-              "elementy": [
-                {
-                  "akapit": "2 czerwca 1811 roku w Strzelcach (akt nr 48) Wojciech Nowalski, lat 45, zamieszkały w Wieszczycach, zgłosił urodzenie syna Antoniego. Chłopiec urodził się 29 maja 1811 roku o godzinie piątej po południu w domu nr 4 w Wieszczycach. Matką była Kunegunda, w akcie zapisana jako „Gaieski” (Gajeska), lat 35. Świadkami byli Ignacy Tworoski i Józef Lipiński, włościanie gospodarze z Wieszczyc."
-                },
-                {
-                  "zdjecie": {
-                    "plik": "skany/strzelce-urodzenia-1811-antoni-nowalski-48.jpg",
-                    "podpis": "Akt urodzenia nr 48 (Strzelce, 1811): Antoni, syn Wojciecha Nowalskiego i Kunegundy (pierwszy akt na stronie).",
-                    "zrodlo": "Dostęp: Polskie Towarzystwo Genealogiczne, metryki.genealodzy.pl",
-                    "url": "https://metryki.genealodzy.pl",
-                    "szeroko": true
-                  }
-                },
-                {
-                  "transkrypcja": {
-                    "naglowek": "Odczyt aktu",
-                    "linie": [
-                      "Nr 48, Wieszczyce. Roku tysiącznego ośmsetnego jedenastego, dnia drugiego miesiąca czerwca, o godzinie dwunastej w południe.",
-                      "Przed nami wyżej wyrażonym stawił się Wojciech Nawalski, liczący lat czterdzieści pięć, w Wieszczycach zamieszkały, i okazał nam dziecię płci męskiej, które urodziło się w domu jego pod numerem czwartym, na dniu dwudziestym dziewiątym maja, o godzinie piątej po południu, roku bieżącego, oświadczając, iż jest spłodzone z niego i Kunegundy Gaieski, trzydzieści pięć lat mającej, jego małżonki, i że życzeniem jego jest nadać mu imię Antoni.",
-                      "Po uczynieniu powyższego oświadczenia i okazania dziecięcia, w przytomności Ignacego Tworoskiego [?], liczącego lat czterdzieści, tudzież Józefa Lipińskiego, liczącego lat pięćdziesiąt, włościan gospodarzy z Wieszczyc.",
-                      "Po czem akt niniejszy urodzenia stawającym przeczytany i podpisany został przez nas, ile że inne w akcie wyrażone osoby pisać nie umieją.",
-                      "Xiądz Mikołaj Komorowski, proboszcz strzelecki, sprawujący obowiązki urzędnika stanu cywilnego."
-                    ]
-                  }
-                }
-              ]
-            },
-            {
-              "tytul": "Akt zgonu Maryanny, 1812",
-              "elementy": [
-                {
-                  "akapit": "4 lutego 1812 roku w Strzelcach (akt nr 5) Wojciech Nowalski, ojciec, i Piotr Bęc, sąsiad, włościanie, zgłosili śmierć Maryanny, córki Wojciecha i Kunegundy Nowalskich. Maryanna zmarła 2 lutego 1812 roku o godzinie ósmej rano, w wieku dwóch i pół roku, w domu rodziców nr 7 w Wieszczycach."
-                },
-                {
-                  "zdjecie": {
-                    "plik": "skany/strzelce-zgony-1812-maryanna-nowalska-5.jpg",
-                    "podpis": "Akt zgonu nr 5 (Strzelce, 1812): Maryanna, córka Wojciecha i Kunegundy Nowalskich (środek strony).",
-                    "zrodlo": "Dostęp: Polskie Towarzystwo Genealogiczne, metryki.genealodzy.pl",
-                    "url": "https://metryki.genealodzy.pl",
-                    "szeroko": true
-                  }
-                },
-                {
-                  "transkrypcja": {
-                    "naglowek": "Odczyt aktu",
-                    "linie": [
-                      "Nr 5, Wieszczyce. Roku tysiącznego ośmsetnego [w akcie brak słowa „dwunastego”; rok 1812 wynika z sąsiednich aktów], dnia czwartego miesiąca lutego.",
-                      "Przed nami wyżej wyrażonym stawili się Wojciech Nawalski, ojciec, i Piotr Bęc, sąsiad, włościanie, i oświadczyli nam, iż dnia drugiego miesiąca lutego, o godzinie ósmej rano, roku bieżącego, umarła Maryanna, córka Wojciecha i Konegundy Nawalskich, mająca pół trzecia roku wieku swego (dwa i pół roku), w domu rodziców swoich pod numerem siódmym, w Wieszczycach.",
-                      "Po czem akt niniejszy po przeczytaniu onegoż stawającym podpisany został przez nas, ile że inne w akcie wyrażone osoby pisać nie umieją.",
-                      "Xiądz Mikołaj Komorowski, proboszcz strzelecki, sprawujący obowiązki urzędnika stanu cywilnego."
-                    ]
-                  }
-                }
-              ]
-            },
-            {
-              "tytul": "Akt zgonu Antoniego, 1812",
-              "elementy": [
-                {
-                  "akapit": "20 kwietnia 1812 roku w Strzelcach (akt nr 13) Wojciech Nowalski, ojciec, i Jakub Komorski, sąsiad, włościanie, zgłosili śmierć Antoniego, syna Wojciecha i Kunegundy Nowalskich. Antoni zmarł 18 kwietnia 1812 roku o godzinie pierwszej po południu, w wieku jednego roku, w domu rodziców nr 7 w Wieszczycach. W akcie urodzenia z 1811 roku dom ma numer 4."
-                },
-                {
-                  "zdjecie": {
-                    "plik": "skany/strzelce-zgony-1812-antoni-nowalski-13.jpg",
-                    "podpis": "Akt zgonu nr 13 (Strzelce, 1812): Antoni, syn Wojciecha i Kunegundy Nowalskich (dół strony).",
-                    "zrodlo": "Dostęp: Polskie Towarzystwo Genealogiczne, metryki.genealodzy.pl",
-                    "url": "https://metryki.genealodzy.pl",
-                    "szeroko": true
-                  }
-                },
-                {
-                  "transkrypcja": {
-                    "naglowek": "Odczyt aktu",
-                    "linie": [
-                      "Nr 13, Wieszczyce. Roku tysiącznego ośmsetnego dwunastego, dnia dwudziestego miesiąca kwietnia.",
-                      "Przed nami wyżej wyrażonym stawili się Wojciech Nawalski, ojciec, i Jakub Komorski, sąsiad, włościanie, i oświadczyli nam, iż dnia osiemnastego miesiąca kwietnia, o godzinie pierwszej po południu, roku bieżącego, umarł Antoni, syn Wojciecha i Konegundy Nawalskich, mający rok jeden wieku swego, w domu rodziców swoich pod numerem siódmym, w Wieszczycach.",
-                      "Po czem akt niniejszy po przeczytaniu stawającym onegoż podpisany został przez nas, ile że inne w akcie wyrażone osoby pisać nie umieją.",
-                      "Xiądz Mikołaj Komorowski, proboszcz strzelecki, sprawujący obowiązki urzędnika stanu cywilnego."
-                    ]
-                  }
-                }
-              ]
-            },
-            {
-              "tytul": "Akt zgonu Heleny, 1815",
-              "elementy": [
-                {
-                  "akapit": "28 stycznia 1815 roku w Strzelcach (akt nr 4) Wojciech Nowalski, ojciec, i Jakub Komorski, sąsiedzi, włościanie, zgłosili śmierć Heleny Nowalskiej, córki Wojciecha i Kunegundy Nowalskich. Helena zmarła w styczniu 1815 roku o godzinie czwartej rano, w wieku jednego roku, we wsi Wieszczyce, w domu ojca nr 5. Akt nie podaje dnia zgonu, pisze tylko „dnia tegoż miesiąca i roku bieżącego”."
-                },
-                {
-                  "zdjecie": {
-                    "plik": "skany/strzelce-zgony-1815-helena-nowalska-4.jpg",
-                    "podpis": "Akt zgonu nr 4 (Strzelce, 1815): Helena, córka Wojciecha i Kunegundy Nowalskich (dół strony).",
-                    "zrodlo": "Dostęp: Polskie Towarzystwo Genealogiczne, metryki.genealodzy.pl",
-                    "url": "https://metryki.genealodzy.pl",
-                    "szeroko": true
-                  }
-                },
-                {
-                  "transkrypcja": {
-                    "naglowek": "Odczyt aktu",
-                    "linie": [
-                      "Nr 4, Wieszczyce. Roku tysiąc ośmset piętnastego, dnia dwudziestego ósmego miesiąca stycznia.",
-                      "Przed nami jako wyżej stawili się Wojciech Nawalski, ojciec, i Jakub Kamorski [?], sąsiedzi, włościanie, i oświadczyli nam, iż dnia tegoż miesiąca i roku bieżącego, o godzinie czwartej rano, umarła Helena Nowalska, córka Wojciecha i Konegundy Nawalskich, mająca roku jeden, we wsi Wieszczycach, w domu ojca swego pod numerem piątym.",
-                      "Po czym akt niniejszy stawającym przeczytany i podpisany został przez nas, ile że inne w akcie wyrażone osoby pisać nie umieją. Podpisano jak wyżej."
-                    ]
-                  }
-                }
-              ]
-            },
-            {
-              "tytul": "Akt urodzenia Grzegorza, 1816",
-              "elementy": [
-                {
-                  "akapit": "19 kwietnia 1816 roku w Strzelcach (akt nr 21) Wojciech Nowalski, włościanin, lat 45, zamieszkały w Wieszczycach, zgłosił urodzenie syna Grzegorza. Chłopiec urodził się 16 kwietnia 1816 roku w domu nr 5. Matką była Kunegunda, lat 35; akt nie podaje jej nazwiska. Świadkami byli Franciszek Lipieński, lat 25, i Jakub Kamorski, lat 35, włościanie z Wieszczyc."
-                },
-                {
-                  "zdjecie": {
-                    "plik": "skany/strzelce-urodzenia-1816-grzegorz-nowalski-21.jpg",
-                    "podpis": "Akt urodzenia nr 21 (Strzelce, 1816): Grzegorz, syn Wojciecha Nowalskiego i Kunegundy (dół strony).",
-                    "zrodlo": "Dostęp: Polskie Towarzystwo Genealogiczne, metryki.genealodzy.pl",
-                    "url": "https://metryki.genealodzy.pl",
-                    "szeroko": true
-                  }
-                },
-                {
-                  "transkrypcja": {
-                    "naglowek": "Odczyt aktu",
-                    "linie": [
-                      "Nr 21, Wieszczyce. Roku tysiąc osiemset szesnastego, dnia dziewiętnastego miesiąca kwietnia, o godzinie dziesiątej przed południem.",
-                      "Przed nami jak wyżej stawił się Wojciech Nowalski, włościanin, liczący lat czterdzieści pięć, w Wieszczycach zamieszkały, i okazał nam dziecię płci męskiej, które urodziło się w domu jego pod numerem piątym, na dniu szesnastym kwietnia roku bieżącego, oświadczając, iż jest spłodzone z niego i Konegundy, trzydzieści pięć lat mającej, jego małżonki, i że życzeniem jego jest nadać mu imię Grzegorz.",
-                      "Po uczynieniu powyższego oświadczenia i okazania dziecięcia, w przytomności Franciszka Lipieńskiego, liczącego lat dwadzieścia pięć, tudzież Jakuba Kamorskiego, liczącego lat trzydzieści pięć, włościan z Wieszczyc.",
-                      "[Dalsza część aktu jest na następnej stronie księgi, której nie ma na skanie.]"
-                    ]
-                  }
-                }
-              ]
-            },
-            {
-              "tytul": "Wiek rodziców w aktach",
-              "elementy": [
-                {
-                  "akapit": "Akty podają różny wiek rodziców. W 1808 roku Wojciech miał 30 lat, a Kunegunda 30. W 1811 roku Wojciech miał 45 lat, a Kunegunda 35. W 1816 roku Wojciech miał 45 lat, a Kunegunda 35."
                 }
               ]
             }
@@ -7294,15 +6930,13 @@
       },
       "dzieci": [
         {
-          "imie": "Marianna Figlewska",
-          "strona": "jan-i-marianna"
+          "imie": "Marianna Figlewska"
         }
       ],
       "lista_dzieci": [
         {
           "imie": "Marianna",
-          "opis": "",
-          "strona": "jan-i-marianna"
+          "opis": ""
         }
       ],
       "tresc": []
