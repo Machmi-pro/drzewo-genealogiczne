@@ -4631,14 +4631,15 @@
         "imie": "Piotr",
         "nazwisko": "Nowalski",
         "ur": "1845",
+        "ur_data": "5.07.1845",
         "zm": "1906",
         "zm_data": "13.02.1906",
         "ojciec": "Jakub Nowalski",
         "matka": "Katarzyna z d. Kowalczyk",
         "puste_pomin": true,
-        "ur_miejsce": "",
+        "ur_miejsce": "Sójki (parafia Kutno)",
         "zm_miejsce": "",
-        "uwaga": "Data urodzenia według nagrobka rodzinnego (1845); według wieku podanego w aktach urodzeń dzieci z 1889 i 1899 roku około 1840. Dokładna data pozostaje niepewna.",
+        "uwaga": "Data urodzenia według aktu urodzenia nr 150/1845 (parafia Kutno). W księdze ludności zapisano 5 czerwca 1845 roku, a według wieku podanego w aktach urodzeń dzieci z 1889 i 1899 roku urodził się około 1840.",
         "fakty": [
           [
             "Powstanie",
@@ -4728,6 +4729,50 @@
                       "9. Stanisława Nowalska. Rodzice: Piotr i Marianna z domu Pietrzak. Urodzona 8/20 września 1886 we wsi i gminie Krzyżanówek, powiat kutnowski. Panna. Pochodzenie: gminne. Wyznanie: rzymskokatolickie. Zajęcie: przy rodzicach. Poprzednie miejsce zamieszkania: wieś Sójki. Uwagi: wyłączona na podstawie pisma wójta gminy z 9 stycznia 1906 roku, nr 507, jako wychodząca za mąż za Michała Leśniaka.",
                       "10. Janina Nowalska. Rodzice: Piotr i Marianna z domu Pietrzak. Urodzona 18/30 listopada 1898 w mieście Łodzi. Panna. Pochodzenie: gminne. Wyznanie: rzymskokatolickie. Zajęcie: przy rodzicach. Poprzednie miejsce zamieszkania: wieś Sójki. Uwagi: zmarła 28 grudnia 1901 / 10 stycznia 1902 roku."
                     ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Urodzenie Piotra",
+          "historie": [
+            {
+              "tytul": "Akt urodzenia nr 150, Kutno 1845",
+              "elementy": [
+                {
+                  "akapit": "W księdze urodzeń parafii Kutno z 1845 roku zapisano pod numerem 150 urodzenie Piotra Pawła Nowalskiego. Urodził się w Sójkach 5 lipca 1845 roku o drugiej w nocy, a ochrzczono go 7 lipca. Jego ojcem był Jakub Nowalski, parobek, który był wtedy nieobecny z powodu zajęć służbowych, a matką Katarzyna z Kowalczyków, lat 26. Dziecko do chrztu zgłosiła Tomaszowa Wudarczykowa [?], wyrobnica z Sójek. Świadkami byli Szczepan Kowalczyk, dziadek dziecka, lat 56, i Maciej Wawrzeniak, parobek, lat 22. Rodzicami chrzestnymi byli Maciej Wawrzeniak i Józefa Kowalska."
+                },
+                {
+                  "akapit": "Akt zgadza się z aktem ślubu z 1865 roku w imionach (Piotr Paweł), w imionach i nazwisku rodziców, w miejscu urodzenia (Sójki) i w wieku (20 lat przy ślubie 2 października 1865). Maciej Wawrzeniak, ojciec chrzestny, był też świadkiem na tym ślubie. W księdze ludności jako datę urodzenia zapisano 5 czerwca 1845 roku, a w akcie urodzenia jest 5 lipca."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/kutno-urodzenie-1845-piotr-nowalski-150.jpg",
+                    "podpis": "Akt urodzenia nr 150/1845 (parafia Kutno): Piotr Paweł, syn Jakuba Nowalskiego i Katarzyny z Kowalczyków.",
+                    "zrodlo": "Dostęp: Polskie Towarzystwo Genealogiczne, metryki.genealodzy.pl",
+                    "url": "https://metryki.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu",
+                    "linie": [
+                      "Nr 150, Sujki (Sójki). Działo się w mieście Kutnie dnia siódmego lipca tysiąc osiemset czterdziestego piątego roku o godzinie pierwszej po południu.",
+                      "Stawiła się Tomaszowa Wudarczykowa [?], wyrobnica z Sujek, lat trzydzieści sześć licząca, w obecności Szczepana Kowalczyka, dziadka dziecięcia, lat pięćdziesiąt sześć, i Macieja Wawrzeniaka, parobka, lat dwadzieścia dwa liczących, w Sujkach zamieszkałych, i okazała Nam dziecię płci męskiej, urodzone w Sujkach dnia piątego bieżącego miesiąca i roku o godzinie drugiej po północy, z Katarzyny z Kowalczyków, lat dwadzieścia sześć mającej, małżonki Jakuba Nawalskiego, parobka, dla zatrudnień służbowych nieobecnego.",
+                      "Dziecięciu temu na chrzcie świętym w dniu dzisiejszym odbytym nadane zostało imię Piotr Paweł, rodzicami zaś jego chrzestnymi byli Maciej Wawrzeniak i Józefa Kowalska.",
+                      "Akt ten stawającej i świadkom został przeczytany, przez nich niepodpisany, gdyż pisać nie umieją. [podpis duchownego nieodczytany]"
+                    ],
+                    "uwaga": "Akt napisano po polsku. Nazwę wsi Sójki zapisano jako „Sujki”, a nazwisko ojca jako „Nawalski”."
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt urodzenia nr 150, 1845, parafia Kutno, metryki.genealodzy.pl",
+                    "url": "https://metryki.genealodzy.pl"
                   }
                 }
               ]
@@ -6743,7 +6788,7 @@
         },
         {
           "imie": "Piotr",
-          "opis": "ur. 1845; zm. 13 lutego 1906; zwany też Piotr Paweł",
+          "opis": "ur. 5 lipca 1845 w Sójkach; zm. 13 lutego 1906; zwany też Piotr Paweł",
           "strona": "piotr-i-marianna"
         }
       ],
