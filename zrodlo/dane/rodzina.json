@@ -6916,17 +6916,25 @@
       ],
       "lista_dzieci": [
         {
-          "imie": "Marianna",
-          "opis": "ur. około 1805; zm. 11 lutego 1824, panna, w wieku 19 lat, Sójki, dom nr 4"
-        },
-        {
           "imie": "Jan",
           "opis": "chrzest 21 czerwca 1798, Śleszynek, parafia Sołek",
           "strona": "jan-i-marianna"
         },
         {
+          "imie": "Marianna",
+          "opis": "ur. około 1805; zm. 11 lutego 1824, panna, w wieku 19 lat, Sójki, dom nr 4"
+        },
+        {
+          "imie": "Maryanna",
+          "opis": "ur. około 1809; zm. 2 lutego 1812, w wieku dwóch i pół roku, Wieszczyce, dom nr 7"
+        },
+        {
+          "imie": "Antoni",
+          "opis": "ur. 29 maja 1811, Wieszczyce, dom nr 4; zm. 18 kwietnia 1812, Wieszczyce, dom nr 7"
+        },
+        {
           "imie": "Helena",
-          "opis": "ur. 26 lutego 1814, Wieszczyce, dom nr 6; zm. 1815, tamże"
+          "opis": "ur. 26 lutego 1814, Wieszczyce, dom nr 6; zm. w styczniu 1815, Wieszczyce, dom nr 5"
         },
         {
           "imie": "Grzegorz",
@@ -6946,6 +6954,123 @@
               "elementy": [
                 {
                   "akapit": "Wojciech mieszkał najpierw w Wieszczycach w parafii Strzelce, a od około 1817–1818 roku w Sójkach w parafii Kutno, gdzie mieszkał do końca życia."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Dzieci",
+          "historie": [
+            {
+              "tytul": "Akt urodzenia Antoniego, 1811",
+              "elementy": [
+                {
+                  "akapit": "2 czerwca 1811 roku w Strzelcach (akt nr 48) Wojciech Nowalski, lat 45, zamieszkały w Wieszczycach, zgłosił urodzenie syna Antoniego. Chłopiec urodził się 29 maja 1811 roku o godzinie piątej po południu w domu nr 4 w Wieszczycach. Matką była Kunegunda, w akcie zapisana jako „Gaieski” (Gajeska), lat 35. Świadkami byli Ignacy Tworoski i Józef Lipiński, włościanie gospodarze z Wieszczyc."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/strzelce-urodzenia-1811-antoni-nowalski-48.jpg",
+                    "podpis": "Akt urodzenia nr 48 (Strzelce, 1811): Antoni, syn Wojciecha Nowalskiego i Kunegundy (pierwszy akt na stronie).",
+                    "zrodlo": "Dostęp: Polskie Towarzystwo Genealogiczne, metryki.genealodzy.pl",
+                    "url": "https://metryki.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu",
+                    "linie": [
+                      "Nr 48, Wieszczyce. Roku tysiącznego ośmsetnego jedenastego, dnia drugiego miesiąca czerwca, o godzinie dwunastej w południe.",
+                      "Przed nami wyżej wyrażonym stawił się Wojciech Nawalski, liczący lat czterdzieści pięć, w Wieszczycach zamieszkały, i okazał nam dziecię płci męskiej, które urodziło się w domu jego pod numerem czwartym, na dniu dwudziestym dziewiątym maja, o godzinie piątej po południu, roku bieżącego, oświadczając, iż jest spłodzone z niego i Kunegundy Gaieski, trzydzieści pięć lat mającej, jego małżonki, i że życzeniem jego jest nadać mu imię Antoni.",
+                      "Po uczynieniu powyższego oświadczenia i okazania dziecięcia, w przytomności Ignacego Tworoskiego [?], liczącego lat czterdzieści, tudzież Józefa Lipińskiego, liczącego lat pięćdziesiąt, włościan gospodarzy z Wieszczyc.",
+                      "Po czem akt niniejszy urodzenia stawającym przeczytany i podpisany został przez nas, ile że inne w akcie wyrażone osoby pisać nie umieją.",
+                      "Xiądz Mikołaj Komorowski, proboszcz strzelecki, sprawujący obowiązki urzędnika stanu cywilnego."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Akt zgonu Maryanny, 1812",
+              "elementy": [
+                {
+                  "akapit": "4 lutego 1812 roku w Strzelcach (akt nr 5) Wojciech Nowalski, ojciec, i Piotr Bęc, sąsiad, włościanie, zgłosili śmierć Maryanny, córki Wojciecha i Kunegundy Nowalskich. Maryanna zmarła 2 lutego 1812 roku o godzinie ósmej rano, w wieku dwóch i pół roku, w domu rodziców nr 7 w Wieszczycach."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/strzelce-zgony-1812-maryanna-nowalska-5.jpg",
+                    "podpis": "Akt zgonu nr 5 (Strzelce, 1812): Maryanna, córka Wojciecha i Kunegundy Nowalskich (środek strony).",
+                    "zrodlo": "Dostęp: Polskie Towarzystwo Genealogiczne, metryki.genealodzy.pl",
+                    "url": "https://metryki.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu",
+                    "linie": [
+                      "Nr 5, Wieszczyce. Roku tysiącznego ośmsetnego [w akcie brak słowa „dwunastego”; rok 1812 wynika z sąsiednich aktów], dnia czwartego miesiąca lutego.",
+                      "Przed nami wyżej wyrażonym stawili się Wojciech Nawalski, ojciec, i Piotr Bęc, sąsiad, włościanie, i oświadczyli nam, iż dnia drugiego miesiąca lutego, o godzinie ósmej rano, roku bieżącego, umarła Maryanna, córka Wojciecha i Konegundy Nawalskich, mająca pół trzecia roku wieku swego (dwa i pół roku), w domu rodziców swoich pod numerem siódmym, w Wieszczycach.",
+                      "Po czem akt niniejszy po przeczytaniu onegoż stawającym podpisany został przez nas, ile że inne w akcie wyrażone osoby pisać nie umieją.",
+                      "Xiądz Mikołaj Komorowski, proboszcz strzelecki, sprawujący obowiązki urzędnika stanu cywilnego."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Akt zgonu Antoniego, 1812",
+              "elementy": [
+                {
+                  "akapit": "20 kwietnia 1812 roku w Strzelcach (akt nr 13) Wojciech Nowalski, ojciec, i Jakub Komorski, sąsiad, włościanie, zgłosili śmierć Antoniego, syna Wojciecha i Kunegundy Nowalskich. Antoni zmarł 18 kwietnia 1812 roku o godzinie pierwszej po południu, w wieku jednego roku, w domu rodziców nr 7 w Wieszczycach. W akcie urodzenia z 1811 roku dom ma numer 4."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/strzelce-zgony-1812-antoni-nowalski-13.jpg",
+                    "podpis": "Akt zgonu nr 13 (Strzelce, 1812): Antoni, syn Wojciecha i Kunegundy Nowalskich (dół strony).",
+                    "zrodlo": "Dostęp: Polskie Towarzystwo Genealogiczne, metryki.genealodzy.pl",
+                    "url": "https://metryki.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu",
+                    "linie": [
+                      "Nr 13, Wieszczyce. Roku tysiącznego ośmsetnego dwunastego, dnia dwudziestego miesiąca kwietnia.",
+                      "Przed nami wyżej wyrażonym stawili się Wojciech Nawalski, ojciec, i Jakub Komorski, sąsiad, włościanie, i oświadczyli nam, iż dnia osiemnastego miesiąca kwietnia, o godzinie pierwszej po południu, roku bieżącego, umarł Antoni, syn Wojciecha i Konegundy Nawalskich, mający rok jeden wieku swego, w domu rodziców swoich pod numerem siódmym, w Wieszczycach.",
+                      "Po czem akt niniejszy po przeczytaniu stawającym onegoż podpisany został przez nas, ile że inne w akcie wyrażone osoby pisać nie umieją.",
+                      "Xiądz Mikołaj Komorowski, proboszcz strzelecki, sprawujący obowiązki urzędnika stanu cywilnego."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Akt zgonu Heleny, 1815",
+              "elementy": [
+                {
+                  "akapit": "28 stycznia 1815 roku w Strzelcach (akt nr 4) Wojciech Nowalski, ojciec, i Jakub Komorski, sąsiedzi, włościanie, zgłosili śmierć Heleny Nowalskiej, córki Wojciecha i Kunegundy Nowalskich. Helena zmarła w styczniu 1815 roku o godzinie czwartej rano, w wieku jednego roku, we wsi Wieszczyce, w domu ojca nr 5. Akt nie podaje dnia zgonu, pisze tylko „dnia tegoż miesiąca i roku bieżącego”."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/strzelce-zgony-1815-helena-nowalska-4.jpg",
+                    "podpis": "Akt zgonu nr 4 (Strzelce, 1815): Helena, córka Wojciecha i Kunegundy Nowalskich (dół strony).",
+                    "zrodlo": "Dostęp: Polskie Towarzystwo Genealogiczne, metryki.genealodzy.pl",
+                    "url": "https://metryki.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu",
+                    "linie": [
+                      "Nr 4, Wieszczyce. Roku tysiąc ośmset piętnastego, dnia dwudziestego ósmego miesiąca stycznia.",
+                      "Przed nami jako wyżej stawili się Wojciech Nawalski, ojciec, i Jakub Kamorski [?], sąsiedzi, włościanie, i oświadczyli nam, iż dnia tegoż miesiąca i roku bieżącego, o godzinie czwartej rano, umarła Helena Nowalska, córka Wojciecha i Konegundy Nawalskich, mająca roku jeden, we wsi Wieszczycach, w domu ojca swego pod numerem piątym.",
+                      "Po czym akt niniejszy stawającym przeczytany i podpisany został przez nas, ile że inne w akcie wyrażone osoby pisać nie umieją. Podpisano jak wyżej."
+                    ]
+                  }
                 }
               ]
             }
