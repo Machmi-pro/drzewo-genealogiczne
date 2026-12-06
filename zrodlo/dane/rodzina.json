@@ -6902,46 +6902,6 @@
       ]
     },
     {
-      "id": "andrzej-figlewski-i-malgorzata",
-      "pokolenie": 6,
-      "ona": {
-        "imie": "Małgorzata",
-        "nazwisko": "",
-        "ur": "",
-        "zm": "",
-        "fakty": [
-          [
-            "Ślub",
-            "Andrzej Figlewski"
-          ]
-        ]
-      },
-      "on": {
-        "imie": "Andrzej",
-        "nazwisko": "Figlewski",
-        "ur": "",
-        "zm": "",
-        "fakty": [
-          [
-            "Zamieszkanie",
-            "Sójki, na gospodarstwie (1820, według aktu ślubu córki Marianny)"
-          ]
-        ]
-      },
-      "dzieci": [
-        {
-          "imie": "Marianna Figlewska"
-        }
-      ],
-      "lista_dzieci": [
-        {
-          "imie": "Marianna",
-          "opis": ""
-        }
-      ],
-      "tresc": []
-    },
-    {
       "id": "andrzej-adamczyk-i-wiktoria",
       "pokolenie": 4,
       "ona": {
