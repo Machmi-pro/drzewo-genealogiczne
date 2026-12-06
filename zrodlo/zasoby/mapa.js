@@ -9,12 +9,16 @@ const MIEJSCA = [
   ["Piotr Nowalski","piotr-i-marianna","her","3","od około 1889 roku na Żubardziu; pochowany na cmentarzu św. Anny"],
   ["Władysław Nowalski","jozefa-i-wladyslaw","her","r","urodzony około 1900 (parafia św. Krzyża)"],
   ["Feliksa Marianna Adamczyk","feliksa-i-wojciech","her","r","ślub z Wojciechem Stareckim, 1905"],
-  ["Stanisława Nowalska (Leśniak)","stanislawa-i-waclaw","her","r","ślub w 1906; drugi ślub w Rudzie Pabianickiej, 1930"],
+  ["Stanisława Nowalska (Leśniak)","stanislawa-i-waclaw","her","r","ślub w 1906; drugi ślub w Rudzie Pabianickiej, 1934"],
+  ["Weronika Nowalska","weronika-i-stefan","her","r","ślub ze Stefanem Orskim, 1906; zmarła 1919"],
+  ["Stanisław Nowalski","stanislaw-nowalski","her","r","urodzony 1889 na Żubardziu"],
   ["Andrzej Nowalski","andrzej-i-bronislawa","her","r","ślub w 1906 (parafia św. Krzyża); mieszkał przy ul. Radwańskiej"],
   ["Bronisława Jędrzejczak","andrzej-i-bronislawa","her","r","ślub w 1906; dzieci urodzone przy ul. Radwańskiej, 1913 i 1920"]]},
  {id:"kutno", n:"Kutno i Sójki", s:"parafia Kutno", lat:52.231, lon:19.364, dok:true, reg:"lecz", e:[
   ["Wawrzyniec Nowalski","wawrzyniec-i-stanislawa","her","2","w dokumentach z lat 30. „miejsce osiedlenia: gm. Sójki”"],
   ["Piotr Nowalski","piotr-i-marianna","her","3","pierwszy ślub w Kutnie, 1865 (Tekla Rosiak z Sójek)"],
+  ["Mateusz Nowalski","mateusz-i-antonina","her","r","urodzony w Sójkach około 1867"],
+  ["Franciszka Nowalska","piotr-i-marianna","her","r","urodzona w Sójkach, 1875"],
   ["Jakub Nowalski i Katarzyna Kowalczyk","jakub-i-katarzyna","her","4","oboje z Sójek; ślub w Kutnie, 1844"],
   ["Jan Nowalski","jan-i-marianna","her","5","śluby w Kutnie: 1820, 1831, 1846"],
   ["Wojciech Nowalski","wojciech-i-kunegunda","her","6","w Sójkach od około 1817–1818 roku"],
@@ -52,6 +56,16 @@ const MIEJSCA = [
  {id:"gora", n:"Góra Świętej Małgorzaty", s:"parafia; tu także Czerników", lat:52.05581, lon:19.31969, dok:true, reg:"lecz", e:[
   ["Wawrzyniec Nowalski","wawrzyniec-i-stanislawa","her","2","urodzony 1880"],
   ["Piotr Nowalski i Marianna Pietrasik","piotr-i-marianna","her","3","ślub w Czernikowie, 1881; rodzina w parafii do 1881 roku"]]},
+ {id:"witaszewice", ls:"r", n:"Witaszewice", s:"powiat łęczycki", lat:52.083, lon:19.267, dok:false, reg:"lecz", e:[
+  ["Andrzej Nowalski","andrzej-i-bronislawa","her","r","urodzony 1884"]]},
+ {id:"solca", ls:"l", n:"Solca Mała", s:"dawniej gmina Tkaczew", lat:52.000, lon:19.233, dok:false, reg:"lecz", e:[
+  ["Weronika Nowalska","weronika-i-stefan","her","r","urodzona 1888"]]},
+ {id:"leki", n:"Łęki Kościelne", s:"parafia", lat:52.167, lon:19.500, dok:false, reg:"lecz", e:[
+  ["Stanisława Nowalska","stanislawa-i-waclaw","her","r","urodzona 1886"],
+  ["Mateusz Nowalski","piotr-i-marianna","her","r","syn Piotra i Tekli, zmarł 1879"]]},
+ {id:"drzewoszki", n:"Drzewoszki Małe", s:"parafia Bedlno", lat:52.232, lon:19.540, dok:false, reg:"lecz", e:[
+  ["Franciszka Nowalska","piotr-i-marianna","her","r","zmarła 1895"],
+  ["Józef Nowalski","piotr-i-marianna","her","r","urodzony 1891, zmarł 1895"]]},
  {id:"topola", ls:"l", n:"Topola Królewska", s:"parafia; wieś Kozuby Średnie", lat:52.07856, lon:19.19719, dok:true, reg:"lecz", e:[
   ["Marianna Pietrasik","piotr-i-marianna","her","3","urodzona w Kozubach Średnich"]]},
  {id:"leznica", ls:"l", n:"Leźnica Mała", s:"parafia; wsie Mniszki, Prusinowice", lat:52.04044, lon:19.08619, dok:true, reg:"lecz", e:[
@@ -111,11 +125,16 @@ const ORIENTACJA = [
  ["Tarnopol",49.553,25.594],["Łęczyca",52.059,19.200,"lecz"],["Zborów",49.662,25.142,"kresy"],["Brzeżany",49.451,24.936,"kresy"]
 ];
 const DO_ZLOKALIZOWANIA = [
+ ["Piekary","urodzenie Jakuba, syna Piotra i Tekli, około 1880","piotr-i-marianna","her","r","Kilka wsi o tej nazwie; brak parafii w zapisie."],
+ ["Gaj","zgon Jakuba, syna Piotra i Tekli, 1881","piotr-i-marianna","her","r","Kilka wsi o tej nazwie; brak parafii w zapisie."]
 ];
 // Sekcja "Poza mapą" jest ukryta (decyzja Magdaleny); dane zostają, żeby ją łatwo włączyć: POKAZ_POZA_MAPA = true
 const POKAZ_POZA_MAPA = false;
 const POZA_MAPA = [
- ["Irati, Paraná (Brazylia)","emigracja Michała Bonisławskiego z rodziną, 1929","michal-i-paracewa","his","r"]
+ ["Irati, Paraná (Brazylia)","emigracja Michała Bonisławskiego z rodziną, 1929","michal-i-paracewa","his","r"],
+ ["Saint-Pierre-de-Chandieu (Francja)","zgon Andrzeja Nowalskiego, 1929","andrzej-i-bronislawa","her","r"],
+ ["Mińsk (Białoruś)","miejsce zamieszkania Stanisława Nowalskiego","stanislaw-nowalski","her","r"],
+ ["Smoleńsk (Rosja)","zgon Stanisława Nowalskiego, 1937","stanislaw-nowalski","her","r"]
 ];
 
 const href=id=>(id==="zofia-i-bronislaw"?"index.html":id+".html");
