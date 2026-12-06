@@ -463,15 +463,10 @@ MAPA_BODY = r'''<main class="wrap page mappage">
 
   <div class="stage">
     <div class="mapcard">
-      <div class="zooms" id="zooms">
-        <button class="chip" data-z="all" aria-pressed="true">Cała mapa</button>
-        <button class="chip" data-z="lecz" aria-pressed="false">Kutno, Łęczyca, Łódź</button>
-        <button class="chip" data-z="maz" aria-pressed="false">Mszczonów i Żyrardów</button>
-        <button class="chip" data-z="kresy" aria-pressed="false">Płaucza Mała i Kozłów</button>
-      </div>
+      <div class="zooms" id="zooms"></div>
       <div class="mapbox"><svg class="map" id="map" role="img" aria-label="Mapa miejsc związanych z rodziną"></svg><div class="zbtns"><button type="button" id="zin" aria-label="Przybliż">+</button><button type="button" id="zout" aria-label="Oddal">−</button><button type="button" id="zreset" aria-label="Cała mapa" title="Cała mapa">⤢</button></div></div>
       <div class="mlegend">
-        <span>kółko z liczbą to skupisko miejsc. Powiększ mapę (kółko myszy, dwa palce albo przyciski +/−) i przeciągaj ją, aby zobaczyć miejsca osobno.</span>
+        <span>kółko z liczbą to skupisko miejsc. Powiększ mapę (kółko myszy, dwa palce albo przyciski +/−) i przeciągaj ją, aby zobaczyć miejsca osobno. Przyciski nad mapą przełączają między mapą Polski i okolic (z Mińskiem i Smoleńskiem), Francją i Brazylią.</span>
       </div>
     </div>
     <aside class="panel" id="panel" aria-live="polite"></aside>
