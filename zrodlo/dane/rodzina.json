@@ -6735,10 +6735,10 @@
       "ona": {
         "imie": "Katarzyna",
         "nazwisko": "Kowalczyk",
-        "ur": "",
+        "ur": "1817",
         "zm": "",
-        "ur_data": "około 1817 (według wieku w akcie ślubu: 26 lat i 2 miesiące)",
-        "ur_miejsce": "Sójki",
+        "ur_data": "12.11.1817",
+        "ur_miejsce": "Sójki (parafia Kutno)",
         "ojciec": "Szczepan Kowalczyk",
         "matka": "Franciszka z d. Zarębska",
         "fakty": [
@@ -6751,7 +6751,8 @@
             "parobkowie w Sójkach"
           ]
         ],
-        "rodzice": "szczepan-kowalczyk-i-franciszka"
+        "rodzice": "szczepan-kowalczyk-i-franciszka",
+        "uwaga": "Data urodzenia według aktu urodzenia nr 117/1817 (parafia Kutno). Imię dziecka jest zapisane na następnej stronie księgi, której nie ma na skanie; data, miejsce urodzenia i rodzice zgadzają się z aktem ślubu z 1844 roku."
       },
       "on": {
         "imie": "Jakub",
@@ -6792,6 +6793,49 @@
         }
       ],
       "tresc": [
+        {
+          "tytul": "Urodzenie Katarzyny",
+          "historie": [
+            {
+              "tytul": "Akt urodzenia nr 117, Kutno 1817",
+              "elementy": [
+                {
+                  "akapit": "W księdze urodzeń parafii Kutno z 1817 roku zapisano pod numerem 117 urodzenie córki Szczepana Kowalczyka i Franciszki z Zarembskich. Dziewczynka urodziła się w Sójkach, w domu nr 8, 12 listopada 1817 roku o dwunastej w nocy. Akt spisano w Kutnie następnego dnia, 13 listopada. Dziecko zgłosił ojciec, Szczepan Kowalczyk, lat 28, mieszkający w Sójkach. Matka, Franciszka, miała 21 lat."
+                },
+                {
+                  "akapit": "Koniec aktu, z imieniem dziecka i świadkami, jest na następnej stronie księgi, której nie ma na skanie, więc imienia Katarzyna nie widać w tym akcie. Pozostałe dane zgadzają się z aktem ślubu Katarzyny z 1844 roku: urodzona w Sójkach, córka Szczepana i Franciszki z Zarębskich, w dniu ślubu 4 lutego 1844 roku miała 26 lat i 2 miesiące. Zgadza się też wiek ojca: w 1817 roku miał 28 lat, a w akcie urodzenia wnuka Piotra z 1845 roku 56 lat."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/kutno-urodzenie-1817-katarzyna-kowalczyk-117.jpg",
+                    "podpis": "Akt urodzenia nr 117/1817 (parafia Kutno): córka Szczepana Kowalczyka i Franciszki z Zarembskich, urodzona w Sójkach.",
+                    "zrodlo": "Dostęp: Polskie Towarzystwo Genealogiczne, metryki.genealodzy.pl",
+                    "url": "https://metryki.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu",
+                    "linie": [
+                      "Nr 117, Soyki (Sójki). Roku tysiąc osiemset siedemnastego, dnia trzynastego listopada, o godzinie pierwszej po południu, przed nami, proboszczem kutnowskim, sprawującym obowiązki urzędnika stanu cywilnego gminy parafii kutnowskiej w powiecie orłowskim, departamencie warszawskim,",
+                      "stawił się Szczepan Kowalczyk, [zawód nieodczytany], mający lat dwadzieścia osiem, w Soykach zamieszkały, i okazał nam dziecię płci żeńskiej, które urodziło się w domu pod numerem ósmym dnia dwunastego miesiąca i roku bieżącego o godzinie dwunastej w nocy, oświadczając, iż jest spłodzone z niego i Franciszki Zarembskiej, dwadzieścia jeden rok mającej, jego małżonki, i że życzeniem jego jest nadać…",
+                      "[dalszy ciąg aktu, z imieniem dziecka, na następnej stronie księgi, której nie ma na skanie]"
+                    ],
+                    "uwaga": "Akt napisano po polsku. Nazwę wsi zapisano jako „Soyki”, a nazwisko matki jako „Zarembska” (w akcie ślubu z 1844 roku: Zarębska). Imię „Katarzyna” u góry tej samej strony księgi należy do wcześniejszego aktu nr 114, nie do tego."
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt urodzenia nr 117, 1817, parafia Kutno, metryki.genealodzy.pl",
+                    "url": "https://metryki.genealodzy.pl"
+                  }
+                }
+              ]
+            }
+          ]
+        },
         {
           "tytul": "Akt ślubu",
           "historie": [
@@ -7775,7 +7819,7 @@
       "lista_dzieci": [
         {
           "imie": "Katarzyna",
-          "opis": "ur. około 1817, Sójki",
+          "opis": "ur. 12 listopada 1817 w Sójkach",
           "strona": "jakub-i-katarzyna"
         }
       ],
