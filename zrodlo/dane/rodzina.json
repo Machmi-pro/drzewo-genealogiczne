@@ -6926,6 +6926,10 @@
         },
         {
           "imie": "Maryanna",
+          "opis": "ur. 14 sierpnia 1808, Wieszczyce, dom nr 5"
+        },
+        {
+          "imie": "Maryanna",
           "opis": "ur. około 1809; zm. 2 lutego 1812, w wieku dwóch i pół roku, Wieszczyce, dom nr 7"
         },
         {
@@ -6962,6 +6966,38 @@
         {
           "tytul": "Dzieci",
           "historie": [
+            {
+              "tytul": "Akt urodzenia Maryanny, 1808",
+              "elementy": [
+                {
+                  "akapit": "15 sierpnia 1808 roku w Strzelcach (akt nr 29) Wojciech Nowalski, włościanin, lat 30, zamieszkały w Wieszczycach, zgłosił urodzenie córki Maryanny. Dziewczynka urodziła się 14 sierpnia 1808 roku w domu nr 5. Matką była Kunegunda, lat 30; akt nie podaje jej nazwiska. Świadkami byli Piotr Jankowski, włościanin, lat 30, i Franciszek Michalski, lat 32, obaj z Wieszczyc."
+                },
+                {
+                  "akapit": "Akt zgonu Maryanny z 1812 roku (niżej) podaje wiek dwóch i pół roku. Maryanna urodzona 14 sierpnia 1808 roku miałaby wtedy około trzech i pół roku. Akty nie rozstrzygają, czy to ta sama córka."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/strzelce-urodzenia-1808-maryanna-nowalska-29.jpg",
+                    "podpis": "Akt urodzenia nr 29 (Strzelce, 1808): Maryanna, córka Wojciecha Nowalskiego i Kunegundy (pierwszy akt na stronie).",
+                    "zrodlo": "Dostęp: Polskie Towarzystwo Genealogiczne, metryki.genealodzy.pl",
+                    "url": "https://metryki.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu",
+                    "linie": [
+                      "Nr 29, Wieszczyce. Roku tysiącznego ośmsetnego ósmego, dnia piętnastego miesiąca sierpnia, o godzinie piątej po południu.",
+                      "Przed nami, proboszczem strzeleckim, sprawującym obowiązki urzędnika stanu cywilnego gminy strzeleckiej, powiatu gostyńskiego, w Departamencie Warszawskim, stawił się Wojciech Nowalski, włościanin, liczący lat trzydzieści, w Wieszczycach zamieszkały, i okazał nam dziecię płci żeńskiej, które urodziło się w domu jego pod numerem piątym, na dniu czternastym miesiąca sierpnia roku bieżącego, oświadczając, iż jest spłodzone z niego i Kunegundy, trzydzieści lat mającej, jego małżonki, i że życzeniem jego jest nadać mu imię Maryanna.",
+                      "Po uczynieniu powyższego oświadczenia i okazania dziecięcia, w przytomności Piotra Jankowskiego [?], włościanina, liczącego lat trzydzieści, z Wieszczyc, tudzież Franciszka Michalskiego [?], liczącego lat trzydzieści dwa, z Wieszczyc.",
+                      "Po czem niniejszy akt urodzenia stawającym przeczytany i podpisany został przez nas, ile że inne w akcie wyrażone osoby pisać nie umieją.",
+                      "Xiądz Mikołaj Komorowski, proboszcz strzelecki, sprawujący obowiązki urzędnika stanu cywilnego."
+                    ]
+                  }
+                }
+              ]
+            },
             {
               "tytul": "Akt urodzenia Antoniego, 1811",
               "elementy": [
@@ -7071,6 +7107,42 @@
                       "Po czym akt niniejszy stawającym przeczytany i podpisany został przez nas, ile że inne w akcie wyrażone osoby pisać nie umieją. Podpisano jak wyżej."
                     ]
                   }
+                }
+              ]
+            },
+            {
+              "tytul": "Akt urodzenia Grzegorza, 1816",
+              "elementy": [
+                {
+                  "akapit": "19 kwietnia 1816 roku w Strzelcach (akt nr 21) Wojciech Nowalski, włościanin, lat 45, zamieszkały w Wieszczycach, zgłosił urodzenie syna Grzegorza. Chłopiec urodził się 16 kwietnia 1816 roku w domu nr 5. Matką była Kunegunda, lat 35; akt nie podaje jej nazwiska. Świadkami byli Franciszek Lipieński, lat 25, i Jakub Kamorski, lat 35, włościanie z Wieszczyc."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/strzelce-urodzenia-1816-grzegorz-nowalski-21.jpg",
+                    "podpis": "Akt urodzenia nr 21 (Strzelce, 1816): Grzegorz, syn Wojciecha Nowalskiego i Kunegundy (dół strony).",
+                    "zrodlo": "Dostęp: Polskie Towarzystwo Genealogiczne, metryki.genealodzy.pl",
+                    "url": "https://metryki.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu",
+                    "linie": [
+                      "Nr 21, Wieszczyce. Roku tysiąc osiemset szesnastego, dnia dziewiętnastego miesiąca kwietnia, o godzinie dziesiątej przed południem.",
+                      "Przed nami jak wyżej stawił się Wojciech Nowalski, włościanin, liczący lat czterdzieści pięć, w Wieszczycach zamieszkały, i okazał nam dziecię płci męskiej, które urodziło się w domu jego pod numerem piątym, na dniu szesnastym kwietnia roku bieżącego, oświadczając, iż jest spłodzone z niego i Konegundy, trzydzieści pięć lat mającej, jego małżonki, i że życzeniem jego jest nadać mu imię Grzegorz.",
+                      "Po uczynieniu powyższego oświadczenia i okazania dziecięcia, w przytomności Franciszka Lipieńskiego, liczącego lat dwadzieścia pięć, tudzież Jakuba Kamorskiego, liczącego lat trzydzieści pięć, włościan z Wieszczyc.",
+                      "[Dalsza część aktu jest na następnej stronie księgi, której nie ma na skanie.]"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Wiek rodziców w aktach",
+              "elementy": [
+                {
+                  "akapit": "Akty podają różny wiek rodziców. W 1808 roku Wojciech miał 30 lat, a Kunegunda 30. W 1811 roku Wojciech miał 45 lat, a Kunegunda 35. W 1816 roku Wojciech miał 45 lat, a Kunegunda 35."
                 }
               ]
             }
