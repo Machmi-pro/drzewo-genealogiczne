@@ -6796,13 +6796,14 @@
         "ojciec": "Andrzej Figlewski",
         "matka": "Małgorzata",
         "rodzice": "andrzej-figlewski-i-malgorzata",
-        "uwaga": "Pierwsza żona Jana. Zmarła przed 1831 rokiem.",
+        "uwaga": "Pierwsza żona Jana. Zmarła przed 1831 rokiem. Wiek według aktu ślubu z 1820 roku (akt nr 8): „kończy rok dwudziesty pierwszy”, metryka z księgi kościoła parafialnego w Kutnie.",
         "fakty": [
           [
             "Ślub",
             "Jan Nowalski, 23.01.1820, Kutno"
           ]
-        ]
+        ],
+        "ur_data": "około 1799 (w styczniu 1820 roku kończyła 21 lat)"
       },
       "on": {
         "imie": "Jan",
@@ -6873,7 +6874,77 @@
           "opis": "ur. 1840, Sójki (w akcie matka zapisana jako Justyna Marczewska; rozbieżność niewyjaśniona)"
         }
       ],
-      "tresc": []
+      "tresc": [
+        {
+          "tytul": "Akt ślubu",
+          "historie": [
+            {
+              "tytul": "Akt ślubu nr 8, Kutno 1820",
+              "elementy": [
+                {
+                  "akapit": "Jan Nowalski i Marianna Figlewska wzięli ślub 23 stycznia 1820 roku o godzinie jedenastej przed południem przed proboszczem kutnowskim, który pełnił obowiązki urzędnika stanu cywilnego gminy Kutno (akt nr 8, wieś Sójki). Akt zaczyna się na dole lewej strony i kończy na górze prawej."
+                },
+                {
+                  "akapit": "Jan był kawalerem i według metryki z księgi kościoła parafialnego w Sołku miał skończone 22 lata. Służył w Sójkach u Jakuba W…skiego [?]. Ślub odbył się w obecności jego rodziców, Wojciecha i Kunegundy Nowalskich, małżonków osiadłych na gospodarstwie w Sójkach."
+                },
+                {
+                  "akapit": "Marianna była panną i według metryki z księgi kościoła parafialnego w Kutnie kończyła 21 lat. Mieszkała przy rodzicach, Andrzeju Figlewskim i jego żonie Małgorzacie, osiadłych na gospodarstwie we wsi Sójki. Akt nie podaje nazwiska panieńskiego Małgorzaty."
+                },
+                {
+                  "akapit": "Zapowiedzi ogłoszono 9 i 16 stycznia 1820 roku przed drzwiami domu gminnego. Świadkami Jana byli Wincenty Kierzkowski, lat 27, i Szczepan Stasiak, lat 30, a świadkami Marianny Józef Felczak, lat 60, i Adrian Garbarczyk, lat 45; wszyscy osiadli na gospodarstwie w Sójkach. Akt nie podaje numerów domów. Podpisał go tylko proboszcz, bo pozostałe osoby nie umiały pisać."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/kutno-slub-1820-jan-nowalski-marianna-figlewska-8.jpg",
+                    "podpis": "Akt ślubu nr 8/1820 (Sójki, parafia Kutno): Jan Nowalski i Marianna Figlewska (dół lewej strony i góra prawej).",
+                    "zrodlo": "Dostęp: Polskie Towarzystwo Genealogiczne, metryki.genealodzy.pl",
+                    "url": "https://metryki.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu",
+                    "linie": [
+                      "Nr 8, Sójki. Roku tysiąc ośmset dwudziestego, dnia dwudziestego trzeciego stycznia, o godzinie jedenastej przed południem.",
+                      "Przed nami, proboszczem kutnowskim, sprawującym obowiązki urzędnika stanu cywilnego gminy parafii kutnowskiej, w obwodzie gostyńskim, powiecie orłowskim, województwie mazowieckiem, stawił się Jan Nowalski, kawaler, mający podług złożonej przed nami metryki, wyjętej z księgi kościoła parafialnego sołeckiego, lat dwadzieścia dwa skończonych, w Sójkach u Jakuba W…skiego [?] służący, w asystencji swych rodziców Wojciecha i Kunegundy Nowalskich, małżonków, w Sójkach na gospodarstwie osiadłych,",
+                      "tudzież panna Marianna Figlewska, dowodząca złożoną przed nami metryką, wyjętą z księgi kościoła parafialnego kutnowskiego, iż kończy rok dwudziesty pierwszy wieku swego, dotąd przy rodzicach swych zostająca, w asystencji tychże rodziców Andrzeja Figlewskiego i Małgorzaty, jego małżonki, we wsi Sójkach na gospodarstwie osiadłych.",
+                      "Strony stawające żądają, abyśmy do ułożonego między nimi obchodu małżeństwa przystąpili, którego zapowiedzi uczynione były przed drzwiami naszego domu gminnego, to jest pierwsza dnia dziewiątego, a druga dnia szesnastego miesiąca i roku bieżących, o godzinie dwunastej w południe.",
+                      "Gdy o żadnym tamowaniu rzeczonego małżeństwa uwiadomieni nie zostaliśmy, a rodzice niniejszym na obchód małżeństwa zezwalają, przychylając się zatem do żądania stron, po przeczytaniu wszystkich wyżej wspomnianych papierów i działu szóstego w tytule Kodeksu Cywilnego o małżeństwie, zapytaliśmy się przyszłego małżonka i przyszłej małżonki, czyli chcą połączyć się z sobą związkiem małżeńskim, na co gdy każde z nich oddzielnie odpowiedziało, iż taka ich jest wola, ogłaszamy w imieniu prawa, iż Jan Nowalski, kawaler, i panna Marianna Figlewska są połączeni z sobą węzłem małżeństwa.",
+                      "Czego spisaliśmy akt w przytomności Wincentego Kierzkowskiego, lat dwadzieścia siedem, i Szczepana Stasiaka, lat trzydzieści liczących, obydwóch przyjaciół wstępującego w stan małżeński Jana Nowalskiego, w Sójkach na gospodarstwie osiadłych, nie mniej Józefa Felczaka, lat sześćdziesiąt, i Adriana Garbarczyka, lat czterdzieści pięć liczących, obydwóch przyjaciół zaślubionej Marianny Figlewskiej, w Sójkach na gospodarstwie osiadłych.",
+                      "Akt niniejszy zaślubienia stawającym przeczytany i przez nas tylko podpisany został. Inne w akcie wyrażone osoby pisać nie umieją.",
+                      "Xiądz Tomasz Orłowicki [?], proboszcz kutnowski, sprawujący obowiązki urzędnika stanu cywilnego."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Czy ojcem Jana jest Wojciech z Wieszczyc?",
+              "elementy": [
+                {
+                  "akapit": "Akt ślubu mówi wprost, że rodzicami Jana są Wojciech i Kunegunda Nowalscy, którzy w styczniu 1820 roku byli osiadli na gospodarstwie w Sójkach i byli obecni na ślubie. Metryka Jana pochodziła z księgi parafii Sołek, co zgadza się z chrztem z 21 czerwca 1798 roku w Śleszynku w parafii Sołek, podanym w indeksie Geneteki. Zgon Kunegundy w Sójkach w 1831 roku zgłosił syn Jan."
+                },
+                {
+                  "akapit": "Niepewne pozostaje kilka rzeczy:"
+                },
+                {
+                  "akapit": "1. Wiek. Akt z 23 stycznia 1820 roku podaje 22 lata skończone, czyli urodzenie między styczniem 1797 a styczniem 1798 roku. Chrzest z 21 czerwca 1798 roku dawałby w dniu ślubu 21 lat i 7 miesięcy. To różnica około roku."
+                },
+                {
+                  "akapit": "2. Wieszczyce. Akt ślubu nie mówi, gdzie Wojciech i Kunegunda mieszkali wcześniej. Powiązanie z Wojciechem i Kunegundą z Wieszczyc w parafii Strzelce (dzieci urodzone w latach 1808–1816) opiera się na tych samych imionach i na tym, że rodzina z Wieszczyc pojawia się później w Sójkach; żaden znaleziony dotąd akt nie mówi o przeprowadzce."
+                },
+                {
+                  "akapit": "3. Lata 1798–1808. Między chrztem Jana w Śleszynku (1798) a pierwszym aktem z Wieszczyc (1808) nie ma na stronie żadnego aktu tej rodziny. Odczytu samego aktu chrztu z 1798 roku, z imionami rodziców, na stronie też jeszcze nie ma."
+                },
+                {
+                  "akapit": "4. Nazwisko matki. Akt ślubu nie podaje nazwiska Kunegundy. W akcie urodzenia Antoniego z 1811 roku zapisano ją jako Gajeską, w innych źródłach jako Skrocką."
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "wojciech-i-kunegunda",
@@ -6954,6 +7025,9 @@
               "elementy": [
                 {
                   "akapit": "Wojciech mieszkał najpierw w Wieszczycach w parafii Strzelce, a od około 1817–1818 roku w Sójkach w parafii Kutno, gdzie mieszkał do końca życia."
+                },
+                {
+                  "akapit": "W akcie ślubu syna Jana z 23 stycznia 1820 roku (akt nr 8, Kutno) Wojciech i Kunegunda są zapisani jako małżonkowie osiadli na gospodarstwie w Sójkach. Akt nie wspomina o Wieszczycach."
                 }
               ]
             }
@@ -7166,7 +7240,12 @@
         "nazwisko": "Figlewski",
         "ur": "",
         "zm": "",
-        "fakty": []
+        "fakty": [
+          [
+            "Zamieszkanie",
+            "Sójki, na gospodarstwie (1820, według aktu ślubu córki Marianny)"
+          ]
+        ]
       },
       "dzieci": [
         {
