@@ -2971,6 +2971,74 @@
               ]
             },
             {
+              "tytul": "Zdjęcie ślubne z St Priest",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "zdjecia/st-priest-zdjecie-slubne-1930.jpg",
+                    "podpis": "Zdjęcie ślubne.",
+                    "szeroko": false
+                  }
+                },
+                {
+                  "zdjecie": {
+                    "plik": "zdjecia/st-priest-zdjecie-slubne-1930-odwrocie.jpg",
+                    "podpis": "Odwrocie zdjęcia ślubnego z dedykacją.",
+                    "szeroko": false
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt napisu na odwrocie",
+                    "linie": [
+                      "St. Priest 10-XI-30 r.",
+                      "W dowód szczerej pamięci",
+                      "przesyłamy swą podobiznę",
+                      "dla wujostwa",
+                      "Pola Feliks.",
+                      "Marty [?]."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Zdjęcie z Vénissieux",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "zdjecia/venissieux-zdjecie-rodzinne-1930.jpg",
+                    "podpis": "Zdjęcie grupowe z zakładu fotograficznego M. Fortune w Vénissieux.",
+                    "szeroko": false
+                  }
+                },
+                {
+                  "zdjecie": {
+                    "plik": "zdjecia/venissieux-zdjecie-rodzinne-1930-odwrocie.jpg",
+                    "podpis": "Odwrocie zdjęcia z pieczątką zakładu fotograficznego, dedykacją i imionami dopisanymi ołówkiem.",
+                    "szeroko": false
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt napisu na odwrocie",
+                    "linie": [
+                      "Kochany wuju",
+                      "w dowód szczerej miłości",
+                      "przesyłam ci swoją fotografię, lecz [?]",
+                      "jeśli mi na tę [?] odpiszesz, to ci",
+                      "już mogę posłać fotografii",
+                      "ślubnej. Pola [?]",
+                      "Nowalsky [?].",
+                      "de-Saint-Priest dnia 12/[?]/1930 roku.",
+                      "Pieczątka: Photographie M. Fortune, 5 Avenue Jean-Jaurès, Vénissieux (Rhône) (z francuskiego: Fotografia M. Fortune, Aleja Jeana Jaurèsa 5, Vénissieux, departament Rodan).",
+                      "Ołówkiem, przy łukach oznaczających osoby: Janka [?], Pola, Czesław, Danusia [?]."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
               "tytul": "Czesław w St Priest",
               "elementy": [
                 {
