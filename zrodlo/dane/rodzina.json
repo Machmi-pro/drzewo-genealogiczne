@@ -3850,6 +3850,51 @@
                   }
                 }
               ]
+            },
+            {
+              "tytul": "Zdjęcie rodzinne z Mińska",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "zdjecia/stanislaw-nowalski-z-rodzina-minsk.jpg",
+                    "podpis": "Stanisław Nowalski z żoną i czterema córkami. Zdjęcie z zakładu fotograficznego w Mińsku.",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "zdjecie": {
+                    "plik": "zdjecia/stanislaw-nowalski-z-rodzina-minsk-odwrocie.jpg",
+                    "podpis": "Odwrocie zdjęcia z dedykacją i datą.",
+                    "szeroko": false
+                  }
+                },
+                {
+                  "zdjecie": {
+                    "plik": "zdjecia/stanislaw-nowalski-z-rodzina-minsk-pieczec.jpg",
+                    "podpis": "Pieczątka zakładu fotograficznego na odwrociu.",
+                    "szeroko": false
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt dedykacji na odwrociu",
+                    "linie": [
+                      "Na pamiątkę dla kochanego brata i bratowej [?] Wacławowi od Stasia i Mani Nowalskiego.",
+                      "Data: 7/VII [?] 29 r.",
+                      "Dopisek ołówkiem: + 4 córki."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt pieczątki (z języka rosyjskiego)",
+                    "linie": [
+                      "Фотография „Прогресс”, г. Минск, Со[в]етская 77.",
+                      "(Fotografia „Progress”, Mińsk, ul. Sowiecka 77.)"
+                    ]
+                  }
+                }
+              ]
             }
           ]
         }
