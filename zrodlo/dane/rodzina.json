@@ -6752,7 +6752,7 @@
           ]
         ],
         "rodzice": "szczepan-kowalczyk-i-franciszka",
-        "uwaga": "Data urodzenia według aktu urodzenia nr 117/1817 (parafia Kutno). Imię dziecka jest zapisane na następnej stronie księgi, której nie ma na skanie; data, miejsce urodzenia i rodzice zgadzają się z aktem ślubu z 1844 roku."
+        "uwaga": "Data urodzenia według aktu urodzenia nr 117/1817 (parafia Kutno)."
       },
       "on": {
         "imie": "Jakub",
@@ -6800,15 +6800,24 @@
               "tytul": "Akt urodzenia nr 117, Kutno 1817",
               "elementy": [
                 {
-                  "akapit": "W księdze urodzeń parafii Kutno z 1817 roku zapisano pod numerem 117 urodzenie córki Szczepana Kowalczyka i Franciszki z Zarembskich. Dziewczynka urodziła się w Sójkach, w domu nr 8, 12 listopada 1817 roku o dwunastej w nocy. Akt spisano w Kutnie następnego dnia, 13 listopada. Dziecko zgłosił ojciec, Szczepan Kowalczyk, lat 28, mieszkający w Sójkach. Matka, Franciszka, miała 21 lat."
+                  "akapit": "W księdze urodzeń parafii Kutno z 1817 roku zapisano pod numerem 117 urodzenie Katarzyny, córki Szczepana Kowalczyka i Franciszki z Zarembskich. Urodziła się w Sójkach, w domu nr 8, 12 listopada 1817 roku o dwunastej w nocy. Akt spisano w Kutnie następnego dnia, 13 listopada. Dziecko zgłosił ojciec, Szczepan Kowalczyk, lat 28, mieszkający w Sójkach. Matka, Franciszka, miała 21 lat. Świadkami byli Franciszek Kowalczyk, gospodarz, lat 53, i Mateusz Kierzkowski, gospodarz, lat 72, obaj z Sójek."
                 },
                 {
-                  "akapit": "Koniec aktu, z imieniem dziecka i świadkami, jest na następnej stronie księgi, której nie ma na skanie, więc imienia Katarzyna nie widać w tym akcie. Pozostałe dane zgadzają się z aktem ślubu Katarzyny z 1844 roku: urodzona w Sójkach, córka Szczepana i Franciszki z Zarębskich, w dniu ślubu 4 lutego 1844 roku miała 26 lat i 2 miesiące. Zgadza się też wiek ojca: w 1817 roku miał 28 lat, a w akcie urodzenia wnuka Piotra z 1845 roku 56 lat."
+                  "akapit": "Akt zgadza się z aktem ślubu Katarzyny z 1844 roku: urodzona w Sójkach, córka Szczepana i Franciszki z Zarębskich, w dniu ślubu 4 lutego 1844 roku miała 26 lat i 2 miesiące. Zgadza się też wiek ojca: w 1817 roku miał 28 lat, a w akcie urodzenia wnuka Piotra z 1845 roku 56 lat. Akt nie podaje, czy świadek Franciszek Kowalczyk był krewnym rodziny."
                 },
                 {
                   "zdjecie": {
                     "plik": "skany/kutno-urodzenie-1817-katarzyna-kowalczyk-117.jpg",
-                    "podpis": "Akt urodzenia nr 117/1817 (parafia Kutno): córka Szczepana Kowalczyka i Franciszki z Zarembskich, urodzona w Sójkach.",
+                    "podpis": "Akt urodzenia nr 117/1817 (parafia Kutno), początek aktu: córka Szczepana Kowalczyka i Franciszki z Zarembskich, urodzona w Sójkach.",
+                    "zrodlo": "Dostęp: Polskie Towarzystwo Genealogiczne, metryki.genealodzy.pl",
+                    "url": "https://metryki.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/kutno-urodzenie-1817-katarzyna-kowalczyk-117-s2.jpg",
+                    "podpis": "Akt urodzenia nr 117/1817 (parafia Kutno), koniec aktu na następnej stronie księgi: imię Katarzyna, świadkowie i podpis.",
                     "zrodlo": "Dostęp: Polskie Towarzystwo Genealogiczne, metryki.genealodzy.pl",
                     "url": "https://metryki.genealodzy.pl",
                     "szeroko": true
@@ -6819,10 +6828,11 @@
                     "naglowek": "Odczyt aktu",
                     "linie": [
                       "Nr 117, Soyki (Sójki). Roku tysiąc osiemset siedemnastego, dnia trzynastego listopada, o godzinie pierwszej po południu, przed nami, proboszczem kutnowskim, sprawującym obowiązki urzędnika stanu cywilnego gminy parafii kutnowskiej w powiecie orłowskim, departamencie warszawskim,",
-                      "stawił się Szczepan Kowalczyk, [zawód nieodczytany], mający lat dwadzieścia osiem, w Soykach zamieszkały, i okazał nam dziecię płci żeńskiej, które urodziło się w domu pod numerem ósmym dnia dwunastego miesiąca i roku bieżącego o godzinie dwunastej w nocy, oświadczając, iż jest spłodzone z niego i Franciszki Zarembskiej, dwadzieścia jeden rok mającej, jego małżonki, i że życzeniem jego jest nadać…",
-                      "[dalszy ciąg aktu, z imieniem dziecka, na następnej stronie księgi, której nie ma na skanie]"
+                      "stawił się Szczepan Kowalczyk, [zawód nieodczytany], mający lat dwadzieścia osiem, w Soykach zamieszkały, i okazał nam dziecię płci żeńskiej, które urodziło się w domu pod numerem ósmym dnia dwunastego miesiąca i roku bieżącego o godzinie dwunastej w nocy, oświadczając, iż jest spłodzone z niego i Franciszki Zarembskiej, dwadzieścia jeden rok mającej, jego małżonki, i że życzeniem jego jest nadać mu imię Katarzyna.",
+                      "Po uczynieniu powyższego oświadczenia i okazaniu dziecięcia w przytomności Franciszka Kowalczyka, gospodarza, pięćdziesiąt trzy lat mającego, tudzież Mateusza Kierzkowskiego, gospodarza, mającego lat siedemdziesiąt dwa, obydwóch w Soykach zamieszkałych,",
+                      "akt niniejszy urodzenia, po przeczytaniu onegoż stawającym, przez nas tylko podpisany został; inne w akcie wyrażone osoby pisać nie umieją. Ksiądz Tomasz Chołuiński [?], proboszcz kutnowski, sprawujący obowiązki urzędnika stanu cywilnego."
                     ],
-                    "uwaga": "Akt napisano po polsku. Nazwę wsi zapisano jako „Soyki”, a nazwisko matki jako „Zarembska” (w akcie ślubu z 1844 roku: Zarębska). Imię „Katarzyna” u góry tej samej strony księgi należy do wcześniejszego aktu nr 114, nie do tego."
+                    "uwaga": "Akt napisano po polsku. Zaczyna się na dole jednej strony księgi, a kończy na następnej. Nazwę wsi zapisano jako „Soyki”, a nazwisko matki jako „Zarembska” (w akcie ślubu z 1844 roku: Zarębska)."
                   }
                 },
                 {
