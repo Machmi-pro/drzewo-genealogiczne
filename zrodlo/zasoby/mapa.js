@@ -22,10 +22,10 @@ const MIEJSCA = [
   ["Jakub Nowalski i Katarzyna Kowalczyk","jakub-i-katarzyna","her","4","oboje z Sójek; ślub w Kutnie, 1844"],
   ["Jan Nowalski","jan-i-marianna","her","5","śluby w Kutnie: 1820, 1831, 1846"],
   ["Wojciech Nowalski","wojciech-i-kunegunda","her","6","w Sójkach od około 1817–1818 roku"],
-  ["Kunegunda Skrocka","wojciech-i-kunegunda","her","6","zmarła w Sójkach"]]},
+  ["Kunegunda Skrocka (Gajeska)","wojciech-i-kunegunda","her","6","zmarła w Sójkach"]]},
  {id:"strzelce", n:"Strzelce", s:"parafia, pow. kutnowski (99-307)", lat:52.318528, lon:19.4090336, dok:true, reg:"lecz", e:[
   ["Julianna Markowska","jan-i-marianna","her","5","urodzona w Strzelcach; druga żona Jana Nowalskiego, ślub w Kutnie 1831"],
-  ["Wojciech Nowalski i Kunegunda Skrocka","wojciech-i-kunegunda","her","6","Wojciech mieszkał w Wieszczycach w parafii Strzelce"]]},
+  ["Wojciech Nowalski i Kunegunda Skrocka (Gajeska)","wojciech-i-kunegunda","her","6","Wojciech mieszkał w Wieszczycach w parafii Strzelce"]]},
  {id:"wieszczyce", ls:"l", n:"Wieszczyce", s:"parafia Strzelce", lat:52.311791, lon:19.3798963, dok:true, reg:"lecz", e:[
   ["Wojciech Nowalski","wojciech-i-kunegunda","her","6","mieszkał tu najpierw, od około 1817–1818 roku w Sójkach"]]},
  {id:"horodyszcze", n:"Horodyszcze", s:"", lat:49.500562, lon:25.347063, dok:true, reg:"kresy", e:[
