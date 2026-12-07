@@ -5038,11 +5038,11 @@
         "fakty": [
           [
             "Ślub I",
-            "Franciszek Gładkowski, 1870, Osuchów (zmarł przed 1875 rokiem)"
+            "Franciszek Gładkowski, 1870, Osuchów (zmarł 26 kwietnia (8 maja) 1874 roku)"
           ],
           [
             "Ślub II",
-            "Stanisław Józef Adamczyk, 1875, Lutkówka (akt 9)"
+            "Stanisław Józef Adamczyk, 4 (16) maja 1875, Lutkówka (akt 9)"
           ],
           [
             "Wiek",
@@ -5065,7 +5065,7 @@
         "fakty": [
           [
             "Ślub I",
-            "Marianna (Marcjanna) Żukowska, 1875, Lutkówka"
+            "Marianna (Marcjanna) Żukowska, 4 (16) maja 1875, Lutkówka (akt 9)"
           ],
           [
             "Ślub II",
@@ -5211,6 +5211,43 @@
                     "etykieta": "Źródło",
                     "tekst": "Akt urodzenia nr 68, 1851, parafia Mszczonów, skanoteka.genealodzy.pl",
                     "url": "https://skanoteka.genealodzy.pl"
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Ślub Marianny i Stanisława, 1875",
+              "elementy": [
+                {
+                  "akapit": "W księdze małżeństw parafii Lutkówka z 1875 roku zapisano pod numerem 9 ślub Stanisława Adamczyka i Marianny Gładkowskiej z domu Żukowskiej. Ślub odbył się w Lutkówce 4 (16) maja 1875 roku. Stanisław był kawalerem, miał 24 lata i mieszkał z rodzicami we Władysławowie. Marianna, lat 27, była wdową po Franciszku Gładkowskim, zmarłym 26 kwietnia (8 maja) 1874 roku, i mieszkała w Mariance."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/lutkowka-malzenstwa-1875-stanislaw-adamczyk-marianna-gladkowska-9.jpg",
+                    "podpis": "Akt małżeństwa nr 9/1875 (parafia Lutkówka): Stanisław Adamczyk i Marianna Gładkowska z domu Żukowska.",
+                    "zrodlo": "Dostęp: Polskie Towarzystwo Genealogiczne, metryki.genealodzy.pl",
+                    "url": "https://metryki.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu (z języka rosyjskiego)",
+                    "linie": [
+                      "Nr 9, Marianka. Działo się we wsi Lutkówka 4 (16) maja 1875 roku o godzinie szóstej po południu.",
+                      "Ogłaszamy, że w obecności świadków Antoniego Męczkowskiego [?], gospodarza, lat 60, zamieszkałego we wsi Bronisławów w parafii Mszczonów, i Franciszka Męczkowskiego [?], gospodarza, zamieszkałego w Mariance, lat 38, zawarto dziś religijny związek małżeński między Stanisławem Adamczykiem (w akcie także po polsku: Stanisław Adamczyk), kawalerem, urodzonym i zamieszkałym we wsi Władysławów w powiecie błońskim przy rodzicach gospodarzach, lat 24, synem Andrzeja Adamczyka i matki Wiktorii z Kołodziejczaków,",
+                      "a Marianną Gładkowską (w akcie także po polsku: Maryanna Gładkowska), wdową po gospodarzu Franciszku Gładkowskim, zmarłym 26 kwietnia (8 maja) 1874 roku, zamieszkałą w Mariance, urodzoną w Wymysłowie w powiecie rawskim, córką Andrzeja Żukowskiego i matki Scholastyki z Rojewskich, gospodarzy z Władysławowa [?], lat 27.",
+                      "Małżeństwo poprzedziły trzy zapowiedzi ogłoszone w kościołach parafialnych lutkowskim i mszczonowskim: 20 kwietnia (2 maja), 27 kwietnia (9 maja) i 4 (16) maja bieżącego roku. Nowożeńcy oświadczyli, że nie zawarli umowy przedślubnej. Ślubu udzielił ksiądz Antoni Jarosiński [?], administrator.",
+                      "Akt przeczytano stawającym i świadkom, którzy nie umieją pisać, i podpisał go administrator parafii Lutkówka prowadzący akta stanu cywilnego, ksiądz Antoni Jarosiński [?]."
+                    ],
+                    "uwaga": "Daty podano w dwóch kalendarzach: juliańskim i, w nawiasie, gregoriańskim. Znakiem [?] oznaczono niepewne odczyty nazwisk i nazwy miejscowości."
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt małżeństwa nr 9, 1875, parafia Lutkówka, metryki.genealodzy.pl",
+                    "url": "https://metryki.genealodzy.pl"
                   }
                 }
               ]
