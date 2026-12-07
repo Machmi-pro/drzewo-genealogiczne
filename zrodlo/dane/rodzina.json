@@ -5030,11 +5030,11 @@
         "ojciec": "Andrzej Żukowski",
         "matka": "Scholastyka z d. Rojewska",
         "rodzice": "andrzej-zukowski-i-scholastyka",
-        "ur_data": "24 lub 25 listopada 1847",
+        "ur_data": "23.11.1847",
         "ur_miejsce": "Wymysłów (parafia Chojnata)",
         "zm_data": "31.01.1894",
         "zm_miejsce": "Marianka",
-        "uwaga": "Marianna (Marcjanna). To był jej drugi związek.",
+        "uwaga": "Marianna (Marcjanna). To był jej drugi związek. Data urodzenia według aktu urodzenia nr 82/1847 (parafia Chojnata): akt spisano 25 listopada 1847 roku, a dziecko urodziło się „onegdaj”, czyli przedwczoraj, o czwartej rano.",
         "fakty": [
           [
             "Ślub I",
@@ -5147,6 +5147,74 @@
         {
           "tytul": "Akty",
           "historie": [
+            {
+              "tytul": "Akt urodzenia Marianny, 1847",
+              "elementy": [
+                {
+                  "akapit": "W księdze urodzeń parafii Chojnata z 1847 roku zapisano pod numerem 82 urodzenie córki Andrzeja Żukowskiego i Scholastyki z Rojewskich. Akt spisano w Chojnacie 25 listopada 1847 roku o trzeciej po południu. Dziewczynka urodziła się „onegdaj”, czyli przedwczoraj, 23 listopada, o czwartej rano. Dziecko zgłosił ojciec, Andrzej Żukowski, gospodarz okupnik mieszkający na Wymysłowie, lat 32. Matka, Scholastyka, miała 28 lat. Tego samego dnia dziecko ochrzczono i nadano mu imię Marianna."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/chojnata-urodzenia-1847-marianna-zukowska-82.jpg",
+                    "podpis": "Akt urodzenia nr 82/1847 (parafia Chojnata): Marianna, córka Andrzeja Żukowskiego i Scholastyki z Rojewskich, urodzona na Wymysłowie.",
+                    "zrodlo": "Dostęp: Polskie Towarzystwo Genealogiczne, metryki.genealodzy.pl",
+                    "url": "https://metryki.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu",
+                    "linie": [
+                      "Nr 82, Żukowska Maryanna, z Wymysłowa. Działo się w Chojnacie dnia dwudziestego piątego listopada tysiąc osiemset czterdziestego siódmego roku o godzinie trzeciej po południu.",
+                      "Stawił się Andrzej Żukoski, gospodarz okupnik na Wymysłowie zamieszkały, mający lat trzydzieści dwa, w obecności Jerzego Smętkowskiego [?], lat czterdzieści, i Stanisława Sefermyskiego [?], lat pięćdziesiąt dziewięć, obydwóch gospodarzy okupników z Wymysłowa, i okazał dziecię płci żeńskiej, urodzone onegdaj o godzinie czwartej rano, z niego i jego małżonki Scholastyki z Rojeskich, mającej lat dwadzieścia osiem.",
+                      "Dziecięciu temu na chrzcie świętym w dniu dzisiejszym odbytym nadane zostało imię Maryanna, a rodzicami jego chrzestnymi byli wyżej wspomniany Jerzy Smętkowski [?] z Maryanną Rojeską z Chrzanowa [?].",
+                      "Akt ten urodzenia stawającemu i świadkom przeczytany, gdy żaden pisać nie umie, podpisanym został. Ksiądz Czepkowski [?] Anzelm, proboszcz Chojnaty."
+                    ],
+                    "uwaga": "Akt napisano po polsku. Nazwiska odczytano tak, jak je zapisano: „Żukoski” (Żukowski) i „Rojeska” (Rojewska). Znakiem [?] oznaczono niepewne odczyty nazwisk i nazwy miejscowości."
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt urodzenia nr 82, 1847, parafia Chojnata, metryki.genealodzy.pl",
+                    "url": "https://metryki.genealodzy.pl"
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Akt urodzenia Stanisława, 1851",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/mszczonow-urodzenia-1851-stanislaw-adamczyk-68.jpg",
+                    "podpis": "Akt urodzenia nr 68/1851 (Władysławów, parafia Mszczonów): Stanisław, syn Andrzeja Adamczyka i Wiktorii z Kołodziejczyków.",
+                    "zrodlo": "Archiwum Państwowe w Warszawie Oddział w Grodzisku Mazowieckim. Dostęp: Polskie Towarzystwo Genealogiczne, skanoteka.genealodzy.pl",
+                    "url": "https://skanoteka.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu",
+                    "linie": [
+                      "Nr 68, Władysławów. Działo się w mieście Mszczonowie 10 marca 1851 roku o godzinie siódmej wieczorem.",
+                      "Stawił się Andrzej Adamczyk, gospodarz z Władysławowa, lat 31, w obecności Andrzeja Kołodziejczyka, parobka z Piekar, lat 25, i Antoniego Kwiatkowskiego, gospodarza z Huty Wręckiej, lat 26, i okazał dziecię płci męskiej, urodzone we wsi Władysławów 5 bieżącego miesiąca o godzinie jedenastej przed południem z jego małżonki Wiktorii z Kołodziejczyków, lat 32. Dziecku na chrzcie świętym nadano imię Stanisław.",
+                      "Rodzicami chrzestnymi byli wspomniany Andrzej Kołodziejczyk i Katarzyna Steczkowska.",
+                      "Akt podpisał ksiądz, proboszcz mszczonowski, ponieważ stawający i świadkowie nie umieją pisać."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt urodzenia nr 68, 1851, parafia Mszczonów, skanoteka.genealodzy.pl",
+                    "url": "https://skanoteka.genealodzy.pl"
+                  }
+                }
+              ]
+            },
             {
               "tytul": "Drugi ślub Stanisława, 1895",
               "elementy": [
@@ -7155,7 +7223,7 @@
                     "naglowek": "Odczyt aktu",
                     "linie": [
                       "Nr 68, Władysławów. Działo się w mieście Mszczonowie 10 marca 1851 roku o godzinie siódmej wieczorem.",
-                      "Stawił się Andrzej Adamczyk, gospodarz z Władysławowa, lat 31, w obecności Andrzeja Kołodziejczyka, parobka z Piekar, lat 25, i drugiego świadka, gospodarza, i okazał dziecię płci męskiej, urodzone we wsi Władysławów 5 bieżącego miesiąca o godzinie jedenastej przed południem z jego małżonki Wiktorii z Kołodziejczyków, lat 32. Dziecku na chrzcie świętym nadano imię Stanisław.",
+                      "Stawił się Andrzej Adamczyk, gospodarz z Władysławowa, lat 31, w obecności Andrzeja Kołodziejczyka, parobka z Piekar, lat 25, i Antoniego Kwiatkowskiego, gospodarza z Huty Wręckiej, lat 26, i okazał dziecię płci męskiej, urodzone we wsi Władysławów 5 bieżącego miesiąca o godzinie jedenastej przed południem z jego małżonki Wiktorii z Kołodziejczyków, lat 32. Dziecku na chrzcie świętym nadano imię Stanisław.",
                       "Rodzicami chrzestnymi byli wspomniany Andrzej Kołodziejczyk i Katarzyna Steczkowska.",
                       "Akt podpisał ksiądz, proboszcz mszczonowski, ponieważ stawający i świadkowie nie umieją pisać."
                     ]
@@ -7250,7 +7318,7 @@
       "lista_dzieci": [
         {
           "imie": "Marianna",
-          "opis": "",
+          "opis": "ur. 23 listopada 1847, Wymysłów; zm. 31 stycznia 1894, Marianka",
           "strona": "stanislaw-i-marianna"
         }
       ],
