@@ -5148,6 +5148,31 @@
           "tytul": "Akty",
           "historie": [
             {
+              "tytul": "Akt urodzenia Stanisława, 1851",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/mszczonow-urodzenia-1851-stanislaw-adamczyk-68.jpg",
+                    "podpis": "Akt urodzenia nr 68/1851 (Władysławów, parafia Mszczonów): Stanisław, syn Andrzeja Adamczyka i Wiktorii z Kołodziejczyków.",
+                    "zrodlo": "Archiwum Państwowe w Warszawie Oddział w Grodzisku Mazowieckim. Dostęp: Polskie Towarzystwo Genealogiczne, skanoteka.genealodzy.pl",
+                    "url": "https://skanoteka.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu",
+                    "linie": [
+                      "Nr 68, Władysławów. Działo się w mieście Mszczonowie 10 marca 1851 roku o godzinie siódmej wieczorem.",
+                      "Stawił się Andrzej Adamczyk, gospodarz z Władysławowa, lat 31, w obecności Andrzeja Kołodziejczyka, parobka z Piekar, lat 25, i Antoniego Kwiatkowskiego [?], gospodarza z Huty Wręckiej [?], lat 26, i okazał dziecię płci męskiej, urodzone we wsi Władysławów 5 bieżącego miesiąca o godzinie jedenastej przed południem z jego małżonki Wiktorii z Kołodziejczyków, lat 32. Dziecku na chrzcie świętym nadano imię Stanisław.",
+                      "Rodzicami chrzestnymi byli wspomniany Andrzej Kołodziejczyk i Katarzyna Steczkowska.",
+                      "Akt podpisał ksiądz, proboszcz mszczonowski, ponieważ stawający i świadkowie nie umieją pisać."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
               "tytul": "Drugi ślub Stanisława, 1895",
               "elementy": [
                 {
@@ -7155,7 +7180,7 @@
                     "naglowek": "Odczyt aktu",
                     "linie": [
                       "Nr 68, Władysławów. Działo się w mieście Mszczonowie 10 marca 1851 roku o godzinie siódmej wieczorem.",
-                      "Stawił się Andrzej Adamczyk, gospodarz z Władysławowa, lat 31, w obecności Andrzeja Kołodziejczyka, parobka z Piekar, lat 25, i drugiego świadka, gospodarza, i okazał dziecię płci męskiej, urodzone we wsi Władysławów 5 bieżącego miesiąca o godzinie jedenastej przed południem z jego małżonki Wiktorii z Kołodziejczyków, lat 32. Dziecku na chrzcie świętym nadano imię Stanisław.",
+                      "Stawił się Andrzej Adamczyk, gospodarz z Władysławowa, lat 31, w obecności Andrzeja Kołodziejczyka, parobka z Piekar, lat 25, i Antoniego Kwiatkowskiego [?], gospodarza z Huty Wręckiej [?], lat 26, i okazał dziecię płci męskiej, urodzone we wsi Władysławów 5 bieżącego miesiąca o godzinie jedenastej przed południem z jego małżonki Wiktorii z Kołodziejczyków, lat 32. Dziecku na chrzcie świętym nadano imię Stanisław.",
                       "Rodzicami chrzestnymi byli wspomniany Andrzej Kołodziejczyk i Katarzyna Steczkowska.",
                       "Akt podpisał ksiądz, proboszcz mszczonowski, ponieważ stawający i świadkowie nie umieją pisać."
                     ]
