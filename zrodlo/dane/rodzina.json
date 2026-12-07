@@ -6468,16 +6468,16 @@
           "opis": "ur. 27 września 1874, dom 94"
         },
         {
+          "imie": "Stanisław",
+          "opis": "ur. i ochrzczony 5 października 1876, dom 94; zm. 11 listopada 1878, pochowany 13 listopada 1878, dom 94 (2 lata, dyfteryt)"
+        },
+        {
           "imie": "Józef",
-          "opis": "ur. 7 maja 1879, dom 94; zm. 14 grudnia 1882, pochowany 16 grudnia 1882, dom 94 (3 lata, angina)"
+          "opis": "ur. 7 maja 1879, dom 94; zm. 14 grudnia 1882, pochowany 16 grudnia 1882, dom 94 (3½ roku, angina)"
         },
         {
           "imie": "Jan",
-          "opis": "ur. i ochrzczony 13 sierpnia 1882, dom 125"
-        },
-        {
-          "imie": "Stanisław",
-          "opis": "ur. 5 października 1896, dom 94"
+          "opis": "ur. i ochrzczony 13 sierpnia 1882, dom 125; zm. 27 czerwca 1907 w Płauczy Małej, pochowany 29 czerwca 1907, dom 129 (25 lat)"
         },
         {
           "imie": "Mikołaj",
@@ -6493,7 +6493,185 @@
           "opis": "córka (wspomnienia rodzinne); wyszła za Turkiewicza i zamieszkała prawdopodobnie w okolicach Lwowa. Jej syn po wyjeździe na zachód osiadł w Kluczborku."
         }
       ],
-      "tresc": []
+      "tresc": [
+        {
+          "tytul": "Akta parafialne dzieci",
+          "historie": [
+            {
+              "tytul": "Akt urodzenia Stanisława, 1876",
+              "elementy": [
+                {
+                  "akapit": "Stanisław Murzyński urodził się 5 października 1876 roku w domu nr 94 i został ochrzczony tego samego dnia. Jako rodziców podano Franciszka Murzyńskiego, syna Tomasza i Antoniny, oraz Fewronię Małaczyńską, córkę Szymona i Marii Mudrakowskiej, rolników."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/budylow-urodzenia-1876-stanislaw-murzynski.jpg",
+                    "podpis": "Liber natorum, 1876, strona 10. Wpis urodzenia Stanisława Murzyńskiego (5 października, dom nr 94).",
+                    "szeroko": true,
+                    "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 1610",
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%201610/pages/PL_1_301_1610_0050.htm"
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu",
+                    "linie": [
+                      "1876, October (październik): urodzony 5, ochrzczony 5, nr domu 94. Stanislaus (Stanisław), chłopiec (puer), z prawego łoża (legitimi). Religia katolicka.",
+                      "Parentes (rodzice): Franciscus Murzyński filius Thomae et Antoninae Szczawińska [?], czyli Franciszek Murzyński, syn Tomasza i Antoniny Szczawińskiej [?]. Mater (matka): Feuronia Malaczyńska filia Simeonis et Mariae Mudrakowska, czyli Fewronia Małaczyńska, córka Szymona i Marii Mudrakowskiej. Oboje: agricolae (rolnicy).",
+                      "Patrini (chrzestni): Romanus Malaczyński agricola, czyli Roman Małaczyński, rolnik; Sophia Peczarska, czyli Zofia Peczarska.",
+                      "Obstetrix (położna): Agnes Malaczyńska, czyli Agnieszka Małaczyńska. Baptisavit (ochrzcił): Petrus Bobowczak curatus rit. gr., czyli ks. Piotr Bobowczak, duszpasterz obrządku greckokatolickiego."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt urodzenia Stanisława Murzyńskiego, 1876, Archiwum Główne Akt Dawnych, zespół 301, sygn. 1610",
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%201610/pages/PL_1_301_1610_0050.htm"
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Akt zgonu Stanisława, 1878",
+              "elementy": [
+                {
+                  "akapit": "Stanisław zmarł 11 listopada 1878 roku w domu nr 94, w wieku 2 lat, na dyfteryt. Został pochowany 13 listopada."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/budylow-zgony-1878-stanislaw-murzynski.jpg",
+                    "podpis": "Liber mortuorum, 1878, strona 4. Wpis zgonu Stanisława Murzyńskiego (11 listopada, dom nr 94), trzeci od dołu.",
+                    "szeroko": true,
+                    "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 1610",
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%201610/pages/PL_1_301_1610_0078.htm"
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu",
+                    "linie": [
+                      "1878, November (listopad): zmarł 11, pochowany 13, nr domu 94. Stanislaus Murzyński fil. leg. Francisci et Euphrosinae Malaczyńska agricolarum nobilium, czyli Stanisław Murzyński, syn prawowity Franciszka i Eufrozyny Małaczyńskiej, rolników szlacheckiego stanu.",
+                      "Religia katolicka, płeć męska. Wiek: 2 annorum (2 lata). Przyczyna: diphteritis (dyfteryt, błonica).",
+                      "Sepelivit (pochował): Joannes Fiałkowski curatus, czyli ks. Jan Fiałkowski, duszpasterz."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt zgonu Stanisława Murzyńskiego, 1878, Archiwum Główne Akt Dawnych, zespół 301, sygn. 1610",
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%201610/pages/PL_1_301_1610_0078.htm"
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Akt urodzenia Jana, 1882",
+              "elementy": [
+                {
+                  "akapit": "Jan Murzyński urodził się 13 sierpnia 1882 roku w domu nr 125 i został ochrzczony tego samego dnia (akt nr 9). Jako rodziców podano Franciszka Murzyńskiego, syna Tomasza i Antoniny, oraz Fewronię Małaczyńską, córkę Szymona i Marii Mudrakowskiej, rolników."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/budylow-urodzenia-1882-jan-murzynski.jpg",
+                    "podpis": "Liber natorum, 1882, strona 8. Wpis urodzenia Jana Murzyńskiego (akt nr 9, 13 sierpnia, dom nr 125).",
+                    "szeroko": true,
+                    "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 1610",
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%201610/pages/PL_1_301_1610_0120.htm"
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu",
+                    "linie": [
+                      "1882, nr 9. Augustus (sierpień): urodzony 13, ochrzczony 13, nr domu 125. Joannes (Jan), chłopiec (puer), z prawego łoża (legitimi). Religia katolicka.",
+                      "Parentes (rodzice): Franciscus Murzyński agr., filius Thomae et Antoninae Szczawińska [?], czyli Franciszek Murzyński, rolnik, syn Tomasza i Antoniny Szczawińskiej [?]. Mater (matka): Feuronia Malaczyńska filia Simeonis et Mariae Mudrakowska, czyli Fewronia Małaczyńska, córka Szymona i Marii Mudrakowskiej. Agricolae (rolnicy).",
+                      "Patrini (chrzestni): Bartholomaeus Leonowicz [?] agricola, czyli Bartłomiej Leonowicz [?], rolnik; Paraskeva Bab[?] uxor Pauli agricolae, czyli Paraskewia Bab[?], żona Pawła, rolnika.",
+                      "Obstetrix (położna): Agnes Malaczyńska, czyli Agnieszka Małaczyńska. Baptisavit idem ut supra (ochrzcił ten sam co wyżej, czyli ks. Piotr Bobowczak). Ingrossavit (wpisał): Joannes Fiałkowski curatus r. l., czyli ks. Jan Fiałkowski, duszpasterz obrządku łacińskiego."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt urodzenia Jana Murzyńskiego nr 9, 1882, Archiwum Główne Akt Dawnych, zespół 301, sygn. 1610",
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%201610/pages/PL_1_301_1610_0120.htm"
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Akt zgonu Józefa, 1882",
+              "elementy": [
+                {
+                  "akapit": "Józef zmarł 14 grudnia 1882 roku w domu nr 94, w wieku 3½ roku, na anginę (akt nr 12). Został pochowany 16 grudnia."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/budylow-zgony-1882-jozef-murzynski.jpg",
+                    "podpis": "Liber mortuorum, 1882, strona 5. Wpis zgonu Józefa Murzyńskiego (akt nr 12, 14 grudnia, dom nr 94).",
+                    "szeroko": true,
+                    "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 1610",
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%201610/pages/PL_1_301_1610_0127.htm"
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu",
+                    "linie": [
+                      "1882, nr 12. December (grudzień): zmarł 14, pochowany 16, nr domu 94. Josephus Murzyński filius leg. Francisci et Feuroniae Malaczyńska agricolarum, czyli Józef Murzyński, syn prawowity Franciszka i Fewronii Małaczyńskiej, rolników.",
+                      "Religia katolicka, płeć męska. Wiek: 3½ anni (3½ roku). Przyczyna: angina (angina, dławica).",
+                      "Aspersit (pokropił): Michael Bordajkiewicz [?], czyli Michał Bordajkiewicz [?]."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt zgonu Józefa Murzyńskiego nr 12, 1882, Archiwum Główne Akt Dawnych, zespół 301, sygn. 1610",
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%201610/pages/PL_1_301_1610_0127.htm"
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Akt zgonu Jana, 1907",
+              "elementy": [
+                {
+                  "akapit": "Jan zmarł 27 czerwca 1907 roku w Płauczy Małej, w domu nr 129, w wieku 25 lat (poz. 4). Został pochowany 29 czerwca."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/budylow-zgony-1907-jan-murzynski.jpg",
+                    "podpis": "Liber mortuorum, 1907. Wpis zgonu Jana Murzyńskiego (Płaucza Mała, poz. 4, 27 czerwca, dom nr 129).",
+                    "szeroko": true,
+                    "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 1831",
+                    "url": "http://agadd2.home.net.pl/metrykalia/301/sygn.%201831/pages/1_301_0_0_1831_0271.htm"
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu",
+                    "linie": [
+                      "Pagus „Płaucza Mała”, Tomo XII, pag. 45. Poz. 4. Junius (czerwiec): zmarł 27, pochowany 29 czerwca 1907, nr domu 129. Joannes Murzyński filius legitimus Francisci et Feuroniae Malaczyńska agricolarum, czyli Jan Murzyński, syn prawowity Franciszka i Fewronii Małaczyńskiej, rolników.",
+                      "Religia katolicka, płeć męska. Wiek: 25 annorum (25 lat). Przyczyna: se suspendit (powiesił się).",
+                      "Benedixit (pobłogosławił): Franciscus Bartha Cooperator Expositus in Taurów, czyli ks. Franciszek Bartha, wikary ekspozyt w Taurowie."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt zgonu Jana Murzyńskiego, poz. 4, 1907, Archiwum Główne Akt Dawnych, zespół 301, sygn. 1831",
+                    "url": "http://agadd2.home.net.pl/metrykalia/301/sygn.%201831/pages/1_301_0_0_1831_0271.htm"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "tomasz-i-antonina",
