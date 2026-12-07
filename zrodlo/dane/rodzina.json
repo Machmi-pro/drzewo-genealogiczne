@@ -7476,6 +7476,42 @@
           "tytul": "Andrzej i Scholastyka",
           "historie": [
             {
+              "tytul": "Akt urodzenia Scholastyki, 1817",
+              "elementy": [
+                {
+                  "akapit": "W księdze urodzeń parafii Chojnata z 1817 roku zapisano pod numerem 14 urodzenie Scholastyki, córki Mateusza Rojewskiego i Katarzyny. Akt spisano 12 lutego 1817 roku rano. Dziewczynka urodziła się 10 lutego w domu pod numerem drugim. Ojciec miał 40 lat, matka 25."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/chojnata-urodzenia-1817-scholastyka-rojewska-14.jpg",
+                    "podpis": "Akt urodzenia nr 14/1817 (parafia Chojnata): Scholastyka, córka Mateusza Rojewskiego i Katarzyny (dolny wpis).",
+                    "zrodlo": "Dostęp: Polskie Towarzystwo Genealogiczne, metryki.genealodzy.pl",
+                    "url": "https://metryki.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu",
+                    "linie": [
+                      "Nr 14, Młynne [?] Kolonia. Roku tysiąc osiemset siedemnastego dnia dwunastego miesiąca lutego z rana.",
+                      "Przed nami, proboszczem chojnackim, sprawującym obowiązki urzędnika stanu cywilnego gminy chojnackiej, powiatu rawskiego, w departamencie warszawskim, stawił się włościanin Mateusz Rojewski, lat czterdzieści mający, będący ojcem dziecięcia, i okazał nam dziecię płci żeńskiej, które urodziło się w domu pod numerem drugim na dniu dziesiątym tego miesiąca i roku, oświadczając, iż jest spłodzone z niego i Katarzyny z Stępniowskich [?], lat dwadzieścia pięć mającej, jego małżonki, i że życzeniem jego jest nadać jej imię Scholastyka.",
+                      "Po uczynieniu powyższego oświadczenia i okazania dziecięcia, w przytomności włościan nieumiejących pisać: Jana Grzegorzewskiego [?], lat pięćdziesiąt mającego, i Stanisława Toszewskiego [?], lat trzydzieści dziewięć liczącego.",
+                      "Akt niniejszy urodzenia został stawającemu przeczytany i przez nas podpisany. Ksiądz Andrzej Ciemięcki [?], urzędnik cywilny."
+                    ],
+                    "uwaga": "Akt napisano po polsku. Znakiem [?] oznaczono niepewne odczyty nazwisk i nazwy miejscowości."
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt urodzenia nr 14, 1817, parafia Chojnata, metryki.genealodzy.pl",
+                    "url": "https://metryki.genealodzy.pl"
+                  }
+                }
+              ]
+            },
+            {
               "tytul": "Ślub w Chojnacie, 1835",
               "elementy": [
                 {
