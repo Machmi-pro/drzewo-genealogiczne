@@ -7413,7 +7413,7 @@
           ]
         ],
         "ur_data": "12.11.1814",
-        "ur_miejsce": "Chojnatka [?] (parafia Chojnata)",
+        "ur_miejsce": "Chojnatka (parafia Chojnata)",
         "uwaga": "W aktach urodzenia Józefa (1850) i Franciszki (1852) zapisany jako Jędrzej.",
         "zm_data": "10.01.1898",
         "zm_miejsce": "Świnice (parafia Mszczonów), jako wdowiec"
@@ -7476,6 +7476,42 @@
           "tytul": "Andrzej i Scholastyka",
           "historie": [
             {
+              "tytul": "Akt urodzenia Andrzeja, 1814",
+              "elementy": [
+                {
+                  "akapit": "W księdze urodzeń parafii Chojnata z 1814 roku zapisano pod numerem 64 urodzenie Andrzeja, syna Macieja Żukowskiego i Agaty z Cienkowskich, z Chojnatki. Akt spisano 14 listopada 1814 roku po południu. Chłopiec urodził się 12 listopada przed południem „w Kuźni”. Ojciec miał 24 lata, matka 22."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/chojnata-urodzenia-1814-andrzej-zukowski-64.jpg",
+                    "podpis": "Akt urodzenia nr 64/1814 (Chojnatka, parafia Chojnata): Andrzej, syn Macieja Żukowskiego i Agaty z Cienkowskich (dolny wpis).",
+                    "zrodlo": "Dostęp: Polskie Towarzystwo Genealogiczne, metryki.genealodzy.pl",
+                    "url": "https://metryki.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu",
+                    "linie": [
+                      "Nr 64, Choynatka. Roku tysiąc osiemset czternastego dnia czternastego miesiąca listopada po południu.",
+                      "Przed nami, proboszczem chojnackim, sprawującym obowiązki urzędnika stanu cywilnego gminy chojnackiej, powiatu rawskiego, w departamencie warszawskim, stawił się włościanin Maciej Żukowski, lat dwadzieścia cztery mający, będący ojcem dziecięcia, i okazał nam dziecię płci męskiej, które urodziło się w Kuźni na dniu dwunastym przed południem miesiąca tegoż i roku, oświadczając, iż jest spłodzone z niego i Agaty z Cienkowskich, lat dwadzieścia dwa mającej, jego małżonki, i że życzeniem jego jest nadać mu imię Andrzej.",
+                      "Po uczynieniu powyższego oświadczenia i okazania dziecięcia, w przytomności włościan nieumiejących pisać: Tomasza Smułka [?], lat czterdzieści mającego, i Andrzeja Smulskiego [?], lat trzydzieści sześć [?] liczącego.",
+                      "Akt niniejszy urodzenia został stawającemu przeczytany i przez nas podpisany. Ksiądz Andrzej Ciemięcki [?], urzędnik cywilny."
+                    ],
+                    "uwaga": "Akt napisano po polsku. Znakiem [?] oznaczono niepewne odczyty nazwisk i wieku."
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt urodzenia nr 64, 1814, parafia Chojnata, metryki.genealodzy.pl",
+                    "url": "https://metryki.genealodzy.pl"
+                  }
+                }
+              ]
+            },
+            {
               "tytul": "Akt urodzenia Scholastyki, 1817",
               "elementy": [
                 {
@@ -7515,7 +7551,7 @@
               "tytul": "Ślub w Chojnacie, 1835",
               "elementy": [
                 {
-                  "akapit": "W księdze małżeństw parafii Chojnata z 1835 roku zapisano pod numerem 2 ślub Andrzeja Żukowskiego i Scholastyki Rojewskiej. Ślub odbył się 26 stycznia 1835 roku. Andrzej był kawalerem, synem Macieja i Agaty Żukowskich mieszkających na Wymysłowie. Urodził się w Chojnatce [?] 12 listopada 1814 roku. Scholastyka była córką Mateusza i Katarzyny Rojewskich z Bud Chojnaty. Urodziła się tam 10 lutego 1817 roku."
+                  "akapit": "W księdze małżeństw parafii Chojnata z 1835 roku zapisano pod numerem 2 ślub Andrzeja Żukowskiego i Scholastyki Rojewskiej. Ślub odbył się 26 stycznia 1835 roku. Andrzej był kawalerem, synem Macieja i Agaty Żukowskich mieszkających na Wymysłowie. Urodził się w Chojnatce 12 listopada 1814 roku. Scholastyka była córką Mateusza i Katarzyny Rojewskich z Bud Chojnaty. Urodziła się tam 10 lutego 1817 roku."
                 },
                 {
                   "zdjecie": {
@@ -7531,7 +7567,7 @@
                     "naglowek": "Odczyt aktu",
                     "linie": [
                       "Nr 2, Żukoski Andrzej z Scholastyką Roieską z Bud Choynaty. Działo się w Choynacie dnia dwudziestego szóstego stycznia tysiąc osiemset trzydziestego piątego roku o godzinie drugiej z południa.",
-                      "Wiadomo czynimy, że w przytomności świadków Macieja Salamon [?], lat trzydzieści osiem, i Stanisława Seferyńskiego [?], lat czterdzieści, obydwóch gospodarzy z Wymysłowa, niekrewnych, na dniu dzisiejszym zawarte zostało religijne małżeństwo między Żukoskim Andrzejem, kawalerem, synem Macieja i Agaty Żukoskich, na teraz na Wymysłowie mieszkającemi, przy nich zostającym, a urodzonym w Choynatce [?] dnia dwunastego, a ochrzczonym dnia trzynastego listopada tysiąc osiemset czternastego roku, w przytomności rodziców,",
+                      "Wiadomo czynimy, że w przytomności świadków Macieja Salamon [?], lat trzydzieści osiem, i Stanisława Seferyńskiego [?], lat czterdzieści, obydwóch gospodarzy z Wymysłowa, niekrewnych, na dniu dzisiejszym zawarte zostało religijne małżeństwo między Żukoskim Andrzejem, kawalerem, synem Macieja i Agaty Żukoskich, na teraz na Wymysłowie mieszkającemi, przy nich zostającym, a urodzonym w Choynatce dnia dwunastego, a ochrzczonym dnia trzynastego listopada tysiąc osiemset czternastego roku, w przytomności rodziców,",
                       "a panną Scholastyką Roieską, córką Mateusza i Katarzyny Roieskich na Budach Choynaty, przy rodzicach zostającą, i tamże urodzoną dnia dziesiątego, a ochrzczoną dnia jedenastego lutego tysiąc osiemset siedemnastego roku, w przytomności swoich rodziców.",
                       "Małżeństwo to poprzedziły trzy zapowiedzi: pierwsza dnia jedenastego, druga dnia osiemnastego, a trzecia dnia dwudziestego piątego stycznia roku bieżącego. Tamowanie małżeństwa nie zaszło. Małżonkowie nowi oświadczają, iż żadnej przedślubnej umowy nie zawarli.",
                       "Akt ten małżeństwa stawającemu i świadkom przeczytany, gdy żaden pisać nie umie, podpisanym został. Ksiądz Czepkowski [?] Anzelm, proboszcz Choynaty."
@@ -8015,7 +8051,7 @@
       "lista_dzieci": [
         {
           "imie": "Andrzej",
-          "opis": "ur. 12 listopada 1814, Chojnatka [?] (parafia Chojnata). Zm. 10 stycznia 1898, Świnice (parafia Mszczonów)",
+          "opis": "ur. 12 listopada 1814, Chojnatka (parafia Chojnata). Zm. 10 stycznia 1898, Świnice (parafia Mszczonów)",
           "strona": "andrzej-zukowski-i-scholastyka"
         }
       ],
