@@ -5045,6 +5045,10 @@
             "Stanisław Józef Adamczyk, 4 (16) maja 1875, Lutkówka (akt 9)"
           ],
           [
+            "Zamieszkanie",
+            "Wymysłów, parafia Chojnata (1847); Marianka, parafia Lutkówka (1875–1894)"
+          ],
+          [
             "Wiek",
             "46 lat"
           ],
@@ -7381,6 +7385,10 @@
             "26 stycznia 1835, Chojnata (akt 2), z Andrzejem Żukowskim"
           ],
           [
+            "Zamieszkanie",
+            "Budy, parafia Chojnata, przy rodzicach (1835); Wymysłów, parafia Chojnata (1835–1852); Lechów, parafia Czerniewice (1854–1856); Jordanowice, parafia Grodzisk Mazowiecki (1859); Władysławów, parafia Mszczonów (1875, 1884)"
+          ],
+          [
             "Wiek",
             "71 lat (według aktu zgonu)"
           ]
@@ -7404,8 +7412,8 @@
             "26 stycznia 1835, Chojnata (akt 2), ze Scholastyką Rojewską"
           ],
           [
-            "Miejsce zamieszkania",
-            "Wymysłów (parafia Chojnata)"
+            "Zamieszkanie",
+            "Wymysłów, parafia Chojnata (1835–1852); Lechów, parafia Czerniewice (1854–1856); Jordanowice, parafia Grodzisk Mazowiecki (1859); Władysławów, parafia Mszczonów (1875, 1884); Świnice, parafia Mszczonów (1898)"
           ],
           [
             "Wiek",
@@ -7651,6 +7659,14 @@
                     "tekst": "Akt zgonu nr 8, 1898, parafia Mszczonów, metryki.genealodzy.pl",
                     "url": "https://metryki.genealodzy.pl"
                   }
+                }
+              ]
+            },
+            {
+              "tytul": "Miejsca zamieszkania",
+              "elementy": [
+                {
+                  "akapit": "Według akt rodzina mieszkała najpierw na Wymysłowie w parafii Chojnata: tam Andrzej mieszkał przy rodzicach w chwili ślubu w 1835 roku i tam urodziły się dzieci w latach 1836–1852. Wojciech (1854) i Anna (1856) urodzili się w Lechowie w parafii Czerniewice, a Antoni (1859) w Jordanowicach w parafii Grodzisk Mazowiecki. W 1875 roku akt ślubu córki Marianny wymienia rodziców jako gospodarzy z Władysławowa, a w 1884 roku Scholastyka zmarła we Władysławowie w parafii Mszczonów. Andrzej zmarł w 1898 roku w Świnicach w tej samej parafii."
                 }
               ]
             }
