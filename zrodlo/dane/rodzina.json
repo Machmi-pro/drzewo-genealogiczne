@@ -5032,21 +5032,25 @@
         "rodzice": "andrzej-zukowski-i-scholastyka",
         "ur_data": "23.11.1847",
         "ur_miejsce": "Wymysłów (parafia Chojnata)",
-        "zm_data": "31.01.1894",
+        "zm_data": "15.01.1894",
         "zm_miejsce": "Marianka",
-        "uwaga": "Marianna (Marcjanna). To był jej drugi związek. Data urodzenia według aktu urodzenia nr 82/1847 (parafia Chojnata): akt spisano 25 listopada 1847 roku, a dziecko urodziło się „onegdaj”, czyli przedwczoraj, o czwartej rano.",
+        "uwaga": "Marianna (Marcjanna). To był jej drugi związek. Data urodzenia według aktu urodzenia nr 82/1847 (parafia Chojnata): akt spisano 25 listopada 1847 roku, a dziecko urodziło się „onegdaj”, czyli przedwczoraj, o czwartej rano. Data zgonu według aktu zgonu nr 2/1894 (parafia Lutkówka): akt spisano 4 (16) stycznia 1894 roku, a Marianna zmarła „wczoraj”, 3 (15) stycznia, o jedenastej w nocy.",
         "fakty": [
           [
             "Ślub I",
-            "Franciszek Gładkowski, 1870, Osuchów (zmarł przed 1875 rokiem)"
+            "Franciszek Gładkowski, 1870, Osuchów (zmarł 26 kwietnia (8 maja) 1874 roku)"
           ],
           [
             "Ślub II",
-            "Stanisław Józef Adamczyk, 1875, Lutkówka (akt 9)"
+            "Stanisław Józef Adamczyk, 4 (16) maja 1875, Lutkówka (akt 9)"
           ],
           [
             "Wiek",
             "46 lat"
+          ],
+          [
+            "Przyczyna śmierci",
+            "zmarła przy porodzie nieżywego dziecka (według aktu zgonu)"
           ]
         ]
       },
@@ -5065,7 +5069,7 @@
         "fakty": [
           [
             "Ślub I",
-            "Marianna (Marcjanna) Żukowska, 1875, Lutkówka"
+            "Marianna (Marcjanna) Żukowska, 4 (16) maja 1875, Lutkówka (akt 9)"
           ],
           [
             "Ślub II",
@@ -5211,6 +5215,80 @@
                     "etykieta": "Źródło",
                     "tekst": "Akt urodzenia nr 68, 1851, parafia Mszczonów, skanoteka.genealodzy.pl",
                     "url": "https://skanoteka.genealodzy.pl"
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Ślub Marianny i Stanisława, 1875",
+              "elementy": [
+                {
+                  "akapit": "W księdze małżeństw parafii Lutkówka z 1875 roku zapisano pod numerem 9 ślub Stanisława Adamczyka i Marianny Gładkowskiej z domu Żukowskiej. Ślub odbył się w Lutkówce 4 (16) maja 1875 roku. Stanisław był kawalerem, miał 24 lata i mieszkał z rodzicami we Władysławowie. Marianna, lat 27, była wdową po Franciszku Gładkowskim, zmarłym 26 kwietnia (8 maja) 1874 roku, i mieszkała w Mariance."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/lutkowka-malzenstwa-1875-stanislaw-adamczyk-marianna-gladkowska-9.jpg",
+                    "podpis": "Akt małżeństwa nr 9/1875 (parafia Lutkówka): Stanisław Adamczyk i Marianna Gładkowska z domu Żukowska.",
+                    "zrodlo": "Dostęp: Polskie Towarzystwo Genealogiczne, metryki.genealodzy.pl",
+                    "url": "https://metryki.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu (z języka rosyjskiego)",
+                    "linie": [
+                      "Nr 9, Marianka. Działo się we wsi Lutkówka 4 (16) maja 1875 roku o godzinie szóstej po południu.",
+                      "Ogłaszamy, że w obecności świadków Antoniego Męczkowskiego [?], gospodarza, lat 60, zamieszkałego we wsi Bronisławów w parafii Mszczonów, i Franciszka Męczkowskiego [?], gospodarza, zamieszkałego w Mariance, lat 38, zawarto dziś religijny związek małżeński między Stanisławem Adamczykiem (w akcie także po polsku: Stanisław Adamczyk), kawalerem, urodzonym i zamieszkałym we wsi Władysławów w powiecie błońskim przy rodzicach gospodarzach, lat 24, synem Andrzeja Adamczyka i matki Wiktorii z Kołodziejczaków,",
+                      "a Marianną Gładkowską (w akcie także po polsku: Maryanna Gładkowska), wdową po gospodarzu Franciszku Gładkowskim, zmarłym 26 kwietnia (8 maja) 1874 roku, zamieszkałą w Mariance, urodzoną w Wymysłowie w powiecie rawskim, córką Andrzeja Żukowskiego i matki Scholastyki z Rojewskich, gospodarzy z Władysławowa [?], lat 27.",
+                      "Małżeństwo poprzedziły trzy zapowiedzi ogłoszone w kościołach parafialnych lutkowskim i mszczonowskim: 20 kwietnia (2 maja), 27 kwietnia (9 maja) i 4 (16) maja bieżącego roku. Nowożeńcy oświadczyli, że nie zawarli umowy przedślubnej. Ślubu udzielił ksiądz Antoni Jarosiński [?], administrator.",
+                      "Akt przeczytano stawającym i świadkom, którzy nie umieją pisać, i podpisał go administrator parafii Lutkówka prowadzący akta stanu cywilnego, ksiądz Antoni Jarosiński [?]."
+                    ],
+                    "uwaga": "Daty podano w dwóch kalendarzach: juliańskim i, w nawiasie, gregoriańskim. Znakiem [?] oznaczono niepewne odczyty nazwisk i nazwy miejscowości."
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt małżeństwa nr 9, 1875, parafia Lutkówka, metryki.genealodzy.pl",
+                    "url": "https://metryki.genealodzy.pl"
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Akt zgonu Marianny, 1894",
+              "elementy": [
+                {
+                  "akapit": "W księdze zgonów parafii Lutkówka z 1894 roku zapisano pod numerem 2 śmierć Marianny Adamczyk. Akt spisano 4 (16) stycznia 1894 roku. Marianna zmarła w Mariance poprzedniego dnia, 3 (15) stycznia, o jedenastej w nocy, przy porodzie nieżywego dziecka. Miała 46 lat. Pozostawiła męża Stanisława."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/lutkowka-zgony-1894-marianna-adamczyk-2.jpg",
+                    "podpis": "Akt zgonu nr 2/1894 (parafia Lutkówka): Marianna Adamczyk z domu Żukowska, z Marianki (środkowy wpis).",
+                    "zrodlo": "Dostęp: Polskie Towarzystwo Genealogiczne, metryki.genealodzy.pl",
+                    "url": "https://metryki.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu (z języka rosyjskiego)",
+                    "linie": [
+                      "Nr 2, Marianka. Działo się w Lutkówce 4 (16) stycznia 1894 roku w południe.",
+                      "Stawili się Łukasz Rojewski [?], lat 44, i Adam Rojek, lat 32, rolnicy zamieszkali w Mariance, i oświadczyli, że w Mariance wczoraj o jedenastej godzinie w nocy zmarła przy porodzie nieżywego dziecka Marianna Adamczyk (w akcie także po polsku: Maryanna Adamczyk), lat 46, żona rolnika, urodzona w Chojnacie [?], w powiecie skierniewickim, córka Andrzeja i zmarłej Scholastyki, małżonków Żukowskich, pozostawiwszy po sobie owdowiałego męża Stanisława.",
+                      "Po naocznym przekonaniu się o zgonie Marianny Adamczyk akt ten przeczytano stawającym i podpisali go ksiądz i stawający.",
+                      "Podpisy: ks. M. [?], Adam Rojek, Łukasz Rojewski [?].",
+                      "Na marginesie dopisano: przypisano [?] „umarła” oraz „1-o voto Gładkowska” [?], z podpisem księdza."
+                    ],
+                    "uwaga": "Daty podano w dwóch kalendarzach: juliańskim i, w nawiasie, gregoriańskim. Znakiem [?] oznaczono niepewne odczyty nazwisk, nazw miejscowości i dopisku na marginesie."
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt zgonu nr 2, 1894, parafia Lutkówka, metryki.genealodzy.pl",
+                    "url": "https://metryki.genealodzy.pl"
                   }
                 }
               ]
@@ -7293,7 +7371,7 @@
         "imie": "Scholastyka",
         "nazwisko": "Rojewska",
         "ur": "1817",
-        "zm": "",
+        "zm": "przed 1894",
         "ojciec": "Mateusz Rojewski",
         "matka": "Katarzyna",
         "rodzice": "mateusz-rojewski-i-katarzyna",
@@ -7301,6 +7379,10 @@
           [
             "Ślub",
             "26 stycznia 1835, Chojnata (akt 2), z Andrzejem Żukowskim"
+          ],
+          [
+            "Zgon",
+            "zmarła przed 1894 rokiem (w akcie zgonu córki Marianny z 1894 roku zapisana jako zmarła)"
           ]
         ],
         "ur_data": "10.02.1817",
@@ -7357,7 +7439,7 @@
         },
         {
           "imie": "Marianna",
-          "opis": "ur. 23 listopada 1847, Wymysłów. Ślub w 1875 roku w Lutkówce ze Stanisławem Józefem Adamczykiem (akt 9). Zm. 31 stycznia 1894, Marianka",
+          "opis": "ur. 23 listopada 1847, Wymysłów. Ślub w 1875 roku w Lutkówce ze Stanisławem Józefem Adamczykiem (akt 9). Zm. 15 stycznia 1894, Marianka",
           "strona": "stanislaw-i-marianna"
         },
         {
