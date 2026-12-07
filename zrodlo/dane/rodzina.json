@@ -5042,7 +5042,7 @@
           ],
           [
             "Ślub II",
-            "Stanisław Józef Adamczyk, 1875, Lutkówka"
+            "Stanisław Józef Adamczyk, 1875, Lutkówka (akt 9)"
           ],
           [
             "Wiek",
@@ -7337,7 +7337,7 @@
       "lista_dzieci": [
         {
           "imie": "Jan",
-          "opis": "ur. 1836, Wymysłów (parafia Chojnata) (akt 63); zm. 1839 (akt 18)"
+          "opis": "ur. 1836, Wymysłów (parafia Chojnata) (akt 63). Zm. 1839 (akt 18)"
         },
         {
           "imie": "Antonina",
@@ -7345,19 +7345,19 @@
         },
         {
           "imie": "Katarzyna",
-          "opis": "ur. 1841, Wymysłów (parafia Chojnata) (akt 50)"
+          "opis": "ur. 1841, Wymysłów (parafia Chojnata) (akt 50). Ślub w 1867 roku w Grodzisku Mazowieckim z Julianem Musialskim (akt 1)"
         },
         {
           "imie": "Franciszek",
-          "opis": "ur. 1843, Wymysłów (parafia Chojnata) (akt 67); zm. 1843 (akt 57)"
+          "opis": "ur. 1843, Wymysłów (parafia Chojnata) (akt 67). Zm. 1843 (akt 57)"
         },
         {
           "imie": "Jan",
-          "opis": "ur. 1845, Wymysłów (parafia Chojnata) (akt 46)"
+          "opis": "ur. 1845, Wymysłów (parafia Chojnata) (akt 46). Ślub w 1868 roku w Grodzisku Mazowieckim z Antoniną Murzyn (akt 7)"
         },
         {
           "imie": "Marianna",
-          "opis": "ur. 23 listopada 1847, Wymysłów; zm. 31 stycznia 1894, Marianka",
+          "opis": "ur. 23 listopada 1847, Wymysłów. Ślub w 1875 roku w Lutkówce ze Stanisławem Józefem Adamczykiem (akt 9). Zm. 31 stycznia 1894, Marianka",
           "strona": "stanislaw-i-marianna"
         },
         {
@@ -7374,7 +7374,11 @@
         },
         {
           "imie": "Anna",
-          "opis": "ur. 1856, Lechów (parafia Czerniewice) (akt 29)"
+          "opis": "ur. 1856, Lechów (parafia Czerniewice) (akt 29). Po mężu Antoniak [?]. Zm. 1930, Bartoszówka (parafia Skuły) (akt 11)"
+        },
+        {
+          "imie": "Antoni",
+          "opis": "ur. 1859, Jordanowice (parafia Grodzisk Mazowiecki) (akt 105). Ślub w 1879 roku w Skułach z Zofią Michałowską (akt 4). Ślub w 1926 roku w Skułach z Marianną Szymczak (akt 14) [?]. Zm. 1930, Skuły (akt 2)"
         }
       ],
       "tresc": [
