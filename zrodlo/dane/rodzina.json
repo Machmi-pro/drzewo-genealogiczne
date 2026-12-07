@@ -7371,7 +7371,7 @@
         "imie": "Scholastyka",
         "nazwisko": "Rojewska",
         "ur": "1817",
-        "zm": "1864",
+        "zm": "1884",
         "ojciec": "Mateusz Rojewski",
         "matka": "Katarzyna",
         "rodzice": "mateusz-rojewski-i-katarzyna",
@@ -7382,12 +7382,12 @@
           ],
           [
             "Wiek",
-            "47 lat"
+            "71 lat (według aktu zgonu)"
           ]
         ],
         "ur_data": "10.02.1817",
         "ur_miejsce": "Budy (parafia Chojnata)",
-        "zm_data": "05.11.1864",
+        "zm_data": "05.11.1884",
         "zm_miejsce": "Władysławów (parafia Mszczonów)"
       },
       "on": {
@@ -7513,15 +7513,15 @@
               ]
             },
             {
-              "tytul": "Śmierć Scholastyki, 1864",
+              "tytul": "Śmierć Scholastyki, 1884",
               "elementy": [
                 {
-                  "akapit": "W księdze zgonów parafii Mszczonów z 1864 roku zapisano pod numerem 180 śmierć Scholastyki Żukowskiej. Zmarła we wsi Władysławów 24 października (5 listopada) 1864 roku o siódmej wieczorem. Pozostawiła męża Andrzeja."
+                  "akapit": "W księdze zgonów parafii Mszczonów z 1884 roku zapisano pod numerem 180 śmierć Scholastyki Żukowskiej. Zmarła we wsi Władysławów 24 października (5 listopada) 1884 roku o siódmej wieczorem. Miała 71 lat. Pozostawiła męża Andrzeja."
                 },
                 {
                   "zdjecie": {
-                    "plik": "skany/mszczonow-zgony-1864-scholastyka-zukowska-180.jpg",
-                    "podpis": "Akt zgonu nr 180/1864 (Władysławów, parafia Mszczonów): Scholastyka Żukowska z domu Rojewska (dolny wpis).",
+                    "plik": "skany/mszczonow-zgony-1884-scholastyka-zukowska-180.jpg",
+                    "podpis": "Akt zgonu nr 180/1884 (Władysławów, parafia Mszczonów): Scholastyka Żukowska z domu Rojewska (dolny wpis).",
                     "zrodlo": "Dostęp: Polskie Towarzystwo Genealogiczne, metryki.genealodzy.pl",
                     "url": "https://metryki.genealodzy.pl",
                     "szeroko": true
@@ -7531,17 +7531,17 @@
                   "transkrypcja": {
                     "naglowek": "Odczyt aktu (z języka rosyjskiego)",
                     "linie": [
-                      "Nr 180, Władysławów. Działo się w mieście Mszczonowie 26 października (7 listopada) 1864 roku o godzinie dziesiątej rano.",
-                      "Stawili się Stanisław Laskowski [?], lat 50, i Marcin Sajka [?], lat 35, rolnicy zamieszkali we wsi Władysławów, i oświadczyli, że we wsi Władysławów 24 października (5 listopada) tego roku o godzinie siódmej wieczorem zmarła Scholastyka Żukowska (w akcie także po polsku: Scholastyka Żukowska), lat siedemdziesiąt jeden [?], córka zmarłych Mateusza i Katarzyny, małżonków Rojewskich, pozostawiwszy po sobie owdowiałego męża Andrzeja Żukowskiego.",
+                      "Nr 180, Władysławów. Działo się w mieście Mszczonowie 26 października (7 listopada) 1884 roku o godzinie dziesiątej rano.",
+                      "Stawili się Stanisław Laskowski [?], lat 50, i Marcin Sajka [?], lat 35, rolnicy zamieszkali we wsi Władysławów, i oświadczyli, że we wsi Władysławów 24 października (5 listopada) tego roku o godzinie siódmej wieczorem zmarła Scholastyka Żukowska (w akcie także po polsku: Scholastyka Żukowska), lat 71, córka zmarłych Mateusza i Katarzyny, małżonków Rojewskich, pozostawiwszy po sobie owdowiałego męża Andrzeja Żukowskiego.",
                       "Po naocznym przekonaniu się o zgonie Żukowskiej akt ten przeczytano obecnym, którzy nie umieją pisać, i podpisał go tylko ksiądz. Ks. Mar. Pankowski [?], proboszcz parafii mszczonowskiej."
                     ],
-                    "uwaga": "Daty podano w dwóch kalendarzach: juliańskim i, w nawiasie, gregoriańskim. Znakiem [?] oznaczono niepewne odczyty nazwisk i wieku."
+                    "uwaga": "Daty podano w dwóch kalendarzach: juliańskim i, w nawiasie, gregoriańskim. Znakiem [?] oznaczono niepewne odczyty nazwisk."
                   }
                 },
                 {
                   "przypis": {
                     "etykieta": "Źródło",
-                    "tekst": "Akt zgonu nr 180, 1864, parafia Mszczonów, metryki.genealodzy.pl",
+                    "tekst": "Akt zgonu nr 180, 1884, parafia Mszczonów, metryki.genealodzy.pl",
                     "url": "https://metryki.genealodzy.pl"
                   }
                 }
@@ -8011,7 +8011,7 @@
       "lista_dzieci": [
         {
           "imie": "Scholastyka",
-          "opis": "ur. 10 lutego 1817, Budy (parafia Chojnata). Zm. 5 listopada 1864, Władysławów (parafia Mszczonów)",
+          "opis": "ur. 10 lutego 1817, Budy (parafia Chojnata). Zm. 5 listopada 1884, Władysławów (parafia Mszczonów)",
           "strona": "andrzej-zukowski-i-scholastyka"
         }
       ],
