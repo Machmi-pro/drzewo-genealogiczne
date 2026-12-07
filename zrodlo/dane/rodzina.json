@@ -7371,7 +7371,7 @@
         "imie": "Scholastyka",
         "nazwisko": "Rojewska",
         "ur": "1817",
-        "zm": "przed 1894",
+        "zm": "1864",
         "ojciec": "Mateusz Rojewski",
         "matka": "Katarzyna",
         "rodzice": "mateusz-rojewski-i-katarzyna",
@@ -7381,18 +7381,20 @@
             "26 stycznia 1835, Chojnata (akt 2), z Andrzejem Żukowskim"
           ],
           [
-            "Zgon",
-            "zmarła przed 1894 rokiem (w akcie zgonu córki Marianny z 1894 roku zapisana jako zmarła)"
+            "Wiek",
+            "47 lat"
           ]
         ],
         "ur_data": "10.02.1817",
-        "ur_miejsce": "Budy (parafia Chojnata)"
+        "ur_miejsce": "Budy (parafia Chojnata)",
+        "zm_data": "05.11.1864",
+        "zm_miejsce": "Władysławów (parafia Mszczonów)"
       },
       "on": {
         "imie": "Andrzej",
         "nazwisko": "Żukowski",
         "ur": "1814",
-        "zm": "",
+        "zm": "1898",
         "ojciec": "Maciej Żukowski",
         "matka": "Agata Cienkowska",
         "rodzice": "maciej-zukowski-i-agata",
@@ -7404,11 +7406,17 @@
           [
             "Miejsce zamieszkania",
             "Wymysłów (parafia Chojnata)"
+          ],
+          [
+            "Wiek",
+            "82 lata (według aktu zgonu)"
           ]
         ],
         "ur_data": "12.11.1814",
         "ur_miejsce": "Chojnatka [?] (parafia Chojnata)",
-        "uwaga": "W aktach urodzenia Józefa (1850) i Franciszki (1852) zapisany jako Jędrzej."
+        "uwaga": "W aktach urodzenia Józefa (1850) i Franciszki (1852) zapisany jako Jędrzej.",
+        "zm_data": "10.01.1898",
+        "zm_miejsce": "Świnice (parafia Mszczonów), jako wdowiec"
       },
       "dzieci": [
         {
@@ -7499,6 +7507,76 @@
                   "przypis": {
                     "etykieta": "Źródło",
                     "tekst": "Akt małżeństwa nr 2, 1835, parafia Chojnata, metryki.genealodzy.pl",
+                    "url": "https://metryki.genealodzy.pl"
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Śmierć Scholastyki, 1864",
+              "elementy": [
+                {
+                  "akapit": "W księdze zgonów parafii Mszczonów z 1864 roku zapisano pod numerem 180 śmierć Scholastyki Żukowskiej. Zmarła we wsi Władysławów 24 października (5 listopada) 1864 roku o siódmej wieczorem. Pozostawiła męża Andrzeja."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/mszczonow-zgony-1864-scholastyka-zukowska-180.jpg",
+                    "podpis": "Akt zgonu nr 180/1864 (Władysławów, parafia Mszczonów): Scholastyka Żukowska z domu Rojewska (dolny wpis).",
+                    "zrodlo": "Dostęp: Polskie Towarzystwo Genealogiczne, metryki.genealodzy.pl",
+                    "url": "https://metryki.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu (z języka rosyjskiego)",
+                    "linie": [
+                      "Nr 180, Władysławów. Działo się w mieście Mszczonowie 26 października (7 listopada) 1864 roku o godzinie dziesiątej rano.",
+                      "Stawili się Stanisław Laskowski [?], lat 50, i Marcin Sajka [?], lat 35, rolnicy zamieszkali we wsi Władysławów, i oświadczyli, że we wsi Władysławów 24 października (5 listopada) tego roku o godzinie siódmej wieczorem zmarła Scholastyka Żukowska (w akcie także po polsku: Scholastyka Żukowska), lat siedemdziesiąt jeden [?], córka zmarłych Mateusza i Katarzyny, małżonków Rojewskich, pozostawiwszy po sobie owdowiałego męża Andrzeja Żukowskiego.",
+                      "Po naocznym przekonaniu się o zgonie Żukowskiej akt ten przeczytano obecnym, którzy nie umieją pisać, i podpisał go tylko ksiądz. Ks. Mar. Pankowski [?], proboszcz parafii mszczonowskiej."
+                    ],
+                    "uwaga": "Daty podano w dwóch kalendarzach: juliańskim i, w nawiasie, gregoriańskim. Znakiem [?] oznaczono niepewne odczyty nazwisk i wieku."
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt zgonu nr 180, 1864, parafia Mszczonów, metryki.genealodzy.pl",
+                    "url": "https://metryki.genealodzy.pl"
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Śmierć Andrzeja, 1898",
+              "elementy": [
+                {
+                  "akapit": "W księdze zgonów parafii Mszczonów z 1898 roku zapisano pod numerem 8 śmierć Andrzeja Żukowskiego, wdowca. Zmarł w Świnicach 29 grudnia 1897 (10 stycznia 1898) roku o szóstej rano. Miał 82 lata. Mieszkał przy krewnych."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/mszczonow-zgony-1898-andrzej-zukowski-8.jpg",
+                    "podpis": "Akt zgonu nr 8/1898 (Świnice, parafia Mszczonów): Andrzej Żukowski, syn Macieja i Agaty (środkowy wpis).",
+                    "zrodlo": "Dostęp: Polskie Towarzystwo Genealogiczne, metryki.genealodzy.pl",
+                    "url": "https://metryki.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu (z języka rosyjskiego)",
+                    "linie": [
+                      "Nr 8, Świnice. Działo się w mieście Mszczonowie 31 grudnia 1897 (12 stycznia 1898) roku o godzinie jedenastej rano.",
+                      "Stawili się Antoni Sekora [?], lat 40, i Wojciech Antoniak, lat 38, rolnicy ze Świnic, i oświadczyli, że w Świnicach 29 grudnia 1897 (10 stycznia 1898) roku o godzinie szóstej rano zmarł Andrzej Żukowski (w akcie także po polsku: Andrzej Żukowski), wdowiec, przy krewnych, lat 82, urodzony w Chojnacie, syn Macieja i Agaty, małżonków Żukowskich.",
+                      "Po naocznym przekonaniu się o zgonie Andrzeja Żukowskiego akt ten przeczytano obecnym, którzy nie umieją pisać, i podpisał go ksiądz. Ks. W. Tyszczyński [?], administrator [?] parafii mszczonowskiej."
+                    ],
+                    "uwaga": "Daty podano w dwóch kalendarzach: juliańskim i, w nawiasie, gregoriańskim. Znakiem [?] oznaczono niepewne odczyty nazwisk."
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt zgonu nr 8, 1898, parafia Mszczonów, metryki.genealodzy.pl",
                     "url": "https://metryki.genealodzy.pl"
                   }
                 }
@@ -7901,7 +7979,7 @@
       "lista_dzieci": [
         {
           "imie": "Andrzej",
-          "opis": "ur. 12 listopada 1814, Chojnatka [?] (parafia Chojnata)",
+          "opis": "ur. 12 listopada 1814, Chojnatka [?] (parafia Chojnata). Zm. 10 stycznia 1898, Świnice (parafia Mszczonów)",
           "strona": "andrzej-zukowski-i-scholastyka"
         }
       ],
@@ -7933,7 +8011,7 @@
       "lista_dzieci": [
         {
           "imie": "Scholastyka",
-          "opis": "ur. 10 lutego 1817, Budy (parafia Chojnata)",
+          "opis": "ur. 10 lutego 1817, Budy (parafia Chojnata). Zm. 5 listopada 1864, Władysławów (parafia Mszczonów)",
           "strona": "andrzej-zukowski-i-scholastyka"
         }
       ],
