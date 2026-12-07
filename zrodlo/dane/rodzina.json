@@ -5032,9 +5032,9 @@
         "rodzice": "andrzej-zukowski-i-scholastyka",
         "ur_data": "23.11.1847",
         "ur_miejsce": "Wymysłów (parafia Chojnata)",
-        "zm_data": "31.01.1894",
+        "zm_data": "15.01.1894",
         "zm_miejsce": "Marianka",
-        "uwaga": "Marianna (Marcjanna). To był jej drugi związek. Data urodzenia według aktu urodzenia nr 82/1847 (parafia Chojnata): akt spisano 25 listopada 1847 roku, a dziecko urodziło się „onegdaj”, czyli przedwczoraj, o czwartej rano.",
+        "uwaga": "Marianna (Marcjanna). To był jej drugi związek. Data urodzenia według aktu urodzenia nr 82/1847 (parafia Chojnata): akt spisano 25 listopada 1847 roku, a dziecko urodziło się „onegdaj”, czyli przedwczoraj, o czwartej rano. Data zgonu według aktu zgonu nr 2/1894 (parafia Lutkówka): akt spisano 4 (16) stycznia 1894 roku, a Marianna zmarła „wczoraj”, 3 (15) stycznia, o jedenastej w nocy.",
         "fakty": [
           [
             "Ślub I",
@@ -5047,6 +5047,10 @@
           [
             "Wiek",
             "46 lat"
+          ],
+          [
+            "Przyczyna śmierci",
+            "zmarła przy porodzie nieżywego dziecka (według aktu zgonu)"
           ]
         ]
       },
@@ -5247,6 +5251,43 @@
                   "przypis": {
                     "etykieta": "Źródło",
                     "tekst": "Akt małżeństwa nr 9, 1875, parafia Lutkówka, metryki.genealodzy.pl",
+                    "url": "https://metryki.genealodzy.pl"
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Akt zgonu Marianny, 1894",
+              "elementy": [
+                {
+                  "akapit": "W księdze zgonów parafii Lutkówka z 1894 roku zapisano pod numerem 2 śmierć Marianny Adamczyk. Akt spisano 4 (16) stycznia 1894 roku. Marianna zmarła w Mariance poprzedniego dnia, 3 (15) stycznia, o jedenastej w nocy, przy porodzie nieżywego dziecka. Miała 46 lat. Pozostawiła męża Stanisława."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/lutkowka-zgony-1894-marianna-adamczyk-2.jpg",
+                    "podpis": "Akt zgonu nr 2/1894 (parafia Lutkówka): Marianna Adamczyk z domu Żukowska, z Marianki (środkowy wpis).",
+                    "zrodlo": "Dostęp: Polskie Towarzystwo Genealogiczne, metryki.genealodzy.pl",
+                    "url": "https://metryki.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu (z języka rosyjskiego)",
+                    "linie": [
+                      "Nr 2, Marianka. Działo się w Lutkówce 4 (16) stycznia 1894 roku w południe.",
+                      "Stawili się Łukasz Rojewski [?], lat 44, i Adam Rojek, lat 32, rolnicy zamieszkali w Mariance, i oświadczyli, że w Mariance wczoraj o jedenastej godzinie w nocy zmarła przy porodzie nieżywego dziecka Marianna Adamczyk (w akcie także po polsku: Maryanna Adamczyk), lat 46, żona rolnika, urodzona w Chojnacie [?], w powiecie skierniewickim, córka Andrzeja i zmarłej Scholastyki, małżonków Żukowskich, pozostawiwszy po sobie owdowiałego męża Stanisława.",
+                      "Po naocznym przekonaniu się o zgonie Marianny Adamczyk akt ten przeczytano stawającym i podpisali go ksiądz i stawający.",
+                      "Podpisy: ks. M. [?], Adam Rojek, Łukasz Rojewski [?].",
+                      "Na marginesie dopisano: przypisano [?] „umarła” oraz „1-o voto Gładkowska” [?], z podpisem księdza."
+                    ],
+                    "uwaga": "Daty podano w dwóch kalendarzach: juliańskim i, w nawiasie, gregoriańskim. Znakiem [?] oznaczono niepewne odczyty nazwisk, nazw miejscowości i dopisku na marginesie."
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt zgonu nr 2, 1894, parafia Lutkówka, metryki.genealodzy.pl",
                     "url": "https://metryki.genealodzy.pl"
                   }
                 }
@@ -7330,7 +7371,7 @@
         "imie": "Scholastyka",
         "nazwisko": "Rojewska",
         "ur": "1817",
-        "zm": "",
+        "zm": "przed 1894",
         "ojciec": "Mateusz Rojewski",
         "matka": "Katarzyna",
         "rodzice": "mateusz-rojewski-i-katarzyna",
@@ -7338,6 +7379,10 @@
           [
             "Ślub",
             "26 stycznia 1835, Chojnata (akt 2), z Andrzejem Żukowskim"
+          ],
+          [
+            "Zgon",
+            "zmarła przed 1894 rokiem (w akcie zgonu córki Marianny z 1894 roku zapisana jako zmarła)"
           ]
         ],
         "ur_data": "10.02.1817",
@@ -7394,7 +7439,7 @@
         },
         {
           "imie": "Marianna",
-          "opis": "ur. 23 listopada 1847, Wymysłów. Ślub w 1875 roku w Lutkówce ze Stanisławem Józefem Adamczykiem (akt 9). Zm. 31 stycznia 1894, Marianka",
+          "opis": "ur. 23 listopada 1847, Wymysłów. Ślub w 1875 roku w Lutkówce ze Stanisławem Józefem Adamczykiem (akt 9). Zm. 15 stycznia 1894, Marianka",
           "strona": "stanislaw-i-marianna"
         },
         {
