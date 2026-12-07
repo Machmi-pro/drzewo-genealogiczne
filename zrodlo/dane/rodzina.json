@@ -6464,8 +6464,12 @@
       ],
       "lista_dzieci": [
         {
+          "imie": "Bartłomiej",
+          "opis": "ur. około 1864; zm. 14 listopada 1878, pochowany 16 listopada 1878, dom 94 (14 lat, dyfteryt)"
+        },
+        {
           "imie": "Władysław",
-          "opis": "ur. 27 września 1874, dom 94"
+          "opis": "ur. i ochrzczony 27 września 1874, dom 94; zm. 2 listopada 1878, pochowany 4 listopada 1878, dom 94 (4 lata, dyfteryt)"
         },
         {
           "imie": "Stanisław",
@@ -6473,7 +6477,7 @@
         },
         {
           "imie": "Józef",
-          "opis": "ur. 7 maja 1879, dom 94; zm. 14 grudnia 1882, pochowany 16 grudnia 1882, dom 94 (3½ roku, angina)"
+          "opis": "ur. i ochrzczony 7 maja 1879, dom 94; zm. 14 grudnia 1882, pochowany 16 grudnia 1882, dom 94 (3½ roku, angina)"
         },
         {
           "imie": "Jan",
@@ -6497,6 +6501,39 @@
         {
           "tytul": "Akta parafialne dzieci",
           "historie": [
+            {
+              "tytul": "Akt urodzenia Władysława, 1874",
+              "elementy": [
+                {
+                  "akapit": "Władysław Murzyński urodził się 27 września 1874 roku w domu nr 94 i został ochrzczony tego samego dnia. Jako rodziców podano Franciszka Murzyńskiego, syna Tomasza i Antoniny, oraz Fewronię, córkę Szymona i Marii Mudrakowskiej, rolników."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/budylow-urodzenia-1874-wladyslaw-murzynski.jpg",
+                    "podpis": "Liber natorum, 1874. Wpis urodzenia Władysława Murzyńskiego (27 września, dom nr 94).",
+                    "szeroko": true,
+                    "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 1610"
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu",
+                    "linie": [
+                      "1874, September (wrzesień): urodzony 27, ochrzczony 27, nr domu 94. Ladislaus (Władysław), chłopiec (puer), z prawego łoża (legitimi). Religia katolicka.",
+                      "Parentes (rodzice): Franciscus Murzyński agricola filius Thomae et Antoninae Szczawińska [?], czyli Franciszek Murzyński, rolnik, syn Tomasza i Antoniny Szczawińskiej [?]. Mat. (matka): Eufrosina filia Simeonis et Mariae Mudrakowska, czyli Eufrozyna (Fewronia), córka Szymona i Marii Mudrakowskiej. Agricolarum (rolnicy).",
+                      "Patrini (chrzestni): Thomas Malaczyński agricola, czyli Tomasz Małaczyński, rolnik; Anna Szczawińska [?] uxor Ignatii, czyli Anna Szczawińska [?], żona Ignacego.",
+                      "Obstetrix (położna): Agnes Malaczyńska, czyli Agnieszka Małaczyńska. Baptisavit (ochrzcił): Joannes Fiałkowski Administrator, czyli ks. Jan Fiałkowski, administrator parafii."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt urodzenia Władysława Murzyńskiego, 1874, Archiwum Główne Akt Dawnych, zespół 301, sygn. 1610"
+                  }
+                }
+              ]
+            },
             {
               "tytul": "Akt urodzenia Stanisława, 1876",
               "elementy": [
@@ -6533,15 +6570,15 @@
               ]
             },
             {
-              "tytul": "Akt zgonu Stanisława, 1878",
+              "tytul": "Akty zgonu Władysława, Stanisława i Bartłomieja, 1878",
               "elementy": [
                 {
-                  "akapit": "Stanisław zmarł 11 listopada 1878 roku w domu nr 94, w wieku 2 lat, na dyfteryt. Został pochowany 13 listopada."
+                  "akapit": "W listopadzie 1878 roku w domu nr 94 zmarło na dyfteryt troje synów Franciszka i Fewronii: Władysław 2 listopada, w wieku 4 lat (pochowany 4 listopada), Stanisław 11 listopada, w wieku 2 lat (pochowany 13 listopada), i Bartłomiej 14 listopada, w wieku 14 lat (pochowany 16 listopada)."
                 },
                 {
                   "zdjecie": {
                     "plik": "skany/budylow-zgony-1878-stanislaw-murzynski.jpg",
-                    "podpis": "Liber mortuorum, 1878, strona 4. Wpis zgonu Stanisława Murzyńskiego (11 listopada, dom nr 94), trzeci od dołu.",
+                    "podpis": "Liber mortuorum, 1878, strona 4. Wpisy zgonu Władysława (2 listopada), Stanisława (11 listopada) i Bartłomieja Murzyńskich (14 listopada), dom nr 94; trzy z czterech ostatnich wpisów na stronie.",
                     "szeroko": true,
                     "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 1610",
                     "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%201610/pages/PL_1_301_1610_0078.htm"
@@ -6549,19 +6586,52 @@
                 },
                 {
                   "transkrypcja": {
-                    "naglowek": "Odczyt wpisu",
+                    "naglowek": "Odczyt wpisów",
                     "linie": [
-                      "1878, November (listopad): zmarł 11, pochowany 13, nr domu 94. Stanislaus Murzyński fil. leg. Francisci et Euphrosinae Malaczyńska agricolarum nobilium, czyli Stanisław Murzyński, syn prawowity Franciszka i Eufrozyny Małaczyńskiej, rolników szlacheckiego stanu.",
-                      "Religia katolicka, płeć męska. Wiek: 2 annorum (2 lata). Przyczyna: diphteritis (dyfteryt, błonica).",
-                      "Sepelivit (pochował): Joannes Fiałkowski curatus, czyli ks. Jan Fiałkowski, duszpasterz."
+                      "1878, November (listopad): zmarł 2, pochowany 4, nr domu 94. Ladislaus Murzyński fil. leg. Francisci et Euphrosinae Mudrakowska, czyli Władysław Murzyński, syn prawowity Franciszka i Eufrozyny Mudrakowskiej. Religia katolicka, płeć męska. Wiek: 4 annor. (4 lata). Przyczyna: diphteritis (dyfteryt, błonica). Sep. (pochował): Joannes Fiałkowski curatus.",
+                      "Zmarł 11, pochowany 13, nr domu 94. Stanislaus Murzyński fil. leg. Francisci et Euphrosinae Malaczyńska agricolarum nobilium, czyli Stanisław Murzyński, syn prawowity Franciszka i Eufrozyny Małaczyńskiej, rolników szlacheckiego stanu. Religia katolicka, płeć męska. Wiek: 2 annor. (2 lata). Przyczyna: diphteritis (dyfteryt, błonica). Sep. (pochował): Joannes Fiałkowski curatus.",
+                      "Zmarł 14, pochowany 16, nr domu 94. Bartholomaeus Murzyński fil. leg. Francisci et Euphrosinae Mudrakowska agricolar., czyli Bartłomiej Murzyński, syn prawowity Franciszka i Eufrozyny Mudrakowskiej, rolników. Religia katolicka, płeć męska. Wiek: 14 annorum (14 lat). Przyczyna: diphteritis (dyfteryt, błonica). Sep. (pochował): Joannes Fiałkowski curatus, czyli ks. Jan Fiałkowski, duszpasterz."
                     ]
                   }
                 },
                 {
                   "przypis": {
                     "etykieta": "Źródło",
-                    "tekst": "Akt zgonu Stanisława Murzyńskiego, 1878, Archiwum Główne Akt Dawnych, zespół 301, sygn. 1610",
+                    "tekst": "Akty zgonu Władysława, Stanisława i Bartłomieja Murzyńskich, 1878, Archiwum Główne Akt Dawnych, zespół 301, sygn. 1610",
                     "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%201610/pages/PL_1_301_1610_0078.htm"
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Akt urodzenia Józefa, 1879",
+              "elementy": [
+                {
+                  "akapit": "Józef Murzyński urodził się 7 maja 1879 roku w Płauczy Małej, w domu nr 94, i został ochrzczony tego samego dnia (akt nr 5). Jako rodziców podano Franciszka Murzyńskiego, syna Tomasza i Antoniny, oraz Fewronię Małaczyńską, córkę Szymona i Marii Mudrakowskiej, rolników."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/budylow-urodzenia-1879-jozef-murzynski.jpg",
+                    "podpis": "Liber natorum, 1879, pag. 7. Wpis urodzenia Józefa Murzyńskiego (Płaucza Mała, akt nr 5, 7 maja, dom nr 94).",
+                    "szeroko": true,
+                    "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 1610"
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu",
+                    "linie": [
+                      "Pagus „Płaucza mała”, Tomo III, pag. 36–38. 1879, nr 5. Majus (maj): urodzony 7, ochrzczony 7, nr domu 94. Josephus (Józef), chłopiec (puer), z prawego łoża (legitimi). Religia katolicka.",
+                      "Parentes (rodzice): Franciscus Murzyński agricola filius Thomae et Antoninae Szczawińska [?], czyli Franciszek Murzyński, rolnik, syn Tomasza i Antoniny Szczawińskiej [?]. Mater (matka): Feuronia Malaczyńska filia Simeonis et Mariae Mudrakowska, czyli Fewronia Małaczyńska, córka Szymona i Marii Mudrakowskiej. Agricolarum (rolnicy).",
+                      "Patrini (chrzestni): Carolus Radaczyński agricola, czyli Karol Radaczyński, rolnik; Justina Malaczyńska uxor Thomae, czyli Justyna Małaczyńska, żona Tomasza.",
+                      "Obstetrix (położna): Maria Malaczyńska, czyli Maria Małaczyńska. Bapt. (ochrzcił): Michael Bondajkiewicz Cooperator, czyli ks. Michał Bondajkiewicz, wikary."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt urodzenia Józefa Murzyńskiego nr 5, 1879, Archiwum Główne Akt Dawnych, zespół 301, sygn. 1610"
                   }
                 }
               ]
@@ -6622,7 +6692,7 @@
                     "linie": [
                       "1882, nr 12. December (grudzień): zmarł 14, pochowany 16, nr domu 94. Josephus Murzyński filius leg. Francisci et Feuroniae Malaczyńska agricolarum, czyli Józef Murzyński, syn prawowity Franciszka i Fewronii Małaczyńskiej, rolników.",
                       "Religia katolicka, płeć męska. Wiek: 3½ anni (3½ roku). Przyczyna: angina (angina, dławica).",
-                      "Aspersit (pokropił): Michael Bordajkiewicz [?], czyli Michał Bordajkiewicz [?]."
+                      "Aspersit (pokropił): Michael Bondajkiewicz, czyli ks. Michał Bondajkiewicz."
                     ]
                   }
                 },
