@@ -7325,7 +7325,8 @@
           ]
         ],
         "ur_data": "12.11.1814",
-        "ur_miejsce": "Chojnatka [?] (parafia Chojnata)"
+        "ur_miejsce": "Chojnatka [?] (parafia Chojnata)",
+        "uwaga": "W aktach urodzenia Józefa (1850) i Franciszki (1852) zapisany jako Jędrzej."
       },
       "dzieci": [
         {
@@ -7358,6 +7359,22 @@
           "imie": "Marianna",
           "opis": "ur. 23 listopada 1847, Wymysłów; zm. 31 stycznia 1894, Marianka",
           "strona": "stanislaw-i-marianna"
+        },
+        {
+          "imie": "Józef",
+          "opis": "ur. 1850, Wymysłów (parafia Chojnata) (akt 8)"
+        },
+        {
+          "imie": "Franciszka",
+          "opis": "ur. 1852, Wymysłów (parafia Chojnata) (akt 20)"
+        },
+        {
+          "imie": "Wojciech",
+          "opis": "ur. 1854, Lechów (parafia Czerniewice) (akt 22)"
+        },
+        {
+          "imie": "Anna",
+          "opis": "ur. 1856, Lechów (parafia Czerniewice) (akt 29)"
         }
       ],
       "tresc": [
