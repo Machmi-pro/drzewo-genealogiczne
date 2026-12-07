@@ -7292,12 +7292,19 @@
       "ona": {
         "imie": "Scholastyka",
         "nazwisko": "Rojewska",
-        "ur": "",
+        "ur": "1817",
         "zm": "",
         "ojciec": "Mateusz Rojewski",
         "matka": "Katarzyna",
         "rodzice": "mateusz-rojewski-i-katarzyna",
-        "fakty": []
+        "fakty": [
+          [
+            "Ślub",
+            "26 stycznia 1835, Chojnata (akt 2), z Andrzejem Żukowskim"
+          ]
+        ],
+        "ur_data": "10.02.1817",
+        "ur_miejsce": "Budy (parafia Chojnata)"
       },
       "on": {
         "imie": "Andrzej",
@@ -7307,7 +7314,19 @@
         "ojciec": "Maciej Żukowski",
         "matka": "Agata Cienkowska",
         "rodzice": "maciej-zukowski-i-agata",
-        "fakty": []
+        "fakty": [
+          [
+            "Ślub",
+            "26 stycznia 1835, Chojnata (akt 2), ze Scholastyką Rojewską"
+          ],
+          [
+            "Miejsce zamieszkania",
+            "Wymysłów (parafia Chojnata)"
+          ]
+        ],
+        "ur_data": "12.11.1814",
+        "ur_miejsce": "Chojnatka [?] (parafia Chojnata)",
+        "uwaga": "W aktach urodzenia Józefa (1850) i Franciszki (1852) zapisany jako Jędrzej."
       },
       "dzieci": [
         {
@@ -7317,12 +7336,91 @@
       ],
       "lista_dzieci": [
         {
+          "imie": "Jan",
+          "opis": "ur. 1836, Wymysłów (parafia Chojnata) (akt 63); zm. 1839 (akt 18)"
+        },
+        {
+          "imie": "Antonina",
+          "opis": "ur. 1839, Wymysłów (parafia Chojnata) (akt 25)"
+        },
+        {
+          "imie": "Katarzyna",
+          "opis": "ur. 1841, Wymysłów (parafia Chojnata) (akt 50)"
+        },
+        {
+          "imie": "Franciszek",
+          "opis": "ur. 1843, Wymysłów (parafia Chojnata) (akt 67); zm. 1843 (akt 57)"
+        },
+        {
+          "imie": "Jan",
+          "opis": "ur. 1845, Wymysłów (parafia Chojnata) (akt 46)"
+        },
+        {
           "imie": "Marianna",
           "opis": "ur. 23 listopada 1847, Wymysłów; zm. 31 stycznia 1894, Marianka",
           "strona": "stanislaw-i-marianna"
+        },
+        {
+          "imie": "Józef",
+          "opis": "ur. 1850, Wymysłów (parafia Chojnata) (akt 8)"
+        },
+        {
+          "imie": "Franciszka",
+          "opis": "ur. 1852, Wymysłów (parafia Chojnata) (akt 20)"
+        },
+        {
+          "imie": "Wojciech",
+          "opis": "ur. 1854, Lechów (parafia Czerniewice) (akt 22)"
+        },
+        {
+          "imie": "Anna",
+          "opis": "ur. 1856, Lechów (parafia Czerniewice) (akt 29)"
         }
       ],
-      "tresc": []
+      "tresc": [
+        {
+          "tytul": "Andrzej i Scholastyka",
+          "historie": [
+            {
+              "tytul": "Ślub w Chojnacie, 1835",
+              "elementy": [
+                {
+                  "akapit": "W księdze małżeństw parafii Chojnata z 1835 roku zapisano pod numerem 2 ślub Andrzeja Żukowskiego i Scholastyki Rojewskiej. Ślub odbył się 26 stycznia 1835 roku. Andrzej był kawalerem, synem Macieja i Agaty Żukowskich mieszkających na Wymysłowie. Urodził się w Chojnatce [?] 12 listopada 1814 roku. Scholastyka była córką Mateusza i Katarzyny Rojewskich z Bud Chojnaty. Urodziła się tam 10 lutego 1817 roku."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/chojnata-malzenstwa-1835-andrzej-zukowski-2.jpg",
+                    "podpis": "Akt małżeństwa nr 2/1835 (parafia Chojnata): Andrzej Żukowski i Scholastyka Rojewska (dolny wpis).",
+                    "zrodlo": "Dostęp: Polskie Towarzystwo Genealogiczne, metryki.genealodzy.pl",
+                    "url": "https://metryki.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu",
+                    "linie": [
+                      "Nr 2, Żukoski Andrzej z Scholastyką Roieską z Bud Choynaty. Działo się w Choynacie dnia dwudziestego szóstego stycznia tysiąc osiemset trzydziestego piątego roku o godzinie drugiej z południa.",
+                      "Wiadomo czynimy, że w przytomności świadków Macieja Salamon [?], lat trzydzieści osiem, i Stanisława Seferyńskiego [?], lat czterdzieści, obydwóch gospodarzy z Wymysłowa, niekrewnych, na dniu dzisiejszym zawarte zostało religijne małżeństwo między Żukoskim Andrzejem, kawalerem, synem Macieja i Agaty Żukoskich, na teraz na Wymysłowie mieszkającemi, przy nich zostającym, a urodzonym w Choynatce [?] dnia dwunastego, a ochrzczonym dnia trzynastego listopada tysiąc osiemset czternastego roku, w przytomności rodziców,",
+                      "a panną Scholastyką Roieską, córką Mateusza i Katarzyny Roieskich na Budach Choynaty, przy rodzicach zostającą, i tamże urodzoną dnia dziesiątego, a ochrzczoną dnia jedenastego lutego tysiąc osiemset siedemnastego roku, w przytomności swoich rodziców.",
+                      "Małżeństwo to poprzedziły trzy zapowiedzi: pierwsza dnia jedenastego, druga dnia osiemnastego, a trzecia dnia dwudziestego piątego stycznia roku bieżącego. Tamowanie małżeństwa nie zaszło. Małżonkowie nowi oświadczają, iż żadnej przedślubnej umowy nie zawarli.",
+                      "Akt ten małżeństwa stawającemu i świadkom przeczytany, gdy żaden pisać nie umie, podpisanym został. Ksiądz Czepkowski [?] Anzelm, proboszcz Choynaty."
+                    ],
+                    "uwaga": "Akt napisano po polsku. Nazwiska odczytano tak, jak je zapisano: „Żukoski” (Żukowski) i „Roieska” (Rojewska). Znakiem [?] oznaczono niepewne odczyty nazwisk i nazwy miejscowości."
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt małżeństwa nr 2, 1835, parafia Chojnata, metryki.genealodzy.pl",
+                    "url": "https://metryki.genealodzy.pl"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "mikolaj-pietrasik-i-agnieszka",
@@ -7717,7 +7815,7 @@
       "lista_dzieci": [
         {
           "imie": "Andrzej",
-          "opis": "",
+          "opis": "ur. 12 listopada 1814, Chojnatka [?] (parafia Chojnata)",
           "strona": "andrzej-zukowski-i-scholastyka"
         }
       ],
@@ -7749,7 +7847,7 @@
       "lista_dzieci": [
         {
           "imie": "Scholastyka",
-          "opis": "",
+          "opis": "ur. 10 lutego 1817, Budy (parafia Chojnata)",
           "strona": "andrzej-zukowski-i-scholastyka"
         }
       ],
