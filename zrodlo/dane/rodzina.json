@@ -5790,6 +5790,17 @@
               "tytul": "Akta parafialne",
               "elementy": [
                 {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu ślubu, 1829",
+                    "linie": [
+                      "Liber copulatorum, 1829, pagus „Płaucza parva” (Płaucza Mała). Miesiąc: luty (Februarii), dzień 22 [?], nr domu 22.",
+                      "Sponsus (pan młody): Michael Sarnicki, [filius] Mathiae et Reginae Gutowska [?], czyli Michał Sarnicki, syn Macieja i Reginy Gutowskiej [?]. Religia katolicka, lat 28, kawaler (caelebs).",
+                      "Sponsa (panna młoda): Francisca Pichur, [filia] Mathiae et Agnetis Konarska [?], czyli Franciszka Pichur, córka Macieja (Mathias) i Agnieszki Konarskiej [?]. Religia katolicka, lat 20, panna (caelebs).",
+                      "Praesens et [?] pater sponsae Mathias Pichur (+), czyli obecny był ojciec panny młodej, Maciej (Mathias) Pichur, który podpisał się krzyżykiem."
+                    ]
+                  }
+                },
+                {
                   "zdjecie": {
                     "plik": "skany/budylow-zgony-1874-michal-sarnicki.jpg",
                     "podpis": "Liber mortuorum, 1874, Płaucza Mała. Wpis zgonu Michała Sarnickiego (dom nr 22). Nagłówek tabeli, nazwa wsi i wpis wycięte z tej samej strony.",
