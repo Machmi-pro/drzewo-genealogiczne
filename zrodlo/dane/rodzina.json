@@ -5734,8 +5734,8 @@
         "ur": "1801",
         "zm": "1874",
         "ur_miejsce": "Kozłów",
-        "zm_data": "15/17.04.1874",
-        "zm_miejsce": "dom nr 22",
+        "zm_data": "15 kwietnia 1874",
+        "zm_miejsce": "Płaucza Mała, dom nr 22",
         "ojciec": "Maciej Sarnicki",
         "matka": "Regina z d. Gula",
         "fakty": [
@@ -5750,6 +5750,14 @@
           [
             "Wiek",
             "73 lata"
+          ],
+          [
+            "Przyczyna śmierci",
+            "senectus (starość)"
+          ],
+          [
+            "Pochowany",
+            "17 kwietnia 1874"
           ]
         ],
         "rodzice": "maciej-sarnicki-i-regina"
@@ -5774,7 +5782,32 @@
                   "akapit": "Mateusz Pichur, ojciec Franciszki, urodził się i został ochrzczony 1 września 1782 roku w Płauczy Małej jako syn Tomasza Pichura i Zofii. Chrzestnymi byli Kazimierz Bolesławski oraz Ewa, żona Jana Rzeźnika."
                 },
                 {
-                  "akapit": "Michał Sarnicki zmarł 15 lub 17 kwietnia 1874 roku w domu nr 22, mając 70 lat. Jako przyczynę podano starość (senectus). Był wdowcem po Franciszce Pichur i rolnikiem. Pochował go ks. Jan Fijałkowski, administrator."
+                  "akapit": "Michał Sarnicki zmarł 15 kwietnia 1874 roku w Płauczy Małej, w domu nr 22, a pochowany został 17 kwietnia. W akcie zapisano, że miał 70 lat. Jako przyczynę podano starość (senectus). Był wdowcem po Franciszce Pichur i rolnikiem. Pochował go ks. Jan Fijałkowski, administrator."
+                }
+              ]
+            },
+            {
+              "tytul": "Akta parafialne",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/budylow-zgony-1874-michal-sarnicki.jpg",
+                    "podpis": "Liber mortuorum, 1874, Płaucza Mała. Wpis zgonu Michała Sarnickiego (dom nr 22). Nagłówek tabeli, nazwa wsi i wpis wycięte z tej samej strony.",
+                    "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 1610",
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%201610/pages/PL_1_301_1610_0033.htm",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu",
+                    "linie": [
+                      "Pagus „Płaucza mała”. Zmarł 15 kwietnia (Aprilis), pochowany 17 kwietnia 1874, nr domu 22.",
+                      "Michael Sarnicki viduus post p[iae] m[emoriae] Franciscam Pichur agricola, czyli Michał Sarnicki, wdowiec po świętej pamięci Franciszce Pichur, rolnik. Religia katolicka, mężczyzna.",
+                      "Wiek: 70 lat (annor[um]). Przyczyna: senectus (starość).",
+                      "Sep[elivit] Joannes Fijałkowski Administrator, czyli pochował ks. Jan Fijałkowski, administrator."
+                    ]
+                  }
                 }
               ]
             }
