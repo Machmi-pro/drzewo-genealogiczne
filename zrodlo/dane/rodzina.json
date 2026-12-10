@@ -8785,6 +8785,42 @@
           "tytul": "Dokumenty",
           "historie": [
             {
+              "tytul": "Ślub Tomasza i Marianny, 1793",
+              "elementy": [
+                {
+                  "akapit": "27 stycznia 1793 roku w parafii Kozłów odbył się ślub Tomasza Bolesławskiego, syna Jana, i Marianny Konopackiej, córki Stanisława. Tomasz miał 20 lat, Marianna 19, oboje byli stanu wolnego. Świadkami byli Łukasz Pichur i Iwan Barabasz. Wpis jest ostatni na stronie księgi ślubów z lat 1792–1793, w wierszu z datą „27”."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/kozlow-sluby-1793-tomasz-boleslawski.jpg",
+                    "podpis": "Księga ślubów parafii Kozłów, lata 1792–1793. Ostatni wpis na stronie, z 27 stycznia 1793 roku: Thomas Bolesławski i Marianna Konopacka.",
+                    "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 675, skan 4",
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%20675/pages/PL_1_301_675_0004.htm",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu",
+                    "linie": [
+                      "1793. Januarius (styczeń) 27.",
+                      "Sponsus (pan młody): Thomas Joannis Bolesławski, czyli Tomasz, syn Jana, Bolesławski. Religio: catholica (katolickie). Aetas (wiek): 20. Caelebs (kawaler).",
+                      "Sponsa (panna młoda): Marianna Stanislai Konopacka, czyli Marianna, córka Stanisława, Konopacka. Religio: catholica (katolickie). Aetas (wiek): 19. Caelebs (panna).",
+                      "Bened[ixit] qui supra (pobłogosławił ten sam co wyżej).",
+                      "Testes (świadkowie): Lucas Pichur, R[usticus] (chłop), czyli Łukasz Pichur; Iwan Barabasz, R[usticus] (chłop)."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 675, skan 4",
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%20675/pages/PL_1_301_675_0004.htm"
+                  }
+                }
+              ]
+            },
+            {
               "tytul": "Narodziny Marianny, 1803",
               "elementy": [
                 {
