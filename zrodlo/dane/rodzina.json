@@ -4248,6 +4248,33 @@
                   }
                 }
               ]
+            },
+            {
+              "tytul": "Akt zgonu Eugeniusza",
+              "elementy": [
+                {
+                  "akapit": "Eugeniusz Adamczyk zmarł w Łodzi 14 listopada 1921 roku, w domu przy ulicy Gubernatorskiej 21, mając dwa lata. Jego śmierć zgłosili następnego dnia w parafii św. Stanisława Kostki Wacław Adamczyk i Aleksander Śliżewski."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/lodz-kostka-zgony-1921-eugeniusz-adamczyk-451.jpg",
+                    "podpis": "Akt zgonu nr 451, Łódź, parafia św. Stanisława Kostki, 1921: Eugeniusz Adamczyk, syn Jana i Władysławy ze Śliżewskich.",
+                    "zrodlo": "Archiwum Państwowe w Łodzi. Dostęp: Polskie Towarzystwo Genealogiczne, metryki.genealodzy.pl",
+                    "url": "https://metryki.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu",
+                    "linie": [
+                      "Nr 451. Działo się w mieście Łodzi w parafii św. Stanisława Kostki dnia piętnastego listopada tysiąc dziewięćset dwudziestego pierwszego roku, o godzinie trzeciej po południu.",
+                      "Stawili się Wacław Adamczyk i Aleksander Śliżewski, obydwaj pełnoletni robotnicy, zamieszkali w Łodzi, i oświadczyli, że przy ulicy Gubernatorskiej pod numerem dwudziestym pierwszym wczoraj o godzinie trzeciej po południu umarł Eugenjusz Adamczyk, syn robotnika, dwa lata mający, syn Jana i Władysławy z Śliżewskich, urodzony w Radziejowicach powiatu błońskiego, stałym mieszkańcem gminy Piekary.",
+                      "Po przekonaniu się o jego zgonie akt ten stawającym przeczytany, przez Nas podpisany został."
+                    ]
+                  }
+                }
+              ]
             }
           ]
         }
@@ -4255,7 +4282,7 @@
       "lista_dzieci": [
         {
           "imie": "Eugeniusz Adamczyk",
-          "opis": "ur. 1919, Radziejowice (akt 103)"
+          "opis": "ur. 2 września 1919, Radziejowice (akt 103); zm. 14 listopada 1921, Łódź (akt 451), w wieku 2 lat"
         }
       ]
     },
