@@ -3728,7 +3728,7 @@
               "tytul": "Karta meldunkowa",
               "elementy": [
                 {
-                  "akapit": "Stefan Orski ma kartę meldunkową do spisu ludności (nr 308) z adresem Łódź, ulica Wólczańska 159. Zapisano na niej, że przybył do Łodzi z Niemiec 25 stycznia 1919 roku. Był żonatym ślusarzem, synem Franciszka, urodzonym 2 lipca 1886 roku w Piotrkowie. Wśród członków rodziny wpisano Weronikę z domu Nowalską, z dopiskiem w uwagach „Umarła 1.V.1919”, i syna Stefana (ur. 1908). Później dopisano żonę Annę O. (ur. 1897) i Marjana (ur. 10 lutego 1921 w Łodzi)."
+                  "akapit": "Stefan Orski ma kartę meldunkową do spisu ludności (nr 308) z adresem Łódź, ulica Wólczańska 159. Zapisano na niej, że przybył do Łodzi z Niemiec 25 stycznia 1919 roku. Był żonatym ślusarzem, synem Franciszka, urodzonym w Piotrkowie. Wśród członków rodziny wpisano Weronikę z domu Nowalską, z dopiskiem w uwagach, że zmarła, i syna Stefana (ur. 26 lipca 1908 roku w Łodzi). Później dopisano żonę Annę z domu Domańską i Marjana (ur. 10 lutego 1921 w Łodzi). Daty urodzenia Stefana i Weroniki oraz data śmierci Weroniki zapisane na karcie różnią się od dat w aktach. Na tej stronie obowiązują daty z aktów: ślubu z 1906 roku i zgonu Weroniki z 13 marca 1919 roku."
                 },
                 {
                   "zdjecie": {
@@ -3742,7 +3742,7 @@
                   "transkrypcja": {
                     "naglowek": "Odczyt karty",
                     "linie": [
-                      "Personenblatt. Karta meldunkowa do spisu ludności. W prawym górnym rogu numer 308.",
+                      "Personenblatt. Karta meldunkowa do spisu ludności. W prawym górnym rogu numer 308. Daty przepisano tak, jak zapisano je na karcie.",
                       "Nazwisko: Orski. Imię: Stefan. Imię ojca: Franciszek.",
                       "Stan lub zawód: żonaty, ślusarz.",
                       "Urodzony: 2.VII.1886 w Piotrkowie. Wyznanie: kat. Przynależność państwowa: polska.",
