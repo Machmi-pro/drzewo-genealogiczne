@@ -3651,6 +3651,10 @@
           [
             "Ślub",
             "28 czerwca / 11 lipca 1906, Łódź (parafia św. Krzyża, akt 831), z Weroniką Nowalską"
+          ],
+          [
+            "Ślub II",
+            "9.11.1919, Anna Domańska, Kaszewy (akt 18)"
           ]
         ]
       },
@@ -3751,8 +3755,42 @@
                       "Członkowie rodziny:",
                       "1. Weronika O. ur. Nowalska, ur. 17.V.1888 w Krzyżanowie, kat. Uwagi: Umarła 1.V.1919.",
                       "2. Stefan, ur. 26.VII.1908 w Łodzi.",
-                      "Żona: Anna O. ur. (nazwiska rodowego nie wpisano), ur. 23.4.1897 w Zgleszynie [?].",
+                      "Żona: Anna O. ur. (nazwiska rodowego nie wpisano), ur. 23.4.1897 w Zleszynie.",
                       "3. Marjan, ur. 10.II.1921 w Łodzi."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Ślub II: Stefan Orski i Anna Domańska, Kaszewy 1919",
+              "elementy": [
+                {
+                  "akapit": "9 listopada 1919 roku w Kaszewach (akt 18) Stefan Orski, wdowiec po Weronice zmarłej 13 marca tego roku, poślubił Annę Domańską. Stefan był ślusarzem, miał 30 lat, urodził się w Piotrkowie i mieszkał w Łodzi. Był synem zmarłego Franciszka i żyjącej Florentyny z Zielińskich. Anna była panną, miała 22 lata, urodziła się w Zleszynie w parafii Bedlno i mieszkała przy rodzicach, gospodarzach w Sokole. Była córką Adama i Teodory z Płaszyńskich. Świadkami byli Feliks Krapski i Stanisław Urbaniak, gospodarze z Sokoła. Ślubu udzielił ksiądz Adolf Izdebski, proboszcz parafii Kaszewy."
+                },
+                {
+                  "akapit": "W akcie ślubu z 1906 roku Stefan miał 25 lat, a w tym akcie z 1919 roku 30 lat. W akcie z 1906 roku matka Stefana to Florentyna z Mularskich, a w tym akcie Florentyna z Zielińskich."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/kaszewy-slub-1919-stefan-orski-anna-domanska-18.jpg",
+                    "podpis": "Akt małżeństwa nr 18 (parafia Kaszewy, 1919): Stefan Orski i Anna Domańska.",
+                    "zrodlo": "genbaza.pl",
+                    "url": "https://genbaza.pl/pobierz/skan/14509946",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu",
+                    "linie": [
+                      "Nr 18. Sokół. Działo się w Kaszewach dnia dziewiątego listopada tysiąc dziewięćset dziewiętnastego roku o godzinie piątej po południu.",
+                      "Wiadomo czynimy, że w obecności świadków: Feliksa Krapskiego lat trzydzieści sześć i Stanisława Urbaniaka lat trzydzieści liczących, gospodarzy z Sokoła, zawarte zostało religijne małżeństwo między Stefanem Orskim, wdowcem po zmarłej Weronice dnia trzynastego marca bieżącego roku, ślusarzem, lat trzydzieści mającym, urodzonym w Piotrkowie, zamieszkałym w Łodzi, synem zmarłego Franciszka i żyjącej Florentyny z Zielińskich, a Anną Domańską, panną, lat dwadzieścia dwa mającą, urodzoną w Zleszynie parafii Bedlno, zamieszkałą przy rodzicach gospodarzach w Sokole, córką żyjących Adama i Teodory z Płaszyńskich.",
+                      "Małżeństwo to poprzedziły trzy zapowiedzi w kościołach parafialnych św. Stanisława Kostki w Łodzi i w Kaszewach, ogłoszone w dniach dziewiętnastego, dwudziestego szóstego października i drugiego listopada bieżącego roku.",
+                      "Małżonkowie nowi oświadczają, że umowy przedślubnej pomiędzy sobą nie zawierali.",
+                      "Obrzęd religijny dopełniony został przez księdza Adolfa Izdebskiego, proboszcza parafii Kaszewy.",
+                      "Akt ten nowozaślubionym i świadkom pisać nieumiejącym przeczytany, przez Nas tylko podpisany został.",
+                      "Proboszcz parafii Kaszewy, ks. A. Izdebski."
                     ]
                   }
                 }
