@@ -4943,6 +4943,33 @@
                   }
                 }
               ]
+            },
+            {
+              "tytul": "Akt zgonu nr 1020, Łódź 1917",
+              "elementy": [
+                {
+                  "akapit": "Antoni Kubiak zmarł w Łodzi 22 sierpnia 1917 roku o godzinie piątej po południu, w wieku 75 lat. Akt zgonu spisano następnego dnia w parafii Świętego Krzyża (akt nr 1020). Pozostawił owdowiałą żonę Mariannę z Pietrasików."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/lodz-sw-krzyza-zgon-1917-kubiak-1020.jpg",
+                    "podpis": "Akt zgonu nr 1020/1917 (Łódź, parafia Świętego Krzyża): Antoni Kubiak.",
+                    "zrodlo": "Dostęp: Polskie Towarzystwo Genealogiczne, metryki.genealodzy.pl",
+                    "url": "https://metryki.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu",
+                    "linie": [
+                      "Nr 1020. Łódź. Działo się w mieście Łodzi, w parafii Świętego Krzyża, dnia dwudziestego trzeciego sierpnia tysiąc dziewięćset siedemnastego roku o godzinie dziesiątej rano.",
+                      "Stawili się Marcin Chojnacki i Michał Szczygieł, obydwaj pełnoletni, wyrobnicy z miasta Łodzi, i oświadczyli, że wczoraj o godzinie piątej po południu umarł w Łodzi Antoni Kubiak, lat siedemdziesiąt pięć mający, syn Walentego i Katarzyny z Jasnowskich, małżonków Kubiaków, pozostawił owdowiałą żonę Mariannę z Pietrasiaków.",
+                      "Po przekonaniu się o zgonie Antoniego Kubiaka akt ten stawającym przeczytany i przez Nas podpisany został."
+                    ]
+                  }
+                }
+              ]
             }
           ]
         },
