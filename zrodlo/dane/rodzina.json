@@ -8616,7 +8616,7 @@
         },
         {
           "imie": "Helena",
-          "opis": "ur. 1836, dom nr 10, Kozłów (chrzest w obrządku greckokatolickim). Matka: Marta z domu Rewny; ojciec zapisany jako „Eustachius”. Odczyt niepewny, prawdopodobnie Stanisław (hipoteza, wymaga potwierdzenia)"
+          "opis": "ur. 31 maja 1836, dom nr 10, Kozłów (chrzest w obrządku greckokatolickim). W akcie chrztu ojciec zapisany jako „Eustachius”, matka jako „Maria”, córka Łukasza Rewnego"
         },
         {
           "imie": "Michał",
@@ -8656,6 +8656,41 @@
                     "etykieta": "Źródło",
                     "tekst": "Akt zgonu nr 7, 1879, Archiwum Główne Akt Dawnych, zespół 301, sygn. 1610",
                     "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%201610/pages/PL_1_301_1610_0089.htm"
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Akt chrztu Heleny Bonisławskiej, 1836",
+              "elementy": [
+                {
+                  "akapit": "Helena urodziła się 31 maja 1836 roku w domu nr 10 i tego samego dnia została ochrzczona. Jako rodziców podano Eustachego (Eustachius) Bonisławskiego oraz Marię, córkę Łukasza Rewnego, rolników. Rodzicami chrzestnymi byli Jakub Rewny oraz Eufrozyna, żona Sawy (Sabbae) Drewnickiego, rolnicy. Położną była Teresa Trojanka."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/chrzest-1836-helena-bonislawska.jpg",
+                    "podpis": "Księga urodzeń i chrztów, 1836. Wpis chrztu Heleny (31 maja, dom nr 10).",
+                    "zrodlo": "Centralne Państwowe Archiwum Historyczne Ukrainy we Lwowie (archium)",
+                    "url": "https://archium.tsdial.archives.gov.ua/file-viewer/138376#file-1030484",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu",
+                    "linie": [
+                      "1836. Maii (maj): natus (urodzona) 31, baptisata (ochrzczona) 31, numerus domus (nr domu) 10. Nomen (imię): Helena. Religio: catholica (katolicka). Puella (dziewczynka), legitimi thori (z prawego łoża).",
+                      "Parentes (rodzice): Eustachius Bonisławski, Maria filia labor[iosi] Lucae Rewny mater, czyli Eustachy Bonisławski; matka Maria, córka Łukasza Rewnego, rolnika. Conditio (stan): laboriosi (rolnicy).",
+                      "Patrini (chrzestni): Jacobus Rewny, Eufrosina Sabbae Drewnicki uxor, czyli Jakub Rewny oraz Eufrozyna, żona Sawy Drewnickiego. Conditio (stan): laboriosi (rolnicy).",
+                      "Obstetrix (położna): Teresa Trojanka."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt chrztu Heleny Bonisławskiej, 1836, archium (Centralne Państwowe Archiwum Historyczne Ukrainy we Lwowie)",
+                    "url": "https://archium.tsdial.archives.gov.ua/file-viewer/138376#file-1030484"
                   }
                 }
               ]
