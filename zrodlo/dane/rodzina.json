@@ -8672,11 +8672,11 @@
         "nazwisko": "Zapotoczna",
         "ur": "",
         "zm": "",
-        "uwaga": "Ślub z Tomaszem prawdopodobnie po połowie 1803 roku, a przed styczniem 1807, po śmierci Marianny Konopackiej, która żyła jeszcze 29 czerwca 1803 roku. Data szacunkowa, brak bezpośredniego aktu.",
+        "uwaga": "Ślub z Tomaszem prawdopodobnie po styczniu 1807 roku, po śmierci Marianny Konopackiej, matki Agnieszki urodzonej 10 stycznia 1807 roku. Data szacunkowa, brak bezpośredniego aktu.",
         "fakty": [
           [
             "Ślub",
-            "Tomasz Bolesławski, prawdopodobnie po połowie 1803 roku, przed styczniem 1807 (data szacunkowa)"
+            "Tomasz Bolesławski, prawdopodobnie po styczniu 1807 roku (data szacunkowa)"
           ]
         ]
       },
@@ -8690,11 +8690,11 @@
         "fakty": [
           [
             "Ślub I",
-            "Marianna Konopacka, córka Stanisława Konopackiego, ur. około 1774. Ślub w 1793 roku, świadkowie: Łukasz Pichur i Jan Barabasz. Marianna żyła jeszcze 29 czerwca 1803 roku (akt urodzenia córki Marianny), zmarła przed drugim ślubem Tomasza"
+            "Marianna Konopacka, córka Stanisława Konopackiego, ur. około 1774. Ślub w 1793 roku, świadkowie: Łukasz Pichur i Jan Barabasz. Marianna żyła jeszcze 10 stycznia 1807 roku (urodzenie córki Agnieszki; w akcie ślubu Agnieszki z 1827 roku jako matka podana Marianna Konopacka), zmarła przed drugim ślubem Tomasza"
           ],
           [
             "Ślub II",
-            "Maria Zapotoczna, prawdopodobnie po połowie 1803 roku, przed styczniem 1807 (data szacunkowa, brak bezpośredniego aktu)"
+            "Maria Zapotoczna, prawdopodobnie po styczniu 1807 roku (data szacunkowa, brak bezpośredniego aktu)"
           ]
         ]
       },
@@ -8733,11 +8733,11 @@
           "opis": "ur. 29 czerwca 1803, Płaucza Mała, dom nr 8"
         },
         {
-          "grupa": "Dzieci Tomasza i Marii Zapotocznej"
-        },
-        {
           "imie": "Agnieszka",
           "opis": "ur. 10 stycznia 1807, dom nr 10; w 1827 wyszła za Jana Szafrana (syn Grzegorza i Marianny Szefowej), lat 24, panna; świadkowie: Stefan Marć(?), Józef Pichur; akt nr 882"
+        },
+        {
+          "grupa": "Dzieci Tomasza i Marii Zapotocznej"
         },
         {
           "imie": "Stanisław",
