@@ -4468,6 +4468,19 @@
           "tytul": "Józefa i Władysław",
           "historie": [
             {
+              "tytul": "Władysław w mundurze",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "zdjecia/wladyslaw-nowalski-w-mundurze.jpg",
+                    "podpis": "Władysław Nowalski (po lewej) z drugim żołnierzem. Zakład fotograficzny Atelier Rafael.",
+                    "zrodlo": "Zbiory rodzinne",
+                    "szeroko": false
+                  }
+                }
+              ]
+            },
+            {
               "tytul": "Ślub w Piotrkowie",
               "elementy": [
                 {
