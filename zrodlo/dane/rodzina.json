@@ -8774,6 +8774,40 @@
                   }
                 }
               ]
+            },
+            {
+              "tytul": "Narodziny Agnieszki, 1807",
+              "elementy": [
+                {
+                  "akapit": "10 stycznia 1807 roku w Płauczy Małej, w domu nr 10, urodziła się Agnieszka, córka Tomasza Bolesławskiego. Wpis znajduje się na stronie 259 księgi urodzeń i chrztów parafii Kozłów, w sekcji roku 1807, w wierszu z datą „Januar. 10”. Dziecko zapisano jako katoliczkę, dziewczynkę, z prawego łoża. Jako matkę Agnieszki akt jej ślubu z 1827 roku podaje Mariannę Konopacką."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/kozlow-urodzenia-1807-agnieszka-boleslawska.jpg",
+                    "podpis": "Księga urodzeń i chrztów parafii Kozłów, strona 259 (Płaucza minor). Wpis z 10 stycznia 1807 roku (Januar. 10), dom nr 10: Agnieszka, córka Thomasa Bolesławskiego.",
+                    "zrodlo": "Księga urodzeń i chrztów parafii rzymskokatolickiej Kozłów, skan 134, s. 259",
+                    "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17820984",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu",
+                    "linie": [
+                      "1807. Januar[ius] (styczeń) 10, nr domu 10. Agnes [hodie] nata, czyli Agnieszka, urodzona [dziś]. Religio: catholica (katolicka). Sexus: puella (dziewczynka). Legitimi thori (z prawego łoża).",
+                      "Parens (ojciec): Thomas Bolesławski, czyli Tomasz Bolesławski.",
+                      "Patrini (chrzestni): Joannes […] i Magdalena […], czyli Jan i Magdalena."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Księga urodzeń i chrztów parafii rzymskokatolickiej Kozłów, skan 134, s. 259",
+                    "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17820984"
+                  }
+                }
+              ]
             }
           ]
         }
