@@ -8714,7 +8714,7 @@
         },
         {
           "imie": "Anna",
-          "opis": "ur. około 1795; mężowie: 1822 Jan Manastyrski; 1823 Jan Cecula (wdowa, lat 28); 1826 Gabriel Bukało. Córka Anny, dziecko nieślubne urodzone przed małżeństwem: Agata, ur. 30 stycznia 1822, dom nr 10, Płaucza Mała"
+          "opis": "ur. około 1795; mężowie: 1822 Jan Manastyrski; 1823 Jan Cecula (wdowa, lat 28); 1826 Gabriel Bukało. Dzieci Anny, nieślubne, urodzone przed małżeństwem: Marianna (w akcie Mariana), ur. 14 lutego 1819, dom nr 10, Płaucza Mała; Agata, ur. 30 stycznia 1822, dom nr 10, Płaucza Mała"
         },
         {
           "imie": "Stefan",
@@ -8771,6 +8771,42 @@
                       "Junius 29, nr domu 8. Marianna nata hodie. Rodzice: Thomas Bolesławski Rustt. i Marianna nata Patre Stanislao Konopacki Rustt. Chrzestni: Joannes Nyrka Rustt. i Agnes Lucia Pichur uxor Rustt., de Płaucza minori. Chrzcił: R. Stephanus Janowicz, kooperator w Płauczy."
                     ],
                     "uwaga": "Odczyt z rozkładówki."
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Narodziny Marianny, córki Anny, 1819",
+              "elementy": [
+                {
+                  "akapit": "14 lutego 1819 roku w Płauczy Małej, w domu nr 10, urodziła się i tego samego dnia została ochrzczona Marianna (w akcie zapisana jako Mariana). Była nieślubną córką Anny, córki Tomasza Bolesławskiego. Anna jest w akcie określona jako innupta, czyli niezamężna. Nazwisko zapisano w akcie tylko przy ojcu matki, dlatego Marianna nosi nazwisko matki: Bolesławska. Wpis znajduje się na stronie 49 księgi urodzeń, w części dotyczącej Płauczy, w wierszu z datą „Februar. 14”."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/plaucza-urodzenia-1819-marianna-boleslawska.jpg",
+                    "podpis": "Księga urodzeń, rok 1819, strona 49. Wpis z 14 lutego 1819 roku (Februar. 14), dom nr 10: Mariana, córka Anny, córki Thomasa Bolesławskiego.",
+                    "zrodlo": "Centralne Państwowe Archiwum Historyczne Ukrainy we Lwowie (archium.tsdial.archives.gov.ua), księga urodzeń, rok 1819, s. 49",
+                    "url": "https://archium.tsdial.archives.gov.ua/file-viewer/227422#file-424798",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu",
+                    "linie": [
+                      "1819. Februar[ius] (luty). Natus (urodzona) 14, baptisatus (ochrzczona) 14, nr domu 10. Nomen (imię): Mariana, czyli Marianna. Religio: catholica (katolicka). Sexus: puella (dziewczynka). Illegitimi thori (z nieprawego łoża).",
+                      "Parentes (rodzice): Anna filia Thomae Bolesławski, innupta (Anna, córka Tomasza Bolesławskiego, niezamężna), R[ustica] (chłopka).",
+                      "Obs[tetrix] (położna): Apolonia Ciapowa.",
+                      "Patrini (chrzestni): Jacobus Pichur, R[usticus] (chłop), czyli Jakub Pichur; Barbara Adalberti Draganczak uxor (żona Wojciecha Draganczaka), R[ustica] (chłopka), czyli Barbara Draganczak. Omnes de Płaucza parva (wszyscy z Płauczy Małej).",
+                      "Bapt[izavit] (chrzcił): Jacobus Czyżewski, coop[erator] (kooperator)."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Centralne Państwowe Archiwum Historyczne Ukrainy we Lwowie (archium.tsdial.archives.gov.ua), księga urodzeń, rok 1819, s. 49",
+                    "url": "https://archium.tsdial.archives.gov.ua/file-viewer/227422#file-424798"
                   }
                 }
               ]
