@@ -8707,11 +8707,10 @@
         "nazwisko": "Zapotoczna",
         "ur": "",
         "zm": "",
-        "uwaga": "Ślub z Tomaszem prawdopodobnie po styczniu 1807 roku, po śmierci Marianny Konopackiej, matki Agnieszki urodzonej 10 stycznia 1807 roku. Data szacunkowa, brak bezpośredniego aktu.",
         "fakty": [
           [
             "Ślub",
-            "Tomasz Bolesławski, prawdopodobnie po styczniu 1807 roku (data szacunkowa)"
+            "po styczniu 1807 (data szacunkowa), Tomasz Bolesławski"
           ]
         ]
       },
@@ -8720,16 +8719,16 @@
         "nazwisko": "Bolesławski",
         "ur": "ok. 1773",
         "zm": "",
-        "ur_data": "około 1773 (wyliczone z wieku 20 lat przy ślubie w 1793)",
+        "ur_data": "około 1773",
         "ur_miejsce": "Płaucza Mała",
         "fakty": [
           [
             "Ślub I",
-            "Marianna Konopacka, córka Stanisława Konopackiego, ur. około 1774. Ślub w 1793 roku, świadkowie: Łukasz Pichur i Iwan Barabasz. Marianna żyła jeszcze 10 stycznia 1807 roku (urodzenie córki Agnieszki; w akcie ślubu Agnieszki z 1827 roku jako matka podana Marianna Konopacka), zmarła przed drugim ślubem Tomasza"
+            "27.01.1793, Marianna Konopacka, Taurów (parafia Kozłów)"
           ],
           [
             "Ślub II",
-            "Maria Zapotoczna, prawdopodobnie po styczniu 1807 roku (data szacunkowa, brak bezpośredniego aktu)"
+            "po styczniu 1807 (data szacunkowa), Maria Zapotoczna"
           ]
         ]
       },
@@ -8769,7 +8768,7 @@
         },
         {
           "imie": "Agnieszka",
-          "opis": "ur. 10 stycznia 1807, dom nr 10; w 1827 wyszła za Jana Szafrana (syn Grzegorza i Marianny Szefowej), lat 24, panna; świadkowie: Stefan Marć(?), Józef Pichur; akt nr 882"
+          "opis": "ur. 10 stycznia 1807, dom nr 10; w 1827 wyszła za Jana Szafrana"
         },
         {
           "grupa": "Dzieci Tomasza i Marii Zapotocznej"
@@ -8789,6 +8788,9 @@
               "elementy": [
                 {
                   "akapit": "27 stycznia 1793 roku w parafii Kozłów odbył się ślub Tomasza Bolesławskiego, syna Jana, i Marianny Konopackiej, córki Stanisława. Tomasz miał 20 lat, Marianna 19, oboje byli stanu wolnego. Świadkami byli Łukasz Pichur i Iwan Barabasz. Wpis jest ostatni na stronie księgi ślubów z lat 1792–1793, w wierszu z datą „27”."
+                },
+                {
+                  "akapit": "Z wieku podanego w akcie wynika, że Tomasz urodził się około 1773 roku, a Marianna około 1774 roku. Marianna żyła jeszcze 10 stycznia 1807 roku, gdy urodziła się córka Agnieszka (w akcie ślubu Agnieszki z 1827 roku jako matka podana jest Marianna Konopacka). Zmarła przed drugim ślubem Tomasza, z Marią Zapotoczną, który odbył się więc prawdopodobnie po styczniu 1807 roku. Ta data jest szacunkowa, brak aktu tego ślubu."
                 },
                 {
                   "zdjecie": {
@@ -8851,6 +8853,9 @@
               "elementy": [
                 {
                   "akapit": "10 stycznia 1807 roku w Płauczy Małej, w domu nr 10, urodziła się Agnieszka, córka Tomasza Bolesławskiego. Wpis znajduje się na stronie 259 księgi urodzeń i chrztów parafii Kozłów, w sekcji roku 1807, w wierszu z datą „Januar. 10”. Dziecko zapisano jako katoliczkę, dziewczynkę, z prawego łoża. Jako matkę Agnieszki akt jej ślubu z 1827 roku podaje Mariannę Konopacką."
+                },
+                {
+                  "akapit": "W 1827 roku Agnieszka, panna, lat 24, wyszła za Jana Szafrana, syna Grzegorza i Marianny Szefowej. Świadkami byli Stefan Marć(?) i Józef Pichur, akt nr 882."
                 },
                 {
                   "zdjecie": {
