@@ -3651,6 +3651,10 @@
           [
             "Ślub",
             "28 czerwca / 11 lipca 1906, Łódź (parafia św. Krzyża, akt 831), z Weroniką Nowalską"
+          ],
+          [
+            "Ślub II",
+            "9.11.1919, Anna Domańska, Kaszewy (akt 18)"
           ]
         ]
       },
@@ -3714,6 +3718,79 @@
                       "Nr 139. Działo się w mieście Łodzi, w parafii świętego Stanisława Kostki, dnia piętnastego marca tysiąc dziewięćset dziewiętnastego roku, o godzinie trzeciej po południu.",
                       "Stawili się: Andrzej Przepiórka i Michał Rewniak, obydwaj pełnoletni, służący szpitala świętego Aleksandra w Łodzi, i oświadczyli, że w tymże szpitalu, dnia trzynastego marca bieżącego roku, o godzinie ósmej wieczór, umarła Weronika Orska, żona ślusarza, trzydzieści lat mająca, córka Piotra i Marjanny z Pietrasików, małżonków Nowalskich, stała mieszkanka gminy Krzyżanów, powiatu piotrkowskiego, pozostawiwszy owdowiałego męża Stefana.",
                       "Po przekonaniu się o jej zgonie, akt ten stawającym przeczytany, przez nas podpisany został."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Dwudziestolecie międzywojenne",
+          "historie": [
+            {
+              "tytul": "Karta meldunkowa",
+              "elementy": [
+                {
+                  "akapit": "Stefan Orski ma kartę meldunkową do spisu ludności (nr 308) z adresem Łódź, ulica Wólczańska 159. Zapisano na niej, że przybył do Łodzi z Niemiec 25 stycznia 1919 roku. Był żonatym ślusarzem, synem Franciszka, urodzonym w Piotrkowie. Wśród członków rodziny wpisano Weronikę z domu Nowalską, z dopiskiem w uwagach, że zmarła, i syna Stefana (ur. 26 lipca 1908 roku w Łodzi). Później dopisano żonę Annę z domu Domańską i Marjana (ur. 10 lutego 1921 w Łodzi). Daty urodzenia Stefana i Weroniki oraz data śmierci Weroniki zapisane na karcie różnią się od dat w aktach. Na tej stronie obowiązują daty z aktów: ślubu z 1906 roku i zgonu Weroniki z 13 marca 1919 roku."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/karta-meldunkowa-stefan-orski-1919-308.jpg",
+                    "podpis": "Karta meldunkowa do spisu ludności (Personenblatt) nr 308: Stefan Orski i członkowie rodziny, Łódź, ul. Wólczańska 159.",
+                    "zrodlo": "Archiwum Państwowe w Łodzi",
+                    "szeroko": false
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt karty",
+                    "linie": [
+                      "Personenblatt. Karta meldunkowa do spisu ludności. W prawym górnym rogu numer 308. Daty przepisano tak, jak zapisano je na karcie.",
+                      "Nazwisko: Orski. Imię: Stefan. Imię ojca: Franciszek.",
+                      "Stan lub zawód: żonaty, ślusarz.",
+                      "Urodzony: 2.VII.1886 w Piotrkowie. Wyznanie: kat. Przynależność państwowa: polska.",
+                      "Przybył: 25.I.1919 z Niemiec.",
+                      "Mieszkanie: ulica Wólczańska, dom nr 159.",
+                      "Członkowie rodziny:",
+                      "1. Weronika O. ur. Nowalska, ur. 17.V.1888 w Krzyżanowie, kat. Uwagi: Umarła 1.V.1919.",
+                      "2. Stefan, ur. 26.VII.1908 w Łodzi.",
+                      "Żona: Anna O. ur. (nazwiska rodowego nie wpisano), ur. 23.4.1897 w Zleszynie.",
+                      "3. Marjan, ur. 10.II.1921 w Łodzi."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Ślub II: Stefan Orski i Anna Domańska, Kaszewy 1919",
+              "elementy": [
+                {
+                  "akapit": "9 listopada 1919 roku w Kaszewach (akt 18) Stefan Orski, wdowiec po Weronice zmarłej 13 marca tego roku, poślubił Annę Domańską. Stefan był ślusarzem, miał 30 lat, urodził się w Piotrkowie i mieszkał w Łodzi. Był synem zmarłego Franciszka i żyjącej Florentyny z Zielińskich. Anna była panną, miała 22 lata, urodziła się w Zleszynie w parafii Bedlno i mieszkała przy rodzicach, gospodarzach w Sokole. Była córką Adama i Teodory z Płaszyńskich. Świadkami byli Feliks Krapski i Stanisław Urbaniak, gospodarze z Sokoła. Ślubu udzielił ksiądz Adolf Izdebski, proboszcz parafii Kaszewy."
+                },
+                {
+                  "akapit": "W akcie ślubu z 1906 roku Stefan miał 25 lat, a w tym akcie z 1919 roku 30 lat. W akcie z 1906 roku matka Stefana to Florentyna z Mularskich, a w tym akcie Florentyna z Zielińskich."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/kaszewy-slub-1919-stefan-orski-anna-domanska-18.jpg",
+                    "podpis": "Akt małżeństwa nr 18 (parafia Kaszewy, 1919): Stefan Orski i Anna Domańska.",
+                    "zrodlo": "genbaza.pl",
+                    "url": "https://genbaza.pl/pobierz/skan/14509946",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu",
+                    "linie": [
+                      "Nr 18. Sokół. Działo się w Kaszewach dnia dziewiątego listopada tysiąc dziewięćset dziewiętnastego roku o godzinie piątej po południu.",
+                      "Wiadomo czynimy, że w obecności świadków: Feliksa Krapskiego lat trzydzieści sześć i Stanisława Urbaniaka lat trzydzieści liczących, gospodarzy z Sokoła, zawarte zostało religijne małżeństwo między Stefanem Orskim, wdowcem po zmarłej Weronice dnia trzynastego marca bieżącego roku, ślusarzem, lat trzydzieści mającym, urodzonym w Piotrkowie, zamieszkałym w Łodzi, synem zmarłego Franciszka i żyjącej Florentyny z Zielińskich, a Anną Domańską, panną, lat dwadzieścia dwa mającą, urodzoną w Zleszynie parafii Bedlno, zamieszkałą przy rodzicach gospodarzach w Sokole, córką żyjących Adama i Teodory z Płaszyńskich.",
+                      "Małżeństwo to poprzedziły trzy zapowiedzi w kościołach parafialnych św. Stanisława Kostki w Łodzi i w Kaszewach, ogłoszone w dniach dziewiętnastego, dwudziestego szóstego października i drugiego listopada bieżącego roku.",
+                      "Małżonkowie nowi oświadczają, że umowy przedślubnej pomiędzy sobą nie zawierali.",
+                      "Obrzęd religijny dopełniony został przez księdza Adolfa Izdebskiego, proboszcza parafii Kaszewy.",
+                      "Akt ten nowozaślubionym i świadkom pisać nieumiejącym przeczytany, przez Nas tylko podpisany został.",
+                      "Proboszcz parafii Kaszewy, ks. A. Izdebski."
                     ]
                   }
                 }
