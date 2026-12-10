@@ -3722,6 +3722,45 @@
           ]
         },
         {
+          "tytul": "Dwudziestolecie międzywojenne",
+          "historie": [
+            {
+              "tytul": "Karta meldunkowa",
+              "elementy": [
+                {
+                  "akapit": "Stefan Orski ma kartę meldunkową do spisu ludności (nr 308) z adresem Łódź, ulica Wólczańska 159. Zapisano na niej, że przybył do Łodzi z Niemiec 25 stycznia 1919 roku. Był żonatym ślusarzem, synem Franciszka, urodzonym 2 lipca 1886 roku w Piotrkowie. Wśród członków rodziny wpisano Weronikę z domu Nowalską, z dopiskiem w uwagach „Umarła 1.V.1919”, i syna Stefana (ur. 1908). Później dopisano żonę Annę O. (ur. 1897) i Marjana (ur. 10 lutego 1921 w Łodzi)."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/karta-meldunkowa-stefan-orski-1919-308.jpg",
+                    "podpis": "Karta meldunkowa do spisu ludności (Personenblatt) nr 308: Stefan Orski i członkowie rodziny, Łódź, ul. Wólczańska 159.",
+                    "zrodlo": "Archiwum Państwowe w Łodzi",
+                    "szeroko": false
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt karty",
+                    "linie": [
+                      "Personenblatt. Karta meldunkowa do spisu ludności. W prawym górnym rogu numer 308.",
+                      "Nazwisko: Orski. Imię: Stefan. Imię ojca: Franciszek.",
+                      "Stan lub zawód: żonaty, ślusarz.",
+                      "Urodzony: 2.VII.1886 w Piotrkowie. Wyznanie: kat. Przynależność państwowa: polska.",
+                      "Przybył: 25.I.1919 z Niemiec.",
+                      "Mieszkanie: ulica Wólczańska, dom nr 159.",
+                      "Członkowie rodziny:",
+                      "1. Weronika O. ur. Nowalska, ur. 17.V.1888 w Krzyżanowie, kat. Uwagi: Umarła 1.V.1919.",
+                      "2. Stefan, ur. 26.VII.1908 w Łodzi.",
+                      "Żona: Anna O. ur. (nazwiska rodowego nie wpisano), ur. 23.4.1897 w Zgleszynie [?].",
+                      "3. Marjan, ur. 10.II.1921 w Łodzi."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
           "tytul": "II wojna światowa",
           "historie": [
             {
