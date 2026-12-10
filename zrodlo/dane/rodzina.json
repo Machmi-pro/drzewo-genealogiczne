@@ -4625,7 +4625,12 @@
           ]
         ],
         "uwaga": "W indeksie Geneteki i w księdze ludności nazwisko Marianny zapisano jako Pietrzak.",
-        "rodzice": "mikolaj-pietrasik-i-agnieszka"
+        "rodzice": "mikolaj-pietrasik-i-agnieszka",
+        "portret": {
+          "plik": "zdjecia/marianna-pietrasik-portret-koloryzacja.jpg",
+          "podpis": "Marianna Pietrasik. Koloryzacja zdjęcia",
+          "zrodlo": "Zbiory rodzinne. Koloryzacja cyfrowa, oryginał czarno-biały"
+        }
       },
       "on": {
         "imie": "Piotr",
@@ -4666,7 +4671,12 @@
             "60 lat"
           ]
         ],
-        "rodzice": "jakub-i-katarzyna"
+        "rodzice": "jakub-i-katarzyna",
+        "portret": {
+          "plik": "zdjecia/piotr-nowalski-portret-koloryzacja.jpg",
+          "podpis": "Piotr Nowalski. Koloryzacja zdjęcia",
+          "zrodlo": "Zbiory rodzinne. Koloryzacja cyfrowa, oryginał czarno-biały"
+        }
       },
       "dzieci": [
         {
@@ -4686,6 +4696,14 @@
                 },
                 {
                   "akapit": "Pierwszą żoną Piotra była Tekla Rosiak, urodzona w Sójkach w parafii Kutno, córka Dionizego i Marianny z Szatkowskich. Pobrali się 2 października 1865 roku w Kutnie (akt nr 47). Tekla zmarła 1/13 września 1881 roku w szpitalu powiatowym w Łęczycy (akt zgonu nr 184). Drugą żoną została Marianna z domu Pietrasik, urodzona w Kozubach Średnich w parafii Topola Królewska, córka Mikołaja Pietrasika i Agnieszki z Antczaków. Ślub z Marianną, wówczas z Piotrem wdowcem po Tekli, wzięli 9 października 1881 roku we wsi Czerników w parafii Góra Świętej Małgorzaty (akt nr 41)."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "zdjecia/marianna-i-piotr-nowalscy-makart.jpg",
+                    "podpis": "Marianna i Piotr Nowalscy, około 1903 roku (według opowieści rodzinnych). Zakład fotograficzny Makart, Łódź, Przejazd 2.",
+                    "zrodlo": "Zbiory rodzinne",
+                    "szeroko": false
+                  }
                 },
                 {
                   "akapit": "Do 1881 roku rodzina mieszkała w parafii Góra Świętej Małgorzaty (powiat łęczycki), od około 1889 roku w Łodzi na Żubardziu, a w latach 1899–1900 w Łodzi w parafii św. Krzyża."
