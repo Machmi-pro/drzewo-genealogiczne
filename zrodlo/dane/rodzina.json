@@ -214,6 +214,55 @@
                   }
                 },
                 {
+                  "etykieta_tekst": "List od Anny do obozu"
+                },
+                {
+                  "akapit": "Do obozu przyszedł do Bronisława list od Anny, podpisany „Andzia”. Anna pisze w nim o śmierci ich ojca, Eustachego, i o tym, co działo się w domu. Lusio, o którym pisze, to Ludwik, mąż Anny."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/bronislaw-list-od-anny-adres.jpg",
+                    "podpis": "Kartka pocztowa jeńca wojennego (Antwort-Postkarte) do Stalagu I A (Stablack), strona adresowa. Adresat: Bronisław Bonisławski, nr jeńca 58236 P. Nadawczyni: Anna Pichur, Olejów über Tarnopol, Galizien.",
+                    "zrodlo": "Zbiory rodzinne",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/bronislaw-list-od-anny-tekst-1.jpg",
+                    "podpis": "List Anny, pierwsza strona z tekstem.",
+                    "zrodlo": "Zbiory rodzinne",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/bronislaw-list-od-anny-tekst-2.jpg",
+                    "podpis": "List Anny, ciąg dalszy.",
+                    "zrodlo": "Zbiory rodzinne",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/bronislaw-list-od-anny-tekst-3.jpg",
+                    "podpis": "List Anny, zakończenie z podpisem „Andzia”.",
+                    "zrodlo": "Zbiory rodzinne",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt listu",
+                    "linie": [
+                      "List od Ciebie z czerwca otrzymałam dopiero 1 listopada i odpisuję. Żalisz się na brak wiadomości od rodziny. Nie wiem, dlaczego tak mało otrzymałeś. Ja sama napisałam już kilka listów i kartek, ś.p. Tatko też dużo pisał.",
+                      "Tak! Bracie kochany, nasz Tatko już w ziemi. Był bardzo ciężko chory przez 2 lata, jak tu byli bolszewicy. Leczył się mało, a kiedy już się położył do łóżka, nie było ratunku. Jeździłam z Tatkiem do Tarnopola 2 razy, ale to nic nie pomogło. Prześwietlenie wykazało, że jest powtarzające się zapalenie opłucnej, ropa w boku i powiększone serce. Do ostatniej chwili mówił o Tobie, tulił fotografię i prosił Boga o błogosławieństwo dla Ciebie. Kochał nas do końca!",
+                      "Mamcia jest zdrowa. Pracuje ze służącym. Jadwisia ma synka Edzia. Męża jej powołali na wiosnę do wojska. Jagusia i Mania ukończyły tutaj 7 klasę i na razie są w domu. Lusio jest w Trościańcu sekretarzem. Wszyscy o Tobie pamiętamy, mówimy i prosimy o zdjęcie.",
+                      "Bądź zdrów, Bracie kochany. Jutro wysyłam polecony list z fotografią. Całuję serdecznie, Andzia."
+                    ]
+                  }
+                },
+                {
                   "zdjecie": {
                     "plik": "skany/bronislaw-lista-jencow-lambinowice.jpg",
                     "podpis": "Fragment listy jeńców z wpisem Bronisława Bonisławskiego, nr 58236.",
@@ -1061,18 +1110,18 @@
         "imie": "Eustachy",
         "nazwisko": "Bonisławski",
         "ur": "1884",
-        "zm": "1940",
+        "zm": "1941",
         "ojciec": "Franciszek Bonisławski",
         "matka": "Klara z d. Sarnicka",
         "rodzice": "franciszek-i-klara",
         "ur_data": "29.12.1884",
         "ur_miejsce": "Płaucza Mała, dom nr 124",
-        "zm_data": "1940",
+        "zm_data": "1941",
         "zm_miejsce": "Płaucza Mała",
         "fakty": [
           [
             "Przyczyna śmierci",
-            "pobicie"
+            "choroba po pobiciu (zapalenie opłucnej, ropa w boku, powiększone serce)"
           ],
           [
             "Ślub",
@@ -5616,7 +5665,7 @@
         },
         {
           "imie": "Eustachy",
-          "opis": "ur. 29 grudnia 1884, Płaucza Mała, dom nr 124; zm. 1940, Płaucza Mała; żona: Maria Murzyńska (ur. 17.10.1892, zm. 12.05.1972), córka Mikołaja Murzyńskiego i Justyny Drewnickiej",
+          "opis": "ur. 29 grudnia 1884, Płaucza Mała, dom nr 124; zm. 1941, Płaucza Mała; żona: Maria Murzyńska (ur. 17.10.1892, zm. 12.05.1972), córka Mikołaja Murzyńskiego i Justyny Drewnickiej",
           "strona": "eustachy-i-maria"
         },
         {
