@@ -217,12 +217,12 @@
                   "etykieta_tekst": "List od Anny do obozu"
                 },
                 {
-                  "akapit": "Do obozu przyszedł do Bronisława list od Anny, podpisany „Andzia”. Anna pisze w nim o śmierci ich ojca, Eustachego, i o tym, co działo się w domu."
+                  "akapit": "Do obozu przyszedł do Bronisława list od Anny, podpisany „Andzia”. Anna pisze w nim o śmierci ich ojca, Eustachego, i o tym, co działo się w domu. Lusio, o którym pisze, to Ludwik, mąż Anny."
                 },
                 {
                   "zdjecie": {
                     "plik": "skany/bronislaw-list-od-anny-adres.jpg",
-                    "podpis": "Kartka pocztowa jeńca wojennego (Antwort-Postkarte) do Stalagu I A (Stablack), strona adresowa. Adresat: Bronisław Bonisławski, nr jeńca 58236 P. Nadawczyni: Anna Pichurowa, Olejów über Tarnopol, Galizien.",
+                    "podpis": "Kartka pocztowa jeńca wojennego (Antwort-Postkarte) do Stalagu I A (Stablack), strona adresowa. Adresat: Bronisław Bonisławski, nr jeńca 58236 P. Nadawczyni: Anna Pichur, Olejów über Tarnopol, Galizien.",
                     "zrodlo": "Zbiory rodzinne",
                     "szeroko": true
                   }
@@ -255,9 +255,9 @@
                   "transkrypcja": {
                     "naglowek": "Odczyt listu",
                     "linie": [
-                      "[…]t od Ciebie z czerwca otrzymałam dopiero 1 listopada i odpisuję. Żalisz się na brak wiadomości od rodziny. Nie wiem, dlaczego tak mało otrzymałeś. Ja sama napisałam już kilka listów i kartek, ś.p. Tatko też dużo pisał.",
+                      "List od Ciebie z czerwca otrzymałam dopiero 1 listopada i odpisuję. Żalisz się na brak wiadomości od rodziny. Nie wiem, dlaczego tak mało otrzymałeś. Ja sama napisałam już kilka listów i kartek, ś.p. Tatko też dużo pisał.",
                       "Tak! Bracie kochany, nasz Tateńcio [?] już w ziemi. Był bardzo ciężko chory przez 2 lata, jak tu byli bolszewicy. Leczył się mało, a kiedy już się położył do łóżka, nie było ratunku. Jeździłam z Tatkiem do Tarnopola 2 razy, ale to nic nie pomogło. Prześwietlenie wykazało, że jest powtarzające się zapalenie opłucnej, ropa w boku i powiększone serce. Do ostatniej chwili mówił o Tobie, tulił fotografię i prosił Boga o błogosławieństwo dla Ciebie. Kochał nas do końca!",
-                      "Mamcia jest zdrowa. Pracuje ze służącą [?]. Jadwisia ma synka Edzia. Męża jej powołali na wiosnę do wojska. Jagusia i Mania ukończyły tutaj 7-mą kl. i na razie są w domu. Lusio [?] jest w Trościańcu [?] sekretarzem. Wszyscy o Tobie pamiętamy, mówimy i prosimy o zdjęcie.",
+                      "Mamcia jest zdrowa. Pracuje ze służącym. Jadwisia ma synka Edzia. Męża jej powołali na wiosnę do wojska. Jagusia i Mania ukończyły tutaj 7 klasę i na razie są w domu. Lusio jest w Trościańcu sekretarzem. Wszyscy o Tobie pamiętamy, mówimy i prosimy o zdjęcie.",
                       "Bądź zdrów, Bracie kochany. Jutro wysyłam polecony list z fotografią. Całuję serdecznie, Andzia."
                     ]
                   }
@@ -1121,7 +1121,7 @@
         "fakty": [
           [
             "Przyczyna śmierci",
-            "pobicie"
+            "choroba po pobiciu (zapalenie opłucnej, ropa w boku, powiększone serce)"
           ],
           [
             "Ślub",
