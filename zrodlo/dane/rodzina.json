@@ -4077,7 +4077,12 @@
         ],
         "zm": "1937",
         "zm_data": "3.12.1937",
-        "zm_miejsce": "Smoleńsk"
+        "zm_miejsce": "Smoleńsk",
+        "portret": {
+          "plik": "zdjecia/stanislaw-nowalski-portret-koloryzacja.jpg",
+          "podpis": "Stanisław Nowalski. Koloryzacja zdjęcia",
+          "zrodlo": "Zbiory rodzinne. Koloryzacja cyfrowa, oryginał czarno-biały"
+        }
       },
       "dzieci": [],
       "tresc": [
