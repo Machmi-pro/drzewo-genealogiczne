@@ -28,5 +28,11 @@
     document.getElementById('lb-close').addEventListener('click',function(){d.close();});
     d.addEventListener('click',function(e){if(e.target===d)d.close();});
   }
+  // Zielona kropka na kaflu menu: zmiana na stronie w ostatnich 48 godzinach
+  var teraz=Date.now();
+  document.querySelectorAll('.tile[data-zm]').forEach(function(t){
+    var z=Date.parse(t.dataset.zm),k=t.querySelector('.upd');
+    if(k&&!isNaN(z)&&teraz-z<48*3600*1000&&teraz-z>-3600*1000)k.hidden=false;
+  });
   document.querySelectorAll('a.todo').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();});});
 })();

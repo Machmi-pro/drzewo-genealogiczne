@@ -69,6 +69,64 @@ def years(o):
     if not o.get("ur") and not o.get("zm"): return ""
     return f'{o.get("ur") or "?"}–{o.get("zm") or "?"}'
 
+# --- znaczniki na kaflach menu: ostatnia zmiana treści strony i zdjęcia ---------
+# Data zmiany = data ostatniego commitu w historii gita, w którym zmienił się wpis
+# tej pary w rodzina.json (inne zmiany, np. w wyglądzie czy w innych stronach, się
+# nie liczą). Wpis zmieniony, ale jeszcze niezatwierdzony, dostaje bieżącą chwilę.
+# Gdy gita brak albo historia jest płytka, zostają daty z poprzednio zbudowanego menu.
+# Kropkę (zmiana w ostatnich 48 godzinach) pokazuje strona.js w przeglądarce.
+import subprocess, datetime as _dt
+def _entry(p): return json.dumps(p, sort_keys=True, ensure_ascii=False)
+def _git(*a):
+    return subprocess.run(["git", "-C", str(OUT), *a], capture_output=True, check=True).stdout
+def _change_dates():
+    now = _dt.datetime.now(_dt.timezone.utc).replace(microsecond=0).isoformat()
+    cur = {p["id"]: _entry(p) for p in data["pary"]}
+    out = {}
+    try:
+        rel = (SRC / "dane" / "rodzina.json").relative_to(OUT).as_posix()
+        log = _git("log", "--follow", "--name-only", "--format=@%H %cI", "--", rel).decode()
+        commits, c = [], None
+        for line in log.splitlines():
+            if line.startswith("@"): c = line[1:].split(" "); commits.append(c)
+            elif line.strip() and c and len(c) == 2: c.append(line.strip())
+        newer, newer_date = cur, now  # wersja „nowsza” od bieżącego commitu: najpierw pliki robocze
+        for h, d, path in [c for c in commits if len(c) == 3]:
+            try: old = {q["id"]: _entry(q) for q in json.loads(_git("show", f"{h}:{path}"))["pary"]}
+            except Exception: break
+            for pid, v in newer.items():
+                if pid not in out and old.get(pid) != v: out[pid] = newer_date
+            newer, newer_date = old, d
+            if len(out) == len(cur): break
+    except Exception:
+        pass
+    # wpisy niezmienione w dostępnej historii: daty z poprzedniego menu (jeśli są)
+    try:
+        prev = dict(_re.findall(r'href="([^"]+?)\.html" data-zm="([^"]+)"', (OUT / "drzewo.html").read_text(encoding="utf-8")))
+        if "index" in prev: prev[HOME] = prev.pop("index")
+    except Exception: prev = {}
+    for pid in cur:
+        dates = [x for x in (out.get(pid), prev.get(pid)) if x]
+        if dates: out[pid] = max(dates, key=lambda x: _dt.datetime.fromisoformat(x))
+    return out
+import re as _re
+ZMIANY = _change_dates()
+def _has_photo(x):
+    """Czy strona ma zdjęcie (plik z folderu zdjecia/; skany dokumentów się nie liczą)."""
+    if isinstance(x, dict):
+        if x.get("ukryte"): return False
+        return any(_has_photo(v) for v in x.values())
+    if isinstance(x, list): return any(_has_photo(v) for v in x)
+    return isinstance(x, str) and x.startswith("zdjecia/")
+CAMERA_SVG = ('<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" '
+              'stroke-linejoin="round" aria-hidden="true"><path d="M3 8h4l2-3h6l2 3h4v11H3z"/><circle cx="12" cy="13" r="3.5"/></svg>')
+def tile_icons(pid):
+    zm, foto = ZMIANY.get(pid), _has_photo(PARY[pid])
+    if not zm and not foto: return "", ""
+    dot = '<span class="upd" role="img" aria-label="Aktualizacja w ostatnich 48 godzinach" title="Aktualizacja w ostatnich 48 godzinach" hidden></span>' if zm else ""
+    cam = f'<span class="cam" role="img" aria-label="Są zdjęcia" title="Są zdjęcia">{CAMERA_SVG}</span>' if foto else ""
+    return (f' data-zm="{zm}"' if zm else ""), f'<span class="ico">{dot}{cam}</span>'
+
 # --- menu (hamburger + wysuwana szuflada z kaflami, od najmłodszego pokolenia) ---
 def home(): return "index.html"
 def url(pid): return home() if pid == HOME else f"{pid}.html"
@@ -87,9 +145,11 @@ def nav(current):
             cls = "tile " + (side.get(pid) or "main") + (" cur" if pid == current else "")
             ac = ' aria-current="page"' if pid == current else ""
             href = home() if pid == HOME else f"{pid}.html"
-            tiles.append(f'<a class="{cls}" href="{href}"{ac}><span class="nm">{tile_name(p)}</span>'
+            zm, ico = tile_icons(pid)
+            if ico: cls += " ic"
+            tiles.append(f'<a class="{cls}" href="{href}"{zm}{ac}><span class="nm">{tile_name(p)}</span>'
                          f'<span class="yr">{" · ".join(y for y in (years(p["ona"]), years(p["on"])) if y)}</span>'
-                         f'{f"<span class=side>{s}</span>" if s else ""}</a>')
+                         f'{f"<span class=side>{s}</span>" if s else ""}{ico}</a>')
         tiers.append(f'<section><h2 class="gen">{e(GEN[str(g)])}</h2><div class="tiles">{"".join(tiles)}</div></section>')
     tc = current == "drzewo"
     tree_tile = (f'<section><div class="tiles">'
