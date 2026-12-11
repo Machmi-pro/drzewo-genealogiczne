@@ -58,3 +58,8 @@ Pary bez pola `"tresc"` dostają szablon z polami do uzupełnienia.
 
 - Teksty w nawiasach `[…]` to pola do uzupełnienia, w tym daty i miejsca.
 - Daty z drzewa FamilySearch warto potwierdzić w aktach.
+
+## Znaczniki na kaflach menu
+
+- **Zielona kropka**: wpis tej strony w `rodzina.json` zmienił się w ostatnich 48 godzinach. Generator bierze datę z historii gita (tylko zmiany wpisu danej pary, nie wyglądu ani innych stron), a kropkę pokazuje i chowa `strona.js` w przeglądarce, więc znika sama po 48 godzinach.
+- **Aparat**: na stronie jest co najmniej jedno zdjęcie z folderu `zdjecia/` (skany z `skany/` się nie liczą).

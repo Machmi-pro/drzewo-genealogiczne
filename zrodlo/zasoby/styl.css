@@ -55,6 +55,14 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .tile .yr{font-family:var(--mono);font-size:.68rem;color:var(--muted);font-variant-numeric:tabular-nums}
 .tile .side{font-family:var(--mono);font-size:.66rem;color:var(--link)}
 .tile.main{grid-column:1/-1}
+/* znaczniki w prawym dolnym rogu kafla: kropka = zmiana w ostatnich 48 h, aparat = są zdjęcia */
+.tile{position:relative}
+.tile.ic>:nth-last-child(2){padding-right:2.4rem}
+.tile .ico{position:absolute;right:.5rem;bottom:.45rem;display:flex;align-items:center;gap:.35rem;line-height:0}
+.tile .upd{width:.55rem;height:.55rem;border-radius:50%;background:#3E9B4F}
+.tile .upd[hidden]{display:none}
+.tile .cam{color:var(--sepia)}
+.tile .cam svg{display:block}
 .crumbs{font-family:var(--mono);font-size:.74rem;color:var(--muted);letter-spacing:.04em}
 .crumbs a{color:var(--muted)}
 
