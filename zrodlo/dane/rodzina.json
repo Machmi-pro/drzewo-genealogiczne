@@ -4077,7 +4077,12 @@
         ],
         "zm": "1937",
         "zm_data": "3.12.1937",
-        "zm_miejsce": "Smoleńsk"
+        "zm_miejsce": "Smoleńsk",
+        "portret": {
+          "plik": "zdjecia/stanislaw-nowalski-portret-koloryzacja.jpg",
+          "podpis": "Stanisław Nowalski. Koloryzacja zdjęcia",
+          "zrodlo": "Zbiory rodzinne. Koloryzacja cyfrowa, oryginał czarno-biały"
+        }
       },
       "dzieci": [],
       "tresc": [
@@ -4115,6 +4120,19 @@
                     "etykieta": "Źródło:",
                     "tekst": "Archiwum Państwowe w Łodzi, akta parafii rzymskokatolickiej w Łodzi, akt urodzenia nr 1361/1889. Dostęp: metryki.genealodzy.pl",
                     "url": "https://metryki.genealodzy.pl"
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Stanisław w mundurze",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "zdjecia/stanislaw-nowalski-w-mundurze.jpg",
+                    "podpis": "Stanisław Nowalski w mundurze. Zakład fotograficzny A. Umański, Odessa.",
+                    "zrodlo": "Zbiory rodzinne",
+                    "szeroko": false
                   }
                 }
               ]
