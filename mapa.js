@@ -98,7 +98,7 @@ const MIEJSCA = [
   ["Wacław Adamczyk i Stanisława","stanislawa-i-waclaw","her","r","dom w Korytowie koło Żyrardowa (1936); Wacław pochowany w Żyrardowie"]]},
  {id:"plaucza", ls:"l", n:"Płaucza Mała", s:"parafia Budyłów, wcześniej Kozłów; pow. brzeżański", lat:49.58619, lon:25.19506, dok:true, reg:"kresy", e:[
   ["Bronisław Bonisławski","zofia-i-bronislaw","his","1","urodzony 1917"],
-  ["Eustachy Bonisławski","eustachy-i-maria","his","2","urodzony 1884 (dom nr 124), zmarł 1940"],
+  ["Eustachy Bonisławski","eustachy-i-maria","his","2","urodzony 1884 (dom nr 124), zmarł 1941"],
   ["Maria Murzyńska","eustachy-i-maria","his","2","urodzona 1892 (dom nr 129)"],
   ["Franciszek Bonisławski i Klara Sarnicka","franciszek-i-klara","his","3","Franciszek urodzony 1834; oboje zmarli w 1909 (dom nr 124)"],
   ["Mikołaj Murzyński i Justyna Drewnicka","mikolaj-i-justyna","his","3","dom nr 129"],
