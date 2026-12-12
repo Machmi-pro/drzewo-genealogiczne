@@ -3668,6 +3668,30 @@
                   }
                 }
               ]
+            },
+            {
+              "tytul": "Krzyż Niepodległości z Mieczami",
+              "elementy": [
+                {
+                  "akapit": "W „Monitorze Polskim” z 1937 roku (nr 64, poz. 94) ogłoszono zarządzenie o nadaniu Krzyża Niepodległości z Mieczami, Krzyża Niepodległości i Medalu Niepodległości „za pracę w dziele odzyskania niepodległości”. Na liście osób, które otrzymują Krzyż Niepodległości z Mieczami, pierwszy figuruje Adamczyk Wacław, z dopiskiem „zamiast uprzednio nadanego Krzyża Niepodległości (Monitor Polski Nr 64 z dnia 19.III. 1931 r. poz. 100, str. 2)”."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/monitor-polski-1937-nr64-poz94-waclaw-adamczyk.jpg",
+                    "podpis": "Zarządzenie o nadaniu Krzyża Niepodległości z Mieczami, z listą odznaczonych.",
+                    "zrodlo": "„Monitor Polski” 1937, nr 64, poz. 94",
+                    "url": "https://monitorpolski.gov.pl/M1937064000000.pdf",
+                    "szeroko": false
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "Monitor Polski 1937, nr 64",
+                    "url": "https://monitorpolski.gov.pl/M1937064000000.pdf"
+                  }
+                }
+              ]
             }
           ]
         },
