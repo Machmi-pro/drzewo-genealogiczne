@@ -9087,7 +9087,7 @@
         "nazwisko": "Zarębska",
         "ur": "",
         "zm": "",
-        "ojciec": "Stanisław",
+        "ojciec": "Stanisław Zarębski",
         "matka": "Elżbieta Dolot",
         "fakty": [],
         "rodzice": "stanislaw-i-elzbieta"
@@ -9097,7 +9097,7 @@
         "nazwisko": "Kowalczyk",
         "ur": "",
         "zm": "",
-        "ojciec": "Stanisław",
+        "ojciec": "Stanisław Kowalczyk",
         "fakty": [],
         "rodzice": "stanislaw-kowalczyk"
       },
@@ -10493,7 +10493,7 @@
       },
       "on": {
         "imie": "Stanisław",
-        "nazwisko": "",
+        "nazwisko": "Kowalczyk",
         "ur": "",
         "zm": "",
         "fakty": []
@@ -10525,7 +10525,7 @@
       },
       "on": {
         "imie": "Stanisław",
-        "nazwisko": "",
+        "nazwisko": "Zarębski",
         "ur": "",
         "zm": "",
         "fakty": []
