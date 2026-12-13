@@ -9792,9 +9792,67 @@
           "imie": "Fewronia",
           "opis": "",
           "strona": "franciszek-i-fewronia"
+        },
+        {
+          "imie": "Maciej",
+          "opis": "ślub 3 lutego 1856 w parafii Budyłów z Apolonią Szymańską"
         }
       ],
-      "tresc": []
+      "tresc": [
+        {
+          "tytul": "Dokumenty",
+          "historie": [
+            {
+              "tytul": "Ślub Macieja Małaczyńskiego i Apolonii Szymańskiej, 1856",
+              "elementy": [
+                {
+                  "akapit": "3 lutego 1856 roku w parafii Budyłów, w księdze ślubów Płauczy Małej, zapisano ślub Macieja (w akcie: Mathias) Małaczyńskiego, syna Szymona i Marii Mudrakowskiej, rolnika, z Apolonią, córką Franciszka Szymańskiego i Marii Le… [?]. Maciej miał 23 lata, Apolonia 22. Oboje byli katolikami i stanu wolnego. Świadkami byli Mikołaj Małaczyński i Antoni Gizowski [?], którzy podpisali się znakiem krzyża. Pod wpisem jest adnotacja o zgodzie sądu pupilarnego (opiekuńczego) z 4 stycznia 1856 roku i o zapisie z 20 stycznia 1856 roku."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/budylow-sluby-1856-maciej-malaczynski.jpg",
+                    "podpis": "Księga ślubów parafii Budyłów, Płaucza Mała, 1856. Wpis: Maciej Małaczyński i Apolonia Szymańska.",
+                    "szeroko": true,
+                    "zrodlo": "FamilySearch",
+                    "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GRQ7-9X45?i=14&cc=1910265&cat=43532&lang=pl&groupId=1910265"
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu (po łacinie)",
+                    "linie": [
+                      "„Płaucza Parva”. Februarius 3. 56 / 1 [?].",
+                      "Sponsus: Mathias Małaczyński, fil[ius] l[egitimus] Simeonis et Mariae Mudrakowskij [?]. Agr[icola]. Cath[olicus] 1, caelebs 1, aetas 23.",
+                      "Sponsa: Apolonia, f[ilia] Francisci Szymański et Mariae Le… [?]. Cath[olica] 1, caelebs 1, aetas 22.",
+                      "Testes: Nikolaj (+) Małaczyński, Antoni (+) Gizowski [?]. Agr[icolae] [?].",
+                      "Producto consensu instantiae pupillaris […] sponsae d[e] d[a]to 4 Januar[ii] 856 N[ume]ro 3 […] coram testibus Mathia K… [?] et Jacobo B… [?] […] d[e] d[a]to 20 Janu[arii] 856 coram proprio […] Francisci Szymański […]."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "Płaucza Mała. 3 lutego. 56 / 1 [?].",
+                      "Pan młody: Maciej Małaczyński, syn prawowity Szymona i Marii Mudrakowskiej [?], rolnik. Katolik, kawaler, lat 23.",
+                      "Panna młoda: Apolonia, córka Franciszka Szymańskiego i Marii Le… [?]. Katoliczka, panna, lat 22.",
+                      "Świadkowie: Mikołaj (+) Małaczyński, Antoni (+) Gizowski [?], rolnicy [?]. Krzyżyki przy nazwiskach oznaczają podpis znakiem krzyża.",
+                      "Po przedstawieniu zgody sądu pupilarnego […] panny młodej z dnia 4 stycznia 1856, nr 3 […], wobec świadków Macieja K… [?] i Jakuba B… [?] […] z dnia 20 stycznia 1856, wobec własnego […] Franciszka Szymańskiego […]."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt ślubu Macieja Małaczyńskiego i Apolonii Szymańskiej, 1856, FamilySearch",
+                    "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GRQ7-9X45?i=14&cc=1910265&cat=43532&lang=pl&groupId=1910265"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "bazyli-drewnicki-i-eufrozyna",
