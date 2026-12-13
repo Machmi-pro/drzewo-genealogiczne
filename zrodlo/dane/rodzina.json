@@ -9659,18 +9659,40 @@
       "id": "szymon-pichur",
       "pokolenie": 7,
       "ona": {
-        "imie": "",
-        "nazwisko": "",
+        "imie": "Zofia",
+        "nazwisko": "Federowska",
         "ur": "",
         "zm": "",
-        "fakty": []
+        "fakty": [
+          [
+            "Ślub",
+            "24.01.1768, Szymon Pichur, parafia Kozłów"
+          ],
+          [
+            "Nazwisko po mężu",
+            "Pichur"
+          ],
+          [
+            "Pochodzenie",
+            "Medowa (parafia Kozłów)"
+          ]
+        ]
       },
       "on": {
         "imie": "Szymon",
         "nazwisko": "Pichur",
         "ur": "",
         "zm": "",
-        "fakty": []
+        "fakty": [
+          [
+            "Ślub",
+            "24.01.1768, Zofia Federowska, parafia Kozłów (Szymon był wdowcem)"
+          ],
+          [
+            "Dom",
+            "Płaucza Mała, nr 14"
+          ]
+        ]
       },
       "dzieci": [
         {
@@ -9681,11 +9703,257 @@
       "lista_dzieci": [
         {
           "imie": "Tomasz",
-          "opis": "",
+          "opis": "ślub 31 maja 1778 z Zofią Łuczkow",
           "strona": "tomasz-pichur-i-zofia"
+        },
+        {
+          "imie": "Marianna",
+          "opis": "ślub 14 listopada 1790 z Konstantym Mielnikowem z Glinnej"
+        },
+        {
+          "imie": "Wojciech",
+          "opis": "ochrzczony w lutym 1778 w Płauczy Małej"
+        },
+        {
+          "imie": "Łukasz",
+          "opis": "ochrzczony 9 października 1780 w Płauczy Małej, pochowany w grudniu 1780"
+        },
+        {
+          "imie": "Agnieszka",
+          "opis": "zm. 12 września 1783 w wieku 8 miesięcy, pochowana 13 września 1783"
         }
       ],
-      "tresc": []
+      "tresc": [
+        {
+          "tytul": "Dokumenty",
+          "historie": [
+            {
+              "tytul": "Ślub Szymona i Zofii, 1768",
+              "elementy": [
+                {
+                  "akapit": "24 stycznia 1768 roku w kościele parafialnym w Kozłowie odbył się ślub Szymona Pichura, wdowca, i Zofii Federowskiej, panny z Medowej w parafii Kozłów. Ślubu udzielił ks. Antoni Łoławski(?), rektor kościoła kozłowskiego, po trzech zapowiedziach ogłoszonych w kolejne niedziele i święta: 10, 17 i 24 stycznia. Świadkami byli Józef Chmura i Maciej Pichur. Przy wpisie zaznaczono Płauczę Małą. Wpis zaczyna się na dole strony 98 księgi ślubów i kończy na górze strony 99; obie części są na tym samym skanie."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/kozlow-sluby-1768-szymon-pichur.jpg",
+                    "podpis": "Księga ślubów parafii Kozłów, styczeń 1768. Początek wpisu (strona 98) i jego dalszy ciąg (strona 99): Szymon Pichur, wdowiec, i Zofia Federowska.",
+                    "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 669, skan 51",
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%20669/pages/PL_1_301_669_0051.htm",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu",
+                    "linie": [
+                      "Annus 1768, Januarius (rok 1768, styczeń). Na marginesie: Simon, Sophia.",
+                      "24. Ant[onius] Łoławski [?] Eccl[esiae] Kozł[oviensis] Rector, praemissis 3 bannis diebus Festivis continuis, quarum 1ma 10, altera d. 17, 3tia d. 24 mensis curren[tis], czyli 24 [stycznia]. Antoni Łoławski, rektor kościoła kozłowskiego, po trzech zapowiedziach w kolejne dni świąteczne: pierwszej 10, drugiej 17, trzeciej 24 bieżącego miesiąca.",
+                      "Habita est nulloque legitimo impedimento detecto, czyli nie wykryto żadnej prawnej przeszkody.",
+                      "Simonem Pichor Vid[uum] et Sophiam Federowska Virg[inem] de Medowa ex Paroc[hia] Kozł[oviensi] in Eccl[esia] interrogavit, czyli Szymona Pichora, wdowca, i Zofię Federowską, pannę z Medowej z parafii kozłowskiej, w kościele zapytał [o zgodę].",
+                      "Eorumque mutuo consensu habito solemniter per verba de praesenti matrimonio conjunxit, czyli po uzyskaniu ich wzajemnej zgody uroczyście połączył ich w małżeństwo.",
+                      "Praesentibus testibus fide dignis Lab[oriosis] Josepho Chmura et Mathia Pichor, czyli w obecności godnych wiary świadków, pracowitych Józefa Chmury i Macieja Pichora.",
+                      "Postea eis ex ritu S. Matris Ecclesiae benedixit, czyli następnie pobłogosławił ich według obrzędu świętej Matki Kościoła. De Płaucza parva (z Płauczy Małej)."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 669, skan 51",
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%20669/pages/PL_1_301_669_0051.htm"
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Chrzest Wojciecha, 1778",
+              "elementy": [
+                {
+                  "akapit": "W lutym 1778 roku w parafii Kozłów ochrzczono Wojciecha, syna Szymona Pichura, chłopa z Płauczy Małej, i Zofii. Dzień zapisano niewyraźnie: jedną cyfrę poprawiono i można ją odczytać jako 20 albo 30. Chrzestnymi byli Józef Chmura, chłop, i Anna Hiawnska(?), oboje z Płauczy Małej. Wyznanie katolickie, numer domu 14."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/kozlow-urodzenia-1778-wojciech-pichur.jpg",
+                    "podpis": "Księga chrztów parafii Kozłów, luty 1778. Wpis: Adalbertus (Wojciech), syn Szymona Pichura i Zofii.",
+                    "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 647, skan 73",
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%20647/pages/PL_1_301_647_0073.htm",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu",
+                    "linie": [
+                      "Mense Februario 1778 A[nn]o (w miesiącu lutym, roku 1778). Dies (dzień): 20 lub 30 [?], cyfra poprawiona.",
+                      "Baptizans (chrzczący): Idem (ten sam co wyżej).",
+                      "Infans (dziecko): Adalbertus, czyli Wojciech.",
+                      "Parentes (rodzice): Simon Pichur Rust[icus] in Płaucza parva, Sophia, czyli Szymon Pichur, chłop w Płauczy Małej, i Zofia.",
+                      "Patrini (chrzestni): Josephus Chmura Rust[icus], Anna Hiawnski [?] [?] uxor, ambo de Płauc[za] Par[va], czyli Józef Chmura, chłop, i Anna, żona [?], oboje z Płauczy Małej.",
+                      "Religio (wyznanie): Cath[olica] (katolickie). Numerus domus (numer domu): 14."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 647, skan 73",
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%20647/pages/PL_1_301_647_0073.htm"
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Chrzest Łukasza, 1780",
+              "elementy": [
+                {
+                  "akapit": "9 października 1780 roku w parafii Kozłów ochrzczono Łukasza, syna Szymona Pichura, chłopa z Płauczy Małej, i jego prawowitej żony Zofii. Chrztu udzielił ks. Andrzej Lewiński. Chrzestnymi byli Aleksander, kowal (Ferrifaber), i Katarzyna Mączewska(?), wdowa(?), oboje z Płauczy Małej. Wyznanie katolickie, numer domu 14. Roku nie zapisano przy tym wpisie: na stronie jest wcześniej notatka z wizytacji z 16 kwietnia 1780 roku, a następny wpis ma już nagłówek „Anno 1782”."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/kozlow-urodzenia-1780-lukasz-pichur.jpg",
+                    "podpis": "Księga chrztów parafii Kozłów, październik 1780. Wpis z 9 października: Łukasz, syn Szymona Pichura i Zofii.",
+                    "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 647, skan 75",
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%20647/pages/PL_1_301_647_0075.htm",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu",
+                    "linie": [
+                      "Mense 8bri (miesiąc: październik). Dies (dzień): 9.",
+                      "Baptizans (chrzczący): Ego Andreas Lewiński Pa[rochus] Kozł[oviensis] R[itus] G[raeci] [?] baptizavi, czyli ja, Andrzej Lewiński, ochrzciłem.",
+                      "Infans (dziecko): Infantem Lucam, czyli dziecko Łukasza.",
+                      "Parentes (rodzice): Simonis Pichur Rust[ici] de Płaucza et Sophiae Conj[ugis] legitt[imae] Filium, czyli syna Szymona Pichura, chłopa z Płauczy, i Zofii, prawowitej żony.",
+                      "Patrini (chrzestni): Alexander Ferrifaber et Catharina Mączewska [?] Vid[ua] [?], uterque de Płaucza mała, czyli Aleksander, kowal, i Katarzyna Mączewska, wdowa, oboje z Płauczy Małej.",
+                      "Religio (wyznanie): Rel[igio] Cath[olica] (katolickie). Numerus domus (numer domu): 14."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 647, skan 75",
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%20647/pages/PL_1_301_647_0075.htm"
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Pogrzeb Łukasza, 1780",
+              "elementy": [
+                {
+                  "akapit": "W grudniu 1780 roku pochowano w Płauczy Małej Łukasza, syna Szymona Pichura, chłopa z Płauczy Małej. Miał 6 tygodni. Dzień zapisano niewyraźnie, najpewniej 8(?). Rok wynika z kolejności wpisów: następny nagłówek na tej stronie to „Anno 1781”. Wyznanie katolickie, numer domu 14."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/kozlow-zgony-1780-lukasz-pichur.jpg",
+                    "podpis": "Księga zmarłych parafii Kozłów, grudzień 1780, strona 57. Wpis: Łukasz, syn Szymona Pichura.",
+                    "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 679, skan 32",
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%20679/pages/PL_1_301_679_0032.htm",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu",
+                    "linie": [
+                      "Mense Xbri (miesiąc: grudzień). Dies (dzień): 8 [?].",
+                      "Sepeliens (grzebiący): Ego qui supra sepelivi, czyli ja, ten sam co wyżej, pochowałem.",
+                      "Provisus (opatrzony sakramentami): Infantem, czyli dziecko.",
+                      "Sepultus (pochowany): Lucam Simonis Pichur Rust[ici] de Płaucza mała Filium, czyli Łukasza, syna Szymona Pichura, chłopa z Płauczy Małej.",
+                      "Religio (wyznanie): Rel[igio] Cat[holica] (katolickie). Cmentarz: Cem[eterium] Par[ochiale] (parafialny). Numerus domus (numer domu): 14. Aetas (wiek): hebd[omadae] 6 (6 tygodni)."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 679, skan 32",
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%20679/pages/PL_1_301_679_0032.htm"
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Pogrzeb Agnieszki, 1783",
+              "elementy": [
+                {
+                  "akapit": "13 września 1783 roku pochowano Agnieszkę, córkę Szymona Pichura, chłopa, i jego prawowitej żony Zofii, z Płauczy Małej. Zmarła dzień wcześniej. Miała 8 miesięcy. Wyznanie katolickie, cmentarz parafialny, numer domu 14. Wpis jest na stronie 58 księgi, na tym samym skanie co pogrzeb Łukasza."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/kozlow-zgony-1783-agnieszka-pichur.jpg",
+                    "podpis": "Księga zmarłych parafii Kozłów, wrzesień 1783, strona 58. Wpis z 13 września: Agnieszka, córka Szymona Pichura i Zofii.",
+                    "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 679, skan 32",
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%20679/pages/PL_1_301_679_0032.htm",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu",
+                    "linie": [
+                      "1783 Annus. 7ber (miesiąc: wrzesień). Dies (dzień): 13.",
+                      "Sepeliens (grzebiący): Idem sepelivi, czyli ten sam pochowałem.",
+                      "Provisus: heri defunctam infantem, czyli dziecko zmarłe wczoraj.",
+                      "Sepultus (pochowany): Agnetem Simonis Pichur Rust[ici] et Sophiae C[oniugum] L[egitimorum] Filiam de Płaucza mała, czyli Agnieszkę, córkę Szymona Pichura, chłopa, i Zofii, prawowitych małżonków, z Płauczy Małej.",
+                      "Religio (wyznanie): Cath[olica] (katolickie). Cmentarz: Paroch[iale] (parafialny). Numerus domus (numer domu): 14. Aetas (wiek): mens[es] 8 (8 miesięcy)."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 679, skan 32",
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%20679/pages/PL_1_301_679_0032.htm"
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Ślub Marianny, 1790",
+              "elementy": [
+                {
+                  "akapit": "14 listopada 1790 roku w parafii Kozłów odbył się ślub Konstantego Mielnikowa, chłopa z Glinnej, wyznania greckokatolickiego, i Marianny, córki Szymona Pichura z Płauczy Małej, wyznania rzymskokatolickiego. Konstanty miał 26 lat, Marianna 16; oboje byli stanu wolnego. Świadkami byli Jan Strad(?) i Teodor Kulik, chłopi. Ślubu udzielił ks. Kazimierz Iwański, wikariusz. Numer domu 14. Pod wpisem dopisano: „Ta metryka należy do Płauczy małej”."
+                },
+                {
+                  "akapit": "Rok wynika z układu strony: tabela ma nagłówek „1789”, ale wpisy biegną dalej przez styczeń i sierpień 1790 roku aż do podsumowania roku zamkniętego w październiku. Wpis Marianny stoi po tym podsumowaniu, pod nagłówkiem „9ber” (listopad)."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/kozlow-sluby-1790-marianna-pichur.jpg",
+                    "podpis": "Księga ślubów parafii Kozłów, listopad 1790, strona 5. Drugi wpis z 14 listopada: Konstanty Mielników i Marianna, córka Szymona Pichura.",
+                    "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 675, skan 3",
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%20675/pages/PL_1_301_675_0003.htm",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu",
+                    "linie": [
+                      "Mensis (miesiąc): 9ber (listopad), 14. Nrus Domus (numer domu): 14.",
+                      "Sponsus (pan młody): Constantinus Mielnikow Rit[us] G[raeci] Catt[olici] de Glinna Rustt., czyli Konstanty Mielników, wyznania greckokatolickiego, z Glinnej, chłop. Aetas (wiek): 26. Caelebs (stanu wolnego).",
+                      "Sponsa (panna młoda): Marianna Simonis Pichur de Płaucza minori Filia Rit[us] Latt[ini], czyli Marianna, córka Szymona Pichura z Płauczy Małej, obrządku łacińskiego. Aetas (wiek): 16. Caelebs (panna).",
+                      "Testes (świadkowie): Joannes Strad [?], Theodorus Kulik, Rustt. (chłopi), czyli Jan Strad i Teodor Kulik.",
+                      "Bened[ixit] R. Casimirus Iwański Vicar[ius], czyli pobłogosławił ks. Kazimierz Iwański, wikariusz.",
+                      "Dopisek pod wpisem: NB. Ta Metryka należy do Płauczy małej. NB."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 675, skan 3",
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%20675/pages/PL_1_301_675_0003.htm"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "pawel-luczkow",
