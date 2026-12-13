@@ -9685,7 +9685,11 @@
         "zm": "",
         "fakty": [
           [
-            "Ślub",
+            "Ślub I",
+            "1752, Jadwiga Stawczańska(?), parafia Kozłów"
+          ],
+          [
+            "Ślub II",
             "24.01.1768, Zofia Federowska, parafia Kozłów (Szymon był wdowcem)"
           ],
           [
@@ -9727,6 +9731,37 @@
         {
           "tytul": "Dokumenty",
           "historie": [
+            {
+              "tytul": "Ślub Szymona i Jadwigi, 1752",
+              "elementy": [
+                {
+                  "akapit": "W 1752 roku w parafii Kozłów pobłogosławiono małżeństwo Szymona Pichura i Jadwigi Stawczańskiej(?), po trzech zapowiedziach. Przy wpisie zapisano Płauczę („de Pławuczy”). Księga z tych lat jest prostą listą ślubów, bez dat dziennych i bez świadków. Wpis jest przedostatni na stronie 37, przed nagłówkiem stycznia 1753 roku. Jadwiga była pierwszą żoną Szymona."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/kozlow-sluby-1752-szymon-pichur.jpg",
+                    "podpis": "Księga ślubów parafii Kozłów, 1752, strona 37. Wpis: Szymon Pichura i Jadwiga Stawczańska(?).",
+                    "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, księga ślubów parafii Kozłów, strona 37",
+                    "szeroko": false
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu",
+                    "linie": [
+                      "Benedixi Matrimonium int[er] Szymon Pichura et Jadwiga Stawczańska [?] praemissis tribus bannis, czyli pobłogosławiłem małżeństwo między Szymonem Pichurą a Jadwigą Stawczańską po trzech zapowiedziach.",
+                      "De Pławuczy (z Płauczy)."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Archiwum Główne Akt Dawnych, zespół 301, księga ślubów parafii Kozłów, strona 37"
+                  }
+                }
+              ]
+            },
             {
               "tytul": "Ślub Szymona i Zofii, 1768",
               "elementy": [
