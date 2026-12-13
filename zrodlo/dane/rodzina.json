@@ -1616,14 +1616,27 @@
                 },
                 {
                   "transkrypcja": {
-                    "naglowek": "Odczyt wpisu",
+                    "naglowek": "Odczyt wpisu (po łacinie)",
                     "linie": [
-                      "Pagus: Płaucza mała, Tomo XXIII, pag. 5. Poz. 1. Dies et mensis (dzień i miesiąc): 6 februarii 1887, czyli 6 lutego 1887. Numerus domus (nr domu): 36 (pan młody) i 124 (panna młoda).",
-                      "Sponsus (pan młody): Stanislaus Błaszków filius p. d. Matthiae et Dorotheae Pauliszyn agricolarum e Płaucza wielka, czyli Stanisław Błaszków, syn zmarłego [?] Macieja i Doroty Pauliszyn, rolników z Płauczy Wielkiej. Religia rzymskokatolicka, lat 25, kawaler (caelebs).",
-                      "Sponsa (panna młoda): Thecla Bonisławska filia Francisci et Clarae Sarnicka agricolarum e Płaucza mała, czyli Tekla Bonisławska, córka Franciszka i Klary Sarnickiej, rolników z Płauczy Małej. Religia rzymskokatolicka, lat 22, panna (caelebs).",
-                      "Inspectis libris metricalibus, czyli po sprawdzeniu ksiąg metrykalnych. Dato consensu pro minorenni sponsa a patre, czyli ojciec dał zgodę na ślub niepełnoletniej panny młodej. W akcie dopisano po polsku: „Ja znakiem krzyża św. podpisany ojciec” [?].",
-                      "Proclamatis tribus bannis, instituto Examine antenuptiali, omnibusque servandis rite servatis. Benedixit hocce Matrimonium: Joannes Fijałkowski Curatus, czyli po trzech zapowiedziach i egzaminie przedślubnym, z zachowaniem wszystkich przepisów. Ślubu udzielił Jan Fijałkowski, kurat.",
-                      "Testes (świadkowie): (+) Bartholomaeus Sarnicki agricola e Płaucza mała, (+) Joannes Kotowaty [?] agricola e Płaucza wielka, czyli Bartłomiej Sarnicki, rolnik z Płauczy Małej, i Jan Kotowaty [?], rolnik z Płauczy Wielkiej. Krzyżyki przy nazwiskach oznaczają podpis znakiem krzyża."
+                      "Pagus: Płaucza mała, Tomo XXIII, pag. 5. Poz. 1. Dies et mensis: 6 februarii 1887. Numerus domus: 36 (sponsus), 124 (sponsa).",
+                      "Sponsus: Stanislaus Błaszków filius p. d. Matthiae et Dorotheae Pauliszyn agricolarum e Płaucza wielka. Caelebs.",
+                      "Sponsa: Thecla Bonisławska filia Francisci et Clarae Sarnicka agricolarum e Płaucza mała. Caelebs.",
+                      "Inspectis libris metricalibus. Dato consensu pro minorenni sponsa a patre. „Ja znakiem krzyża św. podpisany ojciec” [?].",
+                      "Proclamatis tribus bannis, instituto Examine antenuptiali, omnibusque servandis rite servatis. Benedixit hocce Matrimonium: Joannes Fijałkowski Curatus.",
+                      "Testes: (+) Bartholomaeus Sarnicki agricola e Płaucza mała, (+) Joannes Kotowaty [?] agricola e Płaucza wielka."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "Wieś: Płaucza Mała, tom XXIII, s. 5. Poz. 1. Dzień i miesiąc: 6 lutego 1887. Numer domu: 36 (pan młody) i 124 (panna młoda).",
+                      "Pan młody: Stanisław Błaszków, syn zmarłego [?] Macieja i Doroty Pauliszyn, rolników z Płauczy Wielkiej. Religia rzymskokatolicka, lat 25, kawaler.",
+                      "Panna młoda: Tekla Bonisławska, córka Franciszka i Klary Sarnickiej, rolników z Płauczy Małej. Religia rzymskokatolicka, lat 22, panna.",
+                      "Po sprawdzeniu ksiąg metrykalnych. Ojciec dał zgodę na ślub niepełnoletniej panny młodej. W akcie dopisano po polsku: „Ja znakiem krzyża św. podpisany ojciec” [?].",
+                      "Po trzech zapowiedziach i egzaminie przedślubnym, z zachowaniem wszystkich przepisów. Ślubu udzielił Jan Fijałkowski, kurat.",
+                      "Świadkowie: (+) Bartłomiej Sarnicki, rolnik z Płauczy Małej, i (+) Jan Kotowaty [?], rolnik z Płauczy Wielkiej. Krzyżyki przy nazwiskach oznaczają podpis znakiem krzyża."
                     ],
                     "uwaga": "Imię panny młodej zapisano w akcie jako „Thecla”, a nazwisko pana młodego jako „Błaszków”."
                   }
@@ -1654,12 +1667,23 @@
                 },
                 {
                   "transkrypcja": {
-                    "naglowek": "Odczyt wpisu",
+                    "naglowek": "Odczyt wpisu (po łacinie)",
                     "linie": [
-                      "Liber mortuorum 1907. Zmarła 8 lutego, pochowana 10 lutego 1907, nr domu 36.",
-                      "Thecla Błaszków uxor derelicti mariti Stanislai nata Bonisławska Francisci agricolarum, czyli Tekla Błaszków, żona pozostawionego męża Stanisława, z domu Bonisławska, córka Franciszka, rolników.",
+                      "Liber mortuorum 1907.",
+                      "Thecla Błaszków uxor derelicti mariti Stanislai nata Bonisławska Francisci agricolarum.",
+                      "Dolore pectorali et asthma.",
+                      "Sepelivit: Joannes Fijałkowski Curatus et Canonicus."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "Księga zmarłych 1907. Zmarła 8 lutego, pochowana 10 lutego 1907, nr domu 36.",
+                      "Tekla Błaszków, żona pozostawionego męża Stanisława, z domu Bonisławska, córka Franciszka, rolników.",
                       "Religia rzymskokatolicka, płeć żeńska. Wiek: 37 lat. Przyczyna: dolore pectorali et asthma (ból w piersiach i astma).",
-                      "Sepelivit: Joannes Fijałkowski Curatus et Canonicus, czyli pochował Jan Fijałkowski, kurat i kanonik."
+                      "Pochował Jan Fijałkowski, kurat i kanonik."
                     ]
                   }
                 },
@@ -1766,14 +1790,27 @@
                 },
                 {
                   "transkrypcja": {
-                    "naglowek": "Odczyt wpisu",
+                    "naglowek": "Odczyt wpisu (po łacinie)",
                     "linie": [
-                      "Poz. 4. Dies et mensis (dzień i miesiąc): 18 Julii 1897, czyli 18 lipca 1897. Numerus domus (nr domu): 124 (pan młody) i 14 (panna młoda).",
-                      "Sponsus (pan młody): Simeon Bonistanski, agricola e Płaucza mała, filius leg[itimus] Francisci et Clarae Sarnicka agricolarum, czyli Szymon Bonisławski, rolnik z Płauczy Małej, syn prawego łoża Franciszka i Klary Sarnickiej, rolników. Religia rzymskokatolicka, lat 25, kawaler (caelebs).",
-                      "Sponsa (panna młoda): Maria Lisowska, filia leg[itima] p. d. Martini et Magdalenae Czosnowicz agricolarum e Płaucza mała, czyli Maria Lisowska, córka prawego łoża zmarłych [?] Marcina i Magdaleny Czosnowicz, rolników z Płauczy Małej. Religia rzymskokatolicka, lat 21, panna (caelebs).",
-                      "Inspectis libris metricalibus [?], czyli po sprawdzeniu ksiąg metrykalnych. Sponsa protulit Consensum ab instantia judiciali e Kozowa de dato 12 Julii 1897 Nro 4450, czyli panna młoda przedstawiła zgodę władzy sądowej z Kozowej z dnia 12 lipca 1897, nr 4450.",
-                      "Proclamatis tribus bannis, instituto Examine antenuptiali. Benedixit hocce Matrimonium: Joannes Fijałkowski Curatus, czyli po trzech zapowiedziach i egzaminie przedślubnym. Ślubu udzielił Jan Fijałkowski, kurat.",
-                      "Testes (świadkowie): (+) Joannes Jasiński agricola, (+) Ignatius Lisowski agricola, czyli Jan Jasiński, rolnik, i Ignacy Lisowski, rolnik. Krzyżyki przy nazwiskach oznaczają podpis znakiem krzyża."
+                      "Poz. 4. Dies et mensis: 18 Julii 1897. Numerus domus: 124 (sponsus), 14 (sponsa).",
+                      "Sponsus: Simeon Bonistanski, agricola e Płaucza mała, filius leg[itimus] Francisci et Clarae Sarnicka agricolarum. Caelebs.",
+                      "Sponsa: Maria Lisowska, filia leg[itima] p. d. Martini et Magdalenae Czosnowicz agricolarum e Płaucza mała. Caelebs.",
+                      "Inspectis libris metricalibus [?]. Sponsa protulit Consensum ab instantia judiciali e Kozowa de dato 12 Julii 1897 Nro 4450.",
+                      "Proclamatis tribus bannis, instituto Examine antenuptiali. Benedixit hocce Matrimonium: Joannes Fijałkowski Curatus.",
+                      "Testes: (+) Joannes Jasiński agricola, (+) Ignatius Lisowski agricola."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "Poz. 4. Dzień i miesiąc: 18 lipca 1897. Numer domu: 124 (pan młody) i 14 (panna młoda).",
+                      "Pan młody: Szymon Bonisławski, rolnik z Płauczy Małej, syn prawego łoża Franciszka i Klary Sarnickiej, rolników. Religia rzymskokatolicka, lat 25, kawaler.",
+                      "Panna młoda: Maria Lisowska, córka prawego łoża zmarłych [?] Marcina i Magdaleny Czosnowicz, rolników z Płauczy Małej. Religia rzymskokatolicka, lat 21, panna.",
+                      "Po sprawdzeniu ksiąg metrykalnych. Panna młoda przedstawiła zgodę władzy sądowej z Kozowej z dnia 12 lipca 1897, nr 4450.",
+                      "Po trzech zapowiedziach i egzaminie przedślubnym. Ślubu udzielił Jan Fijałkowski, kurat.",
+                      "Świadkowie: (+) Jan Jasiński, rolnik, i (+) Ignacy Lisowski, rolnik. Krzyżyki przy nazwiskach oznaczają podpis znakiem krzyża."
                     ],
                     "uwaga": "Nazwisko pana młodego zapisano w akcie jako „Bonistanski”, a panny młodej jako „Lisowska”."
                   }
@@ -1863,15 +1900,29 @@
                 },
                 {
                   "transkrypcja": {
-                    "naglowek": "Odczyt wpisu",
+                    "naglowek": "Odczyt wpisu (po łacinie)",
                     "linie": [
-                      "Pagus: Płaucza mała. Poz. 3. Dies et mensis (dzień i miesiąc): 15 Junii 1897, czyli 15 czerwca 1897. Numerus domus (nr domu): 121/16 (pan młody) i 124/10 (panna młoda).",
-                      "Sponsus (pan młody): Antonius Czepiżak agricola, natus in Płaucza mała et habitans, filius leg[itimus] Gregorii et Barbarae Marczowska agricolarum, czyli Antoni Czepiżak, rolnik, urodzony i mieszkający w Płauczy Małej, syn prawego łoża Grzegorza i Barbary Marczowskiej, rolników. Religia greckokatolicka (graeco), lat 29, kawaler (caelebs).",
-                      "Sponsa (panna młoda): Maria Bonisławska nata in Płaucza mała et habitans, rustica, filia legit[ima] Francisci et Clarae Sarnicka agricolarum, czyli Maria Bonisławska, urodzona i mieszkająca w Płauczy Małej, włościanka, córka prawego łoża Franciszka i Klary Sarnickiej, rolników. Religia rzymskokatolicka (romano), lat 21, panna (caelebs).",
-                      "Sponsus produxit Testimonium Bannarum ab Officio parochiali rit. gr. c. e Płaucza wielka de die 14 Junii 1897 ad N. 65 [?], czyli pan młody przedstawił świadectwo zapowiedzi z greckokatolickiego urzędu parafialnego w Płauczy Wielkiej z 14 czerwca 1897, nr 65.",
-                      "Sponsa quamvis minorennis [?] obtinuit licentiam nubendi a praesente patre, czyli panna młoda, choć niepełnoletnia, otrzymała zgodę na ślub od obecnego przy tym ojca. W akcie dopisano po polsku: „(+) Ja znakiem krzyża św. podpisany Ojciec pozwalam mojej małoletniej córce Maryi Bonisławskiej poślubić Antoniego Czepiżak”.",
-                      "Proclamatis in loco parochiae Sponsae tribus bannis, instituto Examine antenuptiali. Benedixit hocce Matrimonium: Joannes Fijałkowski Curatus, czyli po trzech zapowiedziach w parafii panny młodej i egzaminie przedślubnym. Ślubu udzielił Jan Fijałkowski, kurat.",
-                      "Testes (świadkowie): (+) Stanislaus Błaszków e Płaucza wielka agricola, (+) Joannes Psiurski [?] e Płaucza mała agricola, czyli Stanisław Błaszków, rolnik z Płauczy Wielkiej, i Jan Psiurski [?], rolnik z Płauczy Małej. Krzyżyki przy nazwiskach oznaczają podpis znakiem krzyża."
+                      "Pagus: Płaucza mała. Poz. 3. Dies et mensis: 15 Junii 1897. Numerus domus: 121/16 (sponsus), 124/10 (sponsa).",
+                      "Sponsus: Antonius Czepiżak agricola, natus in Płaucza mała et habitans, filius leg[itimus] Gregorii et Barbarae Marczowska agricolarum. Graeco, caelebs.",
+                      "Sponsa: Maria Bonisławska nata in Płaucza mała et habitans, rustica, filia legit[ima] Francisci et Clarae Sarnicka agricolarum. Romano, caelebs.",
+                      "Sponsus produxit Testimonium Bannarum ab Officio parochiali rit. gr. c. e Płaucza wielka de die 14 Junii 1897 ad N. 65 [?].",
+                      "Sponsa quamvis minorennis [?] obtinuit licentiam nubendi a praesente patre. „(+) Ja znakiem krzyża św. podpisany Ojciec pozwalam mojej małoletniej córce Maryi Bonisławskiej poślubić Antoniego Czepiżak”.",
+                      "Proclamatis in loco parochiae Sponsae tribus bannis, instituto Examine antenuptiali. Benedixit hocce Matrimonium: Joannes Fijałkowski Curatus.",
+                      "Testes: (+) Stanislaus Błaszków e Płaucza wielka agricola, (+) Joannes Psiurski [?] e Płaucza mała agricola."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "Wieś: Płaucza Mała. Poz. 3. Dzień i miesiąc: 15 czerwca 1897. Numer domu: 121/16 (pan młody) i 124/10 (panna młoda).",
+                      "Pan młody: Antoni Czepiżak, rolnik, urodzony i mieszkający w Płauczy Małej, syn prawego łoża Grzegorza i Barbary Marczowskiej, rolników. Religia greckokatolicka, lat 29, kawaler.",
+                      "Panna młoda: Maria Bonisławska, urodzona i mieszkająca w Płauczy Małej, włościanka, córka prawego łoża Franciszka i Klary Sarnickiej, rolników. Religia rzymskokatolicka, lat 21, panna.",
+                      "Pan młody przedstawił świadectwo zapowiedzi z greckokatolickiego urzędu parafialnego w Płauczy Wielkiej z 14 czerwca 1897, nr 65.",
+                      "Panna młoda, choć niepełnoletnia, otrzymała zgodę na ślub od obecnego przy tym ojca. W akcie dopisano po polsku: „(+) Ja znakiem krzyża św. podpisany Ojciec pozwalam mojej małoletniej córce Maryi Bonisławskiej poślubić Antoniego Czepiżak”.",
+                      "Po trzech zapowiedziach w parafii panny młodej i egzaminie przedślubnym. Ślubu udzielił Jan Fijałkowski, kurat.",
+                      "Świadkowie: (+) Stanisław Błaszków, rolnik z Płauczy Wielkiej, i (+) Jan Psiurski [?], rolnik z Płauczy Małej. Krzyżyki przy nazwiskach oznaczają podpis znakiem krzyża."
                     ]
                   }
                 },
@@ -1959,12 +2010,23 @@
                 },
                 {
                   "transkrypcja": {
-                    "naglowek": "Odczyt wpisu",
+                    "naglowek": "Odczyt wpisu (po łacinie)",
                     "linie": [
-                      "Pagus „Płaucza mała”. Poz. 8: urodzony 24 lipca, ochrzczony 24 lipca 1879, nr domu 124 (w rubryce zapisano też 10: dom Bonisławskich, w którym urodził się Franciszek; 124 to dom Klary Sarnickiej). Michael (Michał), chłopiec (puer), z prawego łoża (legitimus). Religia katolicka.",
-                      "Parentes (rodzice): Franciscus Bonistawski agricola, filius Stanislai et Marthae Rewna, czyli Franciszek Bonisławski, rolnik, syn Stanisława i Marty Rewna. Mater (matka): Clara, filia Michaelis Sarnicki et Franciscae Pichur agricolarum, czyli Klara, córka Michała Sarnickiego i Franciszki Pichur, rolników.",
-                      "Obstetrix (położna): Justina Lisowska, jak we wpisach powyżej. Baptisavit (ochrzcił): idem ut supra, czyli ten sam duchowny co we wpisach powyżej.",
-                      "Patrini (chrzestni): Gregorius Lisowski agricola, czyli Grzegorz Lisowski, rolnik; Catharina Szafran, uxor Demetrii agricolae, czyli Katarzyna Szafran, żona Demetriusza, rolnika."
+                      "Pagus „Płaucza mała”. Poz. 8. Michael, puer, legitimus.",
+                      "Parentes: Franciscus Bonistawski agricola, filius Stanislai et Marthae Rewna. Mater: Clara, filia Michaelis Sarnicki et Franciscae Pichur agricolarum.",
+                      "Obstetrix: Justina Lisowska. Baptisavit: idem ut supra.",
+                      "Patrini: Gregorius Lisowski agricola; Catharina Szafran, uxor Demetrii agricolae."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "Wieś Płaucza Mała. Poz. 8: urodzony 24 lipca, ochrzczony 24 lipca 1879, nr domu 124 (w rubryce zapisano też 10: dom Bonisławskich, w którym urodził się Franciszek; 124 to dom Klary Sarnickiej). Michał, chłopiec, z prawego łoża. Religia katolicka.",
+                      "Rodzice: Franciszek Bonisławski, rolnik, syn Stanisława i Marty Rewna. Matka: Klara, córka Michała Sarnickiego i Franciszki Pichur, rolników.",
+                      "Położna: Justyna Lisowska, jak we wpisach powyżej. Ochrzcił ten sam duchowny co we wpisach powyżej.",
+                      "Chrzestni: Grzegorz Lisowski, rolnik; Katarzyna Szafran, żona Demetriusza, rolnika."
                     ],
                     "uwaga": "Odczyt z rozkładówki. Nazwisko rodziców zapisano w akcie jako „Bonistawski”. Nazwisko chrzestnej i znaczenie liczb 10 i 124 ustalono według informacji rodzinnych."
                   }
@@ -2208,12 +2270,23 @@
                 },
                 {
                   "transkrypcja": {
-                    "naglowek": "Odczyt wpisu",
+                    "naglowek": "Odczyt wpisu (po łacinie)",
                     "linie": [
-                      "Pagus: Płaucza mała. Januarius (styczeń): natus 8, baptisatus 8, czyli urodzony 8 stycznia, ochrzczony 8 stycznia 1886. Numerus domus (nr domu): 147. Eduardus (Edward), chłopiec (puer), z prawego łoża (legitimus). Religia katolicka.",
-                      "Parentes (rodzice): Carolus Haupt faber ferri, filius Andreae et Franciscae Weirnicha [?], czyli Karol Haupt, kowal, syn Andrzeja i Franciszki Weirnich [?]. Mater (matka): Carolina, filia Adalberti Szala et Franciscae Szorawurska [?] agricolarum, czyli Karolina, córka Wojciecha Szali i Franciszki Szorawurskiej [?], rolników.",
-                      "Obstetrix (położna): Agnes Małaczyńska, czyli Agnieszka Małaczyńska. Baptisavit (ochrzcił): R[evere]n[dus] D[omi]nus Petrus Sosenko gr[aeco-catholicus] parochus, czyli ks. Piotr Sosenko, proboszcz greckokatolicki.",
-                      "Patrini (chrzestni): Carolus Radaczyński [?] agricola e Płaucza wielka, czyli Karol Radaczyński [?], rolnik z Płauczy Wielkiej; Paulina Lattaka [?] uxor Oeconomi e Płaucza magna, czyli Paulina Lattaka [?], żona ekonoma z Płauczy Wielkiej."
+                      "Pagus: Płaucza mała. Januarius: natus 8, baptisatus 8. Numerus domus: 147. Eduardus, puer, legitimus.",
+                      "Parentes: Carolus Haupt faber ferri, filius Andreae et Franciscae Weirnicha [?]. Mater: Carolina, filia Adalberti Szala et Franciscae Szorawurska [?] agricolarum.",
+                      "Obstetrix: Agnes Małaczyńska. Baptisavit: R[evere]n[dus] D[omi]nus Petrus Sosenko gr[aeco-catholicus] parochus.",
+                      "Patrini: Carolus Radaczyński [?] agricola e Płaucza wielka; Paulina Lattaka [?] uxor Oeconomi e Płaucza magna."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "Wieś: Płaucza Mała. Styczeń: urodzony 8 stycznia, ochrzczony 8 stycznia 1886. Numer domu: 147. Edward, chłopiec, z prawego łoża. Religia katolicka.",
+                      "Rodzice: Karol Haupt, kowal, syn Andrzeja i Franciszki Weirnich [?]. Matka: Karolina, córka Wojciecha Szali i Franciszki Szorawurskiej [?], rolników.",
+                      "Położna: Agnieszka Małaczyńska. Ochrzcił: ks. Piotr Sosenko, proboszcz greckokatolicki.",
+                      "Chrzestni: Karol Radaczyński [?], rolnik z Płauczy Wielkiej; Paulina Lattaka [?], żona ekonoma z Płauczy Wielkiej."
                     ]
                   }
                 },
@@ -2349,12 +2422,23 @@
                 },
                 {
                   "transkrypcja": {
-                    "naglowek": "Odczyt wpisu",
+                    "naglowek": "Odczyt wpisu (po łacinie)",
                     "linie": [
-                      "Num. curr. 5. Junius (czerwiec): natus 8, baptisatus 8, czyli urodzony 8 czerwca, ochrzczony 8 czerwca. Numerus domus (nr domu): 129. Bartholomaeus (Bartłomiej), chłopiec (puer), z prawego łoża (legitimus). Religia katolicka.",
-                      "Parentes (rodzice): Nicolaus Murzyński agr[icola], filius leg[itimus] Francisci nobilis et Jeuroniae [Fewronii] Małaczyńska, czyli Mikołaj Murzyński, rolnik, syn Franciszka, szlachcica, i Fewronii Małaczyńskiej. Mater (matka): Justina Drewnicka, fil[ia] leg[itima] Ignatii et Mariae Didyk agricolar[um], czyli Justyna Drewnicka, córka Ignacego i Marii Didyk, rolników.",
-                      "Obstetrix (położna): Justina Małaczyńska, czyli Justyna Małaczyńska. Baptisavit (ochrzcił): Joannes Fijałkowski Curatus, czyli ks. Jan Fijałkowski, kurat.",
-                      "Patrini (chrzestni): (+) Cyrillus Netrebski agricola, (+) Agnes Babiak uxor Petri agricolae, czyli Cyryl Netrebski, rolnik, i Agnieszka Babiak, żona rolnika Piotra. Krzyżyki przy nazwiskach oznaczają podpis znakiem krzyża."
+                      "Num. curr. 5. Junius: natus 8, baptisatus 8. Numerus domus: 129. Bartholomaeus, puer, legitimus.",
+                      "Parentes: Nicolaus Murzyński agr[icola], filius leg[itimus] Francisci nobilis et Jeuroniae [Fewronii] Małaczyńska. Mater: Justina Drewnicka, fil[ia] leg[itima] Ignatii et Mariae Didyk agricolar[um].",
+                      "Obstetrix: Justina Małaczyńska. Baptisavit: Joannes Fijałkowski Curatus.",
+                      "Patrini: (+) Cyrillus Netrebski agricola, (+) Agnes Babiak uxor Petri agricolae."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "Nr bieżący 5. Czerwiec: urodzony 8 czerwca, ochrzczony 8 czerwca. Numer domu: 129. Bartłomiej, chłopiec, z prawego łoża. Religia katolicka.",
+                      "Rodzice: Mikołaj Murzyński, rolnik, syn Franciszka, szlachcica, i Fewronii Małaczyńskiej. Matka: Justyna Drewnicka, córka Ignacego i Marii Didyk, rolników.",
+                      "Położna: Justyna Małaczyńska. Ochrzcił: ks. Jan Fijałkowski, kurat.",
+                      "Chrzestni: (+) Cyryl Netrebski, rolnik, i (+) Agnieszka Babiak, żona rolnika Piotra. Krzyżyki przy nazwiskach oznaczają podpis znakiem krzyża."
                     ]
                   }
                 },
@@ -2579,12 +2663,23 @@
                 },
                 {
                   "transkrypcja": {
-                    "naglowek": "Odczyt wpisu",
+                    "naglowek": "Odczyt wpisu (po łacinie)",
                     "linie": [
-                      "Rok 1906. Num. curr. 7: natus 19, baptisatus 20, czyli urodzony 19, ochrzczony 20 (czerwca). Numerus domus (nr domu): 129. Josephus (Józef), chłopiec (puer), z prawego łoża (legitimus). Religia katolicka.",
-                      "Parentes (rodzice): Nicolaus Murzyński, nobilis agricola, fil[ius] leg[itimus] Francisci et Euphrosinae Małaczyńska, czyli Mikołaj Murzyński, szlachcic, rolnik, syn Franciszka i Eufrozyny Małaczyńskiej. Mater (matka): Justina Drewnicka, filia leg[itima] Ignatii et Mariae Didyk agricolar[um], czyli Justyna Drewnicka, córka Ignacego i Marii Didyk, rolników.",
-                      "Obstetrix (położna): Catharina Małaczyńska, czyli Katarzyna Małaczyńska. Baptisavit (ochrzcił): Joannes Fijałkowski Curatus et Canonicus, czyli ks. Jan Fijałkowski, kurat i kanonik.",
-                      "Patrini (chrzestni): (+) Elias Szczawurski agricola, (+) Aemilia Małaczyńska uxor Victoris agricolae, czyli Eliasz Szczawurski, rolnik, i Emilia Małaczyńska, żona rolnika Wiktora. Krzyżyki przy nazwiskach oznaczają podpis znakiem krzyża."
+                      "1906. Num. curr. 7: natus 19, baptisatus 20. Numerus domus: 129. Josephus, puer, legitimus.",
+                      "Parentes: Nicolaus Murzyński, nobilis agricola, fil[ius] leg[itimus] Francisci et Euphrosinae Małaczyńska. Mater: Justina Drewnicka, filia leg[itima] Ignatii et Mariae Didyk agricolar[um].",
+                      "Obstetrix: Catharina Małaczyńska. Baptisavit: Joannes Fijałkowski Curatus et Canonicus.",
+                      "Patrini: (+) Elias Szczawurski agricola, (+) Aemilia Małaczyńska uxor Victoris agricolae."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "Rok 1906. Nr bieżący 7: urodzony 19, ochrzczony 20 (czerwca). Numer domu: 129. Józef, chłopiec, z prawego łoża. Religia katolicka.",
+                      "Rodzice: Mikołaj Murzyński, szlachcic, rolnik, syn Franciszka i Eufrozyny Małaczyńskiej. Matka: Justyna Drewnicka, córka Ignacego i Marii Didyk, rolników.",
+                      "Położna: Katarzyna Małaczyńska. Ochrzcił: ks. Jan Fijałkowski, kurat i kanonik.",
+                      "Chrzestni: (+) Eliasz Szczawurski, rolnik, i (+) Emilia Małaczyńska, żona rolnika Wiktora. Krzyżyki przy nazwiskach oznaczają podpis znakiem krzyża."
                     ]
                   }
                 },
@@ -5853,12 +5948,23 @@
                 },
                 {
                   "transkrypcja": {
-                    "naglowek": "Odczyt wpisu",
+                    "naglowek": "Odczyt wpisu (po łacinie)",
                     "linie": [
-                      "„Płaucza parva”. Januarius (styczeń): urodzony 28, ochrzczony 28, nr domu 10. Franciscus Sales. (Franciszek Salezy), chłopiec (puer), z prawego łoża (legitimus). Religia katolicka.",
-                      "Parentes (rodzice): Stanislaus Bolesławski, Thomae et Mariae Zapotoczna, czyli Stanisław Bolesławski, syn Tomasza i Marii Zapotocznej; Martha Rewna, Lucae et Mariae Rzeźnikowa filia, czyli Marta Rewna, córka Łukasza i Marii Rzeźnikowej. Oboje: agricolae (rolnicy).",
-                      "Patrini (chrzestni): Andreas Paulowicz [?] agricola, czyli Andrzej Paulowicz [?], rolnik; Euphrosina [?] Drewnicki uxor agricola, czyli Eufrozyna, żona [?] Drewnickiego, rolnika.",
-                      "Obstetrix (położna): Theresia Trojan vidua, czyli Teresa Trojan, wdowa. Baptisavit (ochrzcił): Felix Mrzyczewski [?] Coop. (cooperator, czyli wikary), czyli ks. Feliks Mrzyczewski [?]."
+                      "„Płaucza parva”. Januarius. Franciscus Sales., puer, legitimus.",
+                      "Parentes: Stanislaus Bolesławski, Thomae et Mariae Zapotoczna; Martha Rewna, Lucae et Mariae Rzeźnikowa filia. Agricolae.",
+                      "Patrini: Andreas Paulowicz [?] agricola; Euphrosina [?] Drewnicki uxor agricola.",
+                      "Obstetrix: Theresia Trojan vidua. Baptisavit: Felix Mrzyczewski [?] Coop."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "Płaucza Mała. Styczeń: urodzony 28, ochrzczony 28, nr domu 10. Franciszek Salezy, chłopiec, z prawego łoża. Religia katolicka.",
+                      "Rodzice: Stanisław Bolesławski, syn Tomasza i Marii Zapotocznej; Marta Rewna, córka Łukasza i Marii Rzeźnikowej. Oboje rolnicy.",
+                      "Chrzestni: Andrzej Paulowicz [?], rolnik; Eufrozyna, żona [?] Drewnickiego, rolnika.",
+                      "Położna: Teresa Trojan, wdowa. Ochrzcił: ks. Feliks Mrzyczewski [?], wikary."
                     ]
                   }
                 },
@@ -6158,12 +6264,23 @@
               "elementy": [
                 {
                   "transkrypcja": {
-                    "naglowek": "Odczyt aktu ślubu, 1829",
+                    "naglowek": "Odczyt aktu ślubu, 1829 (po łacinie)",
                     "linie": [
-                      "Liber copulatorum, 1829, pagus „Płaucza parva” (Płaucza Mała). Miesiąc: luty (Februarii), dzień 22 [?], nr domu 22.",
-                      "Sponsus (pan młody): Michael Sarnicki, [filius] Mathiae et Reginae Gułowata, czyli Michał Sarnicki, syn Macieja i Reginy z d. Gula. Religia katolicka, lat 28, kawaler (caelebs).",
-                      "Sponsa (panna młoda): Francisca Pichur, [filia] Mathiae et Agnetis Konarska, czyli Franciszka Pichur, córka Mateusza i Agnieszki Konarskiej. Religia katolicka, lat 20, panna (caelebs).",
-                      "Praesens et [?] pater sponsae Mathias Pichur (+), czyli obecny był ojciec panny młodej, Mateusz Pichur, który podpisał się krzyżykiem."
+                      "Liber copulatorum, 1829, pagus „Płaucza parva”. Februarii, 22 [?].",
+                      "Sponsus: Michael Sarnicki, [filius] Mathiae et Reginae Gułowata. Caelebs.",
+                      "Sponsa: Francisca Pichur, [filia] Mathiae et Agnetis Konarska. Caelebs.",
+                      "Praesens et [?] pater sponsae Mathias Pichur (+)."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "Księga ślubów, 1829, wieś Płaucza Mała. Miesiąc: luty, dzień 22 [?], nr domu 22.",
+                      "Pan młody: Michał Sarnicki, syn Macieja i Reginy z d. Gula. Religia katolicka, lat 28, kawaler.",
+                      "Panna młoda: Franciszka Pichur, córka Mateusza i Agnieszki Konarskiej. Religia katolicka, lat 20, panna.",
+                      "Obecny był ojciec panny młodej, Mateusz Pichur, który podpisał się krzyżykiem."
                     ]
                   }
                 },
@@ -6178,12 +6295,23 @@
                 },
                 {
                   "transkrypcja": {
-                    "naglowek": "Odczyt wpisu",
+                    "naglowek": "Odczyt wpisu (po łacinie)",
                     "linie": [
-                      "Pagus „Płaucza mała”. Zmarł 15 kwietnia (Aprilis), pochowany 17 kwietnia 1874, nr domu 22.",
-                      "Michael Sarnicki viduus post p[iae] m[emoriae] Franciscam Pichur agricola, czyli Michał Sarnicki, wdowiec po świętej pamięci Franciszce Pichur, rolnik. Religia katolicka, mężczyzna.",
-                      "Wiek: 70 lat (annor[um]). Przyczyna: senectus (starość).",
-                      "Sep[elivit] Joannes Fijałkowski Administrator, czyli pochował ks. Jan Fijałkowski, administrator."
+                      "Pagus „Płaucza mała”. Aprilis.",
+                      "Michael Sarnicki viduus post p[iae] m[emoriae] Franciscam Pichur agricola.",
+                      "70 annor[um]. Senectus.",
+                      "Sep[elivit] Joannes Fijałkowski Administrator."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "Wieś Płaucza Mała. Zmarł 15 kwietnia, pochowany 17 kwietnia 1874, nr domu 22.",
+                      "Michał Sarnicki, wdowiec po świętej pamięci Franciszce Pichur, rolnik. Religia katolicka, mężczyzna.",
+                      "Wiek: 70 lat. Przyczyna: senectus (starość).",
+                      "Pochował ks. Jan Fijałkowski, administrator."
                     ]
                   }
                 }
@@ -6930,12 +7058,23 @@
                 },
                 {
                   "transkrypcja": {
-                    "naglowek": "Odczyt wpisu",
+                    "naglowek": "Odczyt wpisu (po łacinie)",
                     "linie": [
-                      "1874, September (wrzesień): urodzony 27, ochrzczony 27, nr domu 94. Ladislaus (Władysław), chłopiec (puer), z prawego łoża (legitimi). Religia katolicka.",
-                      "Parentes (rodzice): Franciscus Murzyński agricola filius Thomae et Antoninae Szczawińska [?], czyli Franciszek Murzyński, rolnik, syn Tomasza i Antoniny Szczawińskiej [?]. Mat. (matka): Eufrosina filia Simeonis et Mariae Mudrakowska, czyli Eufrozyna (Fewronia), córka Szymona i Marii Mudrakowskiej. Agricolarum (rolnicy).",
-                      "Patrini (chrzestni): Thomas Malaczyński agricola, czyli Tomasz Małaczyński, rolnik; Anna Szczawińska [?] uxor Ignatii, czyli Anna Szczawińska [?], żona Ignacego.",
-                      "Obstetrix (położna): Agnes Malaczyńska, czyli Agnieszka Małaczyńska. Baptisavit (ochrzcił): Joannes Fiałkowski Administrator, czyli ks. Jan Fiałkowski, administrator parafii."
+                      "1874, September. Ladislaus, puer, legitimi.",
+                      "Parentes: Franciscus Murzyński agricola filius Thomae et Antoninae Szczawińska [?]. Mat.: Eufrosina filia Simeonis et Mariae Mudrakowska. Agricolarum.",
+                      "Patrini: Thomas Malaczyński agricola; Anna Szczawińska [?] uxor Ignatii.",
+                      "Obstetrix: Agnes Malaczyńska. Baptisavit: Joannes Fiałkowski Administrator."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "1874, wrzesień: urodzony 27, ochrzczony 27, nr domu 94. Władysław, chłopiec, z prawego łoża. Religia katolicka.",
+                      "Rodzice: Franciszek Murzyński, rolnik, syn Tomasza i Antoniny Szczawińskiej [?]. Matka: Eufrozyna (Fewronia), córka Szymona i Marii Mudrakowskiej. Rolnicy.",
+                      "Chrzestni: Tomasz Małaczyński, rolnik; Anna Szczawińska [?], żona Ignacego.",
+                      "Położna: Agnieszka Małaczyńska. Ochrzcił: ks. Jan Fiałkowski, administrator parafii."
                     ]
                   }
                 },
@@ -6964,12 +7103,23 @@
                 },
                 {
                   "transkrypcja": {
-                    "naglowek": "Odczyt wpisu",
+                    "naglowek": "Odczyt wpisu (po łacinie)",
                     "linie": [
-                      "1876, October (październik): urodzony 5, ochrzczony 5, nr domu 94. Stanislaus (Stanisław), chłopiec (puer), z prawego łoża (legitimi). Religia katolicka.",
-                      "Parentes (rodzice): Franciscus Murzyński filius Thomae et Antoninae Szczawińska [?], czyli Franciszek Murzyński, syn Tomasza i Antoniny Szczawińskiej [?]. Mater (matka): Feuronia Malaczyńska filia Simeonis et Mariae Mudrakowska, czyli Fewronia Małaczyńska, córka Szymona i Marii Mudrakowskiej. Oboje: agricolae (rolnicy).",
-                      "Patrini (chrzestni): Romanus Malaczyński agricola, czyli Roman Małaczyński, rolnik; Sophia Peczarska, czyli Zofia Peczarska.",
-                      "Obstetrix (położna): Agnes Malaczyńska, czyli Agnieszka Małaczyńska. Baptisavit (ochrzcił): Petrus Bobowczak curatus rit. gr., czyli ks. Piotr Bobowczak, duszpasterz obrządku greckokatolickiego."
+                      "1876, October. Stanislaus, puer, legitimi.",
+                      "Parentes: Franciscus Murzyński filius Thomae et Antoninae Szczawińska [?]. Mater: Feuronia Malaczyńska filia Simeonis et Mariae Mudrakowska. Agricolae.",
+                      "Patrini: Romanus Malaczyński agricola; Sophia Peczarska.",
+                      "Obstetrix: Agnes Malaczyńska. Baptisavit: Petrus Bobowczak curatus rit. gr."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "1876, październik: urodzony 5, ochrzczony 5, nr domu 94. Stanisław, chłopiec, z prawego łoża. Religia katolicka.",
+                      "Rodzice: Franciszek Murzyński, syn Tomasza i Antoniny Szczawińskiej [?]. Matka: Fewronia Małaczyńska, córka Szymona i Marii Mudrakowskiej. Oboje rolnicy.",
+                      "Chrzestni: Roman Małaczyński, rolnik; Zofia Peczarska.",
+                      "Położna: Agnieszka Małaczyńska. Ochrzcił: ks. Piotr Bobowczak, duszpasterz obrządku greckokatolickiego."
                     ]
                   }
                 },
@@ -6999,11 +7149,21 @@
                 },
                 {
                   "transkrypcja": {
-                    "naglowek": "Odczyt wpisów",
+                    "naglowek": "Odczyt wpisów (po łacinie)",
                     "linie": [
-                      "1878, November (listopad): zmarł 2, pochowany 4, nr domu 94. Ladislaus Murzyński fil. leg. Francisci et Euphrosinae Mudrakowska, czyli Władysław Murzyński, syn prawowity Franciszka i Eufrozyny Mudrakowskiej. Religia katolicka, płeć męska. Wiek: 4 annor. (4 lata). Przyczyna: diphteritis (dyfteryt, błonica). Sep. (pochował): Joannes Fiałkowski curatus.",
-                      "Zmarł 11, pochowany 13, nr domu 94. Stanislaus Murzyński fil. leg. Francisci et Euphrosinae Malaczyńska agricolarum nobilium, czyli Stanisław Murzyński, syn prawowity Franciszka i Eufrozyny Małaczyńskiej, rolników szlacheckiego stanu. Religia katolicka, płeć męska. Wiek: 2 annor. (2 lata). Przyczyna: diphteritis (dyfteryt, błonica). Sep. (pochował): Joannes Fiałkowski curatus.",
-                      "Zmarł 14, pochowany 16, nr domu 94. Bartholomaeus Murzyński fil. leg. Francisci et Euphrosinae Mudrakowska agricolar., czyli Bartłomiej Murzyński, syn prawowity Franciszka i Eufrozyny Mudrakowskiej, rolników. Religia katolicka, płeć męska. Wiek: 14 annorum (14 lat). Przyczyna: diphteritis (dyfteryt, błonica). Sep. (pochował): Joannes Fiałkowski curatus, czyli ks. Jan Fiałkowski, duszpasterz."
+                      "1878, November. Ladislaus Murzyński fil. leg. Francisci et Euphrosinae Mudrakowska. 4 annor. Diphteritis. Sep.: Joannes Fiałkowski curatus.",
+                      "Stanislaus Murzyński fil. leg. Francisci et Euphrosinae Malaczyńska agricolarum nobilium. 2 annor. Diphteritis. Sep.: Joannes Fiałkowski curatus.",
+                      "Bartholomaeus Murzyński fil. leg. Francisci et Euphrosinae Mudrakowska agricolar. 14 annorum. Diphteritis. Sep.: Joannes Fiałkowski curatus."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "1878, listopad: zmarł 2, pochowany 4, nr domu 94. Władysław Murzyński, syn prawowity Franciszka i Eufrozyny Mudrakowskiej. Religia katolicka, płeć męska. Wiek: 4 lata. Przyczyna: diphteritis (dyfteryt, błonica). Pochował: ks. Jan Fiałkowski, duszpasterz.",
+                      "Zmarł 11, pochowany 13, nr domu 94. Stanisław Murzyński, syn prawowity Franciszka i Eufrozyny Małaczyńskiej, rolników szlacheckiego stanu. Religia katolicka, płeć męska. Wiek: 2 lata. Przyczyna: diphteritis (dyfteryt, błonica). Pochował: ks. Jan Fiałkowski, duszpasterz.",
+                      "Zmarł 14, pochowany 16, nr domu 94. Bartłomiej Murzyński, syn prawowity Franciszka i Eufrozyny Mudrakowskiej, rolników. Religia katolicka, płeć męska. Wiek: 14 lat. Przyczyna: diphteritis (dyfteryt, błonica). Pochował: ks. Jan Fiałkowski, duszpasterz."
                     ]
                   }
                 },
@@ -7032,12 +7192,23 @@
                 },
                 {
                   "transkrypcja": {
-                    "naglowek": "Odczyt wpisu",
+                    "naglowek": "Odczyt wpisu (po łacinie)",
                     "linie": [
-                      "Pagus „Płaucza mała”, Tomo III, pag. 36–38. 1879, nr 5. Majus (maj): urodzony 7, ochrzczony 7, nr domu 94. Josephus (Józef), chłopiec (puer), z prawego łoża (legitimi). Religia katolicka.",
-                      "Parentes (rodzice): Franciscus Murzyński agricola filius Thomae et Antoninae Szczawińska [?], czyli Franciszek Murzyński, rolnik, syn Tomasza i Antoniny Szczawińskiej [?]. Mater (matka): Feuronia Malaczyńska filia Simeonis et Mariae Mudrakowska, czyli Fewronia Małaczyńska, córka Szymona i Marii Mudrakowskiej. Agricolarum (rolnicy).",
-                      "Patrini (chrzestni): Carolus Radaczyński agricola, czyli Karol Radaczyński, rolnik; Justina Malaczyńska uxor Thomae, czyli Justyna Małaczyńska, żona Tomasza.",
-                      "Obstetrix (położna): Maria Malaczyńska, czyli Maria Małaczyńska. Bapt. (ochrzcił): Michael Bondajkiewicz Cooperator, czyli ks. Michał Bondajkiewicz, wikary."
+                      "Pagus „Płaucza mała”, Tomo III, pag. 36–38. 1879, nr 5. Majus. Josephus, puer, legitimi.",
+                      "Parentes: Franciscus Murzyński agricola filius Thomae et Antoninae Szczawińska [?]. Mater: Feuronia Malaczyńska filia Simeonis et Mariae Mudrakowska. Agricolarum.",
+                      "Patrini: Carolus Radaczyński agricola; Justina Malaczyńska uxor Thomae.",
+                      "Obstetrix: Maria Malaczyńska. Bapt.: Michael Bondajkiewicz Cooperator."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "Wieś Płaucza Mała, tom III, s. 36–38. 1879, nr 5. Maj: urodzony 7, ochrzczony 7, nr domu 94. Józef, chłopiec, z prawego łoża. Religia katolicka.",
+                      "Rodzice: Franciszek Murzyński, rolnik, syn Tomasza i Antoniny Szczawińskiej [?]. Matka: Fewronia Małaczyńska, córka Szymona i Marii Mudrakowskiej. Rolnicy.",
+                      "Chrzestni: Karol Radaczyński, rolnik; Justyna Małaczyńska, żona Tomasza.",
+                      "Położna: Maria Małaczyńska. Ochrzcił: ks. Michał Bondajkiewicz, wikary."
                     ]
                   }
                 },
@@ -7066,12 +7237,23 @@
                 },
                 {
                   "transkrypcja": {
-                    "naglowek": "Odczyt wpisu",
+                    "naglowek": "Odczyt wpisu (po łacinie)",
                     "linie": [
-                      "1882, nr 9. Augustus (sierpień): urodzony 13, ochrzczony 13, nr domu 125. Joannes (Jan), chłopiec (puer), z prawego łoża (legitimi). Religia katolicka.",
-                      "Parentes (rodzice): Franciscus Murzyński agr., filius Thomae et Antoninae Szczawińska [?], czyli Franciszek Murzyński, rolnik, syn Tomasza i Antoniny Szczawińskiej [?]. Mater (matka): Feuronia Malaczyńska filia Simeonis et Mariae Mudrakowska, czyli Fewronia Małaczyńska, córka Szymona i Marii Mudrakowskiej. Agricolae (rolnicy).",
-                      "Patrini (chrzestni): Bartholomaeus Leonowicz [?] agricola, czyli Bartłomiej Leonowicz [?], rolnik; Paraskeva Bab[?] uxor Pauli agricolae, czyli Paraskewia Bab[?], żona Pawła, rolnika.",
-                      "Obstetrix (położna): Agnes Malaczyńska, czyli Agnieszka Małaczyńska. Baptisavit idem ut supra (ochrzcił ten sam co wyżej, czyli ks. Piotr Bobowczak). Ingrossavit (wpisał): Joannes Fiałkowski curatus r. l., czyli ks. Jan Fiałkowski, duszpasterz obrządku łacińskiego."
+                      "1882, nr 9. Augustus. Joannes, puer, legitimi.",
+                      "Parentes: Franciscus Murzyński agr., filius Thomae et Antoninae Szczawińska [?]. Mater: Feuronia Malaczyńska filia Simeonis et Mariae Mudrakowska. Agricolae.",
+                      "Patrini: Bartholomaeus Leonowicz [?] agricola; Paraskeva Bab[?] uxor Pauli agricolae.",
+                      "Obstetrix: Agnes Malaczyńska. Baptisavit idem ut supra. Ingrossavit: Joannes Fiałkowski curatus r. l."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "1882, nr 9. Sierpień: urodzony 13, ochrzczony 13, nr domu 125. Jan, chłopiec, z prawego łoża. Religia katolicka.",
+                      "Rodzice: Franciszek Murzyński, rolnik, syn Tomasza i Antoniny Szczawińskiej [?]. Matka: Fewronia Małaczyńska, córka Szymona i Marii Mudrakowskiej. Rolnicy.",
+                      "Chrzestni: Bartłomiej Leonowicz [?], rolnik; Paraskewia Bab[?], żona Pawła, rolnika.",
+                      "Położna: Agnieszka Małaczyńska. Ochrzcił ten sam co wyżej (ks. Piotr Bobowczak). Wpisał: ks. Jan Fiałkowski, duszpasterz obrządku łacińskiego."
                     ]
                   }
                 },
@@ -7101,11 +7283,21 @@
                 },
                 {
                   "transkrypcja": {
-                    "naglowek": "Odczyt wpisu",
+                    "naglowek": "Odczyt wpisu (po łacinie)",
                     "linie": [
-                      "1882, nr 12. December (grudzień): zmarł 14, pochowany 16, nr domu 94. Josephus Murzyński filius leg. Francisci et Feuroniae Malaczyńska agricolarum, czyli Józef Murzyński, syn prawowity Franciszka i Fewronii Małaczyńskiej, rolników.",
-                      "Religia katolicka, płeć męska. Wiek: 3½ anni (3½ roku). Przyczyna: angina (angina, dławica).",
-                      "Aspersit (pokropił): Michael Bondajkiewicz, czyli ks. Michał Bondajkiewicz."
+                      "1882, nr 12. December. Josephus Murzyński filius leg. Francisci et Feuroniae Malaczyńska agricolarum.",
+                      "3½ anni. Angina.",
+                      "Aspersit: Michael Bondajkiewicz."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "1882, nr 12. Grudzień: zmarł 14, pochowany 16, nr domu 94. Józef Murzyński, syn prawowity Franciszka i Fewronii Małaczyńskiej, rolników.",
+                      "Religia katolicka, płeć męska. Wiek: 3½ roku. Przyczyna: angina (angina, dławica).",
+                      "Pokropił: ks. Michał Bondajkiewicz."
                     ]
                   }
                 },
@@ -7135,11 +7327,21 @@
                 },
                 {
                   "transkrypcja": {
-                    "naglowek": "Odczyt wpisu",
+                    "naglowek": "Odczyt wpisu (po łacinie)",
                     "linie": [
-                      "Pagus „Płaucza Mała”, Tomo XII, pag. 45. Poz. 4. Junius (czerwiec): zmarł 27, pochowany 29 czerwca 1907, nr domu 129. Joannes Murzyński filius legitimus Francisci et Feuroniae Malaczyńska agricolarum, czyli Jan Murzyński, syn prawowity Franciszka i Fewronii Małaczyńskiej, rolników.",
-                      "Religia katolicka, płeć męska. Wiek: 25 annorum (25 lat). Przyczyna: se suspendit (powiesił się).",
-                      "Benedixit (pobłogosławił): Franciscus Bartha Cooperator Expositus in Taurów, czyli ks. Franciszek Bartha, wikary ekspozyt w Taurowie."
+                      "Pagus „Płaucza Mała”, Tomo XII, pag. 45. Poz. 4. Junius. Joannes Murzyński filius legitimus Francisci et Feuroniae Malaczyńska agricolarum.",
+                      "25 annorum. Se suspendit.",
+                      "Benedixit: Franciscus Bartha Cooperator Expositus in Taurów."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "Wieś Płaucza Mała, tom XII, s. 45. Poz. 4. Czerwiec: zmarł 27, pochowany 29 czerwca 1907, nr domu 129. Jan Murzyński, syn prawowity Franciszka i Fewronii Małaczyńskiej, rolników.",
+                      "Religia katolicka, płeć męska. Wiek: 25 lat. Przyczyna: se suspendit (powiesił się).",
+                      "Pobłogosławił: ks. Franciszek Bartha, wikary ekspozyt w Taurowie."
                     ]
                   }
                 },
@@ -9013,9 +9215,17 @@
                 },
                 {
                   "transkrypcja": {
-                    "naglowek": "Odczyt wpisu",
+                    "naglowek": "Odczyt wpisu (po łacinie)",
                     "linie": [
-                      "Pagus „Płaucza mała”, Tomo XII, pag. 20. Poz. 7: zmarł 2 maja, pochowany 4 maja 1879, nr domu 10. Stanislaus Bonislawski, viduus post p.d. Marthan Rewny Lucae agricola, czyli wdowiec po śp. Marcie Rewny, (córce) Łukasza, rolnika. Wiek: 70 lat. Przyczyna: senectus (starość)."
+                      "Pagus „Płaucza mała”, Tomo XII, pag. 20. Poz. 7. Stanislaus Bonislawski, viduus post p.d. Marthan Rewny Lucae agricola. Senectus."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "Wieś Płaucza Mała, tom XII, s. 20. Poz. 7: zmarł 2 maja, pochowany 4 maja 1879, nr domu 10. Stanisław Bonisławski, wdowiec po śp. Marcie Rewny, (córce) Łukasza, rolnik. Wiek: 70 lat. Przyczyna: senectus (starość)."
                     ],
                     "uwaga": "Odczyt z rozkładówki."
                   }
@@ -9046,12 +9256,23 @@
                 },
                 {
                   "transkrypcja": {
-                    "naglowek": "Odczyt wpisu",
+                    "naglowek": "Odczyt wpisu (po łacinie)",
                     "linie": [
-                      "1836. Maii (maj): natus (urodzona) 31, baptisata (ochrzczona) 31, numerus domus (nr domu) 10. Nomen (imię): Helena. Religio: catholica (katolicka). Puella (dziewczynka), legitimi thori (z prawego łoża).",
-                      "Parentes (rodzice): Eustachius Bonisławski, Maria filia labor[iosi] Lucae Rewny mater, czyli Eustachy Bonisławski; matka Maria, córka Łukasza Rewnego, rolnika. Conditio (stan): laboriosi (rolnicy).",
-                      "Patrini (chrzestni): Jacobus Rewny, Eufrosina Sabbae Drewnicki uxor, czyli Jakub Rewny oraz Eufrozyna, żona Sawy Drewnickiego. Conditio (stan): laboriosi (rolnicy).",
-                      "Obstetrix (położna): Teresa Trojanka."
+                      "1836. Maii: natus 31, baptisata 31, numerus domus 10. Nomen: Helena. Religio: catholica. Puella, legitimi thori.",
+                      "Parentes: Eustachius Bonisławski, Maria filia labor[iosi] Lucae Rewny mater. Conditio: laboriosi.",
+                      "Patrini: Jacobus Rewny, Eufrosina Sabbae Drewnicki uxor. Conditio: laboriosi.",
+                      "Obstetrix: Teresa Trojanka."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "1836. Maj: urodzona 31, ochrzczona 31, numer domu 10. Imię: Helena. Religia: katolicka. Dziewczynka, z prawego łoża.",
+                      "Rodzice: Eustachy Bonisławski; matka Maria, córka Łukasza Rewnego, rolnika. Stan: rolnicy.",
+                      "Chrzestni: Jakub Rewny oraz Eufrozyna, żona Sawy Drewnickiego. Stan: rolnicy.",
+                      "Położna: Teresa Trojanka."
                     ]
                   }
                 },
@@ -9173,13 +9394,25 @@
                 },
                 {
                   "transkrypcja": {
-                    "naglowek": "Odczyt wpisu",
+                    "naglowek": "Odczyt wpisu (po łacinie)",
                     "linie": [
-                      "1793. Januarius (styczeń) 27.",
-                      "Sponsus (pan młody): Thomas Joannis Bolesławski, czyli Tomasz, syn Jana, Bolesławski. Religio: catholica (katolickie). Aetas (wiek): 20. Caelebs (kawaler).",
-                      "Sponsa (panna młoda): Marianna Stanislai Konopacka, czyli Marianna, córka Stanisława, Konopacka. Religio: catholica (katolickie). Aetas (wiek): 19. Caelebs (panna).",
-                      "Bened[ixit] qui supra (pobłogosławił ten sam co wyżej).",
-                      "Testes (świadkowie): Lucas Pichur, R[usticus] (chłop), czyli Łukasz Pichur; Iwan Barabasz, R[usticus] (chłop)."
+                      "1793. Januarius 27.",
+                      "Sponsus: Thomas Joannis Bolesławski. Religio: catholica. Aetas: 20. Caelebs.",
+                      "Sponsa: Marianna Stanislai Konopacka. Religio: catholica. Aetas: 19. Caelebs.",
+                      "Bened[ixit] qui supra.",
+                      "Testes: Lucas Pichur, R[usticus]; Iwan Barabasz, R[usticus]."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "1793. Styczeń, 27.",
+                      "Pan młody: Tomasz, syn Jana, Bolesławski. Wyznanie: katolickie. Wiek: 20. Kawaler.",
+                      "Panna młoda: Marianna, córka Stanisława, Konopacka. Wyznanie: katolickie. Wiek: 19. Panna.",
+                      "Pobłogosławił ten sam co wyżej.",
+                      "Świadkowie: Łukasz Pichur, chłop; Iwan Barabasz, chłop."
                     ]
                   }
                 },
@@ -9209,9 +9442,23 @@
                 },
                 {
                   "transkrypcja": {
-                    "naglowek": "Odczyt wpisu",
+                    "naglowek": "Odczyt wpisu (po łacinie)",
                     "linie": [
-                      "Junius 29, nr domu 8. Marianna nata hodie. Rodzice: Thomas Bolesławski Rustt. i Marianna nata Patre Stanislao Konopacki Rustt. Chrzestni: Joannes Nyrka Rustt. i Agnes Lucia Pichur uxor Rustt., de Płaucza minori. Chrzcił: R. Stephanus Janowicz, kooperator w Płauczy."
+                      "Junius 29. Marianna nata hodie.",
+                      "Thomas Bolesławski Rustt., Marianna nata Patre Stanislao Konopacki Rustt.",
+                      "Joannes Nyrka Rustt., Agnes Lucia Pichur uxor Rustt., de Płaucza minori.",
+                      "R. Stephanus Janowicz."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "29 czerwca, nr domu 8. Marianna, urodzona dziś.",
+                      "Rodzice: Tomasz Bolesławski, chłop, i Marianna, z ojca Stanisława Konopackiego, chłopa.",
+                      "Chrzestni: Jan Nyrka, chłop, i Agnieszka (Agnes Lucia) Pichur, żona chłopa, z Płauczy Małej.",
+                      "Chrzcił: ks. Stefan Janowicz, kooperator w Płauczy."
                     ],
                     "uwaga": "Odczyt z rozkładówki."
                   }
@@ -9238,11 +9485,21 @@
                 },
                 {
                   "transkrypcja": {
-                    "naglowek": "Odczyt wpisu",
+                    "naglowek": "Odczyt wpisu (po łacinie)",
                     "linie": [
-                      "1807. Januar[ius] (styczeń) 10, nr domu 10. Agnes [hodie] nata, czyli Agnieszka, urodzona [dziś]. Religio: catholica (katolicka). Sexus: puella (dziewczynka). Legitimi thori (z prawego łoża).",
-                      "Parens (ojciec): Thomas Bolesławski, czyli Tomasz Bolesławski.",
-                      "Patrini (chrzestni): Joannes […] i Magdalena […], czyli Jan i Magdalena."
+                      "1807. Januar[ius] 10. Agnes [hodie] nata. Religio: catholica. Sexus: puella. Legitimi thori.",
+                      "Parens: Thomas Bolesławski.",
+                      "Patrini: Joannes […], Magdalena […]."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "1807. Styczeń, 10, nr domu 10. Agnieszka, urodzona [dziś]. Religia: katolicka. Płeć: dziewczynka. Z prawego łoża.",
+                      "Ojciec: Tomasz Bolesławski.",
+                      "Chrzestni: Jan […] i Magdalena […]."
                     ]
                   }
                 },
@@ -9272,13 +9529,25 @@
                 },
                 {
                   "transkrypcja": {
-                    "naglowek": "Odczyt wpisu",
+                    "naglowek": "Odczyt wpisu (po łacinie)",
                     "linie": [
-                      "1819. Februar[ius] (luty). Natus (urodzona) 14, baptisatus (ochrzczona) 14, nr domu 10. Nomen (imię): Mariana, czyli Marianna. Religio: catholica (katolicka). Sexus: puella (dziewczynka). Illegitimi thori (z nieprawego łoża).",
-                      "Parentes (rodzice): Anna filia Thomae Bolesławski, innupta (Anna, córka Tomasza Bolesławskiego, niezamężna), R[ustica] (chłopka).",
-                      "Obs[tetrix] (położna): Apolonia Ciapowa.",
-                      "Patrini (chrzestni): Jacobus Pichur, R[usticus] (chłop), czyli Jakub Pichur; Barbara Adalberti Draganczak uxor (żona Wojciecha Draganczaka), R[ustica] (chłopka), czyli Barbara Draganczak. Omnes de Płaucza parva (wszyscy z Płauczy Małej).",
-                      "Bapt[izavit] (chrzcił): Jacobus Czyżewski, coop[erator] (kooperator)."
+                      "1819. Februar[ius]. Natus 14, baptisatus 14. Nomen: Mariana. Religio: catholica. Sexus: puella. Illegitimi thori.",
+                      "Parentes: Anna filia Thomae Bolesławski, innupta, R[ustica].",
+                      "Obs[tetrix]: Apolonia Ciapowa.",
+                      "Patrini: Jacobus Pichur, R[usticus]; Barbara Adalberti Draganczak uxor, R[ustica]. Omnes de Płaucza parva.",
+                      "Bapt[izavit]: Jacobus Czyżewski, coop[erator]."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "1819. Luty. Urodzona 14, ochrzczona 14, nr domu 10. Imię: Mariana (Marianna). Religia: katolicka. Płeć: dziewczynka. Z nieprawego łoża.",
+                      "Rodzice: Anna, córka Tomasza Bolesławskiego, niezamężna, chłopka.",
+                      "Położna: Apolonia Ciapowa.",
+                      "Chrzestni: Jakub Pichur, chłop; Barbara Draganczak, żona Wojciecha Draganczaka, chłopka. Wszyscy z Płauczy Małej.",
+                      "Chrzcił: Jakub Czyżewski, kooperator."
                     ]
                   }
                 },
@@ -9419,14 +9688,27 @@
                 },
                 {
                   "transkrypcja": {
-                    "naglowek": "Odczyt wpisu",
+                    "naglowek": "Odczyt wpisu (po łacinie)",
                     "linie": [
-                      "Mense 7bri (miesiąc: wrzesień). Dies (dzień): 1.",
-                      "Baptizans (chrzczący): Ego Andreas Lewiński [?] Cap[ellanus] Kozł[oviensis] [?] baptizavi, czyli ja, Andrzej Lewiński, kapelan kozłowski, ochrzciłem.",
-                      "Infans (dziecko): Infantem Mathaeum, czyli dziecko Mateusza.",
-                      "Parentes (rodzice): Thomae Pichur Rust[ici] in Płaucza mała et Sophiae Conj[ugis] legit[imae], czyli Tomasza Pichura, chłopa w Płauczy Małej, i Zofii, prawowitej żony.",
-                      "Patrini (chrzestni): Casimirus Bolesławski et Eva Joannis Rzezula [?] uterq[ue] de Płaucza, czyli Kazimierz Bolesławski i Ewa, żona Jana Rzezuli, oboje z Płauczy.",
-                      "Religio (wyznanie): Cath[olica] (katolickie). Numerus domus (numer domu): 42."
+                      "Mense 7bri. Dies: 1.",
+                      "Baptizans: Ego Andreas Lewiński [?] Cap[ellanus] Kozł[oviensis] [?] baptizavi.",
+                      "Infans: Infantem Mathaeum.",
+                      "Parentes: Thomae Pichur Rust[ici] in Płaucza mała et Sophiae Conj[ugis] legit[imae].",
+                      "Patrini: Casimirus Bolesławski et Eva Joannis Rzezula [?] uterq[ue] de Płaucza.",
+                      "Religio: Cath[olica]. Numerus domus: 42."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "Miesiąc: wrzesień. Dzień: 1.",
+                      "Chrzczący: ja, Andrzej Lewiński, kapelan kozłowski, ochrzciłem.",
+                      "Dziecko: Mateusz.",
+                      "Rodzice: Tomasz Pichur, chłop w Płauczy Małej, i Zofia, prawowita żona.",
+                      "Chrzestni: Kazimierz Bolesławski i Ewa, żona Jana Rzezuli, oboje z Płauczy.",
+                      "Wyznanie: katolickie. Numer domu: 42."
                     ]
                   }
                 },
@@ -9447,13 +9729,25 @@
                 },
                 {
                   "transkrypcja": {
-                    "naglowek": "Odczyt aktu ślubu, 1827",
+                    "naglowek": "Odczyt aktu ślubu, 1827 (po łacinie)",
                     "linie": [
-                      "Liber copulatorum, 1827. Miesiąc: październik (October), dzień 28, nr domu 12.",
-                      "Sponsus (pan młody): Sebastianus Kierdel, [filius] Sebastiani et Constantiae Sajecka agricolarum filius de Płaucza magna, czyli Sebastian Kierdel, syn Sebastiana i Konstancji Sajeckiej, rolników z Płauczy Wielkiej. Religia katolicka, lat 21, kawaler (caelebs).",
-                      "Sponsa (panna młoda): Marianna Pichur, [filia] Mathiae et Agnetis Konarska agricolarum filia de Płaucza parva, czyli Marianna Pichur, córka Mateusza i Agnieszki Konarskiej, rolników z Płauczy Małej. Religia katolicka, lat 18, panna (caelebs).",
-                      "Testes (świadkowie): Nicolaus Barabas [?] agricola (+), Antonius Krasiński [?] agricola (+), czyli Mikołaj Barabas [?], rolnik, i Antoni Krasiński [?], rolnik. Krzyżyki oznaczają podpis znakiem krzyża.",
-                      "Praesens et consentiens pater sponsae Mathias Pichur (+), czyli obecny i zgadzający się ojciec panny młodej, Mateusz Pichur, podpisany krzyżykiem."
+                      "Liber copulatorum, 1827. October, 28.",
+                      "Sponsus: Sebastianus Kierdel, [filius] Sebastiani et Constantiae Sajecka agricolarum filius de Płaucza magna. Caelebs.",
+                      "Sponsa: Marianna Pichur, [filia] Mathiae et Agnetis Konarska agricolarum filia de Płaucza parva. Caelebs.",
+                      "Testes: Nicolaus Barabas [?] agricola (+), Antonius Krasiński [?] agricola (+).",
+                      "Praesens et consentiens pater sponsae Mathias Pichur (+)."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "Księga ślubów, 1827. Miesiąc: październik, dzień 28, nr domu 12.",
+                      "Pan młody: Sebastian Kierdel, syn Sebastiana i Konstancji Sajeckiej, rolników z Płauczy Wielkiej. Religia katolicka, lat 21, kawaler.",
+                      "Panna młoda: Marianna Pichur, córka Mateusza i Agnieszki Konarskiej, rolników z Płauczy Małej. Religia katolicka, lat 18, panna.",
+                      "Świadkowie: Mikołaj Barabas [?], rolnik, i Antoni Krasiński [?], rolnik. Krzyżyki oznaczają podpis znakiem krzyża.",
+                      "Obecny i zgadzający się ojciec panny młodej, Mateusz Pichur, podpisany krzyżykiem."
                     ]
                   }
                 },
@@ -9601,12 +9895,23 @@
                 },
                 {
                   "transkrypcja": {
-                    "naglowek": "Odczyt wpisu",
+                    "naglowek": "Odczyt wpisu (po łacinie)",
                     "linie": [
-                      "Dies (dzień): 31. Copulans (udzielający ślubu): Idem (ten sam co wyżej).",
-                      "Sponsi (nowożeńcy): Laboriosus juvenis Thomas Simonis Pichur Rustici in Mała Płaucza filius, czyli pracowity młodzieniec Tomasz, syn Szymona Pichura, chłopa w Małej Płauczy; cum Virgine Sophia Pauli Łuczkow Rustici in Eadem villa filia legitima, czyli z panną Zofią, prawowitą córką Pawła Łuczkowa, chłopa w tej samej wsi.",
-                      "Testes (świadkowie): Casimirus Podgurzny [?] et Michael Diadyszyn [?] Rustici ambo de Mała Płaucza, czyli Kazimierz Podgurzny i Michał Diadyszyn, obaj chłopi z Małej Płauczy.",
-                      "Religio (wyznanie): Cath[olica] (katolickie). Numerus domus (numer domu): 14."
+                      "Dies: 31. Copulans: Idem.",
+                      "Sponsi: Laboriosus juvenis Thomas Simonis Pichur Rustici in Mała Płaucza filius cum Virgine Sophia Pauli Łuczkow Rustici in Eadem villa filia legitima.",
+                      "Testes: Casimirus Podgurzny [?] et Michael Diadyszyn [?] Rustici ambo de Mała Płaucza.",
+                      "Religio: Cath[olica]. Numerus domus: 14."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "Dzień: 31. Udzielający ślubu: ten sam co wyżej.",
+                      "Nowożeńcy: pracowity młodzieniec Tomasz, syn Szymona Pichura, chłopa w Małej Płauczy, z panną Zofią, prawowitą córką Pawła Łuczkowa, chłopa w tej samej wsi.",
+                      "Świadkowie: Kazimierz Podgurzny i Michał Diadyszyn, obaj chłopi z Małej Płauczy.",
+                      "Wyznanie: katolickie. Numer domu: 14."
                     ]
                   }
                 },
@@ -9751,10 +10056,19 @@
                 },
                 {
                   "transkrypcja": {
-                    "naglowek": "Odczyt wpisu",
+                    "naglowek": "Odczyt wpisu (po łacinie)",
                     "linie": [
-                      "Benedixi Matrimonium int[er] Szymon Pichura et Jadwiga Stawczańska [?] praemissis tribus bannis, czyli pobłogosławiłem małżeństwo między Szymonem Pichurą a Jadwigą Stawczańską po trzech zapowiedziach.",
-                      "De Pławuczy (z Płauczy)."
+                      "Benedixi Matrimonium int[er] Szymon Pichura et Jadwiga Stawczańska [?] praemissis tribus bannis.",
+                      "De Pławuczy."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "Pobłogosławiłem małżeństwo między Szymonem Pichurą a Jadwigą Stawczańską po trzech zapowiedziach.",
+                      "Z Płauczy."
                     ]
                   }
                 },
@@ -9784,15 +10098,29 @@
                 },
                 {
                   "transkrypcja": {
-                    "naglowek": "Odczyt wpisu",
+                    "naglowek": "Odczyt wpisu (po łacinie)",
                     "linie": [
-                      "Annus 1768, Januarius (rok 1768, styczeń). Na marginesie: Simon, Sophia.",
-                      "24. Ant[onius] Łoławski [?] Eccl[esiae] Kozł[oviensis] Rector, praemissis 3 bannis diebus Festivis continuis, quarum 1ma 10, altera d. 17, 3tia d. 24 mensis curren[tis], czyli 24 [stycznia]. Antoni Łoławski, rektor kościoła kozłowskiego, po trzech zapowiedziach w kolejne dni świąteczne: pierwszej 10, drugiej 17, trzeciej 24 bieżącego miesiąca.",
-                      "Habita est nulloque legitimo impedimento detecto, czyli nie wykryto żadnej prawnej przeszkody.",
-                      "Simonem Pichor Vid[uum] et Sophiam Federowska Virg[inem] de Medowa ex Paroc[hia] Kozł[oviensi] in Eccl[esia] interrogavit, czyli Szymona Pichora, wdowca, i Zofię Federowską, pannę z Medowej z parafii kozłowskiej, w kościele zapytał [o zgodę].",
-                      "Eorumque mutuo consensu habito solemniter per verba de praesenti matrimonio conjunxit, czyli po uzyskaniu ich wzajemnej zgody uroczyście połączył ich w małżeństwo.",
-                      "Praesentibus testibus fide dignis Lab[oriosis] Josepho Chmura et Mathia Pichor, czyli w obecności godnych wiary świadków, pracowitych Józefa Chmury i Macieja Pichora.",
-                      "Postea eis ex ritu S. Matris Ecclesiae benedixit, czyli następnie pobłogosławił ich według obrzędu świętej Matki Kościoła. De Płaucza parva (z Płauczy Małej)."
+                      "Annus 1768, Januarius. [Na marginesie:] Simon, Sophia.",
+                      "24. Ant[onius] Łoławski [?] Eccl[esiae] Kozł[oviensis] Rector, praemissis 3 bannis diebus Festivis continuis, quarum 1ma 10, altera d. 17, 3tia d. 24 mensis curren[tis],",
+                      "Habita est nulloque legitimo impedimento detecto,",
+                      "Simonem Pichor Vid[uum] et Sophiam Federowska Virg[inem] de Medowa ex Paroc[hia] Kozł[oviensi] in Eccl[esia] interrogavit,",
+                      "Eorumque mutuo consensu habito solemniter per verba de praesenti matrimonio conjunxit,",
+                      "Praesentibus testibus fide dignis Lab[oriosis] Josepho Chmura et Mathia Pichor,",
+                      "Postea eis ex ritu S. Matris Ecclesiae benedixit. De Płaucza parva."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "Rok 1768, styczeń. Na marginesie: Szymon, Zofia.",
+                      "24 [stycznia]. Antoni Łoławski, rektor kościoła kozłowskiego, po trzech zapowiedziach w kolejne dni świąteczne: pierwszej 10, drugiej 17, trzeciej 24 bieżącego miesiąca.",
+                      "Nie wykryto żadnej prawnej przeszkody.",
+                      "Szymona Pichora, wdowca, i Zofię Federowską, pannę z Medowej z parafii kozłowskiej, w kościele zapytał [o zgodę].",
+                      "Po uzyskaniu ich wzajemnej zgody uroczyście połączył ich w małżeństwo.",
+                      "W obecności godnych wiary świadków, pracowitych Józefa Chmury i Macieja Pichora.",
+                      "Następnie pobłogosławił ich według obrzędu świętej Matki Kościoła. Z Płauczy Małej."
                     ]
                   }
                 },
@@ -9822,14 +10150,27 @@
                 },
                 {
                   "transkrypcja": {
-                    "naglowek": "Odczyt wpisu",
+                    "naglowek": "Odczyt wpisu (po łacinie)",
                     "linie": [
-                      "Mense Februario 1778 A[nn]o (w miesiącu lutym, roku 1778). Dies (dzień): 20 lub 30 [?], cyfra poprawiona.",
-                      "Baptizans (chrzczący): Idem (ten sam co wyżej).",
-                      "Infans (dziecko): Adalbertus, czyli Wojciech.",
-                      "Parentes (rodzice): Simon Pichur Rust[icus] in Płaucza parva, Sophia, czyli Szymon Pichur, chłop w Płauczy Małej, i Zofia.",
-                      "Patrini (chrzestni): Josephus Chmura Rust[icus], Anna Hiawnski [?] [?] uxor, ambo de Płauc[za] Par[va], czyli Józef Chmura, chłop, i Anna, żona [?], oboje z Płauczy Małej.",
-                      "Religio (wyznanie): Cath[olica] (katolickie). Numerus domus (numer domu): 14."
+                      "Mense Februario 1778 A[nn]o. Dies: 20/30 [?].",
+                      "Baptizans: Idem.",
+                      "Infans: Adalbertus.",
+                      "Parentes: Simon Pichur Rust[icus] in Płaucza parva, Sophia.",
+                      "Patrini: Josephus Chmura Rust[icus], Anna Hiawnski [?] [?] uxor, ambo de Płauc[za] Par[va].",
+                      "Religio: Cath[olica]. Numerus domus: 14."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "W miesiącu lutym, roku 1778. Dzień: 20 lub 30 [?], cyfra poprawiona.",
+                      "Chrzczący: ten sam co wyżej.",
+                      "Dziecko: Wojciech.",
+                      "Rodzice: Szymon Pichur, chłop w Płauczy Małej, i Zofia.",
+                      "Chrzestni: Józef Chmura, chłop, i Anna, żona [?], oboje z Płauczy Małej.",
+                      "Wyznanie: katolickie. Numer domu: 14."
                     ]
                   }
                 },
@@ -9859,14 +10200,27 @@
                 },
                 {
                   "transkrypcja": {
-                    "naglowek": "Odczyt wpisu",
+                    "naglowek": "Odczyt wpisu (po łacinie)",
                     "linie": [
-                      "Mense 8bri (miesiąc: październik). Dies (dzień): 9.",
-                      "Baptizans (chrzczący): Ego Andreas Lewiński Pa[rochus] Kozł[oviensis] R[itus] G[raeci] [?] baptizavi, czyli ja, Andrzej Lewiński, ochrzciłem.",
-                      "Infans (dziecko): Infantem Lucam, czyli dziecko Łukasza.",
-                      "Parentes (rodzice): Simonis Pichur Rust[ici] de Płaucza et Sophiae Conj[ugis] legitt[imae] Filium, czyli syna Szymona Pichura, chłopa z Płauczy, i Zofii, prawowitej żony.",
-                      "Patrini (chrzestni): Alexander Ferrifaber et Catharina Mączewska [?] Vid[ua] [?], uterque de Płaucza mała, czyli Aleksander, kowal, i Katarzyna Mączewska, wdowa, oboje z Płauczy Małej.",
-                      "Religio (wyznanie): Rel[igio] Cath[olica] (katolickie). Numerus domus (numer domu): 14."
+                      "Mense 8bri. Dies: 9.",
+                      "Baptizans: Ego Andreas Lewiński Pa[rochus] Kozł[oviensis] R[itus] G[raeci] [?] baptizavi.",
+                      "Infans: Infantem Lucam.",
+                      "Parentes: Simonis Pichur Rust[ici] de Płaucza et Sophiae Conj[ugis] legitt[imae] Filium.",
+                      "Patrini: Alexander Ferrifaber et Catharina Mączewska [?] Vid[ua] [?], uterque de Płaucza mała.",
+                      "Religio: Rel[igio] Cath[olica]. Numerus domus: 14."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "Miesiąc: październik. Dzień: 9.",
+                      "Chrzczący: ja, Andrzej Lewiński, ochrzciłem.",
+                      "Dziecko: Łukasz.",
+                      "Rodzice: syn Szymona Pichura, chłopa z Płauczy, i Zofii, prawowitej żony.",
+                      "Chrzestni: Aleksander, kowal, i Katarzyna Mączewska, wdowa, oboje z Płauczy Małej.",
+                      "Wyznanie: katolickie. Numer domu: 14."
                     ]
                   }
                 },
@@ -9896,13 +10250,25 @@
                 },
                 {
                   "transkrypcja": {
-                    "naglowek": "Odczyt wpisu",
+                    "naglowek": "Odczyt wpisu (po łacinie)",
                     "linie": [
-                      "Mense Xbri (miesiąc: grudzień). Dies (dzień): 8 [?].",
-                      "Sepeliens (grzebiący): Ego qui supra sepelivi, czyli ja, ten sam co wyżej, pochowałem.",
-                      "Provisus (opatrzony sakramentami): Infantem, czyli dziecko.",
-                      "Sepultus (pochowany): Lucam Simonis Pichur Rust[ici] de Płaucza mała Filium, czyli Łukasza, syna Szymona Pichura, chłopa z Płauczy Małej.",
-                      "Religio (wyznanie): Rel[igio] Cat[holica] (katolickie). Cmentarz: Cem[eterium] Par[ochiale] (parafialny). Numerus domus (numer domu): 14. Aetas (wiek): hebd[omadae] 6 (6 tygodni)."
+                      "Mense Xbri. Dies: 8 [?].",
+                      "Sepeliens: Ego qui supra sepelivi.",
+                      "Provisus: Infantem.",
+                      "Sepultus: Lucam Simonis Pichur Rust[ici] de Płaucza mała Filium.",
+                      "Religio: Rel[igio] Cat[holica]. Cem[eterium] Par[ochiale]. Numerus domus: 14. Aetas: hebd[omadae] 6."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "Miesiąc: grudzień. Dzień: 8 [?].",
+                      "Grzebiący: ja, ten sam co wyżej, pochowałem.",
+                      "Opatrzony sakramentami: dziecko.",
+                      "Pochowany: Łukasz, syn Szymona Pichura, chłopa z Płauczy Małej.",
+                      "Wyznanie: katolickie. Cmentarz: parafialny. Numer domu: 14. Wiek: 6 tygodni."
                     ]
                   }
                 },
@@ -9932,13 +10298,25 @@
                 },
                 {
                   "transkrypcja": {
-                    "naglowek": "Odczyt wpisu",
+                    "naglowek": "Odczyt wpisu (po łacinie)",
                     "linie": [
-                      "1783 Annus. 7ber (miesiąc: wrzesień). Dies (dzień): 13.",
-                      "Sepeliens (grzebiący): Idem sepelivi, czyli ten sam pochowałem.",
-                      "Provisus: heri defunctam infantem, czyli dziecko zmarłe wczoraj.",
-                      "Sepultus (pochowany): Agnetem Simonis Pichur Rust[ici] et Sophiae C[oniugum] L[egitimorum] Filiam de Płaucza mała, czyli Agnieszkę, córkę Szymona Pichura, chłopa, i Zofii, prawowitych małżonków, z Płauczy Małej.",
-                      "Religio (wyznanie): Cath[olica] (katolickie). Cmentarz: Paroch[iale] (parafialny). Numerus domus (numer domu): 14. Aetas (wiek): mens[es] 8 (8 miesięcy)."
+                      "1783 Annus. 7ber. Dies: 13.",
+                      "Sepeliens: Idem sepelivi.",
+                      "Provisus: heri defunctam infantem.",
+                      "Sepultus: Agnetem Simonis Pichur Rust[ici] et Sophiae C[oniugum] L[egitimorum] Filiam de Płaucza mała.",
+                      "Religio: Cath[olica]. Paroch[iale]. Numerus domus: 14. Aetas: mens[es] 8."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "Rok 1783. Miesiąc: wrzesień. Dzień: 13.",
+                      "Grzebiący: ten sam pochowałem.",
+                      "Opatrzony: dziecko zmarłe wczoraj.",
+                      "Pochowana: Agnieszka, córka Szymona Pichura, chłopa, i Zofii, prawowitych małżonków, z Płauczy Małej.",
+                      "Wyznanie: katolickie. Cmentarz: parafialny. Numer domu: 14. Wiek: 8 miesięcy."
                     ]
                   }
                 },
@@ -9971,13 +10349,26 @@
                 },
                 {
                   "transkrypcja": {
-                    "naglowek": "Odczyt wpisu",
+                    "naglowek": "Odczyt wpisu (po łacinie)",
                     "linie": [
-                      "Mensis (miesiąc): 9ber (listopad), 14. Nrus Domus (numer domu): 14.",
-                      "Sponsus (pan młody): Constantinus Mielnikow Rit[us] G[raeci] Catt[olici] de Glinna Rustt., czyli Konstanty Mielników, wyznania greckokatolickiego, z Glinnej, chłop. Aetas (wiek): 26. Caelebs (stanu wolnego).",
-                      "Sponsa (panna młoda): Marianna Simonis Pichur de Płaucza minori Filia Rit[us] Latt[ini], czyli Marianna, córka Szymona Pichura z Płauczy Małej, obrządku łacińskiego. Aetas (wiek): 16. Caelebs (panna).",
-                      "Testes (świadkowie): Joannes Strad [?], Theodorus Kulik, Rustt. (chłopi), czyli Jan Strad i Teodor Kulik.",
-                      "Bened[ixit] R. Casimirus Iwański Vicar[ius], czyli pobłogosławił ks. Kazimierz Iwański, wikariusz.",
+                      "Mensis: 9ber, 14. Nrus Domus: 14.",
+                      "Sponsus: Constantinus Mielnikow Rit[us] G[raeci] Catt[olici] de Glinna Rustt. Aetas: 26. Caelebs.",
+                      "Sponsa: Marianna Simonis Pichur de Płaucza minori Filia Rit[us] Latt[ini]. Aetas: 16. Caelebs.",
+                      "Testes: Joannes Strad [?], Theodorus Kulik, Rustt.",
+                      "Bened[ixit] R. Casimirus Iwański Vicar[ius].",
+                      "NB. Ta Metryka należy do Płauczy małej. NB."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "Miesiąc: listopad, 14. Numer domu: 14.",
+                      "Pan młody: Konstanty Mielników, wyznania greckokatolickiego, z Glinnej, chłop. Wiek: 26. Stanu wolnego.",
+                      "Panna młoda: Marianna, córka Szymona Pichura z Płauczy Małej, obrządku łacińskiego. Wiek: 16. Panna.",
+                      "Świadkowie: Jan Strad i Teodor Kulik, chłopi.",
+                      "Pobłogosławił ks. Kazimierz Iwański, wikariusz.",
                       "Dopisek pod wpisem: NB. Ta Metryka należy do Płauczy małej. NB."
                     ]
                   }
