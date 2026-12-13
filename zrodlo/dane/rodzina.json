@@ -6146,7 +6146,7 @@
                   "akapit": "Michał Sarnicki, urodził się w 1801 roku w Kozłowie jako syn Macieja Sarnickiego i Reginy Guli. Potwierdza to akt ślubu z 1829 roku, w którym Michał miał 28 lat i mieszkał w domu nr 22 w Płauczy Małej. Poślubił wtedy Franciszkę Pichur, liczącą 20 lat, córkę Mateusza Pichura i Agnieszki Konarskiej. Ich córką była Klara."
                 },
                 {
-                  "akapit": "Mateusz Pichur, ojciec Franciszki, urodził się i został ochrzczony 1 września 1782 roku w Płauczy Małej jako syn Tomasza Pichura i Zofii. Chrzestnymi byli Kazimierz Bolesławski oraz Ewa, żona Jana Rzeźnika."
+                  "akapit": "Mateusz Pichur, ojciec Franciszki, urodził się i został ochrzczony 1 września 1782 roku w Płauczy Małej jako syn Tomasza Pichura i Zofii. Chrzestnymi byli Kazimierz Bolesławski oraz Ewa, żona Jana Rzezuli(?)."
                 },
                 {
                   "akapit": "Michał Sarnicki zmarł 15 kwietnia 1874 roku w Płauczy Małej, w domu nr 22, a pochowany został 17 kwietnia. W akcie zapisano, że miał 70 lat. Jako przyczynę podano starość (senectus). Był wdowcem po Franciszce Pichur i rolnikiem. Pochował go ks. Jan Fijałkowski, administrator."
@@ -9373,6 +9373,8 @@
         "imie": "Mateusz",
         "nazwisko": "Pichur",
         "ur": "1782",
+        "ur_data": "1.09.1782",
+        "ur_miejsce": "Płaucza Mała (parafia Kozłów)",
         "zm": "",
         "fakty": [],
         "ojciec": "Tomasz Pichur",
@@ -9392,7 +9394,7 @@
         },
         {
           "imie": "Franciszka",
-          "opis": "",
+          "opis": "ślub 1829 z Michałem Sarnickim",
           "strona": "michal-i-franciszka"
         }
       ],
@@ -9400,6 +9402,43 @@
         {
           "tytul": "Rodzina Pichurów i Konarskich",
           "historie": [
+            {
+              "tytul": "Chrzest Mateusza, 1782",
+              "elementy": [
+                {
+                  "akapit": "1 września 1782 roku w parafii Kozłów ochrzczono Mateusza, syna Tomasza Pichura, chłopa z Płauczy Małej, i jego prawowitej żony Zofii. Chrztu udzielił ks. Andrzej Lewiński(?). Chrzestnymi byli Kazimierz Bolesławski i Ewa, żona Jana Rzezuli(?), oboje z Płauczy. Wyznanie katolickie, numer domu 42."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/kozlow-urodzenia-1782-mateusz-pichur.jpg",
+                    "podpis": "Księga chrztów parafii Kozłów, 1782. Wpis z 1 września: Mateusz, syn Tomasza Pichura i Zofii.",
+                    "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 647, skan 76",
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%20647/pages/PL_1_301_647_0076.htm",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu",
+                    "linie": [
+                      "Mense 7bri (miesiąc: wrzesień). Dies (dzień): 1.",
+                      "Baptizans (chrzczący): Ego Andreas Lewiński [?] Cap[ellanus] Kozł[oviensis] [?] baptizavi, czyli ja, Andrzej Lewiński, kapelan kozłowski, ochrzciłem.",
+                      "Infans (dziecko): Infantem Mathaeum, czyli dziecko Mateusza.",
+                      "Parentes (rodzice): Thomae Pichur Rust[ici] in Płaucza mała et Sophiae Conj[ugis] legit[imae], czyli Tomasza Pichura, chłopa w Płauczy Małej, i Zofii, prawowitej żony.",
+                      "Patrini (chrzestni): Casimirus Bolesławski et Eva Joannis Rzezula [?] uterq[ue] de Płaucza, czyli Kazimierz Bolesławski i Ewa, żona Jana Rzezuli, oboje z Płauczy.",
+                      "Religio (wyznanie): Cath[olica] (katolickie). Numerus domus (numer domu): 42."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 647, skan 76",
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%20647/pages/PL_1_301_647_0076.htm"
+                  }
+                }
+              ]
+            },
             {
               "tytul": "Marianna Pichur i Sebastian Kierdel",
               "elementy": [
@@ -9537,7 +9576,7 @@
       "lista_dzieci": [
         {
           "imie": "Mateusz",
-          "opis": "",
+          "opis": "ur. 1 września 1782 w Płauczy Małej",
           "strona": "mateusz-pichur-i-agnieszka"
         }
       ],
