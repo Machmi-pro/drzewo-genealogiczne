@@ -9741,8 +9741,9 @@
                   "zdjecie": {
                     "plik": "skany/kozlow-sluby-1752-szymon-pichur.jpg",
                     "podpis": "Księga ślubów parafii Kozłów, 1752, strona 37. Wpis: Szymon Pichura i Jadwiga Stawczańska(?).",
-                    "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, księga ślubów parafii Kozłów, strona 37",
-                    "szeroko": false
+                    "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 669, skan 19",
+                    "szeroko": false,
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%20669/pages/PL_1_301_669_0019.htm"
                   }
                 },
                 {
@@ -9757,7 +9758,8 @@
                 {
                   "przypis": {
                     "etykieta": "Źródło",
-                    "tekst": "Archiwum Główne Akt Dawnych, zespół 301, księga ślubów parafii Kozłów, strona 37"
+                    "tekst": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 669, skan 19",
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%20669/pages/PL_1_301_669_0019.htm"
                   }
                 }
               ]
