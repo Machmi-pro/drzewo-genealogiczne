@@ -9659,24 +9659,21 @@
       "id": "szymon-pichur",
       "pokolenie": 7,
       "ona": {
-        "imie": "Zofia",
-        "nazwisko": "Federowska",
+        "imie": "Jadwiga",
+        "nazwisko": "Stawczańska",
         "ur": "",
         "zm": "",
         "fakty": [
           [
             "Ślub",
-            "24.01.1768, Szymon Pichur, parafia Kozłów"
+            "1752, Szymon Pichur, parafia Kozłów"
           ],
           [
             "Nazwisko po mężu",
             "Pichur"
-          ],
-          [
-            "Pochodzenie",
-            "Medowa (parafia Kozłów)"
           ]
-        ]
+        ],
+        "uwaga": "Nazwisko odczytane z wpisu w księdze ślubów z 1752 roku; odczyt niepewny. W styczniu 1768 roku Szymon żenił się ponownie jako wdowiec."
       },
       "on": {
         "imie": "Szymon",
@@ -9690,7 +9687,7 @@
           ],
           [
             "Ślub II",
-            "24.01.1768, Zofia Federowska, parafia Kozłów (Szymon był wdowcem)"
+            "24.01.1768, Zofia Federowska z Medowej (parafia Kozłów); Szymon był wdowcem"
           ],
           [
             "Dom",
@@ -9706,9 +9703,15 @@
       ],
       "lista_dzieci": [
         {
+          "grupa": "Dzieci Jadwigi i Szymona"
+        },
+        {
           "imie": "Tomasz",
-          "opis": "ślub 31 maja 1778 z Zofią Łuczkow",
+          "opis": "ślub 31 maja 1778 z Zofią Łuczkow; w akcie ślubu zapisany jako syn Szymona, bez imienia matki",
           "strona": "tomasz-pichur-i-zofia"
+        },
+        {
+          "grupa": "Dzieci Szymona i Zofii Federowskiej (druga żona)"
         },
         {
           "imie": "Marianna",
