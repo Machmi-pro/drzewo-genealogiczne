@@ -9505,7 +9505,12 @@
         "nazwisko": "Łuczkow",
         "ur": "",
         "zm": "",
-        "fakty": [],
+        "fakty": [
+          [
+            "Ślub",
+            "31.05.1778, Tomasz Pichur, Płaucza Mała (parafia Kozłów)"
+          ]
+        ],
         "ojciec": "Paweł Łuczkow",
         "rodzice": "pawel-luczkow"
       },
@@ -9514,7 +9519,12 @@
         "nazwisko": "Pichur",
         "ur": "",
         "zm": "",
-        "fakty": [],
+        "fakty": [
+          [
+            "Ślub",
+            "31.05.1778, Zofia Łuczkow, Płaucza Mała (parafia Kozłów)"
+          ]
+        ],
         "ojciec": "Szymon Pichur",
         "rodzice": "szymon-pichur"
       },
@@ -9531,7 +9541,48 @@
           "strona": "mateusz-pichur-i-agnieszka"
         }
       ],
-      "tresc": []
+      "tresc": [
+        {
+          "tytul": "Dokumenty",
+          "historie": [
+            {
+              "tytul": "Ślub Tomasza i Zofii, 1778",
+              "elementy": [
+                {
+                  "akapit": "31 maja 1778 roku w parafii Kozłów odbył się ślub Tomasza Pichura, syna Szymona Pichura, chłopa z Płauczy Małej, i Zofii, córki Pawła Łuczkowa, chłopa z tej samej wsi. Świadkami byli Kazimierz Podgurzny(?) i Michał Diadyszyn(?), obaj chłopi z Płauczy Małej. Para była wyznania katolickiego, a jako numer domu zapisano 14. Na stronie księgi są dwa wpisy z 31 maja; ślub Tomasza i Zofii jest drugim z nich."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/kozlow-sluby-1778-tomasz-pichur.jpg",
+                    "podpis": "Księga ślubów parafii Kozłów, 1778. Drugi wpis z 31 maja: Thomas Pichur i Sophia, córka Pawła Łuczkowa.",
+                    "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 670, skan 36",
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%20670/pages/PL_1_301_670_0036.htm",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu",
+                    "linie": [
+                      "Dies (dzień): 31. Copulans (udzielający ślubu): Idem (ten sam co wyżej).",
+                      "Sponsi (nowożeńcy): Laboriosus juvenis Thomas Simonis Pichur Rustici in Mała Płaucza filius, czyli pracowity młodzieniec Tomasz, syn Szymona Pichura, chłopa w Małej Płauczy; cum Virgine Sophia Pauli Łuczkow Rustici in Eadem villa filia legitima, czyli z panną Zofią, prawowitą córką Pawła Łuczkowa, chłopa w tej samej wsi.",
+                      "Testes (świadkowie): Casimirus Podgurzny [?] et Michael Diadyszyn [?] Rustici ambo de Mała Płaucza, czyli Kazimierz Podgurzny i Michał Diadyszyn, obaj chłopi z Małej Płauczy.",
+                      "Religio (wyznanie): Cath[olica] (katolickie). Numerus domus (numer domu): 14."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 670, skan 36",
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%20670/pages/PL_1_301_670_0036.htm"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "piotr-gresiow",
