@@ -10390,18 +10390,33 @@
       "id": "pawel-luczkow",
       "pokolenie": 7,
       "ona": {
-        "imie": "",
-        "nazwisko": "",
+        "imie": "Rozalia",
+        "nazwisko": "Złoczowska",
         "ur": "",
         "zm": "",
-        "fakty": []
+        "fakty": [
+          [
+            "Ślub",
+            "1755, Paweł Łuczkow, parafia Kozłów"
+          ],
+          [
+            "Nazwisko po mężu",
+            "Łuczkow"
+          ]
+        ],
+        "uwaga": "Nazwisko odczytane z wpisu w księdze ślubów; odczyt niepewny. Akt ślubu Zofii z 1778 roku nie podaje imienia matki."
       },
       "on": {
         "imie": "Paweł",
         "nazwisko": "Łuczkow",
         "ur": "",
         "zm": "",
-        "fakty": []
+        "fakty": [
+          [
+            "Ślub",
+            "1755, Rozalia Złoczowska(?), parafia Kozłów"
+          ]
+        ]
       },
       "dzieci": [
         {
@@ -10416,7 +10431,55 @@
           "strona": "tomasz-pichur-i-zofia"
         }
       ],
-      "tresc": []
+      "tresc": [
+        {
+          "tytul": "Dokumenty",
+          "historie": [
+            {
+              "tytul": "Ślub Pawła i Rozalii, 1755",
+              "elementy": [
+                {
+                  "akapit": "W parafii Kozłów pobłogosławiono małżeństwo Pawła Łuczkowa i Rozalii Złoczowskiej(?), po trzech zapowiedziach. Przy wpisie zapisano Płauczę („de Płaucza”). Księga z tych lat jest prostą listą ślubów, bez dat dziennych i bez świadków. Wpis jest trzeci od góry na stronie 49. Na tej samej stronie, niżej, zaczyna się rok 1756, więc ślub odbył się wcześniej, najpewniej w 1755 roku."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/kozlow-sluby-1755-pawel-luczkow.jpg",
+                    "podpis": "Księga ślubów parafii Kozłów, strona 49. Wpis: Paweł Łuczkow i Rozalia Złoczowska(?).",
+                    "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 669, skan 25",
+                    "szeroko": false,
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%20669/pages/PL_1_301_669_0025.htm"
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu (po łacinie)",
+                    "linie": [
+                      "Benedixi Matrimonium inter Paulum Łuczkow et Rosaliam Złoczowskam [?] praemissis 3bus bannis.",
+                      "De Płaucza."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "Pobłogosławiłem małżeństwo między Pawłem Łuczkowem a Rozalią Złoczowską po trzech zapowiedziach.",
+                      "Z Płauczy."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 669, skan 25",
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%20669/pages/PL_1_301_669_0025.htm"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "stanislaw-kowalczyk",
