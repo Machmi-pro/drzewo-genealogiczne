@@ -4570,6 +4570,19 @@
                   }
                 }
               ]
+            },
+            {
+              "tytul": "Ostatnie zdjęcie",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "zdjecia/jan-adamczyk-ostatnie-zdjecie.jpg",
+                    "podpis": "Ostatnie zdjęcie Jana Adamczyka (po lewej), około 1951 roku.",
+                    "zrodlo": "Zbiory rodzinne",
+                    "szeroko": true
+                  }
+                }
+              ]
             }
           ]
         }
