@@ -9114,15 +9114,18 @@
         "imie": "Stefan",
         "nazwisko": "Kowalczyk",
         "ur": "",
-        "zm": "",
+        "zm": "1848",
         "ojciec": "Stanisław Kowalczyk",
+        "matka": "Barbara",
         "fakty": [
           [
             "Ślub",
             "29 października 1815, Kutno (akt 22), z Franciszką Zarębską"
           ]
         ],
-        "rodzice": "stanislaw-kowalczyk"
+        "rodzice": "stanislaw-kowalczyk",
+        "zm_data": "23.03.1848",
+        "zm_miejsce": "Sójki (parafia Kutno)"
       },
       "dzieci": [
         {
@@ -9212,6 +9215,50 @@
                     "etykieta": "Źródło",
                     "tekst": "Akt ślubu nr 22, 1815, parafia Kutno, skanoteka.genealodzy.pl",
                     "url": "https://skanoteka.genealodzy.pl"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Akt zgonu Stefana",
+          "historie": [
+            {
+              "tytul": "Akt zgonu nr 233, Kutno 1848",
+              "elementy": [
+                {
+                  "akapit": "W księdze parafii Kutno z 1848 roku zapisano pod numerem 233 zgon Stefana Kowalczyka (w akcie: Szczepan) z Sójek. Akt spisano w Kutnie 24 marca 1848 roku o godzinie czwartej po południu. Według aktu zmarł on w Sójkach dnia poprzedniego, czyli 23 marca 1848 roku. Był synem Stanisława i Barbary, małżonków Kowalczyków, urodzonym i zamieszkałym w Sójkach. Pozostawił owdowiałą żonę Franciszkę z Zarembskich. Zgon zgłosili Antoni Sobczyk [?], wyrobnik, i Grzegorz Zarembski [?], parobek, obaj z Sójek."
+                },
+                {
+                  "akapit": "W akcie zapisano wiek „lat siedemdziesiąt” [?]. Według aktu ślubu z 1815 roku miał wtedy 24 lata [?], a według aktu urodzenia córki Katarzyny z 1817 roku 28 lat, co daje rok urodzenia około 1789–1791. Imię matki, Barbara, pojawia się dopiero w tym akcie (w akcie ślubu podano tylko ojca, Stanisława)."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/kutno-zgon-1848-szczepan-kowalczyk-233.jpg",
+                    "podpis": "Akt zgonu nr 233/1848 (Sójki, parafia Kutno), strona 95 księgi: Szczepan Kowalczyk.",
+                    "zrodlo": "Dostęp: Polskie Towarzystwo Genealogiczne, metryki.genealodzy.pl",
+                    "url": "https://metryki.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu",
+                    "linie": [
+                      "Nr 233, Soyki (Sójki). Działo się w Kutnie dnia dwudziestego czwartego [?] marca tysiąc osiemset czterdziestego ósmego roku o godzinie czwartej po południu.",
+                      "Stawili się Antoni Sobczyk [?], wyrobnik, lat sześćdziesiąt trzy [?], i Grzegorz Zarembski [?], parobek, lat trzydzieści liczący [?], w Soykach zamieszkali, i oświadczyli, iż dnia wczorajszego o godzinie drugiej w nocy [?] umarł w Soykach Szczepan Kowalczyk, kołodziej [?], sołtys [?], syn Stanisława i Barbary, małżonków Kowalczyków, urodzony i zamieszkały w Soykach, lat siedemdziesiąt [?] liczący, zostawił po sobie owdowiałą żonę Franciszkę z Zarembskich.",
+                      "Przekonawszy się naocznie o zejściu Szczepana Kowalczyka, akt ten stawającym przeczytany, przez nich niepodpisany, gdyż pisać nie umieją.",
+                      "Ksiądz Stanisław Sobkowicz [?], proboszcz [?] kutnowski."
+                    ],
+                    "uwaga": "Akt napisano po polsku. Cały akt jest na jednej stronie księgi (strona 95). Nazwę wsi zapisano jako „Soyki”."
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt zgonu nr 233, 1848, parafia Kutno, metryki.genealodzy.pl",
+                    "url": "https://metryki.genealodzy.pl"
                   }
                 }
               ]
