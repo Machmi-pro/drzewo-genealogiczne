@@ -9102,7 +9102,12 @@
         "zm": "",
         "ojciec": "Stanisław Zarębski",
         "matka": "Elżbieta Dolot",
-        "fakty": [],
+        "fakty": [
+          [
+            "Ślub",
+            "29 października 1815, Kutno (akt 22), ze Szczepanem (w akcie: Stefanem) Kowalczykiem"
+          ]
+        ],
         "rodzice": "stanislaw-i-elzbieta"
       },
       "on": {
@@ -9111,7 +9116,12 @@
         "ur": "",
         "zm": "",
         "ojciec": "Stanisław Kowalczyk",
-        "fakty": [],
+        "fakty": [
+          [
+            "Ślub",
+            "29 października 1815, Kutno (akt 22), z Franciszką Zarębską"
+          ]
+        ],
         "rodzice": "stanislaw-kowalczyk"
       },
       "dzieci": [
@@ -9127,7 +9137,64 @@
           "strona": "jakub-i-katarzyna"
         }
       ],
-      "tresc": []
+      "tresc": [
+        {
+          "tytul": "Akt ślubu",
+          "historie": [
+            {
+              "tytul": "Akt ślubu nr 22, Kutno 1815",
+              "elementy": [
+                {
+                  "akapit": "W księdze parafii Kutno z 1815 roku zapisano pod numerem 22 ślub Stefana Kowalczyka i Franciszki Zarębskiej z Sójek. Akt spisano 29 października 1815 roku o godzinie dziesiątej przed południem. Pan młody był kawalerem, parobkiem, synem Stanisława Kowalczyka, wyrobnika z Sójek. Panna młoda była córką Stanisława Zarębskiego, gospodarza w Sójkach, i Elżbiety z Dolotów. Zapowiedzi ogłoszono 15 i 22 października 1815 roku. Świadkami byli Józef Pelczak [?] i Paweł Kowalczyk, gospodarze z Sójek, oraz Jakub Cieślak, sołtys z Sójek, i Szczepan Urbaniak, gospodarz."
+                },
+                {
+                  "akapit": "W akcie i w indeksie Geneteki pan młody nosi imię Stefan, a w późniejszych aktach (urodzenia dzieci, ślub córki Katarzyny w 1844 roku) Szczepan. Pozostałe dane się zgadzają: żona Franciszka Zarębska, ojciec Stanisław, wieś Sójki, parafia Kutno."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/kutno-slub-1815-stefan-kowalczyk-franciszka-zarebska-22.jpg",
+                    "podpis": "Akt ślubu nr 22/1815 (Sójki, parafia Kutno), początek aktu na dole lewej strony księgi.",
+                    "zrodlo": "Archiwum Państwowe w Łodzi. Dostęp: Polskie Towarzystwo Genealogiczne, skanoteka.genealodzy.pl",
+                    "url": "https://skanoteka.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/kutno-slub-1815-stefan-kowalczyk-franciszka-zarebska-22-s2.jpg",
+                    "podpis": "Akt ślubu nr 22/1815 (parafia Kutno), dalszy ciąg aktu na prawej stronie księgi: Stefan Kowalczyk i Franciszka Zarębska, świadkowie i podpis.",
+                    "zrodlo": "Archiwum Państwowe w Łodzi. Dostęp: Polskie Towarzystwo Genealogiczne, skanoteka.genealodzy.pl",
+                    "url": "https://skanoteka.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu",
+                    "linie": [
+                      "Nr 22, Soyki (Sójki). Roku tysiąc osiemset piętnastego, dnia dwudziestego dziewiątego miesiąca października, o godzinie dziesiątej przed południem, przed nami, proboszczem kutnowskim, sprawującym obowiązki urzędnika stanu cywilnego gminy parafii kutnowskiej, powiatu orłowskiego, w departamencie warszawskim, stawił się",
+                      "Stefan Kowalczyk, kawaler, mający podług złożonej przed nami metryki, wyjętej z ksiąg kościoła kutnowskiego, lat dwadzieścia i cztery [?], zrodzony [?] w Soykach, z parobków [?] służący, w assystencyi [?] ojca swego Stanisława Kowalczyka, wyrobnika z Soyek,",
+                      "tudzież panna Franciszka Zarębska, dowodząca złożoną przed nami metryką, wyjętą z ksiąg kościoła kutnowskiego, iż skończyła rok dwudziesty [?] wieku swego, która w domu rodzicielskim zostaje, w assystencyi [?] ojca swego Stanisława Zarębskiego, w Soykach na gospodarstwie siedzącego [?], i Elżbiety z Dolotów, jego małżonki.",
+                      "Strony stawające żądają, abyśmy do zawartego między nimi obchodu małżeństwa przystąpili, którego zapowiedzi uczynione były przed drzwiami naszego domu gminnego, to jest pierwsza dnia piętnastego miesiąca października, a druga dnia dwudziestego drugiego miesiąca października roku bieżącego, o godzinie dwunastej w południe.",
+                      "Gdy o żadnym tamowaniu rzeczonego małżeństwa uwiadomieni nie zostaliśmy, a rodzice niniejszym na obchód małżeństwa zezwalają, przychylając się zatem do żądania stron, po przeczytaniu wszystkich wyżej wspomnianych papierów i działu szóstego w tytule Kodeksu Cywilnego o małżeństwie, zapytaliśmy się przyszłego małżonka i przyszłej małżonki, czyli chcą połączyć się z sobą związkiem małżeńskim, na co gdy każde z nich oddzielnie odpowiedziało, iż taka ich jest wola, ogłaszamy w imieniu prawa, iż Stefan Kowalczyk, kawaler, i panna Franciszka Zarębska są połączeni z sobą węzłem małżeństwa.",
+                      "Czego spisaliśmy akt w przytomności Józefa Pelczaka [?], liczącego lat pięćdziesiąt i sześć, i Pawła Kowalczyka, liczącego lat pięćdziesiąt i pięć, obydwóch gospodarzy a przyjaciół wstępującego w stan małżeński Stefana Kowalczyka, w Soykach zamieszkałych, niemniej Jakuba Cieślaka [?], przyjaciela zaślubionej Franciszki Zarębskiej, liczącego lat pięćdziesiąt, sołtysa z Soyek, i Szczepana Urbaniaka, także przyjaciela zaślubionej panny, liczącego lat trzydzieści, gospodarza z wyżej wymienionej wsi Soyki.",
+                      "Akt niniejszy został stawającym przeczytany, przez nas tylko podpisany, ile że oni w akcie wyrażone osoby pisać nie umieją. Ksiądz Tomasz Cholewicki, proboszcz kutnowski, sprawujący obowiązki urzędnika stanu cywilnego."
+                    ],
+                    "uwaga": "Akt napisano po polsku. Zaczyna się na dole lewej strony księgi, a kończy na prawej. Nazwę wsi zapisano jako „Soyki”."
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt ślubu nr 22, 1815, parafia Kutno, skanoteka.genealodzy.pl",
+                    "url": "https://skanoteka.genealodzy.pl"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "stanislaw-i-marta",
