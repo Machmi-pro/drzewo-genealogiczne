@@ -8631,7 +8631,7 @@
         "imie": "Ewa",
         "nazwisko": "Badełek",
         "ur": "",
-        "zm": "",
+        "zm": "1846",
         "ojciec": "Antoni Badełek",
         "matka": "Marianna",
         "fakty": [
@@ -8640,11 +8640,13 @@
             "Franciszek Adamczyk"
           ],
           [
-            "Zmarła",
-            "przed 1839 rokiem"
+            "Wiek",
+            "50 lat"
           ]
         ],
-        "rodzice": "antoni-badelek-i-marianna"
+        "rodzice": "antoni-badelek-i-marianna",
+        "zm_data": "19.03.1846",
+        "zm_miejsce": "Budy Zasłona (parafia Osuchów)"
       },
       "on": {
         "imie": "Franciszek",
@@ -8736,6 +8738,30 @@
                       "Nr 51, Budy Zasłona. Działo się w Osuchowie 20 kwietnia 1837 roku o godzinie dwunastej w południe.",
                       "Stawili się Grzegorz Buczek, lat 33, i Maciej Adamczyk, lat 24, obaj zamieszkali w Budach Zasłona, i oświadczyli, że 18 kwietnia bieżącego roku o godzinie dziewiątej przed południem zmarł Franciszek Adamczyk, gospodarz rolny, lat 60, syn Antoniego i Urszuli, małżonków Adamczyków. Pozostawił owdowiałą żonę Ewę z Badełków.",
                       "Akt przeczytano stawającym i podpisał go tylko proboszcz parafii Osuchów, ponieważ stawający i świadkowie nie umieją pisać."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Akt zgonu Ewy Adamczyk, 1846",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/osuchow-zgon-1846-ewa-adamczyk.jpg",
+                    "podpis": "Akt zgonu z 1846 roku (Budy Zasłona, parafia Osuchów): Ewa Adamczykowa, wdowa, córka Antoniego i Marianny, małżonków Bedełków.",
+                    "zrodlo": "Dostęp: Polskie Towarzystwo Genealogiczne, metryki.genealodzy.pl",
+                    "url": "https://metryki.genealodzy.pl",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt aktu",
+                    "linie": [
+                      "Budy Zasłona. Działo się w Osuchowie 21 marca 1846 roku o godzinie dwunastej w południe.",
+                      "Stawili się Jan Kołodziejczyk, lat 52, gospodarz rolny zamieszkały we wsi Żabie, i Jędrzej Adamczyk, syn zmarłej, lat 24, gospodarz rolny zamieszkały w Budach Zasłona, i oświadczyli, że 19 marca bieżącego roku o godzinie dwunastej w południe zmarła w Budach Zasłona Ewa Adamczykowa, wdowa, lat 50, mieszkająca przy swoim synu w Budach Zasłona, córka Antoniego i Marianny, małżonków Bedełków, urodzona we wsi Rzeczków.",
+                      "Po naocznym przekonaniu się o zgonie Ewy Adamczykowej akt przeczytano stawającym i świadkom i podpisał go tylko ksiądz Jan Radoniewicz, proboszcz parafii Osuchów, ponieważ stawający i świadkowie nie umieją pisać."
                     ]
                   }
                 }
