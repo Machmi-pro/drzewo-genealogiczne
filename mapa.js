@@ -91,7 +91,7 @@ const MIEJSCA = [
   ["Franciszek Adamczyk","franciszek-adamczyk-i-ewa","her","5","zmarł w Budach Zasłona, 1837"]]},
  {id:"wiskitki", n:"Wiskitki", s:"gmina i parafia; wsie Sokule, Tomaszew", lat:52.08581, lon:20.38381, dok:true, reg:"maz", e:[
   ["Andrzej Adamczyk","andrzej-adamczyk-i-wiktoria","her","4","urodzony w Sokulu, 1820"],
-  ["Franciszek Adamczyk i Ewa Badełek","franciszek-adamczyk-i-ewa","her","5","mieszkali w Sokulu i Tomaszewie (akty 1811–1820)"]]},
+  ["Franciszek Adamczyk i Ewa Bedełek","franciszek-adamczyk-i-ewa","her","5","mieszkali w Sokulu i Tomaszewie (akty 1811–1820)"]]},
  {id:"radziejowice", n:"Radziejowice", s:"", lat:52.00444, lon:20.55594, dok:true, reg:"maz", e:[
   ["Władysława Śliżewska i Jan Adamczyk","wladyslawa-i-jan","her","r","Władysława urodzona tu w 1880; ślub 1918"]]},
  {id:"zyrardow", n:"Żyrardów i Korytów", s:"", lat:52.049, lon:20.445, dok:true, reg:"maz", e:[
