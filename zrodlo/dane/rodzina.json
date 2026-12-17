@@ -3850,15 +3850,14 @@
           "tytul": "Zdjęcia rodzinne",
           "historie": [
             {
-              "tytul": "Wacław Adamczyk z siostrą Stanisławą Nowalską",
+              "tytul": "Adamczykowie i Nowalscy",
               "elementy": [
                 {
                   "zdjecie": {
-                    "plik": "zdjecia/waclaw-adamczyk-ze-stanislawa-1936.jpg",
-                    "podpis": "Wacław Adamczyk z siostrą Stanisławą Nowalską, 1936 r.",
-                    "zrodlo": "Archiwum Państwowe w Łodzi. Za: „Rok Rewolucji w Łodzi”, Kronika Miasta Łodzi nr 2/2025",
-                    "url": "https://uml.lodz.pl/files/public/user_upload2/2025/06/Rok_Rewolucji_w_Lodzi_-_Kronika_Miasta_Lodzi_nr_2_2025__104_.pdf",
-                    "szeroko": false
+                    "plik": "zdjecia/adamczykowie-i-nowalscy-zdjecie-grupowe.jpg",
+                    "podpis": "Stoją, druga od lewej: Stanisława Adamczyk z d. Nowalska (żona Wacława, siostra Wawrzyńca), dalej Wawrzyniec Nowalski, Stanisława Nowalska z d. Adamczyk (żona Wawrzyńca, siostra Wacława) i Wacław Adamczyk. Na dole: z lewej mała dziewczynka Irena Nowalska, z prawej Zofia Nowalska, córki Wawrzyńca i Stanisławy.",
+                    "zrodlo": "Zbiory rodzinne",
+                    "szeroko": true
                   }
                 }
               ]
