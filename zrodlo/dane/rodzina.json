@@ -6908,6 +6908,27 @@
               ]
             }
           ]
+        },
+        {
+          "tytul": "Zdjęcia",
+          "historie": [
+            {
+              "tytul": "Irena Nowalska",
+              "elementy": [
+                {
+                  "galeria": [
+                    {
+                      "plik": "zdjecia/irena-nowalska-przy-radiu.jpg",
+                      "podpis": "Irena Nowalska",
+                      "zrodlo": "Zbiory rodzinne",
+                      "ksztalt": "pion"
+                    }
+                  ],
+                  "etykieta": "Zdjęcia"
+                }
+              ]
+            }
+          ]
         }
       ]
     },
