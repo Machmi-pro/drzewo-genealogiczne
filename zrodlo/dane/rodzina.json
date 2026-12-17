@@ -7453,7 +7453,7 @@
           ],
           [
             "Ślub I",
-            "1835, dom 37, Apolonia Żółkiewicz, córka Marcina, organisty, i Marii"
+            "25.10.1835, dom 37, Apolonia Żółkiewicz, córka Marcina, organisty, i Marii"
           ],
           [
             "Ślub II",
@@ -7498,6 +7498,114 @@
           "imie": "Franciszek",
           "opis": "data narodzin nieustalona, dom 94",
           "strona": "franciszek-i-fewronia"
+        }
+      ],
+      "tresc": [
+        {
+          "tytul": "Akt ślubu z Apolonią",
+          "historie": [
+            {
+              "tytul": "Wpis z 1835 roku",
+              "elementy": [
+                {
+                  "akapit": "25 października 1835 roku Tomasz Murzyński, szlachcic, czynszownik z Płauczy Małej, syn Stefana i Józefy z d. Szczaurskiej, poślubił Apolonię Żułkiewicz, córkę zmarłego Marcina, organisty, i Marii. Tomasz miał 23 lata, Apolonia 21; oboje byli stanu wolnego. Numer domu: 37. Świadkami byli Adam Szczaurski, szlachcic czynszownik, i Ignacy Małaczyński, gajowy."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/sluby-1835-tomasz-murzynski-apolonia.jpg",
+                    "podpis": "Księga ślubów, 1835. Wpis z 25 października: Tomasz Murzyński i Apolonia Żułkiewicz.",
+                    "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 672, skan 31",
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%20672/pages/PL_1_301_672_0031.htm",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu (po łacinie)",
+                    "linie": [
+                      "1835. Mensis: 25a 8bris 835. Nrus Domus: 37.",
+                      "Sponsus: Thomas Murzyński Nobilis Censualis de Płaucza parva filius Stephani et Josephae Szczaurska. Catholica. Aetas: 23. Caelebs.",
+                      "Sponsa: Apolonia Żułkiewicz filia Martini p[iae] d[efuncti] Organarii et Mariae. Catholica. Aetas: 21. Caelebs.",
+                      "Testes: Adamus Szczaurski, Nobilis censualis; Ignatius Małaczyński, praefectus sylvae."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "Rok 1835. Data: 25 października 1835. Numer domu: 37.",
+                      "Pan młody: Tomasz Murzyński, szlachcic, czynszownik z Płauczy Małej, syn Stefana i Józefy z d. Szczaurskiej. Wyznanie: katolickie. Wiek: 23 lata. Stanu wolnego.",
+                      "Panna młoda: Apolonia Żułkiewicz, córka zmarłego Marcina, organisty, i Marii. Wyznanie: katolickie. Wiek: 21 lat. Stanu wolnego.",
+                      "Świadkowie: Adam Szczaurski, szlachcic czynszownik; Ignacy Małaczyński, gajowy."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt ślubu Tomasza Murzyńskiego i Apolonii Żułkiewicz, 1835, Archiwum Główne Akt Dawnych, zespół 301, sygn. 672, skan 31",
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%20672/pages/PL_1_301_672_0031.htm"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Akt zgonu Tomasza",
+          "historie": [
+            {
+              "tytul": "Wpis z 1887 roku",
+              "elementy": [
+                {
+                  "akapit": "Tomasz Murzyński, wdowiec po Antoninie, szlachcic, rolnik, zmarł 17 lutego 1887 roku w Płauczy Małej, w domu nr 94 (drugi numer: 30), w wieku 74 lat. Przyczyną śmierci była astma i porażenie serca. Pochowano go 19 lutego 1887 roku; pogrzeb prowadził ks. Jan Fijałkowski, kurat."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/budylow-zgony-1887-tomasz-murzynski.jpg",
+                    "podpis": "Księga zmarłych (Liber mortuorum), 1887, wieś Płaucza Mała. Wpis z 17 lutego: Tomasz Murzyński.",
+                    "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 1610, skan 192",
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%201610/pages/PL_1_301_1610_0192.htm",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu (po łacinie)",
+                    "linie": [
+                      "Pagus „Płaucza mała” Tomo XII pag. 26–27.",
+                      "Februarius. Mortis: 17. Sepulturae: 19. Numerus Domus: 94/30.",
+                      "Nomen mortui: Thomas Murzyński viduus post p[iae] d[efunctam] Antoninam Szczawińska, Nobilis agric[ola].",
+                      "Religio: Catholica. Sexus: Masc. Dies vitae: 74 annorum.",
+                      "Morbus et qualitas mortis: Asthma et paralysis cordis.",
+                      "Sepelivit: Joannes Fijałkowski curatus."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "Wieś Płaucza Mała, tom XII, s. 26–27.",
+                      "Luty. Zgon: 17. Pogrzeb: 19. Numer domu: 94/30.",
+                      "Zmarły: Tomasz Murzyński, wdowiec po świętej pamięci Antoninie z d. Szczawińskiej, szlachcic, rolnik.",
+                      "Wyznanie: katolickie. Płeć: mężczyzna. Wiek: 74 lata.",
+                      "Choroba i rodzaj śmierci: asthma et paralysis cordis (astma i porażenie serca).",
+                      "Pochował: ks. Jan Fijałkowski, kurat."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt zgonu Tomasza Murzyńskiego, 1887, Archiwum Główne Akt Dawnych, zespół 301, sygn. 1610, skan 192",
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%201610/pages/PL_1_301_1610_0192.htm"
+                  }
+                }
+              ]
+            }
+          ]
         }
       ]
     },
