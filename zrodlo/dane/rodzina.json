@@ -7856,7 +7856,70 @@
           "opis": "zm. 25 października 1829, pochowany 27 października 1829, dom 37 (1 dzień)"
         }
       ],
-      "tresc": []
+      "tresc": [
+        {
+          "tytul": "Akt chrztu Stefana",
+          "historie": [
+            {
+              "tytul": "Wpis w księdze urodzeń Płauczy Nowej",
+              "elementy": [
+                {
+                  "akapit": "Wpis o urodzeniu i chrzcie Stefana jest ostatnim wpisem na stronie 9 księgi urodzeń dla wsi Płaucza Nowa (wcześniejsze wpisy na tej stronie pochodzą z lat 1784–1785). Stefan był synem Jana Murzyńskiego, szlachcica, i Katarzyny, córki szlachcica Józefa Strońskiego. Numer domu: 36. W rubryce daty urodzenia jest wpisane 15 listopada; rok nie jest podany. Ochrzcił go ks. Konstanty, proboszcz obrządku greckiego w Płauczy Małej. Ojcem chrzestnym był Bartłomiej, szlachcic, matką chrzestną Anna."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/agad-301-648-skan5-stefan-murzynski.jpg",
+                    "podpis": "Księga urodzeń dla wsi Płaucza Nowa, strona 9. Wpis o Stefanie jest ostatni, na dole strony.",
+                    "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 648, skan 5",
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%20648/pages/PL_1_301_648_0005.htm",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/agad-301-648-skan5-stefan-murzynski-wpis.jpg",
+                    "podpis": "Powiększenie ostatniego wpisu: Stefan, syn Jana Murzyńskiego i Katarzyny.",
+                    "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 648, skan 5",
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%20648/pages/PL_1_301_648_0005.htm",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu (po łacinie)",
+                    "linie": [
+                      "Tempus nativitatis: 15 9bris. Nrus domus: 36. Nomen: Stephanus. Religio: Catholica. Sexus: mas. Legitimi thori.",
+                      "Pater: Joannes Murzyński Nobilis.",
+                      "Mater: Catharina nata Patre Nobili Josepho Stroński.",
+                      "Patrini: Bartholomaeus … Nobilis; Anna …",
+                      "Baptizavit cum ceremoniis R. Constantius …, Parochus R. G. Ruth. in Płaucza minori."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "Data urodzenia: 15 listopada (rok nie jest wpisany). Numer domu: 36. Imię: Stefan. Wyznanie: katolickie. Płeć: męska. Z prawego łoża.",
+                      "Ojciec: Jan Murzyński, szlachcic.",
+                      "Matka: Katarzyna, córka szlachcica Józefa Strońskiego.",
+                      "Chrzestni: Bartłomiej …, szlachcic; Anna …",
+                      "Ochrzcił z ceremoniami ks. Konstanty …, proboszcz obrządku greckiego (grecko-ruskiego) w Płauczy Małej."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt chrztu Stefana Murzyńskiego, księga urodzeń dla wsi Płaucza Nowa, strona 9, Archiwum Główne Akt Dawnych, zespół 301, sygn. 648, skan 5",
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%20648/pages/PL_1_301_648_0005.htm"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "jan-i-katarzyna",
