@@ -7491,8 +7491,16 @@
           "opis": "ur. 19 września 1844, dom 37"
         },
         {
+          "imie": "Józef",
+          "opis": "ur. około 1849; 4 lutego 1872 poślubił Domicelę Babiak, córkę Grzegorza i Marii z d. Proknaj, dom 94"
+        },
+        {
           "imie": "Apolonia",
-          "opis": "ur. około 1853; 16 listopada 1873 poślubiła Jana Hafta, kowala, dom 94"
+          "opis": "ur. około 1853; 16 listopada 1873 poślubiła Jana Hafta, kowala, syna Andrzeja i Franciszki z d. Winnickiej, dom 94"
+        },
+        {
+          "imie": "Zygmunt",
+          "opis": "ur. około 1859; 5 lutego 1883 w parafii Draganówka poślubił Antoninę Jasińską, córkę zmarłego Kajetana i Franciszki z d. Sawicz, dom 94"
         },
         {
           "imie": "Franciszek",
@@ -7601,6 +7609,163 @@
                     "etykieta": "Źródło",
                     "tekst": "Akt zgonu Tomasza Murzyńskiego, 1887, Archiwum Główne Akt Dawnych, zespół 301, sygn. 1610, skan 192",
                     "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%201610/pages/PL_1_301_1610_0192.htm"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Akty ślubu dzieci",
+          "historie": [
+            {
+              "tytul": "Józef i Domicela, 1872",
+              "elementy": [
+                {
+                  "akapit": "4 lutego 1872 roku w Płauczy Małej Józef Murzyński, rolnik, syn Tomasza i Antoniny z d. Szczawińskiej, poślubił Domicelę Babiak, córkę Grzegorza i Marii z d. Proknaj. Józef miał 23 lata, Domicela 17; oboje byli stanu wolnego. Numer domu: 94. Świadkami byli Grzegorz Lisowski i Wojciech Wojtus, rolnicy. Oboje młodzi byli niepełnoletni: Józef miał ustną zgodę ojca, a Domicela zgodę władzy opiekuńczej."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/budylow-sluby-1872-jozef-murzynski-domicela-babiak.jpg",
+                    "podpis": "Księga ślubów, 1872, wieś Płaucza Mała. Wpis z 4 lutego: Józef Murzyński i Domicela Babiak.",
+                    "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 1610, skan 12",
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%201610/pages/PL_1_301_1610_0012.htm",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu (po łacinie)",
+                    "linie": [
+                      "1872. Pagus „Płaucza mała”.",
+                      "Mensis: 4 februarii. Numerus domus: 94.",
+                      "Sponsus: Josephus Murzyński agric[ola], fil[ius] leg[itimus] Thomae et Antoninae Szczawińskae. Catholica. Caelebs. Aetas: 23.",
+                      "Sponsa: Domicilla Babiak, fil[ia] leg[itima] Gregorii et Mariae Proknay. Catholica. Caelebs. Aetas: 17.",
+                      "Testes: Gregorius Lisowski, Adalbertus Wojtus. Conditio: agricolae.",
+                      "Praemissis tribus bannis, absoluto consensu patris orali pro minore sponso, nec non consensu ab instantia pupillari pro minorenni sponsa matrimonium benedixi. Thom. Zakrzewski adm[inistrator]."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "Rok 1872. Wieś Płaucza Mała.",
+                      "Data: 4 lutego. Numer domu: 94.",
+                      "Pan młody: Józef Murzyński, rolnik, syn prawy Tomasza i Antoniny z d. Szczawińskiej. Wyznanie: katolickie. Stanu wolnego. Wiek: 23 lata.",
+                      "Panna młoda: Domicela Babiak, córka prawa Grzegorza i Marii z d. Proknaj. Wyznanie: katolickie. Stanu wolnego. Wiek: 17 lat.",
+                      "Świadkowie: Grzegorz Lisowski, Wojciech Wojtus, rolnicy.",
+                      "Po trzech zapowiedziach, po ustnej zgodzie ojca dla niepełnoletniego pana młodego oraz zgodzie władzy opiekuńczej dla niepełnoletniej panny młodej, pobłogosławiłem małżeństwo. Tomasz Zakrzewski, administrator."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt ślubu Józefa Murzyńskiego i Domiceli Babiak, 1872, parafia Budyłów, Archiwum Główne Akt Dawnych, zespół 301, sygn. 1610, skan 12",
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%201610/pages/PL_1_301_1610_0012.htm"
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Apolonia i Jan Haft, 1873",
+              "elementy": [
+                {
+                  "akapit": "16 listopada 1873 roku w Płauczy Małej Apolonia Murzyńska, córka Tomasza i Antoniny z d. Szczawińskiej, urodzona i mieszkająca w tej wsi, poślubiła Jana Hafta, kowala, urodzonego w Kozowej, syna Andrzeja i Franciszki z d. Winnickiej, mieszkającego w Płauczy Małej pod nr 68. Jan miał 25 lat, Apolonia 20; oboje byli stanu wolnego. Numer domu: 68/94. Świadkami byli Józef Tejcke, nauczyciel szkoły, i Bartłomiej Cos., rolnik."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/budylow-sluby-1873-jan-haft-apolonia-murzynska.jpg",
+                    "podpis": "Księga ślubów, 1873, wieś Płaucza Mała. Wpis z 16 listopada: Jan Haft i Apolonia Murzyńska.",
+                    "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 1610, skan 19",
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%201610/pages/PL_1_301_1610_0019.htm",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu (po łacinie)",
+                    "linie": [
+                      "1873. Pagus „Płaucza mała”.",
+                      "Mensis: 16o Novembris 1873. Numerus domus: 68/94.",
+                      "Sponsus: Joannes Haft, faber ferri, natus in Kozowa, filius p. ol. Andreae et Franciscae Winnicka, habitans in Płaucza parva sub No 68. Catholica. Coelebs. Aetas: 25.",
+                      "Sponsus habet Extractum Baptismi ab Officio parochiali rit. lat. e Kozowa de dato 1873 No 89.",
+                      "Sponsa: Apolinia Murzyńska, filia Thomae et Antoninae Szczawińska, hic nata et habitans. Catholica. Coelebs. Aetas: 20.",
+                      "Testes: Josephus Tejcke, magister scholae; Bartholomaeus Cos., agricola.",
+                      "Proclamati tribus bannis, aliisque servandis rite servatis. Thomas Zakrzewski Administrator."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "Rok 1873. Wieś Płaucza Mała.",
+                      "Data: 16 listopada 1873. Numer domu: 68/94.",
+                      "Pan młody: Jan Haft, kowal, urodzony w Kozowej, syn Andrzeja i Franciszki z d. Winnickiej, mieszkający w Płauczy Małej pod nr 68. Wyznanie: katolickie. Stanu wolnego. Wiek: 25 lat.",
+                      "Pan młody przedstawił metrykę chrztu z urzędu parafialnego obrządku łacińskiego w Kozowej, z 1873 roku, nr 89.",
+                      "Panna młoda: Apolonia Murzyńska, córka Tomasza i Antoniny z d. Szczawińskiej, tu urodzona i mieszkająca. Wyznanie: katolickie. Stanu wolnego. Wiek: 20 lat.",
+                      "Świadkowie: Józef Tejcke, nauczyciel szkoły; Bartłomiej Cos., rolnik.",
+                      "Wygłoszono trzy zapowiedzi i dopełniono innych wymaganych formalności. Tomasz Zakrzewski, administrator."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt ślubu Jana Hafta i Apolonii Murzyńskiej, 1873, parafia Budyłów, Archiwum Główne Akt Dawnych, zespół 301, sygn. 1610, skan 19",
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%201610/pages/PL_1_301_1610_0019.htm"
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Zygmunt i Antonina, 1883",
+              "elementy": [
+                {
+                  "akapit": "5 lutego 1883 roku w parafii Draganówka Zygmunt Murzyński, szlachcic, rolnik z Płauczy Małej, syn Tomasza Murzyńskiego, rolnika z Płauczy, i Antoniny z d. Szczawińskiej, poślubił Antoninę Jasińską, szlachciankę, córkę zmarłego Kajetana Jasińskiego, miejscowego rolnika, i Franciszki z d. Sawicz, z domu nr 104. Zygmunt miał 24 lata, Antonina 17; oboje byli stanu wolnego. Numer domu: 94. Świadkami byli Bartłomiej Czosnowicz, miejscowy rolnik, i Aleksander Haupt, rolnik z Płauczy. Na ślub niepełnoletniej Antoniny zgodziła się władza opiekuńcza (3 lutego 1883, nr 2037)."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/draganowka-sluby-1883-zygmunt-murzynski-antonina-jasinska.jpg",
+                    "podpis": "Księga ślubów parafii Draganówka, 1883. Wpis z 5 lutego: Zygmunt Murzyński i Antonina Jasińska.",
+                    "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 298, skan 250",
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%20298/pages/PL_1_301_298_0250.htm",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu (po łacinie)",
+                    "linie": [
+                      "1883. Mensis: 5o Februarii. Numerus domus: 94.",
+                      "Sponsus: Nobilis Murzyński Sigismundus, agricola de Płaucze małe, filius Thomae Murzyński agricolae de Płaucze et Antoninae Szczawińska. Catholica. Caelebs. Aetas: 24.",
+                      "Sponsa: Nobilis Antonina Jasińska, filia p[iae] d[efuncti] Cajetani Jasiński agricolae hujatis et Franciscae natae Sawicz e No 104. Catholica. Caelebs. Aetas: 17.",
+                      "Testes: Czosnowicz Bartholomaeus, agricola hujas; Haupt Alexander, agricola de Płaucze.",
+                      "Consensus ab instantia pupillari de die 3 Februarii a. c. ad Nro 2037 pro minorenni sponsa Antonina Jasińska est in actis parochialibus.",
+                      "Benedixit Marc. Małaczowski Capellan r. l."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "Rok 1883. Data: 5 lutego. Numer domu: 94.",
+                      "Pan młody: szlachcic Zygmunt Murzyński, rolnik z Płauczy Małej, syn Tomasza Murzyńskiego, rolnika z Płauczy, i Antoniny z d. Szczawińskiej. Wyznanie: katolickie. Stanu wolnego. Wiek: 24 lata.",
+                      "Panna młoda: szlachcianka Antonina Jasińska, córka zmarłego Kajetana Jasińskiego, miejscowego rolnika, i Franciszki z d. Sawicz, z domu nr 104. Wyznanie: katolickie. Stanu wolnego. Wiek: 17 lat.",
+                      "Świadkowie: Bartłomiej Czosnowicz, miejscowy rolnik; Aleksander Haupt, rolnik z Płauczy.",
+                      "Zgoda władzy opiekuńczej z 3 lutego tego roku, nr 2037, dla niepełnoletniej panny młodej Antoniny Jasińskiej znajduje się w aktach parafialnych.",
+                      "Pobłogosławił: Marc. Małaczowski, kapelan obrządku łacińskiego."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt ślubu Zygmunta Murzyńskiego i Antoniny Jasińskiej, 1883, parafia Draganówka, Archiwum Główne Akt Dawnych, zespół 301, sygn. 298, skan 250",
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%20298/pages/PL_1_301_298_0250.htm"
                   }
                 }
               ]
