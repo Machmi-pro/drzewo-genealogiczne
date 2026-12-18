@@ -6860,7 +6860,8 @@
             "Wiek",
             "80 lat"
           ]
-        ]
+        ],
+        "ur_miejsce": "Płaucza Mała"
       },
       "on": {
         "imie": "Michał",
@@ -6875,10 +6876,15 @@
             "Maria Murzyńska"
           ],
           [
+            "Pochowany",
+            "Kluczbork"
+          ],
+          [
             "Wiek",
             "69 lat"
           ]
-        ]
+        ],
+        "ur_miejsce": "Płaucza Mała"
       },
       "dzieci": [],
       "tresc": [
@@ -6889,7 +6895,7 @@
               "tytul": "Rodzina",
               "elementy": [
                 {
-                  "akapit": "Maria Murzyńska, córka Bartłomieja Murzyńskiego i Tekli z Nietrebskich, urodziła się 22 sierpnia 1922 roku. Jej mężem był Michał Sarnicki, urodzony 17 sierpnia 1921 roku. Michał zmarł 3 czerwca 1991 roku, a Maria 25 czerwca 2003 roku, w wieku 80 lat."
+                  "akapit": "Maria Murzyńska, córka Bartłomieja Murzyńskiego i Tekli z Nietrebskich, urodziła się 22 sierpnia 1922 roku w Płauczy Małej. Jej mężem był Michał Sarnicki, urodzony 17 sierpnia 1921 roku, również w Płauczy Małej. Po wojnie oboje zostali repatriowani do Kluczborka. Michał zmarł 3 czerwca 1991 roku i został pochowany w Kluczborku. Maria zmarła 25 czerwca 2003 roku, w wieku 80 lat."
                 },
                 {
                   "zdjecie": {
@@ -6914,7 +6920,7 @@
                 {
                   "przypis": {
                     "etykieta": "Źródło:",
-                    "tekst": "Grób Michała Sarnickiego (grobonet.com)",
+                    "tekst": "Grób Michała Sarnickiego, Kluczbork (grobonet.com)",
                     "url": "https://kluczbork36.grobonet.com/osoba/7564"
                   }
                 }
