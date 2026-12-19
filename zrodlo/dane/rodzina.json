@@ -1749,8 +1749,8 @@
         "imie": "Szymon",
         "nazwisko": "Bonisławski",
         "ur": "1872",
-        "ur_data": "1872",
-        "ur_miejsce": "Płaucza Mała, dom nr 10",
+        "ur_data": "3 czerwca 1872",
+        "ur_miejsce": "Płaucza Mała, dom nr 11",
         "ojciec": "Franciszek Bonisławski",
         "matka": "Klara z d. Sarnicka",
         "rodzice": "franciszek-i-klara",
@@ -1778,7 +1778,7 @@
         },
         {
           "imie": "Michał",
-          "opis": "ur. 1903, Płaucza Mała (akt 6)"
+          "opis": "ur. 1903, Płaucza Mała (akt 6); zm. 19 września 1904, Płaucza Mała, dom nr 124 (akt 7)"
         },
         {
           "imie": "Michał",
@@ -1794,10 +1794,59 @@
           "tytul": "Szymon i Maria",
           "historie": [
             {
+              "tytul": "Akt chrztu Szymona Bonisławskiego, 1872",
+              "elementy": [
+                {
+                  "akapit": "Szymon Bonisławski urodził się 3 czerwca 1872 roku w Płauczy Małej, w domu nr 11, i został ochrzczony tego samego dnia. Jako rodziców podano Franciszka Bonisławskiego, syna Stanisława i Marty Rewnej, oraz Klarę, córkę Michała Sarnickiego i Franciszki Pichur, rolników. Rodzicami chrzestnymi byli Antoni Bednarski i Maria Lech, rolnicy. Położną była Justyna Lissowska, a ochrzcił go ks. Bobowczak, proboszcz obrządku greckokatolickiego."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/budylow-chrzest-1872-szymon-bonislawski.jpg",
+                    "podpis": "Liber natorum, 1872, skan 5. Wpis chrztu Szymona Bonisławskiego (trzeci wpis na stronie, dom nr 11).",
+                    "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 1610",
+                    "url": "https://agadd.home.net.pl/metrykalia/301/sygn.%201610/pages/PL_1_301_1610_0005.htm",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu (po łacinie)",
+                    "linie": [
+                      "1872. Natus: 3, baptisatus: 3 Junii. Numerus domus: 11. Nomen: Simeon. Religio: catholica. Puer. Legitimus.",
+                      "Parentes: Franciscus Bonisławski, fil[ius] Stanislai et Marthae Rewnae. Mat[er]: Clara, fil[ia] Michaelis Sarnicki et Franciscae Pichur. Conditio: agricolae.",
+                      "Obst[etrix]: Justina Lissowska.",
+                      "Patrini: Antonius Bednarski, Maria Lech. Conditio: agricolae.",
+                      "Bapt[isavit]: Bobowczak, par[ochus] rit[us] gr[aeci]."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "Rok 1872. Urodzony 3 czerwca, ochrzczony 3 czerwca. Numer domu: 11. Imię: Szymon. Religia katolicka. Chłopiec, z prawego łoża.",
+                      "Rodzice: Franciszek Bonisławski, syn Stanisława i Marty Rewnej. Matka: Klara, córka Michała Sarnickiego i Franciszki Pichur. Stan: rolnicy.",
+                      "Położna: Justyna Lissowska.",
+                      "Chrzestni: Antoni Bednarski i Maria Lech, rolnicy.",
+                      "Ochrzcił: ks. Bobowczak, proboszcz obrządku greckokatolickiego."
+                    ],
+                    "uwaga": "W rubryce numeru domu zapisano 11, a nie 10. Imię Szymona zapisano po łacinie jako „Simeon”."
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt chrztu Szymona Bonisławskiego, 1872, Płaucza Mała, Archiwum Główne Akt Dawnych, zespół 301, sygn. 1610, skan 5",
+                    "url": "https://agadd.home.net.pl/metrykalia/301/sygn.%201610/pages/PL_1_301_1610_0005.htm"
+                  }
+                }
+              ]
+            },
+            {
               "tytul": "Ślub w Budyłowie, 1897",
               "elementy": [
                 {
-                  "akapit": "Szymon Bonisławski urodził się w 1872 roku w Płauczy Małej, w domu nr 10, jako syn Franciszka Bonisławskiego i Klary z d. Sarnickiej. 18 lipca 1897 roku w parafii Budyłów (akt 4) poślubił Marię Lissowską z domu nr 14, córkę Marcina Lisowskiego (szlachcica, nobilis) i Magdaleny Czosnowicz. Szymon był kawalerem, rolnikiem, miał 25 lat i mieszkał w domu nr 124. Maria była panną i miała 21 lat."
+                  "akapit": "Szymon Bonisławski urodził się 3 czerwca 1872 roku w Płauczy Małej, w domu nr 11, jako syn Franciszka Bonisławskiego i Klary z d. Sarnickiej. 18 lipca 1897 roku w parafii Budyłów (akt 4) poślubił Marię Lissowską z domu nr 14, córkę Marcina Lisowskiego (szlachcica, nobilis) i Magdaleny Czosnowicz. Szymon był kawalerem, rolnikiem, miał 25 lat i mieszkał w domu nr 124. Maria była panną i miała 21 lat."
                 },
                 {
                   "akapit": "Zgodę na ślub Marii uzyskano drogą sądową (Kozowa, 12 lipca 1897, nr 4450), bo oboje rodzice już nie żyli. Ojciec, Marcin, zmarł 26/28 lutego 1896 roku w domu nr 14, w wieku 51 lat, na gastritis (zapalenie żołądka). Matka, Magdalena, zmarła wcześniej."
@@ -1843,6 +1892,54 @@
                     "etykieta": "Źródło",
                     "tekst": "Akt ślubu nr 4, 1897, parafia Budyłów, Archiwum Główne Akt Dawnych, zespół 301, sygn. 1831",
                     "url": "http://agadd2.home.net.pl/metrykalia/301/sygn.%201831/pages/1_301_0_0_1831_0033.htm"
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Śmierć syna Michała, 1904",
+              "elementy": [
+                {
+                  "akapit": "Michał Bonisławski, syn Szymona i Marii z d. Lissowskiej, zmarł 19 września 1904 roku w Płauczy Małej, w domu nr 124, w wieku 1 roku i 5 miesięcy. Przyczyną śmierci była consumptio (wyniszczenie organizmu). Pochowano go 21 września; pogrzeb odprawił ks. Jan Fijałkowski, kurat i kanonik. Akt nosi numer 7. Rok wpisu wynika z adnotacji wizytacji kanonicznej z 25 maja 1904 roku, zapisanej na tej samej stronie przed wpisami z czerwca. W 1905 roku urodził się kolejny syn, któremu także dano na imię Michał."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/budylow-zgony-1904-michal-bonislawski.jpg",
+                    "podpis": "Księga zgonów parafii Budyłów, 1904, wieś Płaucza Mała. Wpis zgonu Michała Bonisławskiego (poz. 7, ostatni wpis na stronie).",
+                    "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 1831",
+                    "url": "http://agadd2.home.net.pl/metrykalia/301/sygn.%201831/pages/1_301_0_0_1831_0198.htm",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu (po łacinie)",
+                    "linie": [
+                      "Pagus „Płaucza mała”. Tomo XII, pag. 42–43.",
+                      "Nrus positionis: 7. September. Mortis: 19, sepulturae: 21. Numerus domus: 124.",
+                      "Nomen mortui: Michael Bonisławski, fil[ius] leg[itimus] Simeonis et Mariae Lissowska agricolarum.",
+                      "Religio: catholica. Masc. Dies vitae: 1 5/12 Anno[rum]. Morbus et qualitas mortis: Consumptio.",
+                      "Aspersit: Joannes Fijałkowski, Curatus et Canonicus."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "Wieś Płaucza Mała (tom XII, s. 42–43).",
+                      "Poz. 7. Wrzesień: zmarł 19, pochowany 21. Numer domu: 124.",
+                      "Zmarły: Michał Bonisławski, syn prawego łoża Szymona i Marii Lissowskiej, rolników.",
+                      "Religia katolicka. Płeć męska. Wiek: 1 5/12 roku. Choroba i rodzaj śmierci: consumptio (wyniszczenie organizmu).",
+                      "Pokropił (pogrzeb odprawił): ks. Jan Fijałkowski, kurat i kanonik."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt zgonu nr 7, 1904, Płaucza Mała, parafia Budyłów, Archiwum Główne Akt Dawnych, zespół 301, sygn. 1831",
+                    "url": "http://agadd2.home.net.pl/metrykalia/301/sygn.%201831/pages/1_301_0_0_1831_0198.htm"
                   }
                 }
               ]
@@ -5924,7 +6021,7 @@
         },
         {
           "imie": "Szymon",
-          "opis": "ur. 1872, Płaucza Mała, dom nr 10; żona: Maria Lissowska (dom nr 14), córka Marcina Lisowskiego i Magdaleny Czosnowicz; ślub 18 lipca 1897, akt nr 4, parafia Budyłów",
+          "opis": "ur. 3 czerwca 1872, Płaucza Mała, dom nr 11; żona: Maria Lissowska (dom nr 14), córka Marcina Lisowskiego i Magdaleny Czosnowicz; ślub 18 lipca 1897, akt nr 4, parafia Budyłów",
           "strona": "szymon-i-maria"
         },
         {
