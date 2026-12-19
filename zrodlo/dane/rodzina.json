@@ -6988,7 +6988,15 @@
               "tytul": "Rodzina",
               "elementy": [
                 {
-                  "akapit": "Daniel Bonisławski pochodził z innej linii Bonisławskich niż Eustachy Bonisławski. Jego rodzicami byli Franciszek Bonisławski i Eufrozyna z d. Drewnicka. Franciszek był synem Bartłomieja Bonisławskiego, urodzonego w 1820 roku, i Marii z d. Sarnickiej. Żoną Daniela była Gliceria z d. Baraban, córka Piotra Barabana i Zofii Rad. Ich synami byli Piotr, urodzony w 1906 roku, i Michał, urodzony w 1912 roku, późniejszy mąż Agnieszki Bonisławskiej."
+                  "akapit": "Daniel Bonisławski pochodził z innej linii Bonisławskich niż Eustachy Bonisławski. Pokolenia tej linii odnalezione w aktach, od najstarszego:"
+                },
+                {
+                  "punkty": [
+                    "Kacper (Gaspar) Bolesławski i Rozalia, córka Józefa Urbańskiego, wdowa po Janie Kadrzeckim [?]. Ślub 24.10.1819 w Kozłowie. Kacper mieszkał w Płauczy Małej, w domu nr 66.",
+                    "Bartłomiej Bolesławski (Bonisławski), syn Kacpra i Rozalii, ur. 21.08.1820 w Płauczy Małej, w domu nr 66. Żona: Maria z d. Sarnicka. Dzieci: Franciszek oraz Anna, która 7.11.1875 poślubiła Pawła Chmyza.",
+                    "Franciszek Bonisławski, syn Bartłomieja i Marii, zm. 24.05.1901 w Płauczy Małej, w wieku 54 lat. Żona: Eufrozyna z d. Drewnicka, córka Mikołaja i Ireny Bendiuch. Dzieci: Julian (ur. 2.01.1876), Mikołaj (ur. 21.08.1886) i Daniel.",
+                    "Daniel Bonisławski, syn Franciszka i Eufrozyny, rolnik. Żona: Gliceria z d. Baraban, córka Piotra Barabana i Zofii Rad. Dzieci: Piotr (ur. 20.10.1906) i Michał (ur. 17.09.1912, zm. 28.08.1998), mąż Agnieszki Bonisławskiej."
+                  ]
                 }
               ]
             },

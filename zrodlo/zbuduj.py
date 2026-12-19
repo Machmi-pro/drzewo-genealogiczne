@@ -248,6 +248,7 @@ def element(el):
         z = el["przypis"]
         return f'<p class="srcnote">{e(z["etykieta"])} {srcline(z["tekst"], z.get("url"))}</p>'
     if "akapit" in el: return f'<p>{e(el["akapit"])}</p>'
+    if "punkty" in el: return '<ul class="punkty">' + "".join(f'<li>{e(x)}</li>' for x in el["punkty"]) + '</ul>'
     if "tekst_zastepczy" in el: return f'<p class="placeholder-text">{e(el["tekst_zastepczy"])}</p>'
     if "zdjecie" in el:
         z = el["zdjecie"]
