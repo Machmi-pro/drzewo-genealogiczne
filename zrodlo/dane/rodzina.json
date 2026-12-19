@@ -7198,6 +7198,56 @@
           "tytul": "Bartłomiej Bonisławski i Maria Sarnicka",
           "historie": [
             {
+              "tytul": "Ślub Kacpra Bolesławskiego i Rozalii, 1819",
+              "elementy": [
+                {
+                  "akapit": "24 października 1819 roku w parafii Kozłów odbył się ślub Kacpra (Gaspara) Bolesławskiego z Płauczy Małej, z domu nr 66, i Rozalii, wdowy po Janie Kadrzeckim [?], z Kozłowa, z domu nr 192. Według zapisu w akcie oboje byli owdowiali, więc dla obojga było to kolejne małżeństwo. Kacper miał 38 lat, Rozalia 26. Świadkami byli Andrzej Adamiak, rolnik z Płauczy Małej, i Kacper Sałowski [?], tkacz z Kozłowa. W akcie chrztu Bartłomieja z 1820 roku jako matkę zapisano Rozalię, córkę Józefa Urbańskiego."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/kozlow-slub-1819-kacper-boleslawski-rozalia.jpg",
+                    "podpis": "Księga ślubów parafii Kozłów, rok 1819. Wpis z 24 października: Gaspar Bolesławski i Rosalia (czwarty wpis na stronie).",
+                    "zrodlo": "Centralne Państwowe Archiwum Historyczne Ukrainy we Lwowie (archium.tsdial.archives.gov.ua)",
+                    "url": "https://archium.tsdial.archives.gov.ua/file-viewer/227422#file-424812",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu (po łacinie)",
+                    "linie": [
+                      "Kozłów. 1819.",
+                      "October 24. Nrus domus: 66.",
+                      "Sponsus: Lab[oriosus] Gaspar Bolestawski, Vid[uus], de Płaucza p[ar]v[a]. Religio catholica. Aetas: 38. Viduus.",
+                      "Sponsa: Rosalia post fata Joannis Kadrzecki [?] relicta vid[ua], de Kozłów, N[ume]r 192. Religio catholica. Aetas: 26. Vidua.",
+                      "Testes: Andreas Adamiak, Rl. +, de Płaucza p[ar]v[a]; Gaspar Sałowski [?], Textor +, de Kozłów.",
+                      "Ratificavit J. Ryżewski [?], Coop[erator]."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "Kozłów. Rok 1819.",
+                      "24 października. Numer domu: 66.",
+                      "Pan młody: pracowity Kacper (Gaspar) Bolesławski, wdowiec, z Płauczy Małej. Religia katolicka. Lat 38. Wdowiec.",
+                      "Panna młoda: Rozalia, pozostała wdowa po zmarłym Janie Kadrzeckim [?], z Kozłowa, dom nr 192. Religia katolicka. Lat 26. Wdowa.",
+                      "Świadkowie: Andrzej Adamiak, rolnik, z Płauczy Małej; Kacper Sałowski [?], tkacz, z Kozłowa. Krzyżyki przy nazwiskach oznaczają podpis znakiem krzyża.",
+                      "Zatwierdził: ks. J. Ryżewski [?], wikariusz (kooperator)."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt ślubu Kacpra Bolesławskiego i Rozalii, 1819, parafia Kozłów, Centralne Państwowe Archiwum Historyczne Ukrainy we Lwowie (archium)",
+                    "url": "https://archium.tsdial.archives.gov.ua/file-viewer/227422#file-424812"
+                  }
+                }
+              ]
+            },
+            {
               "tytul": "Akt chrztu Bartłomieja Bolesławskiego, 1820",
               "elementy": [
                 {
