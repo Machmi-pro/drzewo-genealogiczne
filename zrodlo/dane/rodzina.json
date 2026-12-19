@@ -6988,7 +6988,7 @@
               "tytul": "Rodzina",
               "elementy": [
                 {
-                  "akapit": "Daniel Bonisławski pochodził z innej linii Bonisławskich niż Eustachy Bonisławski. Jego rodzicami byli Franciszek Bonisławski i Eufrozyna z d. Drewnicka. Franciszek był synem Bartłomieja Bonisławskiego i Marii z d. Sarnickiej. Żoną Daniela była Gliceria z d. Baraban, córka Piotra Barabana i Zofii Rad. Ich synami byli Piotr, urodzony w 1906 roku, i Michał, urodzony w 1912 roku, późniejszy mąż Agnieszki Bonisławskiej."
+                  "akapit": "Daniel Bonisławski pochodził z innej linii Bonisławskich niż Eustachy Bonisławski. Jego rodzicami byli Franciszek Bonisławski i Eufrozyna z d. Drewnicka. Franciszek był synem Bartłomieja Bonisławskiego, urodzonego w 1820 roku, i Marii z d. Sarnickiej. Żoną Daniela była Gliceria z d. Baraban, córka Piotra Barabana i Zofii Rad. Ich synami byli Piotr, urodzony w 1906 roku, i Michał, urodzony w 1912 roku, późniejszy mąż Agnieszki Bonisławskiej."
                 }
               ]
             },
@@ -7197,6 +7197,56 @@
         {
           "tytul": "Bartłomiej Bonisławski i Maria Sarnicka",
           "historie": [
+            {
+              "tytul": "Akt chrztu Bartłomieja Bolesławskiego, 1820",
+              "elementy": [
+                {
+                  "akapit": "Bartłomiej Bolesławski urodził się 21 sierpnia 1820 roku w Płauczy Małej, w domu nr 66, i tego samego dnia został ochrzczony. Jako rodziców podano Kacpra (Gaspara) Bolesławskiego, rolnika, i Rozalię, córkę Józefa Urbańskiego. Rodzicami chrzestnymi byli Marcin Trojan i Agnieszka, żona Błażeja Bolesławskiego, rolnicy. Położną była Apolonia Ciapowa, a ochrzcił go ks. Wojciech Trebar, kurat. W tym samym domu nr 66 mieszkała później rodzina Bartłomieja: w 1875 roku jego córka Anna, a w 1876 roku urodził się tam Julian, syn Franciszka."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/plaucza-chrzest-1820-bartlomiej-boleslawski.jpg",
+                    "podpis": "Księga urodzeń i chrztów, Płaucza Mała (Płaucza parva), rok 1820. Wpis chrztu Bartłomieja (Bartholomeus) z 21 sierpnia, trzeci wpis na stronie.",
+                    "zrodlo": "Centralne Państwowe Archiwum Historyczne Ukrainy we Lwowie (archium.tsdial.archives.gov.ua)",
+                    "url": "https://archium.tsdial.archives.gov.ua/static/files/418/418686.jpg",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu (po łacinie)",
+                    "linie": [
+                      "P[agus] Płaucza parva. 1820.",
+                      "Augustus. Natus: 21, baptisatus: 21. Numerus domus: 66 [?]. Nomen: Bartholomeus. Religio catholica. Puer. Legitimi.",
+                      "Parentes: Gaspar Bolesławski, Rl. Rosalia n[a]ta P[at]re Josepho Urbański, Rl.",
+                      "Obs[tetrix]: Apolonia Ciapowa marita.",
+                      "Bapt[isavit]: Adalbertus Trebar, Cura[tus].",
+                      "Patrini: Martinus Trojan, Rl. +; Agnes Blasii Bolesławski uxor, Rl. +. Omnes de Płaucza parva."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "Wieś Płaucza Mała. Rok 1820.",
+                      "Sierpień. Urodzony 21, ochrzczony 21. Numer domu: 66. Imię: Bartłomiej. Religia katolicka. Chłopiec, z prawego łoża.",
+                      "Rodzice: Kacper (Gaspar) Bolesławski, rolnik. Rozalia, z ojca Józefa Urbańskiego, rolnika.",
+                      "Położna: Apolonia Ciapowa, mężatka.",
+                      "Ochrzcił: ks. Wojciech (Adalbert) Trebar, kurat.",
+                      "Chrzestni: Marcin Trojan, rolnik, i Agnieszka, żona Błażeja Bolesławskiego, rolniczka. Krzyżyki przy nazwiskach oznaczają podpis znakiem krzyża. Wszyscy z Płauczy Małej."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt chrztu Bartłomieja Bolesławskiego, 1820, Płaucza Mała, Centralne Państwowe Archiwum Historyczne Ukrainy we Lwowie (archium)",
+                    "url": "https://archium.tsdial.archives.gov.ua/static/files/418/418686.jpg"
+                  }
+                }
+              ]
+            },
             {
               "tytul": "Ślub Anny Bonisławskiej i Pawła Chmyza, 1875",
               "elementy": [
