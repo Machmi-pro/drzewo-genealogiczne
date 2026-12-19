@@ -6725,6 +6725,95 @@
                   }
                 }
               ]
+            },
+            {
+              "tytul": "Wyjazd na Ziemie Odzyskane (1945)",
+              "elementy": [
+                {
+                  "akapit": "W 1945 roku Michał i Agnieszka Bonisławscy wyjechali z Płauczy Małej na Ziemie Odzyskane. Zachowały się ich karta ewakuacyjna i formularz spisowy z Kujakowic Górnych w powiecie kluczborskim."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/michal-bonislawski-karta-ewakuacyjna-1945.jpg",
+                    "podpis": "Karta ewakuacyjna Michała Bonisławskiego, syna Daniela, ur. 1912, z żoną Agnieszką, córką Eustachego, ur. 1923. Zarejestrowano w Kluczborku 19.06.1945 r.",
+                    "zrodlo": "Zbiory rodzinne",
+                    "szeroko": false
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt karty ewakuacyjnej",
+                    "linie": [
+                      "Główny Pełnomocnik Tymczasowego Rządu Narodowego Rzeczypospolitej Polskiej. Karta ewakuacyjna (druk po polsku i po ukraińsku).",
+                      "Zarejestrowano: Kluczbork, dnia 19.6.1945.",
+                      "Wydano obywatelowi Bonisławski Michał, s. Daniela, ur. 1912 r., mieszkańcowi wsi Płaucza, jako dowód, że za zezwoleniem Głównego Pełnomocnika Tymczasowego Rządu Narodowego dla ewakuacji z terytorium Ukraińskiej SRR ewakuuje się do: Śl.",
+                      "Wraz z nim ewakuują się następujący członkowie jego rodziny: Bonisławska Agnieszka, c. Eustachego, żona, ur. 1923.",
+                      "Przejazd jednorazowy wykorzystany. Podpis.",
+                      "Pieczęcie: Kasa biletowa, 17.06.1945; stacja Kreuzburg (Oberschlesien), 5.6.45.",
+                      "Z boku: Wyd. zaśw. kol. nr 11223/47, Kluczbork, 3.4.47, P.U.R."
+                    ]
+                  }
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/michal-bonislawski-karta-ewakuacyjna-1945-odwrocie.jpg",
+                    "podpis": "Odwrocie karty ewakuacyjnej: Michał Bonisławski, syn Daniela, przewozi 15 cetnarów przedmiotów użytku domowego. Pieczęcie i dopiski P.U.R. z 1945 i 1947 r.",
+                    "zrodlo": "Zbiory rodzinne",
+                    "szeroko": false
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt odwrocia",
+                    "linie": [
+                      "Obywatel Bonisławski Michał, s. Daniela, przewozi z sobą: koni –, kóz –, produktów żywnościowych –, 15 ctn. przedmiotów użytku domowego.",
+                      "Pieczęcie Głównego Pełnomocnika i Rejonowego Przedstawicielstwa.",
+                      "Wyd. zaśw. kol. nr 11222/47, 3.4.47, P.U.R.",
+                      "Dopisek: Zaświadczenie nr 22961, P.U.R., 24.9.45 r."
+                    ]
+                  }
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/michal-bonislawski-formularz-spisowy-1945.jpg",
+                    "podpis": "Formularz spisowy Michała Bonisławskiego, Kujakowice Górne, gmina Ligota Zamecka, powiat Kluczbork.",
+                    "zrodlo": "Zbiory rodzinne",
+                    "szeroko": false
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt formularza spisowego",
+                    "linie": [
+                      "Formularz spisowy, wzór nr 1.",
+                      "Adres: wieś Kujakowice Górne, gmina Ligota Zamecka, powiat Kluczbork, województwo Katowice.",
+                      "Nazwisko: Bonisławski. Imię: Michał. Rok urodzenia: 1912. Stan cywilny: ż.",
+                      "Miejsce i adres zamieszkania przed przybyciem na Ziemie Odzyskane: Płaucza Mała, pow. Brzeżany, woj. tarnopolskie.",
+                      "Data przybycia na Ziemie Odzyskane: 25 VI 1945.",
+                      "Mieszkanie: 3 izby (łącznie z kuchnią), 4 zameldowane osoby.",
+                      "Poprzedni zawód posiadacza: rolnik. Miejsce pracy posiadacza: rolnik.",
+                      "Oświadczenie posiadacza: „Oświadczam, że w posiadaniu moim znajdują się obecnie niżej wymienione ruchomości poniemieckie. Proszę o przyznanie mi do nich prawa własności na warunkach, ustalonych przez odpowiednie organa państwowe”. Podpis: Bonisławski Michał."
+                    ]
+                  }
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/michal-bonislawski-wykaz-ruchomosci-1945.jpg",
+                    "podpis": "Wykaz ruchomości do formularza spisowego Michała Bonisławskiego.",
+                    "zrodlo": "Zbiory rodzinne",
+                    "szeroko": false
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wykazu ruchomości",
+                    "linie": [
+                      "2 łóżka, 2 szafy, 2 nakastliki, 2 stoły, 1 kredens pokojowy, 1 kredens kuchenny, 5 krzeseł, 2 szafki, 1 otomana.",
+                      "Uwagi: „1 szafa pozostała na miejscu” oraz przy otomanie „pozostała na miejscu”, z parafą."
+                    ]
+                  }
+                }
+              ]
             }
           ]
         }
