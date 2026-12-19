@@ -10,7 +10,8 @@
     "6": "Pokolenie 6",
     "7": "Pokolenie 7",
     "2.5": "Rodzeństwo pokolenia 2",
-    "1.6": "Kuzynostwo Zofii i Bronisława"
+    "1.6": "Kuzynostwo Zofii i Bronisława",
+    "2.6": "Inna linia Bonisławskich"
   },
   "pary": [
     {
@@ -6754,7 +6755,8 @@
         "ur_miejsce": "Płaucza Mała",
         "zm_miejsce": "Wierzbica Górna",
         "ojciec": "Daniel Bonisławski",
-        "matka": "Gliceria z d. Baraban"
+        "matka": "Gliceria z d. Baraban",
+        "rodzice": "daniel-i-gliceria"
       },
       "dzieci": [],
       "tresc": [
@@ -6908,6 +6910,341 @@
                       "2 łóżka, 2 szafy, 2 nakastliki, 2 stoły, 1 kredens pokojowy, 1 kredens kuchenny, 5 krzeseł, 2 szafki, 1 otomana.",
                       "Uwagi: „1 szafa pozostała na miejscu” oraz przy otomanie „pozostała na miejscu”, z parafą."
                     ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daniel-i-gliceria",
+      "pokolenie": 2.6,
+      "linia": "his",
+      "ona": {
+        "imie": "Gliceria",
+        "nazwisko": "Baraban",
+        "ur": "",
+        "zm": "",
+        "ojciec": "Piotr Baraban",
+        "matka": "Zofia z d. Rad",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Bonisławska"
+          ],
+          [
+            "Ślub",
+            "Daniel Bonisławski"
+          ]
+        ],
+        "uwaga": "W akcie chrztu syna Piotra (1906) imię matki Glicerii zapisano jako Sophia Radij."
+      },
+      "on": {
+        "imie": "Daniel",
+        "nazwisko": "Bonisławski",
+        "ur": "",
+        "zm": "",
+        "ojciec": "Franciszek Bonisławski",
+        "matka": "Eufrozyna z d. Drewnicka",
+        "fakty": [
+          [
+            "Zawód",
+            "rolnik"
+          ],
+          [
+            "Ślub",
+            "Gliceria Baraban"
+          ],
+          [
+            "Zamieszkanie",
+            "Płaucza Mała, dom nr 135 (1906)"
+          ]
+        ]
+      },
+      "dzieci": [
+        {
+          "imie": "Michał Bonisławski",
+          "strona": "agnieszka-i-michal"
+        }
+      ],
+      "lista_dzieci": [
+        {
+          "imie": "Piotr",
+          "opis": "ur. 20 [miesiąc na poprzedniej stronie księgi] 1906, Płaucza Mała, dom nr 135"
+        },
+        {
+          "imie": "Michał",
+          "opis": "ur. 17.09.1912, Płaucza Mała; zm. 28.08.1998, Wierzbica Górna",
+          "strona": "agnieszka-i-michal"
+        }
+      ],
+      "tresc": [
+        {
+          "tytul": "Daniel i Gliceria",
+          "historie": [
+            {
+              "tytul": "Rodzina",
+              "elementy": [
+                {
+                  "akapit": "Daniel Bonisławski pochodził z innej linii Bonisławskich niż Franciszek, mąż Klary z d. Sarnickiej. Jego rodzicami byli Franciszek Bonisławski i Eufrozyna z d. Drewnicka. Franciszek był synem Bartłomieja Bonisławskiego i Marii z d. Sarnickiej. Żoną Daniela była Gliceria z d. Baraban, córka Piotra Barabana i Zofii Rad. Ich synami byli Piotr, urodzony w 1906 roku, i Michał, urodzony w 1912 roku, późniejszy mąż Agnieszki Bonisławskiej."
+                }
+              ]
+            },
+            {
+              "tytul": "Akt chrztu Piotra Bonisławskiego, 1906",
+              "elementy": [
+                {
+                  "akapit": "Piotr Bonisławski, brat Michała, urodził się w 1906 roku w Płauczy Małej, w domu nr 135, i tego samego dnia został ochrzczony. Jako dzień urodzenia i chrztu wpisano 20, a miesiąc zapisano na poprzedniej stronie księgi. Akt nosi numer 19. Ojcem był Daniel Bonisławski, rolnik, syn prawego łoża Franciszka i Eufrozyny Drewnickiej, a matką Gliceria Baraban, córka Piotra i Zofii Radij, rolników. Rodzicami chrzestnymi byli Paweł Wowk, rolnik, i Tekla Kwasiwa, żona Tomasza, rolnika. Położną była Domicela Małaczyńska, a ochrzcił go ks. Jan Fijałkowski, kurat i kanonik."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/budylow-chrzest-1906-piotr-bonislawski.jpg",
+                    "podpis": "Liber natorum 1906, fragment strony. Wpis chrztu Piotra Bonisławskiego (poz. 19, trzeci wpis).",
+                    "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 1831",
+                    "url": "http://agadd2.home.net.pl/metrykalia/301/sygn.%201831/pages/1_301_0_0_1831_0236.htm",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu (po łacinie)",
+                    "linie": [
+                      "1906. Nrus posit.: 19. Natus: 20, baptisatus: 20. Nrus domus: 135. Nomen: Petrus. Religio catholica. Puer. Legitimi.",
+                      "Obstetrix: Domitilla Małaczyńska.",
+                      "Baptisavit: Joannes Fijałkowski, curatus et canonicus.",
+                      "Parentes: Daniel Bonisławski agr[icola], filius legit[imus] Francisci et Euphrosinae Drewnicka. Mater: Glyceria Baraban, filia Petri et Sophiae Radij agricolarum.",
+                      "Patrini: (+) Paulus Wowk agricola, (+) Thecla Kwasiwa uxor Thomae agricolae."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "Rok 1906. Pozycja 19. Urodzony 20, ochrzczony 20 dnia miesiąca. Numer domu: 135. Imię: Piotr. Religia katolicka. Chłopiec, z prawego łoża.",
+                      "Położna: Domicela Małaczyńska.",
+                      "Ochrzcił: ks. Jan Fijałkowski, kurat i kanonik.",
+                      "Rodzice: Daniel Bonisławski, rolnik, syn prawego łoża Franciszka i Eufrozyny Drewnickiej. Matka: Gliceria Baraban, córka Piotra i Zofii Radij, rolników.",
+                      "Chrzestni: (+) Paweł Wowk, rolnik, (+) Tekla Kwasiwa, żona Tomasza, rolnika. Krzyżyki przy nazwiskach oznaczają podpis znakiem krzyża."
+                    ],
+                    "uwaga": "Miesiąc urodzenia i chrztu zapisano na poprzedniej stronie księgi, której nie ma na tym fragmencie."
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt chrztu Piotra Bonisławskiego, 1906, Płaucza Mała, Archiwum Główne Akt Dawnych, zespół 301, sygn. 1831, skan 236",
+                    "url": "http://agadd2.home.net.pl/metrykalia/301/sygn.%201831/pages/1_301_0_0_1831_0236.htm"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Franciszek Bonisławski i Eufrozyna Drewnicka",
+          "historie": [
+            {
+              "tytul": "Akt zgonu Franciszka Bonisławskiego, 1901",
+              "elementy": [
+                {
+                  "akapit": "Franciszek Bonisławski, ojciec Daniela, zmarł 24 maja 1901 roku w Płauczy Małej, w domu nr 135/66, i został pochowany 25 maja. Miał 54 lata. Był rolnikiem i mężem Eufrozyny z d. Drewnickiej, która pozostała wdową. Jako przyczynę śmierci podano astmę i wyniszczenie. Pochował go ks. Jan Fijałkowski, kurat i kanonik."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/budylow-zgon-1901-franciszek-bonislawski.jpg",
+                    "podpis": "Liber mortuorum 1901, Płaucza Mała. Wpis zgonu Franciszka Bonisławskiego (poz. 4).",
+                    "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 1831",
+                    "url": "http://agadd2.home.net.pl/metrykalia/301/sygn.%201831/pages/1_301_0_0_1831_0131.htm",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu (po łacinie)",
+                    "linie": [
+                      "Pagus: „Płaucza mała”, Tomo XII, pag. 39.",
+                      "4. Majus. Mortis: 24, sepulturae: 25. Numerus domus: 135/66.",
+                      "Nomen mortui: Franciscus Bonisławski, maritus derelictae uxoris Euphrosinae Drewnicka, agricolarum.",
+                      "Religio catholica. Masc. Dies vitae: 54 annorum. Morbus: Asthma et Tabes.",
+                      "Sepelivit: Joannes Fijałkowski, curatus et canonicus."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "Wieś Płaucza Mała, tom XII, s. 39.",
+                      "Poz. 4. Zmarł 24 maja, pochowany 25 maja 1901. Numer domu: 135/66.",
+                      "Franciszek Bonisławski, mąż pozostawionej żony Eufrozyny z d. Drewnickiej, rolnicy.",
+                      "Religia katolicka. Mężczyzna. Wiek: 54 lata. Przyczyna śmierci: asthma et tabes (astma i wyniszczenie).",
+                      "Pochował: ks. Jan Fijałkowski, kurat i kanonik."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt zgonu Franciszka Bonisławskiego, 1901, Płaucza Mała, Archiwum Główne Akt Dawnych, zespół 301, sygn. 1831, skan 131",
+                    "url": "http://agadd2.home.net.pl/metrykalia/301/sygn.%201831/pages/1_301_0_0_1831_0131.htm"
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Akt chrztu Juliana Bonisławskiego, 1876",
+              "elementy": [
+                {
+                  "akapit": "Julian Bonisławski, syn Franciszka i Eufrozyny, urodził się 2 stycznia 1876 roku w Płauczy Małej, w domu nr 66, i tego samego dnia został ochrzczony. Ojcem był Franciszek Bonisławski, rolnik, syn Bartłomieja i Marii Sarnickiej, a matką Eufrozyna Drewnicka, córka Mikołaja i Ireny Bendiuch. Rodzicami chrzestnymi byli Łukasz Rewny, rolnik, i Maria, żona Marcina Małaczyńskiego. Położną była Justyna Lisowska. Ochrzcił go ten sam kapłan co w poprzednim wpisie, ks. Piotr Bobowczak, kurat obrządku greckiego z Płauczy Wielkiej, a wpis sporządził ks. Jan Fijałkowski."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/budylow-chrzest-1876-julian-bonislawski.jpg",
+                    "podpis": "Liber natorum 1876, fragment strony. Wpis chrztu Juliana Bonisławskiego (drugi wpis pod nagłówkiem Płaucza Mała).",
+                    "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 1610",
+                    "url": "https://agadd.home.net.pl/metrykalia/301/sygn.%201610/pages/PL_1_301_1610_0049.htm",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu (po łacinie)",
+                    "linie": [
+                      "1876. Pagus: Płaucza mała, pag. 31–33.",
+                      "Januarius. Natus: 2, baptisatus: 2. Numerus domus: 66. Nomen: Julianus. Religio catholica. Puer. Legitimi.",
+                      "Obstetrix: Justina Lisowska. Bapt[isavit]: idem ut supra. Ingrossavit: Joannes Fiatkowski.",
+                      "Parentes: Franciscus Bonisławski agricola, filius Bartholomaei et Mariae Sarnicka. Mater: Euphrosina Drewnicka, filia Nicolai et Irenae Bendiuchy agric[olarum].",
+                      "Patrini: (+) Lucas Rewny agricola, (+) Maria uxor Martini Małaczyński."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "Rok 1876. Wieś Płaucza Mała, s. 31–33.",
+                      "Styczeń. Urodzony 2, ochrzczony 2. Numer domu: 66. Imię: Julian. Religia katolicka. Chłopiec, z prawego łoża.",
+                      "Położna: Justyna Lisowska. Ochrzcił: ten sam co wyżej (ks. Piotr Bobowczak, kurat obrządku greckiego z Płauczy Wielkiej). Wpisał: ks. Jan Fijałkowski.",
+                      "Rodzice: Franciszek Bonisławski, rolnik, syn Bartłomieja i Marii Sarnickiej. Matka: Eufrozyna Drewnicka, córka Mikołaja i Ireny Bendiuch, rolników.",
+                      "Chrzestni: (+) Łukasz Rewny, rolnik, (+) Maria, żona Marcina Małaczyńskiego."
+                    ],
+                    "uwaga": "Nazwisko matki Eufrozyny zapisano w tym akcie jako Bendiuchy, a w akcie chrztu Mikołaja (1886) jako Bendiucha."
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt chrztu Juliana Bonisławskiego, 1876, Płaucza Mała, Archiwum Główne Akt Dawnych, zespół 301, sygn. 1610, skan 49",
+                    "url": "https://agadd.home.net.pl/metrykalia/301/sygn.%201610/pages/PL_1_301_1610_0049.htm"
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Akt chrztu Mikołaja Bonisławskiego, 1886",
+              "elementy": [
+                {
+                  "akapit": "Mikołaj Bonisławski, syn Franciszka i Eufrozyny, urodził się 21 sierpnia 1886 roku w Płauczy Małej, w domu nr 135, i tego samego dnia został ochrzczony. Akt nosi numer 8. Ojcem był Franciszek Bonisławski, rolnik, syn prawego łoża Bartłomieja i Marii Sarnickiej, a matką Eufrozyna Drewnicka, córka Mikołaja i Ireny Bendiuch. Rodzicami chrzestnymi byli Mikołaj Drewnicki, rolnik, i Anna Drewnicka. Położną była Domicela Małaczyńska, a ochrzcił go ks. Piotr Sosenko, proboszcz greckokatolicki."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/budylow-chrzest-1886-mikolaj-bonislawski.jpg",
+                    "podpis": "Liber natorum 1886, s. 10. Wpis chrztu Mikołaja Bonisławskiego (poz. 8, trzeci wpis).",
+                    "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 1610",
+                    "url": "https://agadd.home.net.pl/metrykalia/301/sygn.%201610/pages/PL_1_301_1610_0171.htm",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu (po łacinie)",
+                    "linie": [
+                      "1886. Nrus posit.: 8. [Augustus.] Natus: 21, baptisatus: 21. Nrus domus: 135. Nomen: Nicolaus. Religio catholica. Puer. Legitimi.",
+                      "Obstetrix: Domitilla Małaczyńska.",
+                      "Baptisavit sed nondum confirmavit Petrus Sosenko gr. cath. parochus.",
+                      "Parentes: Franciscus Bonisławski agr[icola], fil[ius] leg[itimus] Bartholomaei et Mariae Sarnicka. Mater: Euphrosina Drewnicka, filia Nicolai et Irenae Bendiucha.",
+                      "Patrini: (+) Nicolaus Drewnicki agricola, (+) Anna Drewnicka."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "Rok 1886. Pozycja 8. Sierpień. Urodzony 21, ochrzczony 21. Numer domu: 135. Imię: Mikołaj. Religia katolicka. Chłopiec, z prawego łoża.",
+                      "Położna: Domicela Małaczyńska.",
+                      "Ochrzcił, ale jeszcze nie bierzmował: ks. Piotr Sosenko, proboszcz greckokatolicki.",
+                      "Rodzice: Franciszek Bonisławski, rolnik, syn prawego łoża Bartłomieja i Marii Sarnickiej. Matka: Eufrozyna Drewnicka, córka Mikołaja i Ireny Bendiuch.",
+                      "Chrzestni: (+) Mikołaj Drewnicki, rolnik, (+) Anna Drewnicka."
+                    ],
+                    "uwaga": "Nazwę miesiąca „Augustus” zapisano w księdze nad tym wpisem, przy poprzedniej pozycji."
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt chrztu Mikołaja Bonisławskiego, 1886, Płaucza Mała, Archiwum Główne Akt Dawnych, zespół 301, sygn. 1610, skan 171",
+                    "url": "https://agadd.home.net.pl/metrykalia/301/sygn.%201610/pages/PL_1_301_1610_0171.htm"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tytul": "Bartłomiej Bonisławski i Maria Sarnicka",
+          "historie": [
+            {
+              "tytul": "Ślub Anny Bonisławskiej i Pawła Chmyza, 1875",
+              "elementy": [
+                {
+                  "akapit": "Bartłomiej Bonisławski i Maria z d. Sarnicka mieli także córkę Annę. 7 listopada 1875 roku w Płauczy Małej Anna poślubiła Pawła Chmyza, rolnika obrządku greckokatolickiego, syna Piotra i Eudokii. Paweł miał 27 lat i mieszkał w domu nr 46, Anna miała 22 lata i mieszkała w domu nr 66. Oboje byli stanu wolnego i urodzili się w Płauczy. Anna była niepełnoletnia, więc zgodę na ślub wydał sąd powiatowy. Świadkami byli Jacenty Bonisławski i Jan Lelewski, rolnicy. Ślubu udzielił ks. Jan Fijałkowski, administrator parafii."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/budylow-slub-1875-pawel-chmyz-anna-bonislawska.jpg",
+                    "podpis": "Liber copulatorum 1875, fragment strony. Wpis ślubu Pawła Chmyza i Anny Bonisławskiej (ostatni wpis).",
+                    "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 1610",
+                    "url": "https://agadd.home.net.pl/metrykalia/301/sygn.%201610/pages/PL_1_301_1610_0041.htm",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu (po łacinie)",
+                    "linie": [
+                      "1875. Pagus: Płaucza mała.",
+                      "7o Novembris 1875. Numerus domus: 46/66.",
+                      "Sponsus: Paulus Chmyz agricola, filius Petri et Eudoxiae [?] Theodori Zawidy [?], laboriosorum, hic natus et habitans. Religio graeco cath[olica]. Caelebs. Aetas: 27.",
+                      "Sponsa: Anna Bonisławska, filia Bartholomaei et Mariae Sarnicka agricolarum, hic nata et habitans. Religio catholica. Caelebs. Aetas: 22.",
+                      "Sponsa quae minorennis obtinuit consensum a Judicio districtuali in … de dato 3o Novembris 1875 No 6599.",
+                      "Sponsus vero Testimonium Baptismi et Bannorum ab Officio Parochiali rit. graeci e Płaucza de dato 7o Novembris 1875 No 73 et 72 [produxit]. Proclamati et hic tribus bannis, instituto que examine antenuptiali. Benedixit Joannes Fiatkowski Administrator.",
+                      "Testes: (+) Jacenty Bonisławski agricola, (+) Jan Lelewski [?] agricola."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "Rok 1875. Wieś Płaucza Mała.",
+                      "7 listopada 1875. Numer domu: 46 (pan młody) i 66 (panna młoda).",
+                      "Pan młody: Paweł Chmyz, rolnik, syn Piotra i Eudokii [?], córki Teodora Zawidy [?], ludzi pracowitych, tu urodzony i zamieszkały. Religia greckokatolicka. Kawaler, lat 27.",
+                      "Panna młoda: Anna Bonisławska, córka Bartłomieja i Marii Sarnickiej, rolników, tu urodzona i zamieszkała. Religia katolicka. Panna, lat 22.",
+                      "Panna młoda jako niepełnoletnia otrzymała zgodę sądu powiatowego w … z 3 listopada 1875 r., nr 6599.",
+                      "Pan młody przedstawił metrykę chrztu i zaświadczenie o zapowiedziach z urzędu parafialnego obrządku greckiego w Płauczy z 7 listopada 1875 r., nr 73 i 72. Zapowiedzi ogłoszono także tutaj trzykrotnie i przeprowadzono egzamin przedślubny. Pobłogosławił ks. Jan Fiatkowski (Fijałkowski), administrator.",
+                      "Świadkowie: (+) Jacenty Bonisławski, rolnik, (+) Jan Lelewski [?], rolnik. Krzyżyki przy nazwiskach oznaczają podpis znakiem krzyża."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt ślubu Pawła Chmyza i Anny Bonisławskiej, 1875, Płaucza Mała, Archiwum Główne Akt Dawnych, zespół 301, sygn. 1610, skan 41",
+                    "url": "https://agadd.home.net.pl/metrykalia/301/sygn.%201610/pages/PL_1_301_1610_0041.htm"
                   }
                 }
               ]
