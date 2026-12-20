@@ -205,3 +205,25 @@ footer{border-top:1px solid var(--rule);padding-top:1.25rem;display:flex;flex-wr
   .pair>.person>.facts{grid-row:3;align-self:start;margin-top:1rem}
   .pair>.person>.factnote{grid-row:4;margin-top:1rem}
 }
+
+/* Blog – historie */
+.bloglist{display:flex;flex-direction:column;gap:1.5rem}
+.blogcard{display:grid;grid-template-columns:11rem 1fr;gap:1.5rem;background:var(--sheet);border:1px solid var(--rule);padding:clamp(1rem,2.5vw,1.5rem);color:inherit;text-decoration:none}
+.blogcard:hover{border-color:var(--sepia)}
+.blogcard .bcimg{border:1px solid var(--sepia);padding:6px;background:var(--sheet);align-self:start}
+.blogcard .bcimg img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover}
+.blogcard .bctext{display:flex;flex-direction:column;gap:.5rem;min-width:0}
+.blogcard strong{font-family:var(--display);font-size:1.6rem;font-weight:500;line-height:1.2}
+.blogcard p{margin:0;max-width:65ch}
+.blogcard .more{font-family:var(--mono);font-size:.78rem;color:var(--link)}
+.blogtext .lid{font-style:italic}
+.blogtext>.inline{align-self:center}
+.fnref{font-family:var(--mono);font-size:.68em;line-height:0}
+.fnref a{color:var(--link);text-decoration:none;padding:0 .1em}
+.fnlist{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:.8rem;font-family:var(--mono);font-size:.78rem;color:var(--muted);line-height:1.55}
+.fnlist li{overflow-wrap:anywhere}
+.fnlist a{color:var(--link)}
+.fnlist .fnn{color:var(--ink,inherit)}
+.fnlist .fnback{text-decoration:none}
+.fnlist li:target{background:var(--ph)}
+@media (max-width:640px){.blogcard{grid-template-columns:1fr}.blogcard .bcimg{max-width:14rem;justify-self:center}}

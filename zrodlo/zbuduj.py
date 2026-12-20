@@ -157,13 +157,17 @@ def nav(current):
                  f'<span class="nm">Podsumowanie – całe drzewo</span></a>'
                  f'<a class="tile main{" cur" if current == "mapa" else ""}" href="mapa.html"{' aria-current="page"' if current == "mapa" else ""}>'
                  f'<span class="nm">Mapa miejsc</span></a></div></section>')
+    bc = current == "blog"
+    blog_tile = (f'<section><div class="tiles">'
+                 f'<a class="tile main{" cur" if bc else ""}" href="blog.html"{' aria-current="page"' if bc else ""}>'
+                 f'<span class="nm">Blog – historie</span></a></div></section>')
     return (f'<div class="site"><div class="wrap"><button class="burger" type="button" id="burger" aria-expanded="false" aria-controls="drawer" aria-label="Menu">'
             f'<span class="bars" aria-hidden="true"></span></button>'
             f'<a class="brand" href="{home()}"><span class="bt">{e(SITE)}</span><small>{e(SUB)}</small></a></div></div>'
             f'<div class="scrim" id="scrim" hidden></div>'
             f'<aside class="drawer" id="drawer" aria-label="Wszystkie strony" hidden>'
             f'<div class="dhead"><strong>Rodzina</strong><button class="dclose" type="button" id="dclose">Zamknij ✕</button></div>'
-            f'<p class="dnote">Od najmłodszego pokolenia do najstarszego</p>{tree_tile}{"".join(tiers)}</aside>')
+            f'<p class="dnote">Od najmłodszego pokolenia do najstarszego</p>{blog_tile}{tree_tile}{"".join(tiers)}</aside>')
 
 # --- strona pary --------------------------------------------------------------
 def facts(o, fem):
@@ -555,4 +559,62 @@ def map_page():
             f'<link rel="stylesheet" href="mapa.css?v={vc}">' + nav("mapa") + MAPA_BODY + f'<script src="mapa.js?v={vj}" defer></script>')
 t, b = map_page()
 (OUT / "mapa.html").write_text(doc(t, b), encoding="utf-8")
+# --- blog: historie (lista blog.html + osobna strona każdego wpisu) ----------------
+# Dane: zrodlo/dane/blog.json. Odnośniki [1], [2] w akapitach prowadzą do przypisów;
+# adresy w przypisach stają się linkami.
+BLOG = json.loads((SRC / "dane" / "blog.json").read_text(encoding="utf-8"))["wpisy"]
+MIES = ["stycznia", "lutego", "marca", "kwietnia", "maja", "czerwca", "lipca", "sierpnia",
+        "września", "października", "listopada", "grudnia"]
+def _pl_date(d):
+    y, m, dd = d.split("-"); return f"{int(dd)} {MIES[int(m) - 1]} {y}"
+def _fn_marks(t):
+    return _re.sub(r'\[(\d+)\]', r'<sup class="fnref"><a href="#przypis-\1" id="odnosnik-\1" aria-label="Przypis \1">\1</a></sup>', e(t))
+def _links(t):
+    return _re.sub(r'(https?://[^\s<]+?)(?=[\s<]|$)', r'<a href="\1" target="_blank" rel="noopener">\1</a>', e(t))
+LIGHTBOX = ('<dialog id="lightbox" aria-label="Powiększenie"><div class="ph" id="lb-img"></div>'
+            '<div class="bar"><figcaption class="cap"><span id="lb-cap"></span><span class="src" id="lb-src"></span></figcaption>'
+            '<button class="close" type="button" id="lb-close">Zamknij</button></div></dialog>')
+def blog_post(w):
+    parts = [f'<p>{_fn_marks(x["akapit"])}</p>' if "akapit" in x else element(x) for x in w["elementy"]]
+    fns = "".join(f'<li id="przypis-{i}"><span class="fnn">[{i}]</span> {_links(t)} <a class="fnback" href="#odnosnik-{i}" aria-label="Wróć do tekstu">↩</a></li>'
+                  for i, t in enumerate(w.get("przypisy", []), 1))
+    body = f"""
+<div class="wrap page blogpost">
+  <div class="crumbs"><a href="{home()}">Strona główna</a> › <a href="blog.html">Blog – historie</a></div>
+  <header class="title">
+    <div class="series">Blog – historie · {_pl_date(w["data"])}</div>
+    <h1>{e(w["tytul"])}</h1>
+  </header>
+  <article class="story blogtext">
+    <p class="lid">{_fn_marks(w["lid"])}</p>
+    {"".join(parts)}
+  </article>
+  {f'<section class="chapter"><h2>Przypisy i źródła</h2><ol class="fnlist">{fns}</ol></section>' if fns else ""}
+  <footer><a href="blog.html">Wszystkie historie</a><a href="{home()}">Strona główna</a></footer>
+</div>
+{LIGHTBOX}"""
+    return f'{w["tytul"]} · {SITE}', nav("blog") + body
+def blog_index():
+    cards = []
+    for w in sorted(BLOG, key=lambda w: w["data"], reverse=True):
+        img = f'<img src="{e(w["okladka"])}" alt="" loading="lazy">' if w.get("okladka") else ""
+        cards.append(f'<a class="blogcard" href="{e(w["id"])}.html">{f"<div class=bcimg>{img}</div>" if img else ""}'
+                     f'<div class="bctext"><span class="series">{_pl_date(w["data"])}</span><strong>{e(w["tytul"])}</strong>'
+                     f'<p>{e(_re.sub(r"\[\d+\]", "", w["lid"]))}</p><span class="more">Czytaj dalej →</span></div></a>')
+    body = f"""
+<div class="wrap page">
+  <div class="crumbs"><a href="{home()}">Strona główna</a> › Blog – historie</div>
+  <header class="title">
+    <div class="series">Historia rodziny</div>
+    <h1>Blog – historie</h1>
+  </header>
+  <div class="bloglist">{"".join(cards)}</div>
+  <footer><span>{e(SITE)}</span><a href="{home()}">Strona główna</a></footer>
+</div>"""
+    return f'Blog – historie · {SITE}', nav("blog") + body
+for w in BLOG:
+    t, b = blog_post(w)
+    (OUT / f'{w["id"]}.html').write_text(_ver_img(doc(t, b)), encoding="utf-8")
+t, b = blog_index()
+(OUT / "blog.html").write_text(_ver_img(doc(t, b)), encoding="utf-8")
 print("Zbudowano", len(data["pary"]), "stron w", OUT)
