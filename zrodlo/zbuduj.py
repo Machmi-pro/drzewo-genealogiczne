@@ -574,8 +574,11 @@ def _links(t):
 LIGHTBOX = ('<dialog id="lightbox" aria-label="Powiększenie"><div class="ph" id="lb-img"></div>'
             '<div class="bar"><figcaption class="cap"><span id="lb-cap"></span><span class="src" id="lb-src"></span></figcaption>'
             '<button class="close" type="button" id="lb-close">Zamknij</button></div></dialog>')
+def _ramka(r):
+    return (f'<aside class="infobox"><h4>{e(r["tytul"])}</h4>'
+            + "".join(f'<p>{_fn_marks(a)}</p>' for a in r["akapity"]) + '</aside>')
 def blog_post(w):
-    parts = [f'<p>{_fn_marks(x["akapit"])}</p>' if "akapit" in x else f'<h3>{e(x["naglowek"])}</h3>' if "naglowek" in x else element(x) for x in w["elementy"]]
+    parts = [f'<p>{_fn_marks(x["akapit"])}</p>' if "akapit" in x else f'<h3>{e(x["naglowek"])}</h3>' if "naglowek" in x else _ramka(x["ramka"]) if "ramka" in x else element(x) for x in w["elementy"]]
     fns = "".join(f'<li id="przypis-{i}"><span class="fnn">[{i}]</span> {_links(t)} <a class="fnback" href="#odnosnik-{i}" aria-label="Wróć do tekstu">↩</a></li>'
                   for i, t in enumerate(w.get("przypisy", []), 1))
     body = f"""
