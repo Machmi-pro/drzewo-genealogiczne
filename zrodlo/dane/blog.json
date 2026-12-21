@@ -115,6 +115,18 @@
      "akapit": "Sejm przyjął ten wniosek. Ostatecznie dla pogorzelców gminy Płaucza Mała przeznaczono 4000 koron z budżetu krajowego na 1910 rok, pozostawiając środki do dyspozycji Wydziału Krajowego. Było to konkretne zwycięstwo mieszkańców, choć znacznie mniejsze od pierwotnie postulowanej pomocy na odbudowę.[2]"
     },
     {
+     "ramka": {
+      "tytul": "Ile to było warte?",
+      "akapity": [
+       "Korona austriacka miała ustaloną wartość w złocie: z 1 kg złota bito 3280 koron, czyli 1 korona to około 0,305 g złota. 4000 koron odpowiadało więc około 1,2 kg złota.[8]",
+       "Według kursu podanego w przewodniku Baedekera z 1905 roku za 1 dolar płacono około 4,80 korony. 4000 koron to zatem około 830 ówczesnych dolarów.[9]",
+       "Stali nauczyciele szkół ludowych w Galicji zarabiali od 800 do 1800 koron rocznie. Zapomoga dla całej wsi równała się więc mniej więcej 2–5 latom pensji jednego nauczyciela.[10]",
+       "Przed I wojną światową 100 kg żyta kosztowało około 16 koron. Po podzieleniu 4000 koron na ponad 120 gospodarstw wychodzi około 33 koron na gospodarstwo, czyli równowartość około 200 kg żyta. Cała zapomoga to mniej niż 1% strat ocenianych na 500 000 koron.[11]",
+       "Przeliczenia na złoto, dolary, lata pensji i kilogramy żyta są wyliczeniem na podstawie podanych źródeł, a nie kwotami zapisanymi w dokumentach z 1910 roku."
+      ]
+     }
+    },
+    {
      "akapit": "Późniejsze sprawozdanie finansowe Funduszu Krajowego potwierdza, że kwota 4000 koron została wyodrębniona jako nadzwyczajna pomoc dla pogorzelców Płauczy Małej. Dokument nie pokazuje jednak, jak dokładnie ją rozdysponowano: nie znamy jeszcze listy rodzin ani tego, jaka część środków poszła na odbudowę domów, a jaka na żywność, odzież lub inne potrzeby.[4]"
     },
     {
@@ -131,7 +143,11 @@
     "Sprawozdanie finansowe Funduszu Krajowego, LW. 55.870/1911, Rubryka IV — Dobroczynność. W tabeli wymieniono 4000 koron dla pogorzelców gminy Płaucza Mała: https://jbc.bj.uj.edu.pl/Content/61555/PDF/DIGCZAS002004_09_1_0878.pdf#page=66",
     "Gazeta urzędowa, wykaz chorób zaraźliwych zwierzęcych, Lwów, 18 lutego 1911 r. — Płaucza Mała: pryszczyca w trzech zagrodach: https://jbc.bj.uj.edu.pl/Content/36939/PDF/DIGCZAS002001_1911_041.pdf#page=10",
     "Polski Słownik Biograficzny, biogram Stanisława Schaetzela de Merzhausen — adwokat, burmistrz Brzeżan, poseł Sejmu Krajowego Galicji: https://www.sejm-wielki.pl/b/psb.28336.1",
-    "Polski Słownik Biograficzny, biogram Tymofija (Tymoteusza) Starucha — rolnik, ukraiński działacz polityczny, poseł do Rady Państwa i Sejmu Krajowego: https://www.ipsb.nina.gov.pl/a/biografia/tymofij-staruch"
+    "Polski Słownik Biograficzny, biogram Tymofija (Tymoteusza) Starucha — rolnik, ukraiński działacz polityczny, poseł do Rady Państwa i Sejmu Krajowego: https://www.ipsb.nina.gov.pl/a/biografia/tymofij-staruch",
+    "Kurs złota korony austro-węgierskiej (3280 koron z 1 kg czystego złota, ok. 0,305 g na koronę): https://en.wikipedia.org/wiki/Austro-Hungarian_krone",
+    "Kursy walut według przewodnika Baedekera „Austria-Hungary” z 1905 r. (1 dolar ≈ 4,80 korony): https://www.geshergalicia.org/about-galicia/historical-austro-hungarian-empire-exchange-rates/",
+    "Rozprawy z Dziejów Oświaty, t. 21 (1978), s. 78 — pensje stałych nauczycieli szkół ludowych w Galicji, 800–1800 koron rocznie: https://bazhum.muzhp.pl/media/texts/rozprawy-z-dziejow-oswiaty/1978-tom-21/rozprawy_z_dziejow_oswiaty-r1978-t21-s55-83.pdf",
+    "Jan Słomka, Pamiętniki włościanina — cena żyta przed wojną, ok. 16 koron za 100 kg: http://www.linux.net.pl/~wkotwica/slomka/slomka-11.html"
    ],
    "uwaga": "Uwaga: kwota 4000 koron jest kwotą ostatecznie uchwalonej zapomogi. Wcześniejsze 10 000 koron na żywność i 50 000 koron na odbudowę były postulatami zawartymi w nagłym wniosku, a nie końcową kwotą przyznaną samej Płauczy Małej."
   }
