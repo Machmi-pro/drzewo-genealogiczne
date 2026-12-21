@@ -226,4 +226,5 @@ footer{border-top:1px solid var(--rule);padding-top:1.25rem;display:flex;flex-wr
 .fnlist .fnn{color:var(--ink,inherit)}
 .fnlist .fnback{text-decoration:none}
 .fnlist li:target{background:var(--ph)}
+.fnuwaga{margin:0;font-family:var(--mono);font-size:.78rem;color:var(--muted);line-height:1.55}
 @media (max-width:640px){.blogcard{grid-template-columns:1fr}.blogcard .bcimg{max-width:14rem;justify-self:center}}

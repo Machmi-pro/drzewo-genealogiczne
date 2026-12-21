@@ -59,6 +59,50 @@
     "Australian War Memorial opisuje zestrzelenie przez Fredericka Sowreya 24 września 1916 r., miejsce upadku i śmierć 22 członków załogi: https://www.awm.gov.au/collection/C161697 . W zbiorach Imperial War Museums jest film pokazujący szczątki L 32 i L 33 po katastrofie: https://film.iwmcollections.org.uk/record/1686 . Datę pierwszego lotu podaje karta sterowca w Wikimedia Commons: https://commons.wikimedia.org/wiki/Category:LZ_74_/_L_32 .",
     "Australian War Memorial opisuje pierwotny pochówek w Great Burstead i późniejsze przeniesienie szczątków do Cannock Chase: https://www.awm.gov.au/collection/C161697 . W wykazie grobów Robert figuruje jako „Robert H Klisch”, Cannock Chase German Military Cemetery, East Terrace, Grave 2 (Coll.): https://astreetnearyou.org/person/6010094/Telegraphist-Robert-H-Klisch ."
    ]
+  },
+  {
+   "id": "historia-pozar-plauczy-malej-1910",
+   "tytul": "Pożar w Płauczy Małej w 1910 roku",
+   "data": "2026-12-21",
+   "lid": "Szukając informacji o historii Płauczy Małej, natrafiłam na krótką wzmiankę o wielkim pożarze, który dotknął wieś w 1910 roku. Kilka zdań urzędowego zapisu okazało się początkiem dalszej kwerendy — doprowadziło mnie do protokołów Sejmu Krajowego i dokumentów finansowych, w których zapisano walkę o pomoc dla mieszkańców.",
+   "okladka": "zdjecia/blog-plaucza-mala-wniosek-nagly-1910.jpg",
+   "elementy": [
+    {
+     "akapit": "W październiku 1910 roku Płauczę Małą w powiecie brzeżańskim dotknął katastrofalny pożar. W dokumentach sejmowych pojawiają się daty 11 i 14 października. Spłonęła znaczna część zabudowy wsi, a ponad 120 gospodarstw — około tysiąca osób — zostało bez dachu nad głową. Straty oceniano na ponad 500 000 koron.[1]"
+    },
+    {
+     "akapit": "Do Sejmu Krajowego we Lwowie wystąpili posłowie Schatzel i Tymoteusz Staruch wraz z innymi deputowanymi. W nagłym wniosku domagali się natychmiastowej pomocy żywnościowej w wysokości co najmniej 10 000 koron, zdobycia z Wiednia funduszy na odbudowę — co najmniej 50 000 koron — oraz udostępnienia starych wagonów kolejowych lub baraków, w których pogorzelcy mogliby przetrwać zimę.[1]"
+    },
+    {
+     "zdjecie": {
+      "plik": "zdjecia/blog-plaucza-mala-wniosek-nagly-1910.jpg",
+      "podpis": "Nagły wniosek w sprawie pożaru w Płauczy Małej pow. Brzeżany i zapomogi dla pogorzelców, z protokołu 98. posiedzenia Sejmu Krajowego (18 października 1910 r.)",
+      "zrodlo": "Protokół 98. posiedzenia Sejmu Krajowego, 1910"
+     }
+    },
+    {
+     "akapit": "Wnioski skierowano do Komisji Budżetowej. Komisja zaproponowała początkowo przeznaczenie dla pogorzelców Płauczy Małej 2500 koron. Podczas posiedzenia 3 listopada 1910 roku poseł Schatzel zgłosił jednak wniosek zastępujący propozycję komisji. Zażądał podwyższenia zapomogi do 4000 koron.[2]"
+    },
+    {
+     "akapit": "Sejm przyjął ten wniosek. Ostatecznie dla pogorzelców gminy Płaucza Mała przeznaczono 4000 koron z budżetu krajowego na 1910 rok, pozostawiając środki do dyspozycji Wydziału Krajowego. Było to konkretne zwycięstwo mieszkańców, choć znacznie mniejsze od pierwotnie postulowanej pomocy na odbudowę.[2]"
+    },
+    {
+     "akapit": "Późniejsze sprawozdanie finansowe Funduszu Krajowego potwierdza, że kwota 4000 koron została wyodrębniona jako nadzwyczajna pomoc dla pogorzelców Płauczy Małej. Dokument nie pokazuje jednak, jak dokładnie ją rozdysponowano: nie znamy jeszcze listy rodzin ani tego, jaka część środków poszła na odbudowę domów, a jaka na żywność, odzież lub inne potrzeby.[3]"
+    },
+    {
+     "akapit": "Prasa i urzędowe wykazy z 1911 roku nie przynoszą dotąd opisu samej odbudowy. Potwierdzają natomiast, że wieś nadal funkcjonowała: w lutym 1911 roku w Płauczy Małej odnotowano pryszczycę w trzech zagrodach. To pośredni ślad, że gospodarstwa zostały uruchomione ponownie, ale nie dowód pełnej odbudowy wszystkich spalonych domów.[4]"
+    },
+    {
+     "akapit": "Pożar Płauczy Małej pokazuje, jak wyglądała pomoc po wielkiej katastrofie na galicyjskiej wsi: mieszkańcy musieli najpierw sami nagłośnić tragedię, następnie przekonać posłów do interwencji, a ostateczna pomoc została uchwalona dopiero po politycznej walce o jej wysokość."
+    }
+   ],
+   "przypisy": [
+    "Protokół 98. posiedzenia Sejmu Krajowego, 18 października 1910 r. — nagły wniosek w sprawie pożaru Płauczy Małej, skala strat i postulaty pomocy. Skan wniosku zamieszczono powyżej (plik DIGCZAS002011_09_1_098.pdf).",
+    "Protokół 103. posiedzenia Sejmu Krajowego, 3 listopada 1910 r. — sprawozdanie Komisji Budżetowej, propozycja 2500 koron, poprawka posła Schatzla do 4000 koron i jej przyjęcie przez Izbę: https://jbc.bj.uj.edu.pl/Content/49969/PDF/DIGCZAS002011_09_1.pdf",
+    "Sprawozdanie finansowe Funduszu Krajowego, LW. 55.870/1911, Rubryka IV — Dobroczynność. W tabeli wymieniono 4000 koron dla pogorzelców gminy Płaucza Mała: https://jbc.bj.uj.edu.pl/Content/61555/PDF/DIGCZAS002004_09_1_0878.pdf#page=66",
+    "Gazeta urzędowa, wykaz chorób zaraźliwych zwierzęcych, Lwów, 18 lutego 1911 r. — Płaucza Mała: pryszczyca w trzech zagrodach: https://jbc.bj.uj.edu.pl/Content/36939/PDF/DIGCZAS002001_1911_041.pdf#page=10"
+   ],
+   "uwaga": "Uwaga: kwota 4000 koron jest kwotą ostatecznie uchwalonej zapomogi. Wcześniejsze 10 000 koron na żywność i 50 000 koron na odbudowę były postulatami zawartymi w nagłym wniosku, a nie końcową kwotą przyznaną samej Płauczy Małej."
   }
  ]
 }
