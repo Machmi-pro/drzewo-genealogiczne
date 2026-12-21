@@ -589,7 +589,7 @@ def blog_post(w):
     <p class="lid">{_fn_marks(w["lid"])}</p>
     {"".join(parts)}
   </article>
-  {f'<section class="chapter"><h2>Przypisy i źródła</h2><ol class="fnlist">{fns}</ol></section>' if fns else ""}
+  {f'<section class="chapter"><h2>Przypisy i źródła</h2><ol class="fnlist">{fns}</ol>{f'<p class="fnuwaga">{e(w["uwaga"])}</p>' if w.get("uwaga") else ""}</section>' if fns else ""}
   <footer><a href="blog.html">Wszystkie historie</a><a href="{home()}">Strona główna</a></footer>
 </div>
 {LIGHTBOX}"""
