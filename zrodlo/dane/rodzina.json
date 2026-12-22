@@ -11,7 +11,8 @@
     "7": "Pokolenie 7",
     "2.5": "Rodzeństwo pokolenia 2",
     "1.6": "Kuzynostwo Zofii i Bronisława",
-    "2.6": "Inna linia Bonisławskich"
+    "2.6": "Inna linia Bonisławskich",
+    "3.5": "Powinowaci (rodziny małżonków)"
   },
   "pary": [
     {
@@ -2684,7 +2685,8 @@
             "Dom",
             "Tomaszówka"
           ]
-        ]
+        ],
+        "rodzice": "maksym-i-jozefa"
       },
       "on": {
         "imie": "Józef",
@@ -6319,6 +6321,153 @@
           "imie": "Franciszek",
           "opis": "ur. 3 lutego 1913, zm. 18 maja 1966; plutonowy, potem policjant, w 1939 roku zastępca komendanta w Bóbrce",
           "strona": "franciszek-murzynski"
+        }
+      ]
+    },
+    {
+      "id": "maksym-i-jozefa",
+      "pokolenie": 3.5,
+      "linia": "his",
+      "ona": {
+        "imie": "Józefa",
+        "nazwisko": "Dobrowolska",
+        "ur": "",
+        "zm": "",
+        "ur_data": "Klimkowce (powiat Zbaraż)",
+        "ojciec": "Aleksander Dobrowolski",
+        "matka": "Anna z d. Mazur",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Łuków"
+          ],
+          [
+            "Ślub",
+            "19.11.1905, Maksym Łuków, parafia Budyłów"
+          ],
+          [
+            "Zamieszkanie",
+            "Tomaszówka"
+          ]
+        ]
+      },
+      "on": {
+        "imie": "Maksym",
+        "nazwisko": "Łuków",
+        "ur": "",
+        "zm": "",
+        "ur_data": "Klimkowce (powiat Zbaraż)",
+        "ojciec": "Filip Łuków",
+        "matka": "Tekla z d. Tychoń",
+        "fakty": [
+          [
+            "Zawód",
+            "rolnik i kowal"
+          ],
+          [
+            "Ślub",
+            "19.11.1905, Józefa Dobrowolska, parafia Budyłów"
+          ],
+          [
+            "Ślub (2)",
+            "Nastia"
+          ],
+          [
+            "Zamieszkanie",
+            "Tomaszówka"
+          ]
+        ]
+      },
+      "dzieci": [
+        {
+          "imie": "Anna Łuków",
+          "strona": "jozef-i-anna"
+        }
+      ],
+      "lista_dzieci": [
+        {
+          "imie": "Michał",
+          "opis": ""
+        },
+        {
+          "imie": "Anna",
+          "opis": "ur. 1912, zm. 1940; mąż: Józef Murzyński",
+          "strona": "jozef-i-anna"
+        }
+      ],
+      "tresc": [
+        {
+          "tytul": "Maksym i Józefa",
+          "historie": [
+            {
+              "tytul": "Rodzina",
+              "elementy": [
+                {
+                  "akapit": "Józefa z Dobrowolskich wyjechała do Argentyny wraz z kuzynem Julianem Dobrowolskim. Tam, u krewnego, poznała Maksyma Łukowa. Po pewnym czasie wróciła do Płauczy, gdzie wzięli ślub. Wybudowali dom na Tomaszówce i mieli dwoje dzieci: Michała oraz młodszą od niego Annę, urodzoną w 1912 roku."
+                },
+                {
+                  "akapit": "Józefa zmarła młodo. Maksym wkrótce potem poślubił Nastię."
+                }
+              ]
+            },
+            {
+              "tytul": "Ślub Maksyma i Józefy, 1905",
+              "elementy": [
+                {
+                  "akapit": "Maksym Łuków i Józefa Dobrowolska wzięli ślub 19 listopada 1905 roku. Maksym był kawalerem, rolnikiem i kowalem, wyznania greckokatolickiego, miał 26 lat. Urodził się i mieszkał w Klimkowcach w powiecie Zbaraż, jako syn Filipa Łukowa i Tekli Tychoń, rolników. Józefa była panną wyznania rzymskokatolickiego, miała 20 lat i 8 miesięcy. Urodziła się również w Klimkowcach, a mieszkała w Płauczy Małej. Była córką Aleksandra i Anny Mazur, rolników."
+                },
+                {
+                  "akapit": "Józefa była niepełnoletnia, więc zgodę na ślub dał obecny przy tym ojciec, podpisując się znakiem krzyża. Świadkami byli Andrzej Komenda, rolnik z Klimkowców, i Wiktor Skulski, sekretarz gminy w Klimkowcach. Ślubu udzielił ks. Jan Fijałkowski, kurat i kanonik."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/agad-301-1831-skan217-slub-lukow-dobrowolska.jpg",
+                    "podpis": "Księga ślubów, 1905 (skan 217). Wpis ślubu Maksyma Łukowa i Józefy Dobrowolskiej (drugi na stronie).",
+                    "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 1831",
+                    "url": "https://agadd2.home.net.pl/metrykalia/301/sygn.%201831/pages/1_301_0_0_1831_0217.htm",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu (po łacinie)",
+                    "linie": [
+                      "19na Novembris 1905. Numerus domus: 139/16.",
+                      "Sponsus: Maximus Łuków, agricola et faber ferri, natus et habitans in Klimkowce districtus Zbaraż, filius legitimus Philippi Łuków et Theclae Tychoń, agricolarum. Graeco-Catholica. Caelebs. 26 annorum.",
+                      "Sponsa: Josepha Dobrowolska, rustica, nata in Klimkowce circuli Zbaraż et habitans in Płaucza mała, filia legitima Alexandri et Annae Mazur, agricolarum. Romano-Catholica. Caelebs. 20 8/12 annorum.",
+                      "Testes: (+) Andreas Komenda, agricola e Klimkowce, (+) Victor Skulski, secretarius Communitatis in Klimkowce.",
+                      "Sponsus protulit Testimonium Baptismi ab Officio parochiali ritus graeco catholici e Terpiłówka de die 27a Octobris 1905 Nr 157, item Testimonium Bannarum ab eodem Officio de die 12a Novembris 1905 Nr 167, et libellum militare, qua liber a servitio militari.",
+                      "Sponsa vero protulit Testimonium Baptismi ab Officio parochiali ritus latini e Medyń districtus Zbaraż de die 3a Novembris 1905 Nr 137, qua minorennis vero obtinuit licentiam nubendi a praesente patre, consuetis verbis: „Ja znakiem Krzyża + świętego podpisany Ojciec, pozwalam”.",
+                      "Proclamatis tribus bannis in parochia Sponsae, instituto Examine antenuptiali, omnibusque servandis rite servatis. Benedixit hocce Matrimonium: Joannes Fijałkowski Curatus et Canonicus.",
+                      "U dołu strony: Pagus: „Płaucza wielka”. Tomo XIII, pag. 30."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "19 listopada 1905. Numer domu: 139/16.",
+                      "Pan młody: Maksym Łuków, rolnik i kowal, urodzony i mieszkający w Klimkowcach w powiecie Zbaraż, syn prawego łoża Filipa Łukowa i Tekli Tychoń, rolników. Religia greckokatolicka, kawaler, lat 26.",
+                      "Panna młoda: Józefa Dobrowolska, wieśniaczka, urodzona w Klimkowcach w powiecie Zbaraż, mieszkająca w Płauczy Małej, córka prawego łoża Aleksandra i Anny Mazur, rolników. Religia rzymskokatolicka, panna, lat 20 i 8 miesięcy.",
+                      "Świadkowie: (+) Andrzej Komenda, rolnik z Klimkowców, i (+) Wiktor Skulski, sekretarz gminy w Klimkowcach. Krzyżyki przy nazwiskach oznaczają podpis znakiem krzyża.",
+                      "Pan młody przedstawił świadectwo chrztu z urzędu parafialnego obrządku greckokatolickiego w Terpiłówce z dnia 27 października 1905, nr 157, świadectwo zapowiedzi z tego samego urzędu z dnia 12 listopada 1905, nr 167, oraz książeczkę wojskową, jako wolny od służby wojskowej.",
+                      "Panna młoda przedstawiła świadectwo chrztu z urzędu parafialnego obrządku łacińskiego w Medyniu w powiecie Zbaraż z dnia 3 listopada 1905, nr 137. Jako niepełnoletnia otrzymała zgodę na ślub od obecnego ojca, zwyczajowymi słowami, zapisanymi w akcie po polsku: „Ja znakiem Krzyża + świętego podpisany Ojciec, pozwalam”.",
+                      "Po trzech zapowiedziach w parafii panny młodej i egzaminie przedślubnym, z zachowaniem wszystkiego, co należy zachować. Ślubu udzielił ks. Jan Fijałkowski, kurat i kanonik.",
+                      "U dołu strony: Wieś: „Płaucza Wielka”. Tom XIII, strona 30."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt ślubu Maksyma Łukowa i Józefy Dobrowolskiej, 1905, Archiwum Główne Akt Dawnych, zespół 301, sygn. 1831, skan 217",
+                    "url": "https://agadd2.home.net.pl/metrykalia/301/sygn.%201831/pages/1_301_0_0_1831_0217.htm"
+                  }
+                }
+              ]
+            }
+          ]
         }
       ]
     },
