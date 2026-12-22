@@ -6407,6 +6407,9 @@
                 },
                 {
                   "akapit": "Józefa zmarła młodo. Maksym wkrótce potem poślubił Nastię."
+                },
+                {
+                  "akapit": "Siostrą Maksyma była Parascewa, żona Tomasza Tokarczuka."
                 }
               ]
             },
@@ -6463,6 +6466,338 @@
                     "etykieta": "Źródło",
                     "tekst": "Akt ślubu Maksyma Łukowa i Józefy Dobrowolskiej, 1905, Archiwum Główne Akt Dawnych, zespół 301, sygn. 1831, skan 217",
                     "url": "https://agadd2.home.net.pl/metrykalia/301/sygn.%201831/pages/1_301_0_0_1831_0217.htm"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "parascewa-i-tomasz",
+      "pokolenie": 3.5,
+      "linia": "his",
+      "ona": {
+        "imie": "Parascewa",
+        "nazwisko": "Łuków",
+        "ur": "",
+        "zm": "",
+        "ojciec": "Filip Łuków",
+        "matka": "Tekla z d. Tychoń",
+        "fakty": [
+          [
+            "Nazwisko po mężu",
+            "Tokarczuk"
+          ],
+          [
+            "Ślub",
+            "Tomasz Tokarczuk"
+          ],
+          [
+            "Zamieszkanie",
+            "Płaucza Mała, dom nr 13, później nr 165"
+          ]
+        ]
+      },
+      "on": {
+        "imie": "Tomasz",
+        "nazwisko": "Tokarczuk",
+        "ur": "",
+        "zm": "",
+        "ojciec": "Bartłomiej Tokarczuk",
+        "matka": "Bogumiła z d. Dobrowolska",
+        "fakty": [
+          [
+            "Zawód",
+            "tkacz, rolnik"
+          ],
+          [
+            "Ślub",
+            "Parascewa Łuków"
+          ],
+          [
+            "Zamieszkanie",
+            "Płaucza Mała, dom nr 13, później nr 165"
+          ]
+        ]
+      },
+      "dzieci": [],
+      "lista_dzieci": [
+        {
+          "imie": "Włodzimierz",
+          "opis": "ur. 22.01.1898 [?], Płaucza Mała"
+        },
+        {
+          "imie": "Bartłomiej",
+          "opis": "ur. 15.01.1903, zm. 1.09.1903, Płaucza Mała"
+        },
+        {
+          "imie": "Jan",
+          "opis": "ur. 8.07.1904, Płaucza Mała"
+        },
+        {
+          "imie": "Stefan",
+          "opis": "ur. 25.12.1906, Płaucza Mała; żona: Olga Kozowycz; syn: Józef (ur. 28.04.1935)"
+        }
+      ],
+      "tresc": [
+        {
+          "tytul": "Parascewa i Tomasz",
+          "historie": [
+            {
+              "tytul": "Rodzina",
+              "elementy": [
+                {
+                  "akapit": "Parascewa Łuków, córka Filipa i Tekli z d. Tychoń, była siostrą Maksyma Łukowa. Jej mężem był Tomasz Tokarczuk, tkacz, syn Bartłomieja i Bogumiły z d. Dobrowolskiej. Mieszkali w Płauczy Małej, najpierw w domu nr 13, później w domu nr 165."
+                },
+                {
+                  "akapit": "Ich syn Stefan Tokarczuk ożenił się z Olgą Kozowycz. Mieli syna Józefa, urodzonego 28 kwietnia 1935 roku, ojca noblistki Olgi Tokarczuk."
+                }
+              ]
+            },
+            {
+              "tytul": "Akt urodzenia Włodzimierza, 1898",
+              "elementy": [
+                {
+                  "akapit": "Włodzimierz Tokarczuk urodził się 22 stycznia 1898 roku w Płauczy Małej, w domu nr 13, a ochrzczony został 23 stycznia. Akt nosi numer 2. Ojciec był tkaczem. Rodzicami chrzestnymi byli Teofil Kostiuk [?], rolnik, i Domicela Pichur. Położną była Domicela Małaczyńska. Chrztu udzielił greckokatolicki wikary, ks. Teodor Tajkusz [?]."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/agad-301-1831-skan47-wlodzimierz-tokarczuk.jpg",
+                    "podpis": "Księga urodzeń, 1898, Płaucza Mała (skan 47). Wpis urodzenia Włodzimierza Tokarczuka (poz. 2, ostatni na zdjęciu).",
+                    "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 1831",
+                    "url": "https://agadd2.home.net.pl/metrykalia/301/sygn.%201831/pages/1_301_0_0_1831_0047.htm",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu (po łacinie)",
+                    "linie": [
+                      "Pagus: „Płaucza parva”. Tomo III, pag. 67–69.",
+                      "Num. curr. 2. Januarius: natus 22, baptisatus 23. Numerus domus: 13. Nomen: Vladimirus. Catholica. Puer. Legitimi.",
+                      "Obstetrix: Domitilla Małaczyńska.",
+                      "Baptisavit ast non confirmavit R[everend]us D[omi]nus Theodorus Tajkusz [?] Cooperator r. gr. c.",
+                      "Parentes: Thomas Tokarczuk textor, filius Bartholomaei et Bogumiłae Dobrowolska. Mater: Parasceva filia Philippi Łuków et Theclae Tychońska agricolarum.",
+                      "Patrini: (+) Theophilus Kostiuk [?] agricola, (+) Domicella Pichur uxor […]."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "Wieś: „Płaucza Mała”. Tom III, s. 67–69.",
+                      "Nr bieżący 2. Styczeń: urodzony 22, ochrzczony 23. Numer domu: 13. Imię: Włodzimierz. Religia katolicka. Chłopiec, z prawego łoża.",
+                      "Położna: Domicela Małaczyńska.",
+                      "Ochrzcił, lecz nie bierzmował, ks. Teodor Tajkusz [?], wikary obrządku greckokatolickiego.",
+                      "Rodzice: Tomasz Tokarczuk, tkacz, syn Bartłomieja i Bogumiły Dobrowolskiej. Matka: Parascewa, córka Filipa Łukowa i Tekli Tychońskiej, rolników.",
+                      "Chrzestni: (+) Teofil Kostiuk [?], rolnik, i (+) Domicela Pichur, żona […]. Krzyżyki przy nazwiskach oznaczają podpis znakiem krzyża."
+                    ],
+                    "uwaga": "Roku nie widać na zdjęciu. Rok 1898 [?] wynika z miejsca wpisu w księdze: między aktami z 1897 (skan 33) i 1899 roku (skan 71)."
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt urodzenia Włodzimierza Tokarczuka, poz. 2, 1898, Płaucza Mała, Archiwum Główne Akt Dawnych, zespół 301, sygn. 1831, skan 47",
+                    "url": "https://agadd2.home.net.pl/metrykalia/301/sygn.%201831/pages/1_301_0_0_1831_0047.htm"
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Akt urodzenia Bartłomieja, 1903",
+              "elementy": [
+                {
+                  "akapit": "Bartłomiej Tokarczuk urodził się i został ochrzczony 15 stycznia 1903 roku w Płauczy Małej, w domu nr 165. Akt nosi numer 1. Rodzicami chrzestnymi byli Bazyli Dobrowolski, rolnik, i Julianna Drewnicka, żona rolnika Demetriusza. Położną była Anna Dobrowolska, a chrztu udzielił ks. Jan Fijałkowski, kurat i kanonik."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/agad-301-1831-skan164-bartlomiej-tokarczuk.jpg",
+                    "podpis": "Liber natorum, 1903, Płaucza Mała (skan 164). Wpis urodzenia Bartłomieja Tokarczuka (poz. 1, pod nagłówkiem wsi).",
+                    "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 1831",
+                    "url": "https://agadd2.home.net.pl/metrykalia/301/sygn.%201831/pages/1_301_0_0_1831_0164.htm",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu (po łacinie)",
+                    "linie": [
+                      "Pagus: „Płaucza mała”. Tomo III, pag. 75–77.",
+                      "Nrus posit. 1. Januarius: natus 15, baptisatus 15. Nrus domus: 165. Nomen: Bartholomaeus. Religio catholica. Puer. Legitimi.",
+                      "Obstetrix: Anna Dobrowolska.",
+                      "Baptisavit: Joannes Fijałkowski Curatus et Canonicus.",
+                      "Parentes: Thomas Tokarczuk, textor, filius Bartholomaei et Bogumiłae Dobrowolska. Mater: Parasceva filia Philippi Łuków et Theclae Tychońska.",
+                      "Patrini: (+) Basilius Dobrowolski agricola, (+) Julianna Drewnicka uxor Demetrii agricolae."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "Wieś: „Płaucza Mała”. Tom III, s. 75–77.",
+                      "Pozycja 1. Styczeń: urodzony 15, ochrzczony 15. Numer domu: 165. Imię: Bartłomiej. Religia katolicka. Chłopiec, z prawego łoża.",
+                      "Położna: Anna Dobrowolska.",
+                      "Ochrzcił: ks. Jan Fijałkowski, kurat i kanonik.",
+                      "Rodzice: Tomasz Tokarczuk, tkacz, syn Bartłomieja i Bogumiły Dobrowolskiej. Matka: Parascewa, córka Filipa Łukowa i Tekli Tychońskiej.",
+                      "Chrzestni: (+) Bazyli Dobrowolski, rolnik, i (+) Julianna Drewnicka, żona Demetriusza, rolnika. Krzyżyki przy nazwiskach oznaczają podpis znakiem krzyża."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt urodzenia Bartłomieja Tokarczuka, poz. 1, 1903, Płaucza Mała, Archiwum Główne Akt Dawnych, zespół 301, sygn. 1831, skan 164",
+                    "url": "https://agadd2.home.net.pl/metrykalia/301/sygn.%201831/pages/1_301_0_0_1831_0164.htm"
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Akt zgonu Bartłomieja, 1903",
+              "elementy": [
+                {
+                  "akapit": "Bartłomiej zmarł 1 września 1903 roku w domu nr 165, w wieku 8 miesięcy. Pochowano go 2 września. Akt nosi numer 6."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/agad-301-1831-skan176-zgon-bartlomiej-tokarczuk.jpg",
+                    "podpis": "Liber mortuorum, 1903, Płaucza Mała (skan 176). Wpis zgonu Bartłomieja Tokarczuka (poz. 6, na dole zdjęcia).",
+                    "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 1831",
+                    "url": "https://agadd2.home.net.pl/metrykalia/301/sygn.%201831/pages/1_301_0_0_1831_0176.htm",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu (po łacinie)",
+                    "linie": [
+                      "Pagus: „Płaucza parva”. Tomo XII, pag. 41–42.",
+                      "Nrus positionis 6. September: mortis 1, sepulturae 2. Numerus domus: 165.",
+                      "Nomen mortui: Bartholomaeus Tokarczuk, filius legit[imus] Thomae et Parascevae Łuków, textoris.",
+                      "Religio catholica. Masc. Dies vitae: 8 mensium. Morbus et qualitas mortis: Consumptio (dissenterie).",
+                      "Aspersit: Joannes Fijałkowski Curatus et Canonicus."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "Wieś: „Płaucza Mała”. Tom XII, s. 41–42.",
+                      "Pozycja 6. Wrzesień: zmarł 1, pochowany 2. Numer domu: 165.",
+                      "Zmarły: Bartłomiej Tokarczuk, syn prawego łoża Tomasza, tkacza, i Parascewy Łuków.",
+                      "Religia katolicka. Płeć męska. Wiek: 8 miesięcy. Choroba i rodzaj śmierci: consumptio (wyniszczenie organizmu), dissenterie (biegunka).",
+                      "Pokropił: ks. Jan Fijałkowski, kurat i kanonik."
+                    ],
+                    "uwaga": "Roku nie widać na zdjęciach aktów Bartłomieja. Rok 1903 wynika z kolejności stron: wpisy zgonów z 1904 roku zaczynają się w tomie XII na s. 42, zaraz po tej stronie."
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt zgonu Bartłomieja Tokarczuka, poz. 6, 1903, Płaucza Mała, Archiwum Główne Akt Dawnych, zespół 301, sygn. 1831, skan 176",
+                    "url": "https://agadd2.home.net.pl/metrykalia/301/sygn.%201831/pages/1_301_0_0_1831_0176.htm"
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Akt urodzenia Jana, 1904",
+              "elementy": [
+                {
+                  "akapit": "Jan Tokarczuk urodził się 8 lipca 1904 roku w Płauczy Małej, w domu nr 165, a ochrzczony został 9 lipca. Akt nosi numer 8. W akcie zapisano go jako Jana z Dukli. Rodzicami chrzestnymi byli Andrzej Dnes [?], rolnik, i Ksenia Dobrowolska, żona rolnika Bazylego. Położną była Anna Dobrowolska, a chrztu udzielił ks. Jan Fijałkowski, kurat i kanonik."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/agad-301-1831-skan185-jan-tokarczuk.jpg",
+                    "podpis": "Liber natorum, 1904 (skan 185). Wpis urodzenia Jana Tokarczuka (poz. 8, na dole zdjęcia).",
+                    "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 1831",
+                    "url": "https://agadd2.home.net.pl/metrykalia/301/sygn.%201831/pages/1_301_0_0_1831_0185.htm",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu (po łacinie)",
+                    "linie": [
+                      "1904. Nrus posit. 8. Julius: natus 8, baptisatus 9. Nrus domus: 165. Nomen: Joannes de Dukla. Religio catholica. Puer. Legitimi.",
+                      "Obstetrix: Anna Dobrowolska.",
+                      "Baptisavit: Joannes Fijałkowski Curatus et Canonicus.",
+                      "Parentes: Thomas Tokarczuk, textor, filius Bartholomaei et Bogumiłae Dobrowolska. Mater: Parasceva filia legit[ima] Philippi Łuków et Theclae Tychońska agricolarum.",
+                      "Patrini: (+) Andreas Dnes [?] agricola, (+) Xenia Dobrowolska uxor Basilii agricolae."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "Rok 1904. Pozycja 8. Lipiec: urodzony 8, ochrzczony 9. Numer domu: 165. Imię: Jan z Dukli. Religia katolicka. Chłopiec, z prawego łoża.",
+                      "Położna: Anna Dobrowolska.",
+                      "Ochrzcił: ks. Jan Fijałkowski, kurat i kanonik.",
+                      "Rodzice: Tomasz Tokarczuk, tkacz, syn Bartłomieja i Bogumiły Dobrowolskiej. Matka: Parascewa, córka prawego łoża Filipa Łukowa i Tekli Tychońskiej, rolników.",
+                      "Chrzestni: (+) Andrzej Dnes [?], rolnik, i (+) Ksenia Dobrowolska, żona Bazylego, rolnika. Krzyżyki przy nazwiskach oznaczają podpis znakiem krzyża."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt urodzenia Jana Tokarczuka, poz. 8, 1904, Płaucza Mała, Archiwum Główne Akt Dawnych, zespół 301, sygn. 1831, skan 185",
+                    "url": "https://agadd2.home.net.pl/metrykalia/301/sygn.%201831/pages/1_301_0_0_1831_0185.htm"
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Akt urodzenia Stefana, 1906",
+              "elementy": [
+                {
+                  "akapit": "Stefan Tokarczuk urodził się i został ochrzczony 25 grudnia 1906 roku w Płauczy Małej, w domu nr 165. Akt nosi numer 20. Ojca zapisano tym razem jako rolnika. Rodzicami chrzestnymi byli Bazyli Baran, rolnik, i Ksenia Dobrowolska, żona rolnika Bazylego. Położną była Anna Dobrowolska, a chrztu udzielił ks. Jan Fijałkowski, kurat i kanonik."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/agad-301-1831-skan236-stefan-tokarczuk.jpg",
+                    "podpis": "Liber natorum, 1906 (skan 236). Wpis urodzenia Stefana Tokarczuka (poz. 20, na dole zdjęcia).",
+                    "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 1831",
+                    "url": "https://agadd2.home.net.pl/metrykalia/301/sygn.%201831/pages/1_301_0_0_1831_0236.htm",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu (po łacinie)",
+                    "linie": [
+                      "1906. Nrus posit. 20. December: natus 25, baptisatus 25. Nrus domus: 165. Nomen: Stephanus. Religio catholica. Puer. Legitimi.",
+                      "Obstetrix: Anna Dobrowolska.",
+                      "Baptisavit: Joannes Fijałkowski Curatus et Canonicus.",
+                      "Parentes: Thomas Tokarczuk agricola, filius Bartholomaei et Bogumiły Dobrowolska. Mater: Parasceva filia Philippi Łuków et Theclae Tychońska agricolarum.",
+                      "Patrini: (+) Basilius Baran agricola, (+) Xenia Dobrowolska uxor Basilii agricolae."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "Rok 1906. Pozycja 20. Grudzień: urodzony 25, ochrzczony 25. Numer domu: 165. Imię: Stefan. Religia katolicka. Chłopiec, z prawego łoża.",
+                      "Położna: Anna Dobrowolska.",
+                      "Ochrzcił: ks. Jan Fijałkowski, kurat i kanonik.",
+                      "Rodzice: Tomasz Tokarczuk, rolnik, syn Bartłomieja i Bogumiły Dobrowolskiej. Matka: Parascewa, córka Filipa Łukowa i Tekli Tychońskiej, rolników.",
+                      "Chrzestni: (+) Bazyli Baran, rolnik, i (+) Ksenia Dobrowolska, żona Bazylego, rolnika. Krzyżyki przy nazwiskach oznaczają podpis znakiem krzyża."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Akt urodzenia Stefana Tokarczuka, poz. 20, 1906, Płaucza Mała, Archiwum Główne Akt Dawnych, zespół 301, sygn. 1831, skan 236",
+                    "url": "https://agadd2.home.net.pl/metrykalia/301/sygn.%201831/pages/1_301_0_0_1831_0236.htm"
                   }
                 }
               ]
