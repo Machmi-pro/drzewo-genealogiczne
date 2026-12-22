@@ -191,7 +191,10 @@
      }
     },
     {
-     "akapit": "Według uwag w wykazie 16 marca 1813 roku Stefana przyjęto do służby ze stanu rezerwy, a 1 maja 1819 roku awansował „zum Gefreyten”. Gefrajter stał wyżej niż zwykły szeregowy, lecz niżej niż kapral; najbliżej mu do dzisiejszego starszego szeregowego, choć to tylko przybliżenie. Fizylier z kolei nie był stopniem. Tak nazywano żołnierza zwykłej kompanii piechoty liniowej, uzbrojonego w muszkiet i bagnet.[2][4]"
+     "akapit": "Wykaz podaje, kiedy Stefan trafił do pułku: 16 marca 1813 roku przyjęto go do służby ze stanu rezerwy. Miał wtedy około 21 lat. W pułku zapisano go jako kawalera bez wyuczonego zawodu. Po sześciu latach, 1 maja 1819 roku, awansował „zum Gefreyten”, czyli na gefrajtra.[2]"
+    },
+    {
+     "akapit": "Gefrajter stał wyżej niż zwykły szeregowy, lecz niżej niż kapral; najbliżej mu do dzisiejszego starszego szeregowego, choć to tylko przybliżenie. Fizylier z kolei nie był stopniem. Tak nazywano żołnierza zwykłej kompanii piechoty liniowej, uzbrojonego w muszkiet i bagnet.[4]"
     },
     {
      "akapit": "Na końcu adnotacji widnieją dwa słowa: „Nie deserteurt” — nigdy nie zdezerterował. Taką samą uwagę zapisano przy pozostałych żołnierzach na tej stronie. Wykaz sporządzono w Czerniowcach 1 października 1819 roku, pięć miesięcy po awansie Stefana. Sama data nie oznacza jednak, że przebywał on wtedy w tym mieście.[2]"
@@ -203,6 +206,18 @@
       "zrodlo": "FamilySearch, obraz 37 z 799 (fragment)",
       "url": "https://www.familysearch.org/search/catalog/162313",
       "szeroko": true
+     }
+    },
+    {
+     "ramka": {
+      "tytul": "Stefan w datach",
+      "akapity": [
+       "Około 1792 roku: urodzony (rok wyliczony z wieku podanego w obu dokumentach).",
+       "16 marca 1813 roku: przyjęty do służby ze stanu rezerwy.[2]",
+       "1 maja 1819 roku: awans na gefrajtra.[2]",
+       "1 października 1819 roku: wpisany do wykazu pułku sporządzonego w Czerniowcach, z uwagą „nigdy nie zdezerterował”.[2]",
+       "2 kwietnia 1826 roku: zmarł w Płauczy Małej, w domu nr 37, w wieku 34 lat. Pochowany 4 kwietnia.[1]"
+      ]
      }
     },
     {
