@@ -198,6 +198,37 @@
                   "akapit": "Podczas kampanii wrześniowej służył w 6. batalionie pancernym i dostał się do niewoli. Był jeńcem Stalagu I A pod numerem 58236. Zachowała się też lista transportowa Stalagu I B, z datą przeniesienia 23.07.1940, oraz adresowana do niego korespondencja jeniecka. Później mieszkał w Łodzi przy ulicy Abramowskiego 34."
                 },
                 {
+                  "etykieta_tekst": "Pocztówka świąteczna od rodziny, 1941"
+                },
+                {
+                  "akapit": "W grudniu 1941 roku matka i siostry wysłały Bronisławowi do obozu pocztówkę z życzeniami świątecznymi."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/bronislaw-pocztowka-swiateczna-1941-awers.jpg",
+                    "podpis": "Pocztówka świąteczna z napisem „Wesołych Świąt”.",
+                    "zrodlo": "Zbiory rodzinne",
+                    "szeroko": false
+                  }
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/bronislaw-pocztowka-swiateczna-1941-rewers.jpg",
+                    "podpis": "Druga strona pocztówki z życzeniami i adresem. Adresat: Bronisław Bonisławski, nr jeńca 58236, Stalag I A. Czerwona pieczęć „Geprüft” (sprawdzono) i stempel z datą 9.12.41.",
+                    "zrodlo": "Zbiory rodzinne",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt pocztówki",
+                    "linie": [
+                      "Płaucza M., 8 XII 1941",
+                      "Najserdeczniejsze życzenia szczęśliwych Świąt zasyłają Mama i siostry."
+                    ]
+                  }
+                },
+                {
                   "etykieta_tekst": "List z obozu do matki"
                 },
                 {
