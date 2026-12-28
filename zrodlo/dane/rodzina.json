@@ -3885,6 +3885,38 @@
               ]
             },
             {
+              "tytul": "Nekrolog Michała Leśniaka",
+              "elementy": [
+                {
+                  "zdjecie": {
+                    "plik": "skany/praca-1930-nr17-nekrolog-michal-lesniak.jpg",
+                    "podpis": "Nekrolog Michała Leśniaka, „Praca” 1930, nr 17, s. 3.",
+                    "zrodlo": "Biblioteka Cyfrowa Wojewódzkiej Biblioteki Publicznej w Łodzi, „Praca” 1930, nr 17",
+                    "url": "https://bc.wbp.lodz.pl/Content/85493/Praca_1930_nr_17.pdf",
+                    "szeroko": true
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Treść nekrologu",
+                    "linie": [
+                      "W dniu 16-go kwietnia 1930 roku rozstał się z tem światem długoletni członek N. P. R.-L. Dzielnicy Zielonej, Majster tkacki Akc. Tow. S. Rozemblat.",
+                      "Ś. † P. Michał Leśniak",
+                      "W zmarłym straciliśmy jednego z karnych i gorliwych członków naszej organizacji. — Cześć jego pamięci!",
+                      "ZARZĄD NPR.-L. Dzielnicy Zielonej."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło:",
+                    "tekst": "„Praca” 1930, nr 17, s. 3",
+                    "url": "https://bc.wbp.lodz.pl/Content/85493/Praca_1930_nr_17.pdf"
+                  }
+                }
+              ]
+            },
+            {
               "tytul": "Stanisława i Wacław",
               "elementy": [
                 {
