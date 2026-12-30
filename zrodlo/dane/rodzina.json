@@ -9212,12 +9212,16 @@
       "ona": {
         "imie": "Katarzyna",
         "nazwisko": "Strońska",
-        "ur": "",
+        "ur": "1760",
         "zm": "",
         "fakty": [
           [
             "Ojciec",
             "Józef Stroński, nobilis, zm. 18.10.1776, Horodyszcze; wdowiec, wiek około 60 lat (według aktu zgonu)"
+          ],
+          [
+            "Matka",
+            "Anna z d. Żebrowska / Strońska, ur. 1728"
           ],
           [
             "Ślub",
@@ -9393,7 +9397,7 @@
         "fakty": [
           [
             "Ślub",
-            "przed 1740, Walenty Murzyński, parafia Kozłów"
+            "1739, Walenty Murzyński, parafia Kozłów"
           ],
           [
             "Nazwisko po mężu",
@@ -9410,7 +9414,7 @@
         "fakty": [
           [
             "Ślub",
-            "przed 1740, Marianna Pichur, parafia Kozłów"
+            "1739, Marianna Pichur, parafia Kozłów"
           ]
         ]
       },
@@ -9468,15 +9472,15 @@
           "tytul": "Dokumenty",
           "historie": [
             {
-              "tytul": "Ślub Walentego i Marianny, przed 1740",
+              "tytul": "Ślub Walentego i Marianny, 1739",
               "elementy": [
                 {
-                  "akapit": "W parafii Kozłów pobłogosławiono małżeństwo Walentego Murzyńskiego i Marianny Pichur, po trzech zapowiedziach. Przy wpisie zapisano Płauczę („De Płaucza”). Księga z tych lat jest prostą listą ślubów, bez dat dziennych i bez świadków. Wpis jest trzeci od góry na stronie 7. Na tej samej stronie, niżej, zaczyna się rok 1740, więc ślub odbył się wcześniej, ale dokładnego roku na tej stronie nie podano."
+                  "akapit": "W 1739 roku w parafii Kozłów pobłogosławiono małżeństwo Walentego Murzyńskiego i Marianny Pichur, po trzech zapowiedziach. Przy wpisie zapisano Płauczę („De Płaucza”). Księga z tych lat jest prostą listą ślubów, bez dat dziennych i bez świadków. Wpis jest trzeci od góry na stronie 7. Na tej samej stronie, niżej, zaczyna się rok 1740."
                 },
                 {
                   "zdjecie": {
-                    "plik": "skany/kozlow-sluby-przed-1740-walenty-murzynski.jpg",
-                    "podpis": "Księga ślubów parafii Kozłów, przed 1740, strona 7. Wpis: Walenty Murzyński i Marianna Pichur.",
+                    "plik": "skany/kozlow-sluby-1739-walenty-murzynski.jpg",
+                    "podpis": "Księga ślubów parafii Kozłów, 1739, strona 7. Wpis: Walenty Murzyński i Marianna Pichur.",
                     "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 669, skan 4",
                     "szeroko": false,
                     "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%20669/pages/PL_1_301_669_0004.htm"
