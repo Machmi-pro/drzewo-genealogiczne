@@ -12,7 +12,8 @@
     "2.5": "Rodzeństwo pokolenia 2",
     "1.6": "Kuzynostwo Zofii i Bronisława",
     "2.6": "Inna linia Bonisławskich",
-    "3.5": "Powinowaci (rodziny małżonków)"
+    "3.5": "Powinowaci (rodziny małżonków)",
+    "8": "Pokolenie 8"
   },
   "pary": [
     {
@@ -9227,8 +9228,8 @@
       "on": {
         "imie": "Jan",
         "nazwisko": "Murzyński",
-        "ur": "",
-        "zm": "",
+        "ur": "1752",
+        "zm": "1824",
         "fakty": [
           [
             "Określenie",
@@ -9238,7 +9239,10 @@
             "Ślub",
             "Katarzyna Strońska, 3.11.1776, Horodyszcze"
           ]
-        ]
+        ],
+        "ojciec": "Walenty Murzyński",
+        "matka": "Marianna z d. Pichur",
+        "rodzice": "walenty-i-marianna"
       },
       "dzieci": [
         {
@@ -9370,6 +9374,137 @@
                       "Chrzcił: ks. Tranquillinus Stała, bernardyn, kooperator kościoła w Kozłowie."
                     ],
                     "uwaga": "Odczyt łaciny z ręcznego pisma. Nazwiska chrzestnych, miejscowość i duchownego potwierdziła rodzina. Wpis nie podaje osobno daty urodzenia, tylko datę wpisu."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "walenty-i-marianna",
+      "pokolenie": 8,
+      "ona": {
+        "imie": "Marianna",
+        "nazwisko": "Pichur",
+        "ur": "1723",
+        "zm": "1774",
+        "fakty": [
+          [
+            "Ślub",
+            "przed 1740, Walenty Murzyński, parafia Kozłów"
+          ],
+          [
+            "Nazwisko po mężu",
+            "Murzyńska"
+          ]
+        ]
+      },
+      "on": {
+        "imie": "Walenty",
+        "nazwisko": "Murzyński",
+        "ur": "przed 1719",
+        "zm": "",
+        "ur_miejsce": "Płaucza",
+        "fakty": [
+          [
+            "Ślub",
+            "przed 1740, Marianna Pichur, parafia Kozłów"
+          ]
+        ]
+      },
+      "dzieci": [
+        {
+          "imie": "Jan Murzyński",
+          "strona": "jan-i-katarzyna"
+        }
+      ],
+      "lista_dzieci": [
+        {
+          "imie": "Wojciech",
+          "opis": "ur. 1744"
+        },
+        {
+          "imie": "Jakub",
+          "opis": "ur. 1746"
+        },
+        {
+          "imie": "Katarzyna",
+          "opis": "ur. 1749, po mężu Zwirzyńska"
+        },
+        {
+          "imie": "Jan",
+          "opis": "ur. 1752, zm. 1824",
+          "strona": "jan-i-katarzyna"
+        },
+        {
+          "imie": "Marianna",
+          "opis": "ur. 1756, po mężu Wawrzyńska"
+        },
+        {
+          "imie": "Franciszka",
+          "opis": "ur. 1757, po mężu Dziewińska"
+        },
+        {
+          "imie": "Rozalia",
+          "opis": "ur. 1760, zm. 1777, po mężu Misiecka"
+        },
+        {
+          "imie": "Maciej",
+          "opis": "ur. 1764, zm. 1777"
+        },
+        {
+          "imie": "Błażej",
+          "opis": "ur. 1768"
+        },
+        {
+          "imie": "Kazimierz",
+          "opis": "ur. 1774"
+        }
+      ],
+      "tresc": [
+        {
+          "tytul": "Dokumenty",
+          "historie": [
+            {
+              "tytul": "Ślub Walentego i Marianny, przed 1740",
+              "elementy": [
+                {
+                  "akapit": "W parafii Kozłów pobłogosławiono małżeństwo Walentego Murzyńskiego i Marianny Pichur, po trzech zapowiedziach. Przy wpisie zapisano Płauczę („De Płaucza”). Księga z tych lat jest prostą listą ślubów, bez dat dziennych i bez świadków. Wpis jest trzeci od góry na stronie 7. Na tej samej stronie, niżej, zaczyna się rok 1740, więc ślub odbył się wcześniej, ale dokładnego roku na tej stronie nie podano."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/kozlow-sluby-przed-1740-walenty-murzynski.jpg",
+                    "podpis": "Księga ślubów parafii Kozłów, przed 1740, strona 7. Wpis: Walenty Murzyński i Marianna Pichur.",
+                    "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 669, skan 4",
+                    "szeroko": false,
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%20669/pages/PL_1_301_669_0004.htm"
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu (po łacinie)",
+                    "linie": [
+                      "Benedixi Matrimonium inter Lab[oriosos] Valentinum Murzyński et Mariannam Pichurowa praemissis tribus bannis.",
+                      "De Płaucza."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "Pobłogosławiłem małżeństwo między pracowitymi Walentym Murzyńskim a Marianną Pichurową po trzech zapowiedziach.",
+                      "Z Płauczy."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 669, skan 4",
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%20669/pages/PL_1_301_669_0004.htm"
                   }
                 }
               ]
