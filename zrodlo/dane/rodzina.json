@@ -9423,7 +9423,7 @@
       "lista_dzieci": [
         {
           "imie": "Wojciech",
-          "opis": "ur. 1744"
+          "opis": "ochrzczony 2 kwietnia 1744"
         },
         {
           "imie": "Jakub",
@@ -9505,6 +9505,48 @@
                     "etykieta": "Źródło",
                     "tekst": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 669, skan 4",
                     "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%20669/pages/PL_1_301_669_0004.htm"
+                  }
+                }
+              ]
+            },
+            {
+              "tytul": "Chrzest Wojciecha, 1744",
+              "elementy": [
+                {
+                  "akapit": "2 kwietnia 1744 roku ochrzczono Wojciecha, syna Walentego Murzyńskiego i Marianny. Rodzicami chrzestnymi byli Michał Szczaurski i Dorota Szczaurska. Przy wpisie zapisano Płauczę („de Płaucza”). Walentego określono w nim jako szlachetnego („Nob.”)."
+                },
+                {
+                  "zdjecie": {
+                    "plik": "skany/kozlow-chrzty-1744-wojciech-murzynski.jpg",
+                    "podpis": "Księga chrztów parafii Kozłów, kwiecień 1744. Wpis: Wojciech, syn Walentego Murzyńskiego i Marianny.",
+                    "zrodlo": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 645, skan 17",
+                    "szeroko": true,
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%20645/pages/1_301_0_0_645_0017.htm"
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Odczyt wpisu (po łacinie)",
+                    "linie": [
+                      "Eodem Anno die 2 Apr[ilis]. Ille qui supra bapt[izavit] Infantem n[omi]ne Adalbertum, Nob[ilis] Valentini Murzynski et Mariannae C[onjugum] L[egitimorum]. Levan[tes] Hon[estus] Michael Szczaurski cum Dorotha Szczaurska.",
+                      "De Płaucza."
+                    ]
+                  }
+                },
+                {
+                  "transkrypcja": {
+                    "naglowek": "Tłumaczenie na polski",
+                    "linie": [
+                      "Tego samego roku, dnia 2 kwietnia. Ten sam co wyżej ochrzcił dziecko imieniem Wojciech, syna szlachetnego Walentego Murzyńskiego i Marianny, prawowitych małżonków. Do chrztu trzymali uczciwy Michał Szczaurski z Dorotą Szczaurską.",
+                      "Z Płauczy."
+                    ]
+                  }
+                },
+                {
+                  "przypis": {
+                    "etykieta": "Źródło",
+                    "tekst": "Archiwum Główne Akt Dawnych, zespół 301, sygn. 645, skan 17",
+                    "url": "http://agadd.home.net.pl/metrykalia/301/sygn.%20645/pages/1_301_0_0_645_0017.htm"
                   }
                 }
               ]
