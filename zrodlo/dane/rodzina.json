@@ -11758,9 +11758,21 @@
       "on": {
         "imie": "Szymon",
         "nazwisko": "Małaczyński",
-        "ur": "",
-        "zm": "",
-        "fakty": []
+        "ur": "1807",
+        "zm": "1850",
+        "ur_data": "16.07.1807",
+        "ur_miejsce": "Płaucza Mała",
+        "zm_data": "24.05.1850",
+        "zm_miejsce": "Płaucza Wielka",
+        "fakty": [
+          [
+            "Wiek",
+            "42 lata"
+          ]
+        ],
+        "ojciec": "Jan Małaczyński",
+        "matka": "Weronika z d. Radaczyńska",
+        "rodzice": "jan-malaczynski-i-weronika"
       },
       "dzieci": [
         {
@@ -11834,6 +11846,231 @@
           ]
         }
       ]
+    },
+    {
+      "id": "jan-malaczynski-i-weronika",
+      "pokolenie": 6,
+      "ona": {
+        "imie": "Weronika",
+        "nazwisko": "Radaczyńska",
+        "ur": "1784",
+        "zm": "",
+        "ur_data": "31.03.1784",
+        "ur_miejsce": "Płaucza Wielka",
+        "fakty": [
+          [
+            "Ślub",
+            "przed 1801, Jan Małaczyński"
+          ],
+          [
+            "Nazwisko po mężu",
+            "Małaczyńska"
+          ]
+        ],
+        "ojciec": "Antoni Radaczyński",
+        "matka": "Katarzyna z d. Żurakowska",
+        "rodzice": "antoni-radaczynski-i-katarzyna"
+      },
+      "on": {
+        "imie": "Jan",
+        "nazwisko": "Małaczyński",
+        "ur": "1774",
+        "zm": "",
+        "fakty": [
+          [
+            "Ślub",
+            "przed 1801, Weronika Radaczyńska"
+          ]
+        ]
+      },
+      "dzieci": [
+        {
+          "imie": "Szymon Małaczyński",
+          "strona": "szymon-malaczynski-i-maria"
+        }
+      ],
+      "lista_dzieci": [
+        {
+          "imie": "Marianna",
+          "opis": "ur. 1801, zm. 1876"
+        },
+        {
+          "imie": "Wiktoria",
+          "opis": "ur. 1803"
+        },
+        {
+          "imie": "Szymon",
+          "opis": "ur. 16 lipca 1807 w Płauczy Małej, zm. 24 maja 1850 w Płauczy Wielkiej",
+          "strona": "szymon-malaczynski-i-maria"
+        },
+        {
+          "imie": "Maciej",
+          "opis": "ur. 1812, zm. 1822"
+        },
+        {
+          "imie": "Ignacy",
+          "opis": "ur. 1813, zm. 1888"
+        },
+        {
+          "imie": "Teresa",
+          "opis": "ur. 1818, zm. 1896, po mężu Szczaurska"
+        },
+        {
+          "imie": "Helena",
+          "opis": "ur. 1821"
+        },
+        {
+          "imie": "Mikołaj",
+          "opis": "ur. 1822, zm. 1835"
+        },
+        {
+          "imie": "Julianna",
+          "opis": "ur. 1825, zm. 1825"
+        }
+      ],
+      "tresc": []
+    },
+    {
+      "id": "antoni-radaczynski-i-katarzyna",
+      "pokolenie": 7,
+      "ona": {
+        "imie": "Katarzyna",
+        "nazwisko": "Żurakowska",
+        "ur": "przed 1762",
+        "zm": "1820",
+        "zm_data": "13.01.1820",
+        "zm_miejsce": "Płaucza Wielka",
+        "fakty": [
+          [
+            "Ślub",
+            "przed 1777, Antoni Radaczyński, Płaucza Wielka"
+          ],
+          [
+            "Nazwisko po mężu",
+            "Radaczyńska"
+          ]
+        ],
+        "ojciec": "Michał Żurakowski (ur. 1735)"
+      },
+      "on": {
+        "imie": "Antoni",
+        "nazwisko": "Radaczyński",
+        "ur": "przed 1757",
+        "zm": "1821",
+        "ur_miejsce": "Płaucza Wielka",
+        "zm_data": "11.01.1821",
+        "zm_miejsce": "Płaucza Wielka",
+        "fakty": [
+          [
+            "Ślub",
+            "przed 1777, Katarzyna Żurakowska, Płaucza Wielka"
+          ]
+        ],
+        "ojciec": "Michał Maciej Radaczyński",
+        "matka": "Katarzyna z d. Kunczewicz (Kuncewicz)",
+        "rodzice": "michal-radaczynski-i-katarzyna"
+      },
+      "dzieci": [
+        {
+          "imie": "Weronika Radaczyńska",
+          "strona": "jan-malaczynski-i-weronika"
+        }
+      ],
+      "lista_dzieci": [
+        {
+          "imie": "Marianna",
+          "opis": "ur. 1777, zm. 1846, po mężu Strzałkowska"
+        },
+        {
+          "imie": "Wiktoria Barbara",
+          "opis": "ur. 1779, po mężu Dziewińska"
+        },
+        {
+          "imie": "Franciszek",
+          "opis": "ur. 1781, zm. 1856"
+        },
+        {
+          "imie": "Weronika",
+          "opis": "ur. 31 marca 1784 w Płauczy Wielkiej, po mężu Małaczyńska",
+          "strona": "jan-malaczynski-i-weronika"
+        },
+        {
+          "imie": "Zofia",
+          "opis": "ur. 1787"
+        },
+        {
+          "imie": "Magdalena",
+          "opis": "ur. 1787, po mężu Okszyńska"
+        },
+        {
+          "imie": "Salomea",
+          "opis": "ur. 1794"
+        },
+        {
+          "imie": "Elżbieta",
+          "opis": "ur. 1794, zm. 1863, po mężu Bętkowska"
+        }
+      ],
+      "tresc": []
+    },
+    {
+      "id": "michal-radaczynski-i-katarzyna",
+      "pokolenie": 8,
+      "ona": {
+        "imie": "Katarzyna",
+        "nazwisko": "Kunczewicz (Kuncewicz)",
+        "ur": "1729",
+        "zm": "",
+        "fakty": [
+          [
+            "Ślub",
+            "Michał Maciej Radaczyński"
+          ],
+          [
+            "Nazwisko po mężu",
+            "Radaczyńska"
+          ]
+        ]
+      },
+      "on": {
+        "imie": "Michał Maciej",
+        "nazwisko": "Radaczyński",
+        "ur": "ok. 1711",
+        "zm": "1781",
+        "ur_data": "około 1711",
+        "zm_data": "21.06.1781",
+        "zm_miejsce": "Płaucza Wielka",
+        "fakty": [
+          [
+            "Ślub",
+            "Katarzyna Kunczewicz (Kuncewicz)"
+          ]
+        ],
+        "ojciec": "Szymon Radaczyński (ur. 1690)",
+        "matka": "Rozalia z d. Dobrzańska"
+      },
+      "dzieci": [
+        {
+          "imie": "Antoni Radaczyński",
+          "strona": "antoni-radaczynski-i-katarzyna"
+        }
+      ],
+      "lista_dzieci": [
+        {
+          "imie": "Jan",
+          "opis": "ur. 1747"
+        },
+        {
+          "imie": "Mateusz Maciej",
+          "opis": "ur. 1750"
+        },
+        {
+          "imie": "Antoni",
+          "opis": "ur. przed 1757 w Płauczy Wielkiej, zm. 11 stycznia 1821 w Płauczy Wielkiej",
+          "strona": "antoni-radaczynski-i-katarzyna"
+        }
+      ],
+      "tresc": []
     },
     {
       "id": "bazyli-drewnicki-i-eufrozyna",
