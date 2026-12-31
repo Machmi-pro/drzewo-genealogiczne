@@ -8310,7 +8310,7 @@
       "ona": {
         "imie": "Fewronia",
         "nazwisko": "Małaczyńska",
-        "ur": "",
+        "ur": "1848",
         "zm": "",
         "ojciec": "Szymon Małaczyński",
         "matka": "Maria z d. Mudrakowska",
@@ -11751,9 +11751,20 @@
       "ona": {
         "imie": "Maria",
         "nazwisko": "Mudrakowska",
-        "ur": "",
+        "ur": "przed 1818",
         "zm": "",
-        "fakty": []
+        "fakty": [
+          [
+            "Ślub",
+            "przed 1833, Szymon Małaczyński"
+          ],
+          [
+            "Nazwisko po mężu",
+            "Małaczyńska"
+          ]
+        ],
+        "ojciec": "Stanisław Mudrakowski (ur. 1797)",
+        "matka": "Maria (ur. 1802)"
       },
       "on": {
         "imie": "Szymon",
@@ -11768,6 +11779,10 @@
           [
             "Wiek",
             "42 lata"
+          ],
+          [
+            "Ślub",
+            "przed 1833, Maria Mudrakowska"
           ]
         ],
         "ojciec": "Jan Małaczyński",
@@ -11782,13 +11797,37 @@
       ],
       "lista_dzieci": [
         {
-          "imie": "Fewronia",
-          "opis": "",
+          "imie": "Maciej",
+          "opis": "ur. 1833, zm. 1883; ślub 3 lutego 1856 w parafii Budyłów z Apolonią Szymańską"
+        },
+        {
+          "imie": "Franciszek",
+          "opis": "ur. 1836, zm. 1899"
+        },
+        {
+          "imie": "Wincenty",
+          "opis": "ur. 1838, zm. 1902"
+        },
+        {
+          "imie": "Jan",
+          "opis": "ur. 1840, zm. 1875"
+        },
+        {
+          "imie": "Wawrzyniec",
+          "opis": "ur. 1847"
+        },
+        {
+          "imie": "Fewronia (Eufrozyna)",
+          "opis": "ur. 1848, po mężu Murzyńska",
           "strona": "franciszek-i-fewronia"
         },
         {
-          "imie": "Maciej",
-          "opis": "ślub 3 lutego 1856 w parafii Budyłów z Apolonią Szymańską"
+          "imie": "Grzegorz",
+          "opis": "ur. 1850, zm. 1850"
+        },
+        {
+          "imie": "Kazimierz",
+          "opis": "ur. 1850, zm. 1850"
         }
       ],
       "tresc": [
